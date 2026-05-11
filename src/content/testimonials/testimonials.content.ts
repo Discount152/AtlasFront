@@ -8,6 +8,7 @@ export const testimonials: Testimonial[] = [
     name: "Jordan Lee",
     role: "Studio director",
     company: "Northline Atelier",
+    location: "Portland, OR",
   },
   {
     id: "t-02",
@@ -16,5 +17,6 @@ export const testimonials: Testimonial[] = [
     name: "Samira Patel",
     role: "Operations lead",
     company: "Harbor & Co.",
+    location: "Boston, MA",
   },
 ];

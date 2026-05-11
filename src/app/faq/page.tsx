@@ -71,8 +71,8 @@ export default function FaqPage() {
       </section>
 
       <p className="text-xs text-muted-foreground">
-        FAQs use the native details/summary pattern—no extra client bundle for Sprint
-        002.
+        FAQs use the native details/summary pattern—no extra client bundle for
+        Sprint 002.
       </p>
     </div>
   );

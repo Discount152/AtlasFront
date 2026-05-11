@@ -32,8 +32,7 @@ export function buildPageMetadata(
   const { pathname, ...seo } = overrides;
   const metadataBase = getMetadataBase();
   const title = seo.title ?? defaultSeoConfig.defaultTitle;
-  const description =
-    seo.description ?? defaultSeoConfig.defaultDescription;
+  const description = seo.description ?? defaultSeoConfig.defaultDescription;
 
   const resolvedTitle =
     typeof title === "string" ? title : defaultSeoConfig.defaultTitle;

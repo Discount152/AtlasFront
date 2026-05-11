@@ -3,20 +3,24 @@
 ## Core (always-on starter)
 
 - Design tokens and global styles
-- Layout primitives and section scaffolding
-- Config + metadata helpers (`buildPageMetadata`, `getCanonicalUrl`)
+- Layout primitives (header + footer navigation)
+- Config + metadata helpers
 - Accessibility and responsive defaults
 - Documentation and verification scripts
-- **Sprint 002:** core marketing routes + minimal UI primitives
+- **Sprint 003:** testimonials, team, legal placeholder pages + light section reuse
 
-## V1 service-business modules (in progress / planned)
+## V1 service-business modules (in progress)
 
-Delivered as **incremental sprints**:
+**Shipped in Core sprints:**
 
-- **Sprint 002 shipped:** Home, About, Services list, Service detail (`[slug]`), Gallery, FAQ, Contact (form UI only), primary nav wired to real routes.
-- **Still open for later sprints:** Dedicated testimonials/team routes, richer legal/MDX, SEO feature module, gallery lightbox, real form backend, navigation variants.
+- Home, about, services (+ detail), gallery, FAQ, contact (form UI only)
+- Testimonials index, team index, privacy/terms placeholders
 
-## Future optional modules (not Sprint 002)
+**Still open for later sprints:**
+
+- Dedicated case-study routes, richer legal workflow, gallery lightbox, analytics, form backends
+
+## Future optional modules (not Sprint 003)
 
 - CMS integration and sync tooling
 - Blog / news
@@ -29,4 +33,4 @@ Delivered as **incremental sprints**:
 - Commerce, cart, checkout
 - Analytics and observability dashboards
 
-Sprint 002 **does not** implement the above—only routes that read static content/helpers.
+Sprint 003 **does not** implement the above—only static, content-driven pages and placement cleanup.

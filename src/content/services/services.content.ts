@@ -1,5 +1,6 @@
 import type { Service } from "@/features/services/types/service.types";
 
+/** Authoritative service line items for `/services` and `/services/[slug]`. */
 export const services: Service[] = [
   {
     slug: "brand-positioning",

@@ -1,0 +1,16 @@
+/**
+ * Page-level copy for `/testimonials` only. Individual quotes live in
+ * `src/content/testimonials/testimonials.content.ts`.
+ */
+export const testimonialsPageContent = {
+  title: "Testimonials",
+  description:
+    "What partners say about shipping structured sites with AtlasFront-style workflows.",
+  intro:
+    "These quotes are fictional demo content for the starter framework. Replace them with real client stories when you have permission to publish.",
+  ctaTitle: "Want similar outcomes?",
+  ctaBody:
+    "Tell us about your audience, offers, and launch window—we will map a lean first release.",
+  ctaHref: "/contact",
+  ctaLabel: "Start a conversation",
+} as const;

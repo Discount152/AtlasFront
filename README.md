@@ -4,7 +4,7 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 002 — complete.** Core marketing routes (`/about`, `/services`, `/services/[slug]`, `/gallery`, `/faq`, `/contact`), shared UI primitives (`Button`, `Card`, `Badge`), per-route metadata via `buildPageMetadata`, and a UI-only contact form (no backend). Sprint 001 foundation unchanged in spirit: no CMS, admin, auth, database, ecommerce, MDX, or `next-themes`.
+**Sprint 003 — complete.** Adds `/testimonials`, `/team`, `/privacy`, `/terms` (TypeScript legal placeholders, not MDX), optional shared `PageHeroSection` + `MarketingCtaSection`, footer links via `footer.config.ts`, nav updates, content-type tweaks (`Testimonial.location`, `TeamMember.specialties`), and **architecture cleanup**: `ContactForm` now lives under `src/features/contact/components/`. Services page copy remains split (`src/content/pages/services.content.ts` for page copy only; `src/content/services/services.content.ts` for line items). Contact form stays **UI-only**—no email/API. No new npm dependencies.
 
 ## Stack
 
@@ -38,42 +38,45 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata and
 | `pnpm build`     | Production build                 |
 | `pnpm format`    | Prettier write (optional polish) |
 
-## Routes (Sprint 002)
+## Routes
 
-| Path                     | Notes                                                |
-| ------------------------ | ---------------------------------------------------- |
-| `/`                      | Starter homepage (Sprint 001 sections)               |
-| `/about`                 | About content + CTA                                  |
-| `/services`              | Service grid from `getServices()`                    |
-| `/services/[slug]`       | Static params from content; invalid slug → `notFound()` |
-| `/gallery`               | Static grid; placeholder image areas + optional category badges |
-| `/faq`                   | Native `<details>` / `<summary>` disclosures         |
-| `/contact`               | Config + content + **UI-only** form (client `preventDefault`) |
+| Path               | Notes                                                                |
+| ------------------ | -------------------------------------------------------------------- |
+| `/`                | Starter homepage                                                     |
+| `/about`           | About content + CTA                                                  |
+| `/services`        | Page copy + `getServices()` grid                                     |
+| `/services/[slug]` | Static params; invalid slug → `notFound()`                           |
+| `/gallery`         | `getGalleryItems()` grid + placeholders                              |
+| `/faq`             | `getFaqs()` + native `<details>`                                     |
+| `/contact`         | Config + `getContactPageContent()` + **UI-only** `ContactForm`       |
+| `/testimonials`    | `getTestimonials()` + page copy in `testimonials.content.ts` (pages) |
+| `/team`            | `getTeamMembers()` + page copy in `team.content.ts` (pages)          |
+| `/privacy`         | `privacy.content.ts` (placeholder legal, not counsel-approved)       |
+| `/terms`           | `terms.content.ts` (placeholder legal, not counsel-approved)         |
 
 ## High-level structure
 
-- `src/app` — routes (`layout`, `page`, `not-found`, marketing pages)
-- `src/components/layout` — shared layout chrome
-- `src/components/sections` — cross-feature homepage sections
-- `src/components/ui` — minimal shared primitives (added when reused)
-- `src/components/contact` — contact form shell (client where needed)
-- `src/config` — typed site, navigation, theme, SEO, and feature flags
-- `src/content` — **single source of truth** for authored placeholder content
-- `src/features/<name>/{data,types}` — thin helpers and feature types (helpers read `src/content` only)
-- `src/lib` — shared utilities (`cn`, `metadata` helpers including `getCanonicalUrl`)
-- `src/styles` — `globals.css` (semantic CSS variables + Tailwind `@theme` wiring)
-- `src/types` — small shared types (`NavItem`, `FeatureFlags`, etc.)
-- `docs/` — architecture, design system, workflows
+- `src/app` — all marketing + legal routes
+- `src/components/layout` — header, footer (footer reads `footer.config.ts`)
+- `src/components/sections` — homepage sections, `PageHeroSection`, `MarketingCtaSection`
+- `src/components/ui` — `Button`, `Card`, `Badge`
+- `src/config` — site, navigation, footer links, theme, SEO, features
+- `src/content` — **single source of truth** (pages vs feature folders: see `docs/content-architecture.md`)
+- `src/features/<name>/{components,data,types}` — feature UI when needed, thin data getters, types
+- `src/lib` — `cn`, `buildPageMetadata`, `getCanonicalUrl`
+- `src/styles` — semantic tokens + Tailwind `@theme`
+- `docs/` — architecture, workflows, roadmap
 
-See `docs/architecture.md` for rules (sections vs features, theme ownership, no broad barrels).
+See `docs/architecture.md` for placement rules and non-goals.
 
 ## Sprint status
 
-| Sprint  | Focus                                                                 |
-| ------- | --------------------------------------------------------------------- |
-| **001** | Foundation, tokens, config/content skeleton, docs                     |
-| **002** | GitHub sync, marketing routes, shared primitives, route metadata       |
-| **003+**| Testimonials/team pages, legal/MDX, SEO module, form backend, etc.   |
+| Sprint   | Focus                                                            |
+| -------- | ---------------------------------------------------------------- |
+| **001**  | Foundation, tokens, config/content skeleton, docs                |
+| **002**  | GitHub sync, core marketing routes, primitives, metadata         |
+| **003**  | Testimonials, team, legal placeholders, nav/footer, arch cleanup |
+| **004+** | Form delivery, analytics, SEO module, MDX/legal hardening, etc.  |
 
 ## Contributing / handoff
 

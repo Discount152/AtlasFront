@@ -18,7 +18,9 @@ export default function AboutPage() {
         <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
           {aboutContent.title}
         </h1>
-        <p className="max-w-3xl text-lg text-muted-foreground">{aboutContent.intro}</p>
+        <p className="max-w-3xl text-lg text-muted-foreground">
+          {aboutContent.intro}
+        </p>
       </header>
 
       <section className="space-y-6" aria-labelledby="values-heading">
@@ -32,7 +34,9 @@ export default function AboutPage() {
           {aboutContent.highlights.map((item) => (
             <li key={item}>
               <Card className="h-full">
-                <p className="text-sm leading-relaxed text-muted-foreground">{item}</p>
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  {item}
+                </p>
               </Card>
             </li>
           ))}
@@ -51,7 +55,9 @@ export default function AboutPage() {
             >
               {aboutContent.cta.title}
             </h2>
-            <p className="max-w-xl text-muted-foreground">{aboutContent.cta.body}</p>
+            <p className="max-w-xl text-muted-foreground">
+              {aboutContent.cta.body}
+            </p>
           </div>
           <div className="flex flex-wrap gap-3">
             <Button href={aboutContent.cta.primaryHref} variant="primary">

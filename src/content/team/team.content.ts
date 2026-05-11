@@ -6,6 +6,7 @@ export const teamMembers: TeamMember[] = [
     name: "Alex Morgan",
     role: "Creative director",
     bio: "Guides visual systems, typography, and storytelling for premium service brands.",
+    specialties: ["Brand systems", "Art direction"],
   },
   {
     id: "tm-02",

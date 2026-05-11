@@ -19,6 +19,10 @@ type ContactFormProps = {
 const fieldClass =
   "mt-1 w-full rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm outline-none transition-colors placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring";
 
+/**
+ * UI-only contact form. Submissions are not sent—wire a server action, API route,
+ * or third-party provider in a future sprint.
+ */
 export function ContactForm({ labels, formNote, className }: ContactFormProps) {
   const [submitted, setSubmitted] = useState(false);
 
@@ -34,7 +38,10 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
         noValidate
       >
         <div>
-          <label htmlFor="contact-name" className="text-sm font-medium text-foreground">
+          <label
+            htmlFor="contact-name"
+            className="text-sm font-medium text-foreground"
+          >
             {labels.name}
           </label>
           <input
@@ -47,7 +54,10 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
           />
         </div>
         <div>
-          <label htmlFor="contact-email" className="text-sm font-medium text-foreground">
+          <label
+            htmlFor="contact-email"
+            className="text-sm font-medium text-foreground"
+          >
             {labels.email}
           </label>
           <input
@@ -60,7 +70,10 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
           />
         </div>
         <div>
-          <label htmlFor="contact-message" className="text-sm font-medium text-foreground">
+          <label
+            htmlFor="contact-message"
+            className="text-sm font-medium text-foreground"
+          >
             {labels.message}
           </label>
           <textarea
@@ -76,7 +89,8 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
         </Button>
         {submitted ? (
           <p className="text-sm text-muted-foreground" role="status">
-            Thanks—this demo does not transmit data. Connect a backend when you are ready.
+            Thanks—this demo does not transmit data. Connect a backend when you
+            are ready.
           </p>
         ) : null}
       </form>

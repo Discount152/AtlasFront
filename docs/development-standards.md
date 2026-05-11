@@ -13,7 +13,7 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 
 - Prefer **named exports**. Default exports are reserved for Next.js entry files (`page.tsx`, `layout.tsx`, `not-found.tsx`, etc.).
 - Use the `@/` path alias for all internal imports.
-- Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it (Sprint 002: `ContactForm` only).
+- Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it (e.g. `ContactForm` in `src/features/contact/components/contact-form.tsx`).
 - **No broad barrel exports**—import explicit modules.
 - Keep files small; avoid mega-components and premature abstraction.
 
