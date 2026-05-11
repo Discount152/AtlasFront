@@ -10,5 +10,5 @@ export const contactPageContent = {
   officeNote:
     "Studio visits are available by appointment once a project moves into the collaboration phase.",
   formNote:
-    "Sprint 002 ships the contact form as UI only. Submissions are not sent—wire an API route or provider in a later sprint.",
+    "The form POSTs to /api/contact. Delivery is a stub (501) until you wire email or a CRM—submissions are not sent anywhere yet.",
 } as const;

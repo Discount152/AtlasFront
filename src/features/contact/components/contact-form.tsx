@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/cn";
 
@@ -19,24 +19,85 @@ type ContactFormProps = {
 const fieldClass =
   "mt-1 w-full rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm outline-none transition-colors placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring";
 
+type ContactApiNotConfigured = {
+  ok?: boolean;
+  code?: string;
+  message?: string;
+};
+
 /**
- * UI-only contact form. Submissions are not sent—wire a server action, API route,
- * or third-party provider in a future sprint.
+ * Posts to `/api/contact`. Delivery is a stub (501) until a provider is wired;
+ * the UI never shows fake success.
  */
 export function ContactForm({ labels, formNote, className }: ContactFormProps) {
-  const [submitted, setSubmitted] = useState(false);
+  const [pending, setPending] = useState(false);
+  const [statusMessage, setStatusMessage] = useState<string | null>(null);
+  const [statusTone, setStatusTone] = useState<"error" | null>(null);
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    setStatusMessage(null);
+    setStatusTone(null);
+
+    const formData = new FormData(form);
+    const name = String(formData.get("name") ?? "").trim();
+    const email = String(formData.get("email") ?? "").trim();
+    const message = String(formData.get("message") ?? "").trim();
+
+    setPending(true);
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, message }),
+      });
+
+      let data: ContactApiNotConfigured | null = null;
+      try {
+        data = (await response.json()) as ContactApiNotConfigured;
+      } catch {
+        data = null;
+      }
+
+      if (
+        response.status === 501 &&
+        data?.code === "CONTACT_DELIVERY_NOT_CONFIGURED"
+      ) {
+        setStatusTone("error");
+        setStatusMessage(
+          "Contact form delivery is not configured in this starter yet.",
+        );
+        return;
+      }
+
+      if (!response.ok) {
+        setStatusTone("error");
+        setStatusMessage(
+          typeof data?.message === "string"
+            ? data.message
+            : "Something went wrong. Please try again.",
+        );
+        return;
+      }
+
+      // Reserved for a future configured success path (real delivery).
+      setStatusTone(null);
+      setStatusMessage(null);
+    } catch {
+      setStatusTone("error");
+      setStatusMessage(
+        "Could not reach the server. Check your connection and try again.",
+      );
+    } finally {
+      setPending(false);
+    }
+  }
 
   return (
     <div className={cn("space-y-6", className)}>
       <p className="text-sm text-muted-foreground">{formNote}</p>
-      <form
-        className="space-y-4"
-        onSubmit={(event) => {
-          event.preventDefault();
-          setSubmitted(true);
-        }}
-        noValidate
-      >
+      <form className="space-y-4" onSubmit={handleSubmit}>
         <div>
           <label
             htmlFor="contact-name"
@@ -51,6 +112,7 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
             autoComplete="name"
             className={fieldClass}
             required
+            disabled={pending}
           />
         </div>
         <div>
@@ -67,6 +129,7 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
             autoComplete="email"
             className={fieldClass}
             required
+            disabled={pending}
           />
         </div>
         <div>
@@ -82,15 +145,24 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
             rows={5}
             className={cn(fieldClass, "resize-y")}
             required
+            disabled={pending}
           />
         </div>
-        <Button type="submit" variant="primary">
-          Send message
+        <Button type="submit" variant="primary" disabled={pending}>
+          {pending ? "Sending…" : "Send message"}
         </Button>
-        {submitted ? (
-          <p className="text-sm text-muted-foreground" role="status">
-            Thanks—this demo does not transmit data. Connect a backend when you
-            are ready.
+        {statusMessage ? (
+          <p
+            className={cn(
+              "text-sm",
+              statusTone === "error"
+                ? "text-destructive"
+                : "text-muted-foreground",
+            )}
+            role="status"
+            aria-live="polite"
+          >
+            {statusMessage}
           </p>
         ) : null}
       </form>

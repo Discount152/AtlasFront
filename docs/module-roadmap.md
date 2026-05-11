@@ -8,17 +8,19 @@
 - Accessibility and responsive defaults
 - Documentation and verification scripts
 - **Sprint 003:** testimonials, team, legal placeholder pages + light section reuse
+- **Sprint 004:** contact delivery **contract** (`/api/contact` stub + honest UI), `sitemap.ts` / `robots.ts`, QA checklist doc
 
 ## V1 service-business modules (in progress)
 
 **Shipped in Core sprints:**
 
-- Home, about, services (+ detail), gallery, FAQ, contact (form UI only)
+- Home, about, services (+ detail), gallery, FAQ, contact (form → stub API; no real delivery)
 - Testimonials index, team index, privacy/terms placeholders
+- Sitemap + robots metadata routes aligned to `NEXT_PUBLIC_SITE_URL`
 
 **Still open for later sprints:**
 
-- Dedicated case-study routes, richer legal workflow, gallery lightbox, analytics, form backends
+- Dedicated case-study routes, richer legal workflow, gallery lightbox, analytics, real contact/CRM delivery
 
 ## Future optional modules (not Sprint 003)
 
@@ -33,4 +35,4 @@
 - Commerce, cart, checkout
 - Analytics and observability dashboards
 
-Sprint 003 **does not** implement the above—only static, content-driven pages and placement cleanup.
+Early sprints intentionally avoid the above—AtlasFront stays a lean marketing starter until a sprint explicitly expands scope.

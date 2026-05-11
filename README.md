@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 003 — complete.** Adds `/testimonials`, `/team`, `/privacy`, `/terms` (TypeScript legal placeholders, not MDX), optional shared `PageHeroSection` + `MarketingCtaSection`, footer links via `footer.config.ts`, nav updates, content-type tweaks (`Testimonial.location`, `TeamMember.specialties`), and **architecture cleanup**: `ContactForm` now lives under `src/features/contact/components/`. Services page copy remains split (`src/content/pages/services.content.ts` for page copy only; `src/content/services/services.content.ts` for line items). Contact form stays **UI-only**—no email/API. No new npm dependencies.
+**Sprint 004 — complete.** Adds manual QA expectations (`docs/qa-checklist.md`), a **`POST /api/contact` stub** that returns **501** with `CONTACT_DELIVERY_NOT_CONFIGURED` (no email, no providers, no secrets), `ContactForm` wired to that endpoint with honest “not configured” messaging, **`src/app/sitemap.ts`** and **`src/app/robots.ts`** using `siteConfig.url` / `NEXT_PUBLIC_SITE_URL`, and doc updates for delivery readiness. No new npm dependencies.
+
+**Sprint 003 — shipped earlier:** `/testimonials`, `/team`, `/privacy`, `/terms` (TypeScript legal placeholders, not MDX), shared `PageHeroSection` + `MarketingCtaSection`, `footer.config.ts`, and `ContactForm` under `src/features/contact/components/`.
 
 ## Stack
 
@@ -26,7 +28,7 @@ Copy environment defaults:
 cp .env.example .env.local
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata and Open Graph URLs resolve correctly.
+Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Open Graph, **`/sitemap.xml`**, and **`/robots.txt`** resolve to the same absolute public base.
 
 ## Scripts
 
@@ -48,11 +50,13 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata and
 | `/services/[slug]` | Static params; invalid slug → `notFound()`                           |
 | `/gallery`         | `getGalleryItems()` grid + placeholders                              |
 | `/faq`             | `getFaqs()` + native `<details>`                                     |
-| `/contact`         | Config + `getContactPageContent()` + **UI-only** `ContactForm`       |
+| `/contact`         | Config + `getContactPageContent()` + `ContactForm` → **`POST /api/contact` stub** (501 until delivery exists) |
 | `/testimonials`    | `getTestimonials()` + page copy in `testimonials.content.ts` (pages) |
 | `/team`            | `getTeamMembers()` + page copy in `team.content.ts` (pages)          |
 | `/privacy`         | `privacy.content.ts` (placeholder legal, not counsel-approved)       |
 | `/terms`           | `terms.content.ts` (placeholder legal, not counsel-approved)         |
+| `/sitemap.xml`     | Generated from `src/app/sitemap.ts` + `getServices()` slugs            |
+| `/robots.txt`      | `src/app/robots.ts` — allow all; points crawlers at sitemap URL        |
 
 ## High-level structure
 
@@ -65,7 +69,7 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata and
 - `src/features/<name>/{components,data,types}` — feature UI when needed, thin data getters, types
 - `src/lib` — `cn`, `buildPageMetadata`, `getCanonicalUrl`
 - `src/styles` — semantic tokens + Tailwind `@theme`
-- `docs/` — architecture, workflows, roadmap
+- `docs/` — architecture, workflows, roadmap, **`docs/qa-checklist.md`** for local QA
 
 See `docs/architecture.md` for placement rules and non-goals.
 
@@ -76,7 +80,8 @@ See `docs/architecture.md` for placement rules and non-goals.
 | **001**  | Foundation, tokens, config/content skeleton, docs                |
 | **002**  | GitHub sync, core marketing routes, primitives, metadata         |
 | **003**  | Testimonials, team, legal placeholders, nav/footer, arch cleanup |
-| **004+** | Form delivery, analytics, SEO module, MDX/legal hardening, etc.  |
+| **004**  | Contact API stub, sitemap + robots, QA checklist, URL consistency docs |
+| **005+** | Real contact delivery, analytics, SEO hardening, MDX/legal workflow, etc. |
 
 ## Contributing / handoff
 

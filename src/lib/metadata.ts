@@ -3,6 +3,7 @@ import { siteConfig } from "@/config/site.config";
 import { defaultSeoConfig } from "@/config/seo.config";
 import type { SeoMetadata } from "@/types/global.types";
 
+/** Canonical + Open Graph URLs use the same public origin as `src/app/sitemap.ts` and `src/app/robots.ts`. */
 function getMetadataBase(): URL {
   try {
     return new URL(siteConfig.url);
