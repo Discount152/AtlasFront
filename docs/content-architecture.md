@@ -27,7 +27,7 @@ MDX and CMS remain **deferred**. Legal routes render from TS objects (sections +
 
 ## Contact form
 
-`ContactForm` is a **feature component** under `src/features/contact/components/`. It remains **UI-only**: no server action, API route, or email integration in Sprint 003.
+`ContactForm` is a **feature component** under `src/features/contact/components/`. It **POSTs JSON** to **`/api/contact`**, which is a **delivery stub** (returns **501** + `CONTACT_DELIVERY_NOT_CONFIGURED`). There is **no email provider**, **no persistence**, and **no secrets**—the UI must not claim messages were sent.
 
 ## Config vs content vs data flow
 

@@ -14,6 +14,8 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 - Prefer **named exports**. Default exports are reserved for Next.js entry files (`page.tsx`, `layout.tsx`, `not-found.tsx`, etc.).
 - Use the `@/` path alias for all internal imports.
 - Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it (e.g. `ContactForm` in `src/features/contact/components/contact-form.tsx`).
+- **Metadata routes** (`src/app/sitemap.ts`, `src/app/robots.ts`) stay server-only; keep absolute URLs rooted in `siteConfig.url` / `NEXT_PUBLIC_SITE_URL` (see `src/lib/metadata.ts`).
+- **`POST /api/contact`** is a **stub**: validate JSON safely, return **501** with `CONTACT_DELIVERY_NOT_CONFIGURED` until real delivery exists—never fake success in the UI.
 - **No broad barrel exports**—import explicit modules.
 - Keep files small; avoid mega-components and premature abstraction.
 
