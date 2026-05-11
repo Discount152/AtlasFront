@@ -1,0 +1,31 @@
+# Development standards
+
+## Tooling
+
+- **Package manager:** pnpm only in this repo.
+- **TypeScript:** strict mode; prefer explicit types on exported APIs.
+- **ESLint:** `eslint-config-next` (core-web-vitals + TypeScript rules).
+- **Prettier:** enabled with `eslint-config-prettier` so formatting rules do not fight lint. Run `pnpm format` before large handoffs when practical.
+
+If Prettier and ESLint ever conflict on a rule, **document the resolution here** and favor the documented approach—never leave half-configured formatting.
+
+## Code style
+
+- Prefer **named exports**. Default exports are reserved for Next.js entry files (`page.tsx`, `layout.tsx`, `not-found.tsx`, etc.).
+- Use the `@/` path alias for all internal imports.
+- Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it.
+- **No broad barrel exports in Sprint 001**—import explicit modules.
+- Keep files small; avoid mega-components and premature abstraction.
+
+## Accessibility checklist (baseline)
+
+- Interactive controls use native elements (`button`, `a`) unless a custom widget is unavoidable.
+- Links navigate; buttons trigger actions.
+- Form controls have labels when forms ship.
+- Meaningful imagery includes descriptive `alt` text.
+- Focus states remain visible (semantic `ring` / outline in globals).
+- Palette choices target reasonable contrast in both light and dark system themes.
+
+## Responsive expectations
+
+Layouts should be mobile-first, with breakpoints used for enhancement (`sm:`, `md:`, `lg:`). Avoid horizontal scroll on small screens for core navigation.
