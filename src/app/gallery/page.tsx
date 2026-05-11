@@ -38,7 +38,9 @@ export default function GalleryPage() {
               <div className="space-y-3 px-6 pb-6">
                 <div className="flex flex-wrap items-center gap-2">
                   {item.category ? <Badge>{item.category}</Badge> : null}
-                  <h2 className="text-lg font-semibold text-foreground">{item.title}</h2>
+                  <h2 className="text-lg font-semibold text-foreground">
+                    {item.title}
+                  </h2>
                 </div>
                 <p className="text-sm text-muted-foreground">{item.caption}</p>
               </div>

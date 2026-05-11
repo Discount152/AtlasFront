@@ -2,33 +2,36 @@
 
 ## TypeScript-first
 
-Authoring starts in **TypeScript modules** under `src/content/**` for structured, reviewable copy. This keeps diffs readable and aligns with strict typing.
+Authoring starts in **TypeScript modules** under `src/content/**` for structured, reviewable copy.
 
 ## Single source of truth
 
-`src/content/` is the **only** home for authored placeholder content. Feature modules expose **`data/` getters** (`getServices()`, `getFaqs()`, …) that import from `src/content` and return typed models. Pages should prefer getters for entity lists so adapters can swap implementations later without rewiring UI.
+`src/content/` is the **only** home for authored placeholder content. Feature `data/` helpers import from `src/content` and return typed models.
 
-## Sprint 002 content additions
+## Page copy vs feature records
 
-- **`src/content/pages/services.content.ts`** — services index hero/CTA copy.
-- **Extended** `about.content.ts`, `contact.content.ts`, `gallery.content.ts` (page intro + optional `category` on items), `faqs/faqs.content.ts` (page intro + CTA copy).
-- Route-level copy remains **typed const objects**; no MDX.
+- **`src/content/pages/*.content.ts`** — **route-level** framing: titles, intros, CTAs, page-specific blurbs. **Do not** put repeatable entity lists here when a feature content file already exists.
+- **`src/content/<feature>/*.content.ts`** — **entity records** (services, testimonials, team members, gallery items, FAQs, etc.).
 
-## MDX
+**Sprint 003 audit — services:** `services.content.ts` under `pages/` contains only marketing copy for `/services`. The authoritative **`Service[]`** array lives in **`src/content/services/services.content.ts`**. No duplication.
 
-MDX remains **deferred** until long-form legal pages justify the toolchain. `src/content/legal/privacy.content.ts` stays the placeholder pattern.
+**Testimonials / team:** Page intros live in `src/content/pages/testimonials.content.ts` and `team.content.ts`; quote and member arrays stay in `src/content/testimonials/` and `src/content/team/`.
 
-## CMS / admin
+## Legal placeholders
 
-CMS ingestion and admin/backoffice tooling are **optional future modules**. They must not become hard dependencies of AtlasFront Core.
+`src/content/legal/privacy.content.ts` and `terms.content.ts` hold **demo placeholder policy/terms**—not counsel-approved language. Ship real legal content only after professional review.
 
-## Config vs content vs data flow
+## MDX / CMS
 
-1. **`src/config`** — site-wide switches, navigation, SEO defaults, feature flags, public business placeholders (`site.config.ts` on contact page).
-2. **`src/content`** — narrative copy, structured lists, entity records, per-section page intros.
-3. **`src/features/.../data`** — read-only accessors and future adapter seams.
-4. **`src/app` / components** — compose UI; avoid hardcoding entity lists when a getter exists.
+MDX and CMS remain **deferred**. Legal routes render from TS objects (sections + `lastUpdated` strings).
 
 ## Contact form
 
-The contact page renders labels and notes from **`contactPageContent`**. **No submissions are persisted or emailed** in Sprint 002—see `formNote` in content and `ContactForm` client behavior.
+`ContactForm` is a **feature component** under `src/features/contact/components/`. It remains **UI-only**: no server action, API route, or email integration in Sprint 003.
+
+## Config vs content vs data flow
+
+1. **`src/config`** — site, navigation, footer links, SEO defaults, public business placeholders.
+2. **`src/content`** — narrative copy, structured lists, entity records, legal placeholder sections.
+3. **`src/features/.../data`** — read-only accessors and future adapter seams.
+4. **`src/app` / components** — compose UI; prefer getters over duplicating entity arrays in pages.

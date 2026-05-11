@@ -1,23 +1,23 @@
 # Architecture
 
-AtlasFront is a **modular, feature-shaped** Next.js starter in a **single repo**. Sprint 001 established the skeleton; **Sprint 002** adds the first real marketing routes and minimal shared UI—still no monorepo, CMS, or plugin runtime.
+AtlasFront is a **modular, feature-shaped** Next.js starter in a **single repo**. Sprints **001–003** establish foundation, core marketing routes, proof/people/legal placeholders, and light shared sections—still no monorepo, CMS, or plugin runtime.
 
 ## Folder purposes
 
-| Area                           | Role                                                                                                                                 |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| `src/app`                      | App Router routes (home, about, services + `[slug]`, gallery, FAQ, contact, `not-found`)                                            |
-| `src/components/ui`            | **Minimal shared primitives** (`Button`, `Card`, `Badge`)—only added because multiple routes reuse them.                            |
-| `src/components/layout`        | Reusable layout primitives (header, footer shells)                                                                                   |
-| `src/components/sections`      | Reusable cross-feature marketing sections (homepage)                                                                                |
-| `src/components/contact`       | Small client `ContactForm` (submit prevented; no API route).                                                                        |
-| `src/features/<feature>/data`  | Thin getters that read `src/content` (future CMS adapters swap internals here)                                                       |
-| `src/features/<feature>/types` | Feature-specific contracts                                                                                                           |
-| `src/config`                   | Site, navigation, theme notes, SEO defaults, feature toggles                                                                         |
-| `src/content`                  | **Authoritative authored content** (copy, structured placeholders)                                                                   |
-| `src/lib`                      | Cross-cutting utilities (`cn`, metadata helpers, `getCanonicalUrl`)                                                                  |
-| `src/styles`                   | Global CSS, semantic CSS variables, Tailwind `@theme` token bridge                                                                   |
-| `src/types`                    | Truly shared types only—avoid a junk drawer                                                                                          |
+| Area                                | Role                                                                                 |
+| ----------------------------------- | ------------------------------------------------------------------------------------ |
+| `src/app`                           | App Router routes: marketing, legal (`/privacy`, `/terms`), `not-found`              |
+| `src/components/ui`                 | Minimal shared primitives (`Button`, `Card`, `Badge`) reused across routes           |
+| `src/components/layout`             | Header, footer (`footer.config.ts` for explore + legal links)                        |
+| `src/components/sections`           | Homepage sections, `PageHeroSection`, `MarketingCtaSection` (thin reuse only)        |
+| `src/features/<feature>/components` | Feature-specific UI (e.g. `ContactForm` under `features/contact`)                    |
+| `src/features/<feature>/data`       | Thin getters reading `src/content`                                                   |
+| `src/features/<feature>/types`      | Feature-specific contracts                                                           |
+| `src/config`                        | Site, navigation, **footer** link groups, theme notes, SEO defaults, feature toggles |
+| `src/content`                       | Authoritative authored content (see content-architecture for pages vs feature files) |
+| `src/lib`                           | `cn`, metadata helpers, `getCanonicalUrl`                                            |
+| `src/styles`                        | Global CSS variables + Tailwind `@theme` bridge                                      |
+| `src/types`                         | Truly shared types only                                                              |
 
 ## Single-repo strategy
 
@@ -29,17 +29,19 @@ Features communicate through **config + content + data helpers**, not through a 
 
 ## Section vs feature components
 
-- `components/ui/` — tiny generic primitives (create when reused across routes).
+- `components/ui/` — tiny generic primitives (reused across routes).
 - `components/layout/` — layout primitives shared across routes.
-- `components/sections/` — marketing sections that can appear on multiple pages.
-- `features/<feature>/components/` — UI tied to one business feature (add when a feature needs dedicated UI beyond pages; Sprint 002 still omits this for most features).
+- `components/sections/` — cross-route marketing composition (keep small—no “section engine”).
+- `features/<feature>/components/` — UI tied to one business feature (e.g. contact form).
 - `app/<route>/_components/` — one-off page compositions (future).
 
-Examples: `ServiceCard` → `features/services/components/` (future); `HeroSection` → `components/sections/`.
+Examples: `ContactForm` → `features/contact/components/`; `HeroSection` (home) → `components/sections/`.
 
 ## Content source of truth
 
-All authored demo/site content lives in **`src/content/`**. Feature `data/` helpers **only read** from `src/content/**`. Never duplicate authored copy under `src/features/*/data/`.
+All authored demo/site content lives in **`src/content/`**. Feature `data/` helpers **only read** from `src/content/**`. Never duplicate authored **records** under `src/features/*/data/`.
+
+**Services split (audited):** `src/content/pages/services.content.ts` holds **page-level** copy only; `src/content/services/services.content.ts` holds the **service line items** used by `getServices()` / `getServiceBySlug()`.
 
 ## Theme ownership
 
@@ -51,15 +53,17 @@ Theme infrastructure is **Core**, not a business feature:
 
 ## SEO / metadata
 
-`src/config/seo.config.ts` and **`src/lib/metadata.ts`** supply defaults. **`buildPageMetadata`** accepts optional `pathname` for per-route **canonical** and **Open Graph** URLs (based on `siteConfig.url` / `NEXT_PUBLIC_SITE_URL`). A `features/seo` folder stays deferred until SEO grows real shared components.
+`src/config/seo.config.ts` and **`src/lib/metadata.ts`** supply defaults. **`buildPageMetadata`** accepts optional `pathname` for per-route canonical + Open Graph URLs. A `features/seo` folder stays deferred until SEO grows real shared components.
 
 ## Barrel exports
 
 **No broad barrel files.** Prefer explicit imports to prevent cycles and unclear dependency direction.
 
-## Sprint 002 routing notes
+## Sprint routing notes
 
 - **Services:** `generateStaticParams` + `generateMetadata` on `/services/[slug]`; unknown slug calls `notFound()`.
-- **Gallery:** static content grid; **no** lightbox or uploads—placeholder blocks with `aria-label` from content.
-- **FAQ:** native `<details>` / `<summary>` (server-rendered; no accordion dependency).
-- **Contact:** form is **UI-only**; `ContactForm` uses `"use client"` only to `preventDefault` on submit and show a local acknowledgment string.
+- **Gallery:** static grid; placeholder image regions; no lightbox/uploads in Core.
+- **FAQ:** native `<details>` / `<summary>`.
+- **Contact:** `ContactForm` is **UI-only** (`"use client"` for `preventDefault`); lives under **`src/features/contact/components/`**—no API route or email provider.
+- **Testimonials / team:** list/detail cards read helpers; page intros live in `src/content/pages/*.content.ts` only.
+- **Privacy / terms:** long-form placeholder sections in **`src/content/legal/*.content.ts`**—plain TS, **no MDX** in Sprint 003.

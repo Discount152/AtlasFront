@@ -44,7 +44,9 @@ export default function ServicesPage() {
                       {service.title}
                     </Link>
                   </h3>
-                  <p className="text-sm text-muted-foreground">{service.description}</p>
+                  <p className="text-sm text-muted-foreground">
+                    {service.description}
+                  </p>
                 </div>
                 <Button href={`/services/${service.slug}`} variant="outline">
                   View details
@@ -67,7 +69,9 @@ export default function ServicesPage() {
             >
               {servicesPageContent.ctaTitle}
             </h2>
-            <p className="max-w-xl text-muted-foreground">{servicesPageContent.ctaBody}</p>
+            <p className="max-w-xl text-muted-foreground">
+              {servicesPageContent.ctaBody}
+            </p>
           </div>
           <Button href="/contact" variant="primary">
             Contact

@@ -69,8 +69,9 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       <Card>
         <h2 className="text-lg font-semibold text-foreground">What you get</h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          Sprint 002 uses static TypeScript content for this service. Replace copy per client,
-          or swap the data helper for a CMS adapter when that module ships.
+          Sprint 002 uses static TypeScript content for this service. Replace
+          copy per client, or swap the data helper for a CMS adapter when that
+          module ships.
         </p>
       </Card>
 

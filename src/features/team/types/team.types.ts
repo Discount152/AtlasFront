@@ -3,4 +3,6 @@ export type TeamMember = {
   name: string;
   role: string;
   bio: string;
+  /** Optional focus areas for cards. */
+  specialties?: string[];
 };

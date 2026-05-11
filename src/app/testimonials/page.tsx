@@ -1,0 +1,67 @@
+import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
+import { PageHeroSection } from "@/components/sections/page-hero-section";
+import { Badge } from "@/components/ui/badge";
+import { Card } from "@/components/ui/card";
+import { testimonialsPageContent } from "@/content/pages/testimonials.content";
+import { getTestimonials } from "@/features/testimonials/data/get-testimonials";
+import { buildPageMetadata } from "@/lib/metadata";
+
+export const metadata = buildPageMetadata({
+  title: testimonialsPageContent.title,
+  description: testimonialsPageContent.description,
+  pathname: "/testimonials",
+});
+
+export default function TestimonialsPage() {
+  const items = getTestimonials();
+
+  return (
+    <div className="mx-auto max-w-5xl space-y-12 px-4 py-12 sm:px-6 sm:py-16">
+      <PageHeroSection
+        eyebrow="Proof"
+        title={testimonialsPageContent.title}
+        description={testimonialsPageContent.intro}
+      />
+
+      <ul className="grid gap-6 md:grid-cols-2">
+        {items.map((item) => (
+          <li key={item.id}>
+            <Card className="flex h-full flex-col gap-4">
+              <blockquote className="text-base leading-relaxed text-foreground">
+                “{item.quote}”
+              </blockquote>
+              <footer className="mt-auto space-y-2 border-t border-border pt-4 text-sm text-muted-foreground">
+                <p className="font-medium text-foreground">{item.name}</p>
+                <p>{item.role}</p>
+                <p>
+                  <span className="text-muted-foreground">Source: </span>
+                  {item.company}
+                </p>
+                {item.location ? (
+                  <p>
+                    <span className="text-muted-foreground">Location: </span>
+                    {item.location}
+                  </p>
+                ) : null}
+              </footer>
+            </Card>
+          </li>
+        ))}
+      </ul>
+
+      <MarketingCtaSection
+        titleId="testimonials-page-cta"
+        title={testimonialsPageContent.ctaTitle}
+        body={testimonialsPageContent.ctaBody}
+        ctaHref={testimonialsPageContent.ctaHref}
+        ctaLabel={testimonialsPageContent.ctaLabel}
+      />
+
+      <p className="text-xs text-muted-foreground">
+        <Badge className="mr-2 align-middle border-dashed">Demo</Badge>
+        Quotes are placeholder fiction for the starter—not verified
+        endorsements.
+      </p>
+    </div>
+  );
+}

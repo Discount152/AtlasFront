@@ -1,5 +1,5 @@
 import { contactPageContent } from "@/content/pages/contact.content";
-import { ContactForm } from "@/components/contact/contact-form";
+import { ContactForm } from "@/features/contact/components/contact-form";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -23,7 +23,9 @@ export default function ContactPage() {
         <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
           {content.title}
         </h1>
-        <p className="max-w-3xl text-lg text-muted-foreground">{content.intro}</p>
+        <p className="max-w-3xl text-lg text-muted-foreground">
+          {content.intro}
+        </p>
       </header>
 
       <div className="grid gap-10 lg:grid-cols-2">
@@ -75,7 +77,9 @@ export default function ContactPage() {
         </Card>
 
         <Card>
-          <h2 className="text-lg font-semibold text-foreground">Project form</h2>
+          <h2 className="text-lg font-semibold text-foreground">
+            Project form
+          </h2>
           <div className="mt-4">
             <ContactForm
               labels={content.formLabels}
