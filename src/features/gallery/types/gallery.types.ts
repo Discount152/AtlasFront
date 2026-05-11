@@ -3,4 +3,6 @@ export type GalleryItem = {
   title: string;
   caption: string;
   imageAlt: string;
+  /** Optional grouping label for static grids. */
+  category?: string;
 };

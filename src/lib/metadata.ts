@@ -11,14 +11,29 @@ function getMetadataBase(): URL {
   }
 }
 
+/** Absolute public URL for a path (e.g. `/about`). */
+export function getCanonicalUrl(pathname: string): string {
+  const base = siteConfig.url.replace(/\/$/, "");
+  const path = pathname.startsWith("/") ? pathname : `/${pathname}`;
+  return `${base}${path}`;
+}
+
+export type BuildPageMetadataInput = SeoMetadata & {
+  /** Route path starting with `/` for canonical + Open Graph page URL. */
+  pathname?: string;
+};
+
 /**
  * Composes Next.js metadata with a stable `metadataBase` for canonical and Open Graph URLs.
  */
-export function buildPageMetadata(overrides: SeoMetadata = {}): Metadata {
+export function buildPageMetadata(
+  overrides: BuildPageMetadataInput = {},
+): Metadata {
+  const { pathname, ...seo } = overrides;
   const metadataBase = getMetadataBase();
-  const title = overrides.title ?? defaultSeoConfig.defaultTitle;
+  const title = seo.title ?? defaultSeoConfig.defaultTitle;
   const description =
-    overrides.description ?? defaultSeoConfig.defaultDescription;
+    seo.description ?? defaultSeoConfig.defaultDescription;
 
   const resolvedTitle =
     typeof title === "string" ? title : defaultSeoConfig.defaultTitle;
@@ -27,6 +42,8 @@ export function buildPageMetadata(overrides: SeoMetadata = {}): Metadata {
       ? description
       : defaultSeoConfig.defaultDescription;
 
+  const pageUrl = pathname ? getCanonicalUrl(pathname) : siteConfig.url;
+
   return {
     metadataBase,
     title: {
@@ -34,14 +51,17 @@ export function buildPageMetadata(overrides: SeoMetadata = {}): Metadata {
       template: defaultSeoConfig.titleTemplate,
     },
     description: resolvedDescription,
+    alternates: {
+      canonical: pageUrl,
+    },
     openGraph: {
       title: resolvedTitle,
       description: resolvedDescription,
-      url: siteConfig.url,
+      url: pageUrl,
       siteName: siteConfig.name,
       locale: defaultSeoConfig.locale,
       type: "website",
-      ...overrides.openGraph,
+      ...seo.openGraph,
     },
     twitter: {
       card: "summary_large_image",
@@ -56,5 +76,6 @@ export function buildRootMetadata(): Metadata {
   return buildPageMetadata({
     title: defaultSeoConfig.defaultTitle,
     description: defaultSeoConfig.defaultDescription,
+    pathname: "/",
   });
 }
