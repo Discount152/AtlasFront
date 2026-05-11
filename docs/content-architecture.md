@@ -6,11 +6,17 @@ Authoring starts in **TypeScript modules** under `src/content/**` for structured
 
 ## Single source of truth
 
-`src/content/` is the **only** home for authored placeholder content. Feature modules expose **`data/` getters** (`getServices()`, `getFaqs()`, …) that import from `src/content` and return typed models. UI and routes should call getters—not import content files directly—so adapters can swap implementations later without rewiring components.
+`src/content/` is the **only** home for authored placeholder content. Feature modules expose **`data/` getters** (`getServices()`, `getFaqs()`, …) that import from `src/content` and return typed models. Pages should prefer getters for entity lists so adapters can swap implementations later without rewiring UI.
+
+## Sprint 002 content additions
+
+- **`src/content/pages/services.content.ts`** — services index hero/CTA copy.
+- **Extended** `about.content.ts`, `contact.content.ts`, `gallery.content.ts` (page intro + optional `category` on items), `faqs/faqs.content.ts` (page intro + CTA copy).
+- Route-level copy remains **typed const objects**; no MDX.
 
 ## MDX
 
-MDX is **deferred** until long-form pages (for example, legal) justify the toolchain. Sprint 001 ships a typed `privacy.content.ts` placeholder instead of MDX.
+MDX remains **deferred** until long-form legal pages justify the toolchain. `src/content/legal/privacy.content.ts` stays the placeholder pattern.
 
 ## CMS / admin
 
@@ -18,7 +24,11 @@ CMS ingestion and admin/backoffice tooling are **optional future modules**. They
 
 ## Config vs content vs data flow
 
-1. **`src/config`** — site-wide switches, navigation, SEO defaults, feature flags.
-2. **`src/content`** — narrative copy, structured lists, entity records.
+1. **`src/config`** — site-wide switches, navigation, SEO defaults, feature flags, public business placeholders (`site.config.ts` on contact page).
+2. **`src/content`** — narrative copy, structured lists, entity records, per-section page intros.
 3. **`src/features/.../data`** — read-only accessors and future adapter seams.
-4. **`src/app` / components** — compose UI, call accessors, avoid embedding raw copy when a content module exists.
+4. **`src/app` / components** — compose UI; avoid hardcoding entity lists when a getter exists.
+
+## Contact form
+
+The contact page renders labels and notes from **`contactPageContent`**. **No submissions are persisted or emailed** in Sprint 002—see `formNote` in content and `ContactForm` client behavior.

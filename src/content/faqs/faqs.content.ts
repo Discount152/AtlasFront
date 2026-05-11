@@ -1,5 +1,12 @@
 import type { Faq } from "@/features/faq/types/faq.types";
 
+export const faqPageContent = {
+  title: "FAQ",
+  intro: "Straight answers about how AtlasFront ships and what stays out of scope in early sprints.",
+  ctaTitle: "Still have questions?",
+  ctaBody: "Reach out and we will point you to the right module or integration path.",
+} as const;
+
 export const faqs: Faq[] = [
   {
     question: "How long does a typical launch take?",

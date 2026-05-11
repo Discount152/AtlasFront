@@ -1,0 +1,7 @@
+export const servicesPageContent = {
+  title: "Services",
+  intro:
+    "Modular offerings you can mix for launch, then extend when the business is ready for more.",
+  ctaTitle: "Not sure where to start?",
+  ctaBody: "Tell us what success looks like in the first 90 days—we will recommend the smallest viable slice.",
+} as const;

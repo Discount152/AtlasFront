@@ -13,9 +13,15 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 
 - Prefer **named exports**. Default exports are reserved for Next.js entry files (`page.tsx`, `layout.tsx`, `not-found.tsx`, etc.).
 - Use the `@/` path alias for all internal imports.
-- Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it.
-- **No broad barrel exports in Sprint 001**—import explicit modules.
+- Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it (Sprint 002: `ContactForm` only).
+- **No broad barrel exports**—import explicit modules.
 - Keep files small; avoid mega-components and premature abstraction.
+
+## Shared UI (Sprint 002)
+
+- **`Button`**, **`Card`**, **`Badge`** live in `src/components/ui/` and use semantic tokens + `cn()`. Variants are plain string maps—**no `class-variance-authority`** until variant logic outgrows readable `cn` calls.
+- `Button` supports either a native `<button>` or a Next `<Link>` when `href` is provided.
+- **Do not** introduce icon packs, motion libraries, or shadcn until a sprint explicitly approves them.
 
 ## Accessibility checklist (baseline)
 
