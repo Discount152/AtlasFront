@@ -47,7 +47,7 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | **faq** | **3** | `Faq` type, `getFaqs()` | Page intro/CTA in content; accordion markup in route | No shared `FaqList` component | Defer component until reuse need |
 | **testimonials** | **3** | `Testimonial` type, `getTestimonials()` | Records + page disclaimer in content; card UI in route | No `TestimonialCard` component | Defer component until reuse need |
 | **team** | **3** | `TeamMember` type, `getTeamMembers()` | Records + page intro in content; card grid in route | No `TeamMemberCard`; no photo field on type | Add `photoSrc?` when assets exist |
-| **contact** | **2** | `ContactForm`, `ContactPageModel`, `getContactPageContent()` | Page copy in content; studio block in route; API in Core | No provider; type couples to content via `typeof` | **Contact provider contract sprint** when client launch needs email |
+| **contact** | **2** | `ContactForm`, `ContactPageModel`, `getContactPageContent()` | Page copy in content; studio block in route; API in Core | No provider adapter implemented | Provider implementation when client launch needs email |
 
 ---
 
@@ -167,7 +167,7 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | **Files** | `types/contact.types.ts`, `data/get-contact-page-content.ts`, `components/contact-form.tsx` |
 | **Components** | `ContactForm` (client) — Core form primitives |
 | **Content source** | `src/content/pages/contact.content.ts` |
-| **Types** | `ContactPageModel` = `typeof contactPageContent` (**type imports content module**) |
+| **Types** | `ContactPageModel`, `ContactFormLabels` — explicit feature-owned types (Sprint 021) |
 | **Helpers** | `getContactPageContent()` |
 | **API** | `POST /api/contact` in Core — **501** `CONTACT_DELIVERY_NOT_CONFIGURED` |
 | **Routes** | `/contact` — hero, studio info from `siteConfig`, form via `ContactForm` |
@@ -175,8 +175,8 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | **Reusable now** | Form component with honest 501 handling; getter for page model |
 | **Starter/reference-owned** | Studio address block in route; metadata imports content directly |
 | **Maturity** | **Level 2** — feature component exists; delivery not adapter-ready |
-| **Gaps** | No provider adapter; no rate limit/spam layer; type coupled to content shape via `typeof` |
-| **Recommended next** | Provider decision doc + env-gated API extension; decouple `ContactPageModel` to explicit type when stabilizing |
+| **Gaps** | No provider adapter; no rate limit/spam layer |
+| **Recommended next** | Provider implementation sprint when client launch needs email |
 
 **Future considerations (document only):** rate limiting, honeypot, provider webhooks, CRM adapter—none implemented.
 
@@ -202,7 +202,7 @@ Each module: `src/features/<name>/types/*.types.ts`.
 
 Routes import page content for metadata/heroes + feature helpers for records. Exceptions:
 
-- `/contact` metadata uses `contactPageContent` directly while page body uses `getContactPageContent()` — minor duplication of import path, not data duplication.
+- `/contact` metadata uses `contactPageContent` directly while page body uses `getContactPageContent()` — minor duplication of import path, not data duplication (acceptable route composition).
 - Gallery/FAQ routes include **hardcoded route CTAs or footer notes** — starter leakage in routes, not modules (document in backlog if needed).
 
 ### Missing reusable feature components
@@ -220,10 +220,10 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 | team | Yes | Optional photo fields |
 | contact | No | Provider + decoupled types |
 
-### Spot check (Sprint 015)
+### Spot check (Sprint 015; contact types Sprint 021)
 
 - No helpers import unrelated feature modules.
-- `contact.types.ts` imports content for `typeof` — only type-layer coupling; document for future explicit interface.
+- ~~`contact.types.ts` imports content for `typeof`~~ — **resolved Sprint 021**; explicit `ContactPageModel`.
 - Routes generally use helpers for records; page content imported for framing — correct.
 
 ---

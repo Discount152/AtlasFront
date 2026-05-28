@@ -51,10 +51,14 @@ Current repo:
 | Layer | Owns |
 | ----- | ---- |
 | `src/content/` | **Authored** starter/client copy and records |
-| `src/features/*/types/` | Feature **contracts** (field shapes) |
+| `src/features/*/types/` | Feature **contracts** (field shapes) — **defined explicitly**, not `typeof` content |
 | `src/features/*/data/` | **Helpers** that import from content and return typed data |
 | `src/features/*/components/` | **Reusable feature UI** receiving props/content via helpers or route composition |
 | `src/app/*/page.tsx` | **Composition** — wire content, helpers, Core, features |
+
+**Type direction:** Feature types own the reusable shape; authored content **conforms** via `satisfies ContactPageModel` (or equivalent). Do not derive feature types from content objects.
+
+**Contact example (Sprint 021):** `ContactPageModel` and `ContactFormLabels` in `src/features/contact/types/`; `contactPageContent` in `src/content/pages/` satisfies the feature type.
 
 **Important:** Feature modules must **not duplicate** authored content arrays in `data/` files. Getters import from `src/content/**` and re-export or map—see `getServices()`, `getFaqs()`, etc.
 
