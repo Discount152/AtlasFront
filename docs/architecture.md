@@ -19,10 +19,11 @@ AtlasFront is organized as a **layered system** (see [`project-direction.md`](pr
 
 Repeatability docs: [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md).
 
-### Layer 1 layout conventions (Sprint 005)
+### Layer 1 layout conventions (Sprint 005; header/footer boundary Sprint 018)
 
-- **`Container`** — page width + horizontal padding; marketing routes wrap main content in `<Container className="space-y-12 py-12 sm:py-16">`.
-- **`Section`** — full-width homepage bands (`spacing`, `tone`); pairs with inner `Container`.
+- **`Container`** — page width + horizontal padding; **Core-stable** layout primitive.
+- **`Section`** — full-width homepage bands (`spacing`, `tone`); **Core-stable**; pairs with inner `Container`.
+- **`SiteHeader` / `SiteFooter`** — site shell; **config-coupled reusable layout**—receive props from `src/app/layout.tsx` (no direct `@/config/` imports in components). Not Core-stable primitives.
 - **`PageHeroSection`** — inner-page headers; **`MarketingCtaSection`** — bottom CTAs.
 - Reusable UI uses **semantic tokens** only (see `docs/design-system.md`).
 
@@ -32,7 +33,7 @@ Repeatability docs: [`client-site-setup.md`](client-site-setup.md), [`customizat
 | ----------------------------------- | ------------------------------------------------------------------------------------ |
 | `src/app`                           | App Router routes: marketing, legal (`/privacy`, `/terms`), `not-found`              |
 | `src/components/ui`                 | Primitives: `Button`, `Card`, `Badge`, `Label`, `Input`, `Textarea`, `FormMessage` |
-| `src/components/layout`             | Header, footer, **`Container`**, **`Section`** (Sprint 005 layout primitives)      |
+| `src/components/layout`             | **`Container`**, **`Section`** (Core-stable); **`SiteHeader`**, **`SiteFooter`** (config-coupled; props from layout) |
 | `src/components/sections`           | Homepage sections, `PageHeroSection`, `MarketingCtaSection` (thin reuse only)        |
 | `src/features/<feature>/components` | Feature-specific UI (e.g. `ContactForm` under `features/contact`)                    |
 | `src/features/<feature>/data`       | Thin getters reading `src/content`                                                   |

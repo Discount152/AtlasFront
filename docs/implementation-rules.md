@@ -36,6 +36,7 @@ Prefer the smallest correct diff. See [`development-standards.md`](development-s
 - **Feature components** belong under `src/features/<feature>/components/`.
 - **Starter-only components** (e.g. reference-specific sections) are not Core-stable API.
 - **Components accept props** — do not import authored content directly in feature components.
+- **Config-coupled layout** (`SiteHeader`, `SiteFooter`) — receive nav/site/footer via props; `src/app/layout.tsx` owns `@/config/` imports (Sprint 018).
 - **Server Components by default** — `"use client"` only when browser APIs or local state require it.
 
 ---

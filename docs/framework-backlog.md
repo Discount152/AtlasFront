@@ -33,7 +33,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Gallery image pattern (`src` + `<Image>`) | done | Level 2 components + type | — | Sprint 016 |
 | Gallery feature component (`GalleryGrid` / `GalleryCard`) | done | Route uses feature UI | — | Sprint 016 |
 | Contact provider adapter decision | planned | Level 2 form exists; API still 501 | Provider choice | Option C sprint or client launch |
-| Header/footer config-coupling decision | planned | Layout reads config directly today | Design choice | Core extraction or Option A sprint |
+| Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
+| Header/footer prop-injection refactor | done | Components no longer import `@/config/` | — | Sprint 018 |
 | Core API stability review | planned | Confirm docs match code; gap list | — | Any Core-touching sprint |
 
 ---
@@ -128,4 +129,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 017.*
+*Framework backlog version: Sprint 018.*

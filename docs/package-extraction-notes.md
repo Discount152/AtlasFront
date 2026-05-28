@@ -28,7 +28,7 @@ If the project matures, logical split candidates might include:
 | Package | Might contain |
 | ------- | ------------- |
 | `@atlasfront/ui` | `Button`, `Card`, `Badge`, form primitives |
-| `@atlasfront/layout` | `Container`, `Section`, header/footer patterns |
+| `@atlasfront/layout` | `Container`, `Section` (Core-stable); header/footer patterns only after prop-injection boundary is stable (Sprint 018) |
 | `@atlasfront/theme` | Token CSS, theme config helpers |
 | `@atlasfront/seo` | `buildPageMetadata`, sitemap/robots utilities |
 | `@atlasfront/forms` | Form primitives + validation patterns |
@@ -94,7 +94,7 @@ Until then, **merge Core fixes upstream** to the AtlasFront repo; client forks p
 
 - Do not create empty `packages/` workspace
 - Do not publish to npm without a consumer strategy
-- Do not split header/footer prematurely without config injection pattern
+- Do not split header/footer into packages until multi-client need exists—**prop injection from layout is in place** (Sprint 018); extraction still deferred
 - Do not extract demo content into publishable packages
 
 Sprint 012 **documents** the path only.

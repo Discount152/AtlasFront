@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 017 — complete.** Module governance, sprint decision checklist, implementation rules—framework growth criteria without new features.
+**Sprint 018 — complete.** Header/footer config boundary: `SiteHeader` and `SiteFooter` receive props from root layout; decision documented.
 
-**Sprint 016 — shipped earlier:** gallery module image pattern + feature components.
+**Sprint 017 — shipped earlier:** module governance + sprint/implementation rules.
 
 ## Stack
 
@@ -141,7 +141,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **015**  | Feature module maturity audit + checklist |
 | **016**  | Gallery module image pattern + feature components |
 | **017**  | Module governance + sprint/implementation rules |
-| **018+** | Select via sprint decision checklist + backlog (not preset) |
+| **018**  | Header/footer config boundary + prop injection |
+| **019+** | Select via sprint decision checklist + backlog |
 
 ## Contributing / handoff
 

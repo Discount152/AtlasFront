@@ -29,6 +29,8 @@ Sprint 015 added [`feature-module-maturity-audit.md`](feature-module-maturity-au
 
 Sprint 017 added [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), and [`implementation-rules.md`](implementation-rules.md)—governance for Core vs module vs starter vs client work.
 
+Sprint 018 decoupled `SiteHeader` / `SiteFooter` from direct `@/config/` imports—root `layout.tsx` injects nav/footer/site props. See layout stability in [`core-api.md`](core-api.md) §4.
+
 ---
 
 ## 2. AtlasFront Core
@@ -38,7 +40,7 @@ Sprint 017 added [`module-governance.md`](module-governance.md), [`sprint-decisi
 | Area | Role |
 | ---- | ---- |
 | `src/components/ui/` | Form and UI primitives (`Button`, `Card`, `Input`, …) |
-| `src/components/layout/` | Shell (`SiteHeader`, `SiteFooter`, `Container`, `Section`) |
+| `src/components/layout/` | **`Container`, `Section`** (Core-stable) + **`SiteHeader`, `SiteFooter`** (config-coupled layout; props from root layout) |
 | `src/components/sections/` | Composable marketing blocks (`PageHeroSection`, `MarketingCtaSection`, …) |
 | `src/lib/` | Shared helpers (`cn`, `buildPageMetadata`, `getCanonicalUrl`) |
 | `src/styles/` | Semantic tokens, `@theme`, global CSS variables |

@@ -16,7 +16,7 @@ Reusable systems meant to survive across many client projects:
 | Area | Examples | Role |
 | ---- | -------- | ---- |
 | `src/components/ui/` | `Button`, `Card`, `Badge`, `Label`, `Input`, `Textarea`, `FormMessage` | Generic UI primitives |
-| `src/components/layout/` | `SiteHeader`, `SiteFooter`, `Container`, `Section` | Page shell and width bands |
+| `src/components/layout/` | **`Container`**, **`Section`** (Core-stable); **`SiteHeader`**, **`SiteFooter`** (config-coupled; props from layout) | Page shell and width bands |
 | `src/components/sections/` | `PageHeroSection`, `MarketingCtaSection`, homepage sections | Composable marketing blocks |
 | `src/features/*/components/` | `ContactForm` | Feature-specific UI |
 | `src/features/*/data/` | `getServices()`, `getFaqs()`, … | Thin readers over content (CMS adapter seam) |

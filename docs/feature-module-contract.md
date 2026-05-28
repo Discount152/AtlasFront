@@ -227,7 +227,7 @@ Routes adopt async data fetching when needed—types and component props stay th
 | ---- | ------ |
 | `src/components/sections/` | **No** imports from `@/content/`, `@/config/`, or `@/features/` |
 | `src/components/ui/` | Clean — no content/config/feature imports |
-| `src/components/layout/` | `SiteHeader` / `SiteFooter` read `@/config/` only (documented config-coupled) |
+| `src/components/layout/` | **No** `@/config/` imports in `SiteHeader` / `SiteFooter` (Sprint 018)—props from `layout.tsx` |
 | `src/lib/` | Clean — no content/feature imports |
 
 ### Clean patterns observed
@@ -241,9 +241,11 @@ Routes adopt async data fetching when needed—types and component props stay th
 
 | Location | Issue | Severity |
 | -------- | ----- | -------- |
-| `SiteHeader`, `SiteFooter` | Import `@/config/*` | Acceptable — config-coupled layout |
+| `src/app/layout.tsx` | Imports `@/config/*` for header/footer props | Expected — composition layer owns config wiring |
 | `src/app/sitemap.ts` | Imports `getServices()` from features | Acceptable — metadata plumbing |
 | `PlannedModulesSection` | Reference-site roadmap UI with default demo headings | Low — starter-coupled purpose; data via props |
+
+**Resolved Sprint 018:** `SiteHeader` / `SiteFooter` no longer import config directly.
 
 **Sprint 012 exceptions resolved in Sprint 013:** homepage sections no longer import `home.content.ts` types; `PlannedModulesSection` no longer reads `featuresConfig` or `Service` type internally.
 

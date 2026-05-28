@@ -110,17 +110,19 @@ All live in `src/components/ui/`. **Framework-level**—no client-specific text 
 
 ### `SiteHeader`
 
-- **Purpose:** Primary site header with logo/name link and nav from `navigation.config.ts`.
-- **Usage:** Root layout.
-- **Notes:** Reusable but **site-structure-aware**—reads `siteConfig` and nav config. Future package extraction may treat header/footer separately from lower-level primitives.
-- **Level:** Core layout — **starter-coupled to config**, still reusable across client forks via config edits.
+- **Purpose:** Primary site header with logo/name link and primary navigation.
+- **Usage:** Root layout passes `siteName` and `navigationItems` props.
+- **Prop contract:** `siteName: string`, `navigationItems: readonly NavItem[]`, optional `className`.
+- **Notes:** **Config-coupled reusable layout**—does **not** import `@/config/` (Sprint 018). `src/app/layout.tsx` reads `site.config.ts` and `navigation.config.ts` and injects values. Site-structure-aware; not a Core-stable primitive like `Container`.
+- **Level:** Config-coupled layout — **future extraction candidate** (not package-ready today).
 
 ### `SiteFooter`
 
-- **Purpose:** Footer with explore + legal links from `footer.config.ts` and business info from `siteConfig`.
-- **Usage:** Root layout.
-- **Notes:** Same as header—config-driven, reusable via config not code edits.
-- **Level:** Core layout — **starter-coupled to config**.
+- **Purpose:** Footer with explore + legal links and business contact line.
+- **Usage:** Root layout passes site name, legal name, email, and link arrays.
+- **Prop contract:** `siteName`, `legalName`, `email`, `footerExploreLinks`, `footerLegalLinks` (see `SiteFooterProps`), optional `className`.
+- **Notes:** Same boundary as header—props from root layout; no direct config imports.
+- **Level:** Config-coupled layout — **future extraction candidate**.
 
 ---
 
@@ -134,7 +136,8 @@ Located in `src/components/sections/`. **Not every file here is package-extracta
 | ---- | ------- | -------- |
 | **Core-stable** | Generic props; no content/config/feature imports | `PageHeroSection`, `MarketingCtaSection`, `HeroSection`, `PrinciplesSection`, `NextStepsSection` |
 | **Starter-coupled** | Reusable layout but reference-site purpose or default copy | `PlannedModulesSection` (roadmap demo; route prepares module lists) |
-| **Config-coupled layout** | Reads `src/config/` | `SiteHeader`, `SiteFooter` (in `layout/`, not `sections/`) |
+| **Core-stable layout** | Generic structure; no config/content imports | `Container`, `Section` |
+| **Config-coupled layout** | Site shell; receives config via props from root layout | `SiteHeader`, `SiteFooter` (Sprint 018 prop injection) |
 | **Feature-coupled** | Lives under `src/features/*/components/` | `ContactForm` |
 | **Route-owned** | One-off composition in `page.tsx` | Inline route markup not extracted to sections |
 
@@ -256,8 +259,8 @@ Not implemented in Core today—future optional modules:
 
 | Tier | Examples | Expectation |
 | ---- | -------- | ----------- |
-| **Stable Core** | `Button`, `Container`, `PageHeroSection`, `HeroSection`, `PrinciplesSection`, `cn`, `buildPageMetadata` | Safe to reuse; generic props |
-| **Config-coupled Core** | `SiteHeader`, `SiteFooter` | Reusable via `src/config/` edits |
+| **Stable Core** | `Button`, `Container`, `Section`, `PageHeroSection`, `HeroSection`, `PrinciplesSection`, `cn`, `buildPageMetadata` | Safe to reuse; generic props |
+| **Config-coupled layout** | `SiteHeader`, `SiteFooter` | Prop-injected from `layout.tsx`; not Core-stable primitives |
 | **Starter-coupled sections** | `PlannedModulesSection` | Generic list props; reference-site purpose; route prepares data |
 | **Contracts** | `/api/contact`, sitemap, robots | Shape stable; implementation may grow |
 
@@ -266,7 +269,7 @@ Not implemented in Core today—future optional modules:
 ## Known limitations (accurate)
 
 - Contact returns **501** — no email delivery
-- Gallery uses **placeholder regions** — no real image pattern in Core yet
+- Gallery: **placeholder when `image` omitted** — `<Image>` when `image` set; no lightbox/filters
 - Legal content is **placeholder** — not counsel-approved
 - No default client **favicon/OG** assets
 - Homepage sections no longer import `home.content.ts` types (Sprint 013)
@@ -274,4 +277,4 @@ Not implemented in Core today—future optional modules:
 
 ---
 
-*Core API doc version: Sprint 013.*
+*Core API doc version: Sprint 018.*

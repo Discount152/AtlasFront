@@ -1,14 +1,25 @@
 import Link from "next/link";
-import { footerExploreLinks, footerLegalLinks } from "@/config/footer.config";
-import { siteConfig } from "@/config/site.config";
 import { Container } from "@/components/layout/container";
 import { cn } from "@/lib/cn";
+import type { NavItem } from "@/types/global.types";
 
-type SiteFooterProps = {
+export type SiteFooterProps = {
+  siteName: string;
+  legalName: string;
+  email: string;
+  footerExploreLinks: readonly NavItem[];
+  footerLegalLinks: readonly NavItem[];
   className?: string;
 };
 
-export function SiteFooter({ className }: SiteFooterProps) {
+export function SiteFooter({
+  siteName,
+  legalName,
+  email,
+  footerExploreLinks,
+  footerLegalLinks,
+  className,
+}: SiteFooterProps) {
   return (
     <footer
       className={cn(
@@ -19,15 +30,14 @@ export function SiteFooter({ className }: SiteFooterProps) {
       <Container className="flex flex-col gap-6 py-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} {siteConfig.name}.{" "}
-            {siteConfig.business.legalName}.
+            © {new Date().getFullYear()} {siteName}. {legalName}.
           </p>
           <p className="text-sm text-muted-foreground">
             <a
-              href={`mailto:${siteConfig.business.email}`}
+              href={`mailto:${email}`}
               className="text-foreground underline-offset-4 hover:underline"
             >
-              {siteConfig.business.email}
+              {email}
             </a>
           </p>
         </div>
