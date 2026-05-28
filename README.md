@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 023 — complete.** Phase 1 exit review + repeatability readiness gate. AtlasFront is transitioning from foundation work toward **controlled Phase 2 repeatability validation** (client-fork readiness)—not package extraction or new feature implementation.
+**Sprint 024 — complete.** Controlled client fork validation (Harbor & Pine Studio scenario). Repeatability gate outcome updated to **Green**. Validation copy lives outside main repo—not committed.
 
-**Sprint 022 — shipped earlier:** Feature content boundary audit (all six modules Clean).
+**Sprint 023 — shipped earlier:** Phase 1 exit review + repeatability readiness gate.
 
 **Contact delivery:** Still 501 stub; no provider selected. See [`docs/contact-provider-contract.md`](docs/contact-provider-contract.md).
 
@@ -118,6 +118,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/starter-readiness-checklist.md`](docs/starter-readiness-checklist.md) | Pre-fork / pre-release sign-off |
 | [`docs/dry-runs/first-client-site-dry-run.md`](docs/dry-runs/first-client-site-dry-run.md) | Hypothetical client reuse simulation |
 | [`docs/dry-runs/first-real-client-fork-dry-run.md`](docs/dry-runs/first-real-client-fork-dry-run.md) | Sprint 010 local fork validation (Northstar) |
+| [`docs/dry-runs/controlled-client-fork-validation.md`](docs/dry-runs/controlled-client-fork-validation.md) | Sprint 024 controlled repeatability validation |
 | [`docs/deployment-runbook.md`](docs/deployment-runbook.md) | Deploy env, hosting, post-deploy QA |
 | [`docs/first-deploy-checklist.md`](docs/first-deploy-checklist.md) | First production deploy tick-list |
 | [`docs/assets-and-media.md`](docs/assets-and-media.md) | Gallery, favicon, OG asset conventions |
@@ -167,7 +168,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **021**  | Contact content type decoupling |
 | **022**  | Feature content boundary audit |
 | **023**  | Phase 1 exit review + repeatability readiness gate |
-| **024+** | Select via sprint decision checklist + backlog |
+| **024**  | Controlled client fork validation (Harbor & Pine) |
+| **025+** | Select via sprint decision checklist + backlog |
 
 ## Contributing / handoff
 

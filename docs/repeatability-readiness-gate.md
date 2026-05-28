@@ -4,7 +4,7 @@ Checklist gate for using AtlasFront as the basis for a **client site** or **repe
 
 Related: [`phase-1-exit-review.md`](phase-1-exit-review.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
-Sprint 023 — gate definition only; **no client fork performed**.
+Sprint 024 — gate validated via controlled fork dry run. See [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md).
 
 ---
 
@@ -133,7 +133,7 @@ During a client fork, follow these rules:
 7. **No broad framework refactor** during a client fork unless separately approved via sprint decision checklist.
 8. **No starter polish** disguised as client work—follow [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
-Validated manual path: [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md) (Sprint 010, local copy).
+Validated manual path: [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md) (Sprint 010) and [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md) (Sprint 024).
 
 ---
 
@@ -145,35 +145,34 @@ Validated manual path: [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/f
 | **Yellow** | Ready only if documented limitations are accepted | Strong foundation; client must accept 501 contact, placeholder legal, manual assets |
 | **Red** | Not ready; specific blockers must be fixed first | Build fails, missing docs, urgent boundary issue, or undeclared framework defect |
 
-### Current outcome (Sprint 023)
+### Current outcome (Sprint 024)
 
-**Yellow — Green-leaning**
+**Green**
 
 | Factor | Assessment |
 | ------ | ------------ |
 | Foundation | All gates **Ready** |
 | Boundaries | All gates **Ready** |
 | Customization docs | All gates **Ready** |
-| Known gaps | Contact, legal, assets require **client decisions** or explicit acceptance |
+| Known gaps | Contact, legal, assets require **client decisions** before **launch**—not before fork validation |
 | Governance | All gates **Ready** |
-| Production fork proof | Local dry run only—not yet a real client launch |
+| Fork validation proof | **Done** — [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md) |
 
-AtlasFront is **strong enough for controlled fork validation** when the client accepts documented limitations or schedules follow-up sprints (contact provider, legal, assets) before public launch.
+Sprint 023 was **Yellow — Green-leaning** (strong foundation, fork unproven). Sprint 024 executed controlled validation with config/content-only customization and passing build. AtlasFront is **ready for real client forks** when launch-time limitations are accepted or scheduled (legal, contact provider, assets).
 
 ---
 
 ## Recommended Next Action
 
-**Run a controlled real-client or realistic-client fork validation sprint** when client commitment exists.
+**Run a real client fork** when client commitment exists, using this gate and [`client-site-setup.md`](client-site-setup.md).
 
-That sprint should:
+Controlled validation is complete ([`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md)). Before public launch:
 
-- **Validate repeatability** — setup docs, customization map, build/QA on the fork
-- **Document gaps** found in production context
-- **Not polish the starter** in the upstream AtlasFront repo
-- **Not implement deferred systems** (contact delivery, CMS, generator, package extraction) unless explicitly green-lit
+- Accept or schedule contact provider work if email delivery is required
+- Replace legal placeholders with counsel-approved copy
+- Supply favicon, OG, and gallery assets per [`assets-and-media.md`](assets-and-media.md)
 
-Candidate backlog item: **Controlled client fork validation** ([`framework-backlog.md`](framework-backlog.md) Next)—requires business/client decision, not automatic scheduling.
+Do **not** polish the starter in upstream AtlasFront or implement deferred systems unless explicitly green-lit.
 
 ---
 
@@ -192,4 +191,4 @@ Revisit this gate:
 
 ---
 
-*Repeatability readiness gate version: Sprint 023.*
+*Repeatability readiness gate version: Sprint 024.*

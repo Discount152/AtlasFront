@@ -29,7 +29,7 @@ Robocopy exit codes `0–7` mean success. Then `cd` into the client folder, run 
 
 **Do not** copy `node_modules` or `.next`—run `pnpm install` fresh in the client folder.
 
-Validated in [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md) (Sprint 010).
+Validated in [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md) (Sprint 010) and [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md) (Sprint 024).
 
 ## Basic setup flow
 
