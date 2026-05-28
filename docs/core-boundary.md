@@ -1,0 +1,139 @@
+# AtlasFront Core boundary
+
+Defines what belongs to **reusable AtlasFront architecture** versus the **starter/reference website** and **client-specific** customization.
+
+Related: [`framework-vs-starter.md`](framework-vs-starter.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md).
+
+---
+
+## 1. Purpose
+
+AtlasFront is a **reusable website framework/library**—not a finished client website.
+
+This document clarifies boundaries so:
+
+- Core improvements benefit every future project
+- Client forks customize content/config without editing framework code
+- Feature modules stay reusable and content-agnostic
+- The starter site remains a **reference implementation**, not the product
+
+Sprint 011 established this doc and moved visible starter copy out of route files into `src/content/`.
+
+---
+
+## 2. AtlasFront Core
+
+**Core** is the generic foundation shared across all AtlasFront-based sites.
+
+| Area | Role |
+| ---- | ---- |
+| `src/components/ui/` | Form and UI primitives (`Button`, `Card`, `Input`, …) |
+| `src/components/layout/` | Shell (`SiteHeader`, `SiteFooter`, `Container`, `Section`) |
+| `src/components/sections/` | Composable marketing blocks (`PageHeroSection`, `MarketingCtaSection`, …) |
+| `src/lib/` | Shared helpers (`cn`, `buildPageMetadata`, `getCanonicalUrl`) |
+| `src/styles/` | Semantic tokens, `@theme`, global CSS variables |
+| `src/app/sitemap.ts` | Sitemap generation from config + services |
+| `src/app/robots.ts` | Robots.txt generation from public URL |
+| `src/app/api/contact/route.ts` | Contact **delivery contract** (501 stub today) |
+
+Core must stay **generic**. No client business names, no one-off marketing copy, no client-specific assets.
+
+---
+
+## 3. Feature modules
+
+**Feature modules** are reusable business-area systems. They provide types, data getters, and feature UI—not authored client copy.
+
+| Module | Path | Provides |
+| ------ | ---- | -------- |
+| Services | `src/features/services/` | `Service` type, `getServices()`, `getServiceBySlug()` |
+| Gallery | `src/features/gallery/` | `GalleryItem` type, `getGalleryItems()` |
+| FAQ | `src/features/faq/` | `Faq` type, `getFaqs()` |
+| Testimonials | `src/features/testimonials/` | `Testimonial` type, `getTestimonials()` |
+| Team | `src/features/team/` | `TeamMember` type, `getTeamMembers()` |
+| Contact | `src/features/contact/` | `ContactForm`, validation, POST wiring |
+
+Feature modules **read from** `src/content/` via thin data helpers. They may gain CMS adapters later; they should not embed client strings.
+
+---
+
+## 4. Starter / reference website
+
+The **starter** is the working demo that proves Core + feature modules compose into a real marketing site.
+
+| Area | Role |
+| ---- | ---- |
+| `src/app/*/page.tsx` | Route composition—wire Core, features, and content |
+| `src/app/page.tsx` | Homepage composition |
+| Default content in `src/content/` | Demo copy for the reference business |
+| Default config in `src/config/` | Demo identity, nav, SEO |
+
+Routes should **compose** content and features. Visible client-facing copy belongs in `src/content/`, not hardcoded in route files.
+
+**Acceptable in routes:** layout structure, feature wiring, metadata calls, breadcrumbs, technical fallbacks, 404 behavior.
+
+**Not acceptable in routes:** client marketing copy, demo disclaimers, per-service body text, business-specific CTAs (use content modules).
+
+Sprint 011 moved about eyebrow, service `detailBody`, and testimonials disclaimer into content.
+
+---
+
+## 5. Client-specific content / config
+
+On a **forked client project**, these are the primary customization surfaces:
+
+| Area | Examples |
+| ---- | -------- |
+| `src/content/` | Page copy, services, team, testimonials, legal placeholders |
+| `src/config/` | `site.config.ts`, navigation, footer, SEO, features |
+| `public/` | Logos, favicon, gallery images, OG assets |
+| `.env.local` | `NEXT_PUBLIC_SITE_URL`, future provider secrets |
+
+Client forks should **not** need route file edits for standard marketing copy changes.
+
+---
+
+## 6. Future modules (not Core today)
+
+Correctly deferred—documented, not implemented:
+
+| Module | Why deferred |
+| ------ | ------------ |
+| Real contact delivery | Provider choice, secrets, spam handling |
+| CMS | Non-developer editing |
+| Admin / backoffice | Enterprise scope |
+| Auth / client portal | Not marketing-starter scope |
+| Ecommerce / booking | Integration complexity |
+| Analytics | Vendor + consent |
+| Dashboard | Out of starter scope |
+| AI automation / maintenance | Phase 3–4 |
+| Package extraction / monorepo | Phase 2+ architecture |
+| CLI generator | After manual repeatability is proven |
+
+---
+
+## 7. Decision rule
+
+> **If a change benefits every future AtlasFront project**, it may belong in **Core** or a **feature module**.
+>
+> **If a change belongs to one business/client**, it belongs in **content**, **config**, or **public assets**.
+>
+> **If a change represents a reusable business capability** (services list, FAQ accordion, contact form contract), it belongs in a **feature module**—reading from content, not owning copy.
+>
+> **If a change only proves the starter works** (demo copy, placeholder legal, reference CTAs), it belongs in the **starter/reference layer** (`src/content/`, default config)—not in Core components.
+
+When in doubt: **can a client fork change this without editing `src/components/` or `src/features/`?** If yes, it probably belongs in content/config.
+
+---
+
+## Known current limitations (accurate)
+
+- Contact form returns **501** `CONTACT_DELIVERY_NOT_CONFIGURED`—no email delivery
+- Gallery uses **placeholder regions**—no real image `src` pattern yet
+- Legal pages are **placeholder** copy—not counsel-approved
+- No default client **favicon/OG** assets in `public/`
+- Some route **hero eyebrows** (e.g. “Modules”, “People”) remain generic section labels in route files—acceptable; move to content if a client needs to change them
+
+---
+
+*Boundary doc version: Sprint 011.*

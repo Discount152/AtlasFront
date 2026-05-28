@@ -1,4 +1,5 @@
 export const aboutContent = {
+  eyebrow: "AtlasFront",
   title: "About AtlasFront",
   intro:
     "AtlasFront is an internal starter framework for premium local service businesses and creative studios that need fast launches without sacrificing craft.",

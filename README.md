@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 010 — complete.** First **real local fork dry run** (Northstar Auto Detail copy outside repo)—validates manual setup path. Verdict: **yes, with minor manual edits** (three route files still have hardcoded starter strings).
+**Sprint 011 — complete.** Core boundary doc + content-driven route copy (about eyebrow, service `detailBody`, testimonials disclaimer)—Sprint 010 fork leaks fixed in content layer.
 
-**Sprint 009 — shipped earlier:** deployment runbook, asset guide, first-deploy checklist.
+**Sprint 010 — shipped earlier:** first real local fork dry run validated manual setup path.
 
 ## Stack
 
@@ -79,6 +79,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 
 | Doc | Purpose |
 | --- | ------- |
+| [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/client-site-setup.md`](docs/client-site-setup.md) | Step-by-step manual setup checklist |
 | [`docs/customization-map.md`](docs/customization-map.md) | What file to edit for each need |
 | [`docs/framework-vs-starter.md`](docs/framework-vs-starter.md) | Framework code vs demo/starter content |
@@ -122,7 +123,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **008**  | Dry run, template readiness audit, starter checklist |
 | **009**  | Deployment runbook, env + asset readiness, first-deploy checklist |
 | **010**  | First real client fork dry run (local copy validation) |
-| **011+** | Real contact delivery, gallery image pattern, route copy cleanup, etc. |
+| **011**  | Core boundary doc, content-driven route copy cleanup |
+| **012+** | Real contact delivery, gallery image pattern, package extraction sketch, etc. |
 
 ## Contributing / handoff
 

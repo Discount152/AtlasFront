@@ -9,4 +9,7 @@ export const servicesPageContent = {
   ctaTitle: "Not sure where to start?",
   ctaBody:
     "Tell us what success looks like in the first 90 days—we will recommend the smallest viable slice.",
+  detailSectionTitle: "What you get",
+  detailPrimaryCtaLabel: "Book this engagement",
+  detailSecondaryCtaLabel: "Back to services",
 } as const;

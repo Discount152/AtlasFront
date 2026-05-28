@@ -27,6 +27,7 @@ AtlasFront development follows a four-phase roadmap documented in [`project-dire
 - **Sprint 009:** deployment runbook, asset/media conventions, first-deploy checklist, `.env.example` comments (Phase 2 deploy readiness)
 
 - **Sprint 010:** first real client fork dry run (local copy, Northstar Auto Detail)
+- **Sprint 011:** Core boundary doc, content-driven route copy cleanup
 
 ## V1 service-business modules (in progress)
 

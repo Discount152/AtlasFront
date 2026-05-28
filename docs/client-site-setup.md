@@ -4,7 +4,7 @@ AtlasFront is a **reusable website framework/starter**—not a hosted CMS or pro
 
 There is **no CLI scaffold** in Core today. Follow this checklist manually.
 
-See also: [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
+See also: [`core-boundary.md`](core-boundary.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
 
 ## Purpose
 
@@ -44,12 +44,11 @@ Validated in [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-
 9. **SEO defaults** — review `src/config/seo.config.ts`
 10. **Feature flags** — adjust `src/config/features.config.ts` if toggling roadmap modules in copy
 11. **Replace content** — edit files under `src/content/` (see [`customization-map.md`](customization-map.md))
-12. **Review page-level copy** — check route files listed in customization map for hardcoded starter strings (about eyebrow, service detail body, testimonials demo note)
-13. **Replace assets** — add logos, favicons, and images under `public/` (see [`assets-and-media.md`](assets-and-media.md))
-14. **Review routes** — walk every route in [`qa-checklist.md`](qa-checklist.md); remove or hide pages the client does not need only after confirming nav/footer links
-15. **Verify** — `pnpm lint`, `pnpm typecheck`, `pnpm build`
-16. **Manual QA** — run the QA checklist (routes, contact stub behavior, responsive smoke, sitemap/robots)
-17. **Deploy** — follow [`deployment-runbook.md`](deployment-runbook.md) and [`first-deploy-checklist.md`](first-deploy-checklist.md); set production `NEXT_PUBLIC_SITE_URL`
+12. **Replace assets** — add logos, favicons, and images under `public/` (see [`assets-and-media.md`](assets-and-media.md))
+13. **Review routes** — walk every route in [`qa-checklist.md`](qa-checklist.md); remove or hide pages the client does not need only after confirming nav/footer links
+14. **Verify** — `pnpm lint`, `pnpm typecheck`, `pnpm build`
+15. **Manual QA** — run the QA checklist (routes, contact stub behavior, responsive smoke, sitemap/robots)
+16. **Deploy** — follow [`deployment-runbook.md`](deployment-runbook.md) and [`first-deploy-checklist.md`](first-deploy-checklist.md); set production `NEXT_PUBLIC_SITE_URL`
 
 ## Commands
 

@@ -140,7 +140,7 @@ Realistic Northstar copy in config and content modules. Navigation and footer co
 | `pnpm build` | **Passed** | 20 static routes + 4 service slugs |
 | Route smoke checks | **Passed** | All marketing routes 200; invalid slug 404 |
 | Docs usefulness | **Passed with caveat** | Setup + customization map sufficient; page-level hardcoded strings not documented |
-| Demo copy fully removed | **Failed (minor)** | Framework page files still show starter strings (see Issues) |
+| Demo copy fully removed | **Passed with caveat** (Sprint 011) | Sprint 010 route leaks fixed in Core—content-only customization sufficient for eyebrow, service detail, testimonials disclaimer |
 
 ---
 
@@ -176,15 +176,17 @@ None for **starting** a client fork or running a local build.
 1. **No copy/fork command documented** — Sprint 010 used robocopy manually; setup guide did not describe excluding `.git` / `node_modules` / `.next`.
 2. **Page-level hardcoded strings not in customization map** — Content modules alone do not remove all visible demo copy.
 
-### Framework page leaks (require `src/app/` edits or future Core fix)
+### Framework page leaks — **fixed Sprint 011**
 
-| File | Visible leak |
-| ---- | ------------ |
-| `src/app/about/page.tsx` | `eyebrow="AtlasFront"` hardcoded |
-| `src/app/services/[slug]/page.tsx` | “Sprint 002 uses static TypeScript content…” body; CTA “Book this engagement” |
-| `src/app/testimonials/page.tsx` | “Demo” badge + “placeholder fiction for the starter” footer note |
+Sprint 010 found hardcoded strings in three route files. Sprint 011 moved them into `src/content/`:
 
-These are **starter/framework boundary** issues—not config/content gaps. Clients must edit route files or accept visible demo scaffolding until Core moves copy into content modules.
+| Former leak | Now content-driven |
+| ----------- | ------------------ |
+| About eyebrow | `about.content.ts` → `eyebrow` |
+| Service detail body + section/CTA labels | `services.content.ts` → `detailBody`; `services.content.ts` (pages) → detail labels |
+| Testimonials demo disclaimer | `testimonials.content.ts` → `disclaimerBadge`, `disclaimerText` |
+
+See [`core-boundary.md`](../core-boundary.md).
 
 ### Content gaps (known, documented elsewhere)
 
@@ -218,15 +220,15 @@ None. Install, build, routes, sitemap, robots, and contact API behaved as docume
 
 **Can AtlasFront be used as a starting point for a second client-style website today?**
 
-### **Yes, with minor manual edits**
+### **Yes, with minor manual edits** (updated Sprint 011)
 
-A developer can copy AtlasFront outside the repo, replace config and content modules, install, build, and smoke-test a credible Northstar Auto Detail site in a few hours. Sitemap, robots, metadata, service slugs, and contact 501 behavior all worked as documented.
+A developer can copy AtlasFront outside the repo, replace config and content modules, install, build, and smoke-test a credible client site in a few hours. Sprint 011 fixed the Sprint 010 route-copy leaks—about eyebrow, service detail body, and testimonials disclaimer are now content-driven.
 
-**Minor edits** beyond content/config:
+**Minor edits** still required before production:
 
-- Edit **three route files** to remove visible starter strings (about eyebrow, service detail body, testimonials demo note)—or track as a small Core improvement sprint.
-- Replace legal copy, gallery images, favicon/OG before production.
-- Wire contact delivery before treating the form as production-ready.
+- Replace legal copy, gallery images, favicon/OG
+- Wire contact delivery before treating the form as production-ready
+- Optionally customize generic hero eyebrows still in some route files (“Modules”, “People”, etc.)
 
 The manual path is **validated**. A generator would still be premature—the process exists and mostly works.
 

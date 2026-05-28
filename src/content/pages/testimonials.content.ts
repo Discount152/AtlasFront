@@ -13,4 +13,7 @@ export const testimonialsPageContent = {
     "Tell us about your audience, offers, and launch window—we will map a lean first release.",
   ctaHref: "/contact",
   ctaLabel: "Start a conversation",
+  disclaimerBadge: "Demo",
+  disclaimerText:
+    "Quotes are placeholder fiction for the starter—not verified endorsements.",
 } as const;

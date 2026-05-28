@@ -86,6 +86,12 @@ Focus on:
 
 **Sprint 010 (Phase 2 fork validation):** real local copy dry run, [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md)—confirms manual copy/customize/build path works.
 
+**Sprint 011 (Phase 2 boundary cleanup):** [`core-boundary.md`](core-boundary.md), content-driven route copy—refocus on AtlasFront Core over demo-site polish.
+
+### Framework-first priority (post–Sprint 011)
+
+After the starter/reference site validated the foundation, future work should prioritize **AtlasFront Core boundaries**, reusable module APIs, package/extraction readiness, and repeatable client setup—**not** polishing the demo website for its own sake.
+
 Do not overcomplicate this phase with advanced automation.
 
 ## Phase 2: Make it repeatable
