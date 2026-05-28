@@ -2,7 +2,7 @@
 
 Defines what belongs to **reusable AtlasFront architecture** versus the **starter/reference website** and **client-specific** customization.
 
-Related: [`framework-vs-starter.md`](framework-vs-starter.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md).
+Related: [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md).
 
 ---
 
@@ -18,6 +18,8 @@ This document clarifies boundaries so:
 - The starter site remains a **reference implementation**, not the product
 
 Sprint 011 established this doc and moved visible starter copy out of route files into `src/content/`.
+
+Sprint 012 added [`core-api.md`](core-api.md) (Core consumption reference) and [`feature-module-contract.md`](feature-module-contract.md) (module shape, maturity, import rules). Future package split: [`package-extraction-notes.md`](package-extraction-notes.md)—not implemented.
 
 ---
 

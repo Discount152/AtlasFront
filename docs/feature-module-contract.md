@@ -1,0 +1,243 @@
+# Feature module contract
+
+Defines how **feature modules** are shaped, what they own, and how routes and Core should consume them.
+
+Related: [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md).
+
+---
+
+## 1. Purpose
+
+Feature modules represent **reusable business capabilities**—services, gallery, FAQ, testimonials, team, contact—not one client’s copy.
+
+They provide:
+
+- **Types** — contracts for records (`Service`, `Faq`, …)
+- **Data helpers** — thin readers over `src/content/` (future CMS adapter seam)
+- **Components** — feature-specific UI when generic primitives are not enough
+
+Feature modules should remain **content-agnostic**: they read authored data; they do not embed starter marketing strings.
+
+---
+
+## 2. Current module shape
+
+Intended layout:
+
+```
+src/features/<feature>/
+  components/   # optional — feature UI (e.g. ContactForm)
+  data/         # getters reading src/content
+  types/        # feature-specific types
+```
+
+**Not every module needs all folders yet.** Do not create empty folders to match the ideal—add `components/` when reusable feature UI exists.
+
+Current repo:
+
+| Module | `types/` | `data/` | `components/` |
+| ------ | -------- | ------- | ------------- |
+| services | yes | yes | — |
+| gallery | yes | yes | — |
+| faq | yes | yes | — |
+| testimonials | yes | yes | — |
+| team | yes | yes | — |
+| contact | yes | yes | yes |
+
+---
+
+## 3. Content ownership rule
+
+| Layer | Owns |
+| ----- | ---- |
+| `src/content/` | **Authored** starter/client copy and records |
+| `src/features/*/types/` | Feature **contracts** (field shapes) |
+| `src/features/*/data/` | **Helpers** that import from content and return typed data |
+| `src/features/*/components/` | **Reusable feature UI** receiving props/content via helpers or route composition |
+| `src/app/*/page.tsx` | **Composition** — wire content, helpers, Core, features |
+
+**Important:** Feature modules must **not duplicate** authored content arrays in `data/` files. Getters import from `src/content/**` and re-export or map—see `getServices()`, `getFaqs()`, etc.
+
+Page-level framing copy lives in `src/content/pages/` or feature content files (e.g. `gallery.content.ts` exports both page intro and items).
+
+---
+
+## 4. Dependency direction
+
+Allowed import flow:
+
+```
+app routes
+  → Core components (`@/components/*`)
+  → feature helpers/components (`@/features/*`)
+  → content modules (`@/content/*`) for page composition
+  → config (`@/config/*`)
+
+feature modules
+  → Core utilities/components (`@/lib/*`, `@/components/ui/*`)
+  → own types
+  → src/content (from data/ helpers only)
+  → should NOT import unrelated feature modules
+
+Core (ui/, lib/)
+  → should NOT import feature modules (exception: type-only imports in starter sections — see audit)
+  → should NOT import client content modules
+```
+
+**Routes** are the composition layer—they may import content directly for page copy and feature helpers for records.
+
+---
+
+## 5. Current modules
+
+### Services — `src/features/services/`
+
+| Owns | Content-owned |
+| ---- | ------------- |
+| `Service` type (`slug`, `title`, `description`, optional `detailBody`) | Service records in `src/content/services/services.content.ts` |
+| `getServices()`, `getServiceBySlug()` | Services page framing in `src/content/pages/services.content.ts` |
+
+**Future:** Service card component, richer detail sections, CMS adapter behind getters.
+
+---
+
+### Gallery — `src/features/gallery/`
+
+| Owns | Content-owned |
+| ---- | ------------- |
+| `GalleryItem` type | Items + page intro in `src/content/gallery/gallery.content.ts` |
+| `getGalleryItems()` | Alt text, titles, captions |
+
+**Future:** `<GalleryImage>` component, real `src` field, lightbox module.
+
+**Current gap:** UI uses placeholder regions—no image URLs in type yet.
+
+---
+
+### FAQ — `src/features/faq/`
+
+| Owns | Content-owned |
+| ---- | ------------- |
+| `Faq` type | Questions/answers in `src/content/faqs/faqs.content.ts` |
+| `getFaqs()` | Page intro + CTA copy in same file |
+
+**Future:** Shared accordion component if pattern repeats beyond native `<details>`.
+
+---
+
+### Testimonials — `src/features/testimonials/`
+
+| Owns | Content-owned |
+| ---- | ------------- |
+| `Testimonial` type | Records in `src/content/testimonials/testimonials.content.ts` |
+| `getTestimonials()` | Page intro, disclaimer in `src/content/pages/testimonials.content.ts` |
+
+**Future:** Testimonial card component, CMS source.
+
+---
+
+### Team — `src/features/team/`
+
+| Owns | Content-owned |
+| ---- | ------------- |
+| `TeamMember` type | Records in `src/content/team/team.content.ts` |
+| `getTeamMembers()` | Page intro in `src/content/pages/team.content.ts` |
+
+**Future:** Team card with photo slot, CMS source.
+
+---
+
+### Contact — `src/features/contact/`
+
+| Owns | Content-owned |
+| ---- | ------------- |
+| `ContactPageModel` / form label types | `src/content/pages/contact.content.ts` |
+| `getContactPageContent()` | Intro, labels, office note, form note |
+| `ContactForm` component | All visible strings via props from content |
+
+**API:** Posts to Core route `src/app/api/contact/route.ts` (501 stub).
+
+**Future:** Provider adapter in API route or feature service layer—form contract stays props-driven.
+
+---
+
+## 6. Module maturity levels
+
+| Level | Description | Example today |
+| ----- | ----------- | ------------- |
+| **0 — Content only** | Records in content; route renders inline | Gallery grid UI in route (no feature component) |
+| **1 — Content + types/helpers** | Typed getters over content | services, faq, team, testimonials, gallery |
+| **2 — Reusable feature components** | Feature UI extracted | contact (`ContactForm`) |
+| **3 — Adapter-ready** | Getter interface stable; swap content source | services, faq (ready for CMS behind getters) |
+| **4 — Package candidate** | Stable API + tests + no starter coupling | None yet |
+
+### Current classification
+
+| Module | Level | Notes |
+| ------ | ----- | ----- |
+| services | 3 | Getters + types; detail body in content (Sprint 011) |
+| gallery | 1 | Helpers only; image UI not extracted |
+| faq | 3 | Helpers; route uses native details |
+| testimonials | 3 | Helpers; cards inline in route |
+| team | 3 | Helpers; cards inline in route |
+| contact | 2 | Form component + getter; API stub in Core |
+
+---
+
+## 7. Future adapter rule
+
+When CMS or database sources arrive:
+
+- **Replace helper internals** — e.g. `getServices()` reads from CMS instead of `services.content.ts`
+- **Keep return types stable** — routes and components continue using `Service[]`, `Faq[]`, etc.
+- **Avoid route rewrites** — composition in `page.tsx` should not change dramatically
+- **Content files** may become generated, synced, or deprecated per client—helpers absorb the switch
+
+Example:
+
+```ts
+// Today
+import { services } from "@/content/services/services.content";
+export function getServices(): Service[] { return services; }
+
+// Future (conceptual)
+export async function getServices(): Promise<Service[]> {
+  return cmsClient.getCollection("services");
+}
+```
+
+Routes adopt async data fetching when needed—types and component props stay the same.
+
+---
+
+## 8. Import / boundary audit (Sprint 012)
+
+**Audited:** `src/app/`, `src/components/`, `src/features/`, `src/lib/`
+
+### Clean patterns observed
+
+- Routes compose `@/content/*` + `@/features/*/data` + Core components — **correct**
+- Feature `data/` helpers import only their own types + `src/content/*` — **correct**
+- No cross-feature imports (services does not import gallery) — **correct**
+- `src/lib/` does not import features or content — **correct**
+- UI primitives do not import features or content — **correct**
+
+### Documented exceptions (future cleanup, not blockers)
+
+| Location | Issue | Severity |
+| -------- | ----- | -------- |
+| `HeroSection`, `PrinciplesSection`, `NextStepsSection` | Import **types** from `@/content/pages/home.content` | Low — starter homepage coupling; decouple props to generic shapes later |
+| `PlannedModulesSection` | Imports `Service` **type** from `@/features/services/types` + reads `featuresConfig` | Low — reference-site section; could accept generic `{ slug, title }[]` |
+| `src/app/sitemap.ts` | Imports `getServices()` from features | Acceptable — Core metadata plumbing uses feature getter |
+
+**No fixes applied in Sprint 012** — patterns are documented; refactors deferred to avoid large changes during API clarification sprint.
+
+### No violations found
+
+- Core UI does not import authored content strings
+- Feature modules do not duplicate content arrays in helpers
+- No cyclic feature ↔ feature dependencies
+
+---
+
+*Feature module contract version: Sprint 012.*
