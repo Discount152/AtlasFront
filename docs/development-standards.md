@@ -53,4 +53,4 @@ New client sites are created by **manual clone/fork/customize**—not a generato
 
 Do not embed client-specific copy in shared components; keep changes in `src/content/`, `src/config/`, and `public/` unless improving reusable Core.
 
-**Core API reference:** [`core-api.md`](core-api.md). **Feature modules:** [`feature-module-contract.md`](feature-module-contract.md). **Boundaries:** [`core-boundary.md`](core-boundary.md).
+**Framework API reference:** [`core-api.md`](core-api.md). **Feature modules:** [`feature-module-contract.md`](feature-module-contract.md). **Boundaries:** [`core-boundary.md`](core-boundary.md). **Roadmap / freeze:** [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).

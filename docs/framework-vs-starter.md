@@ -7,7 +7,7 @@ AtlasFront is **two things in one repo**:
 
 This split keeps client projects fast to launch without polluting reusable Core code with one-off business copy.
 
-Related: [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
 
 ## Framework / library pieces
 
@@ -67,7 +67,7 @@ Sprint 011 moved visible starter strings (about eyebrow, service detail body, te
 - **Not a npm package** — manual clone/fork/customize
 - **Not a CMS** — content lives in TypeScript modules until a CMS module ships
 
-Phase 2 ([`project-direction.md`](project-direction.md)) may add templates and generator tooling **later**. Sprint 007 documents manual repeatability only.
+Phase 2 ([`project-direction.md`](project-direction.md)) may add templates and generator tooling **later**. Sprint 014 [`starter-freeze-policy.md`](starter-freeze-policy.md) limits demo-site work to framework-validating changes only.
 
 ## Contact, sitemap, robots (reality check)
 

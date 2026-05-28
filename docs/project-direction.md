@@ -92,9 +92,13 @@ Focus on:
 
 **Sprint 013 (Phase 2 Core stability):** section prop decoupling—generic section contracts, section stability tiers, import re-audit ([`core-api.md`](core-api.md)).
 
+**Sprint 014 (Phase 2 refocus):** [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md)—explicitly deprioritize demo-site polish; prioritize Core/framework work.
+
 ### Framework-first priority (post–Sprint 011)
 
 After the starter/reference site validated the foundation, future work should prioritize **AtlasFront Core boundaries**, reusable module APIs, package/extraction readiness, and repeatable client setup—**not** polishing the demo website for its own sake.
+
+See [`framework-roadmap.md`](framework-roadmap.md) and [`starter-freeze-policy.md`](starter-freeze-policy.md) (Sprint 014).
 
 Do not overcomplicate this phase with advanced automation.
 

@@ -2,7 +2,7 @@
 
 Future-facing notes on how AtlasFront **might** split into packages—**no extraction is planned or implemented in this phase**.
 
-Related: [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md), [`project-direction.md`](project-direction.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md), [`project-direction.md`](project-direction.md).
 
 ---
 

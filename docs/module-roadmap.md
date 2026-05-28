@@ -30,6 +30,9 @@ AtlasFront development follows a four-phase roadmap documented in [`project-dire
 - **Sprint 011:** Core boundary doc, content-driven route copy cleanup
 - **Sprint 012:** Core API, feature module contract, package extraction notes (framework/library clarity)
 - **Sprint 013:** section prop decoupling, section stability tiers, import re-audit
+- **Sprint 014:** framework roadmap, starter freeze policy, framework backlog (refocus sprint)
+
+For prioritized framework work, see [`framework-roadmap.md`](framework-roadmap.md) and [`framework-backlog.md`](framework-backlog.md).
 
 ## V1 service-business modules (in progress)
 

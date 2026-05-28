@@ -2,7 +2,7 @@
 
 Defines how **feature modules** are shaped, what they own, and how routes and Core should consume them.
 
-Related: [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md).
 
 ---
 
