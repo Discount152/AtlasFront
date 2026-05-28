@@ -123,7 +123,7 @@ Located in `src/components/sections/`. Generic sections accept props only—no `
 | `src/styles/globals.css` tokens | **Stable Core** | Semantic CSS variables + Tailwind `@theme` |
 | `src/app/sitemap.ts` | **Evolving Core** | Static paths + `getServices()` slugs; env-dependent URLs |
 | `src/app/robots.ts` | **Evolving Core** | Allow-all; sitemap URL from site config |
-| `POST /api/contact` | **Evolving Core** (contract) | Validates JSON; returns **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — **no email delivery** |
+| `POST /api/contact` | **Evolving Core** (contract) | Validates JSON; returns **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — **no email delivery**. Contract: [`contact-provider-contract.md`](contact-provider-contract.md) |
 
 ---
 
@@ -183,7 +183,7 @@ Revisit this document when:
 - **Before** any package extraction pilot
 - **After** a first **real** client fork (not dry run)
 - **After** changing feature module maturity (new Level 2+ components)
-- **After** adding a contact **provider contract** or real delivery
+- **After** adding a contact **provider contract** (Sprint 020) or real delivery
 - **Before** generator/CLI or monorepo evaluation
 - **After** breaking changes to section prop contracts or metadata helpers
 
@@ -199,4 +199,4 @@ Revisit this document when:
 
 ---
 
-*Review version: Sprint 019.*
+*Review version: Sprint 020.*

@@ -32,7 +32,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | ---- | ------ | ------ | ---------- | ------- |
 | Gallery image pattern (`src` + `<Image>`) | done | Level 2 components + type | — | Sprint 016 |
 | Gallery feature component (`GalleryGrid` / `GalleryCard`) | done | Route uses feature UI | — | Sprint 016 |
-| Contact provider adapter decision | planned | Level 2 form exists; API still 501 | Provider choice | Option C sprint or client launch |
+| Contact provider adapter decision | done | Contract documented; provider not selected | Real delivery sprint | Client launch or explicit provider sprint |
+| Contact provider implementation | deferred | Contract only (Sprint 020) | Provider selection + checklist | First client requires email |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
 | Header/footer prop-injection refactor | done | Components no longer import `@/config/` | — | Sprint 018 |
 | Core API stability review | done | Stability review + usage matrix | — | Sprint 019 |
@@ -46,7 +47,7 @@ After Now items or when a **client launch** forces priority.
 
 | Item | Status | Reason | Blocked by | Trigger |
 | ---- | ------ | ------ | ---------- | ------- |
-| Real contact delivery | deferred | Production need | Provider decision + env design | First client requires email |
+| Real contact delivery | deferred | Production need | Provider selection + adapter implementation | First client requires email |
 | Gallery client assets in content | deferred | Starter omits `image` by design | Client supplies files | Fork with `public/images/gallery/` |
 | Services `ServiceCard` component | deferred | Route UI sufficient today | Second consumer need | Homepage or embed reuse |
 | FAQ / testimonials / team reusable components | deferred | Route-owned UI at Level 3 | Reuse need | Second route or embed |
@@ -112,7 +113,7 @@ These remain **accurate** until a Now/Next item closes them:
 - Packages: **none** — single repo
 - `PlannedModulesSection`: **reference-specific** by design
 
-See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for per-module gaps.
+See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for per-module gaps. Contact contract: [`contact-provider-contract.md`](contact-provider-contract.md).
 
 ---
 
@@ -130,4 +131,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 019.*
+*Framework backlog version: Sprint 020.*

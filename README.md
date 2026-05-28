@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 019 — complete.** Core API stability review + public usage matrix—classify reuse safety without package extraction.
+**Sprint 020 — complete.** Contact provider contract documented; delivery still 501 stub; no provider selected.
 
-**Sprint 018 — shipped earlier:** header/footer config boundary + prop injection.
+**Sprint 019 — shipped earlier:** Core API stability review + public usage matrix.
 
 ## AtlasFront API stability
 
@@ -16,6 +16,10 @@ AtlasFront tracks current reusable API stability in:
 - [`docs/public-usage-matrix.md`](docs/public-usage-matrix.md)
 
 These docs clarify which primitives, layout components, section patterns, app conventions, and feature modules are **stable**, **evolving**, **config-coupled**, **feature-owned**, **starter-specific**, or **future-only**.
+
+## Contact delivery
+
+AtlasFront includes a contact form and API contract stub. **Real provider delivery is intentionally not configured yet.** Valid submissions return **501** `CONTACT_DELIVERY_NOT_CONFIGURED`. See [`docs/contact-provider-contract.md`](docs/contact-provider-contract.md).
 
 ## Stack
 
@@ -95,6 +99,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
 | [`docs/core-api-stability-review.md`](docs/core-api-stability-review.md) | Stability classification by area (not package extraction) |
 | [`docs/public-usage-matrix.md`](docs/public-usage-matrix.md) | Developer matrix: safe reuse vs starter-only vs future-only |
+| [`docs/contact-provider-contract.md`](docs/contact-provider-contract.md) | Contact delivery boundary; provider adapter design (no delivery yet) |
 | [`docs/module-governance.md`](docs/module-governance.md) | How Core, modules, starter, and platform work are classified |
 | [`docs/sprint-decision-checklist.md`](docs/sprint-decision-checklist.md) | Pre-sprint green-light checklist |
 | [`docs/implementation-rules.md`](docs/implementation-rules.md) | Code, integration, and verification rules for implementation sprints |
@@ -154,7 +159,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **017**  | Module governance + sprint/implementation rules |
 | **018**  | Header/footer config boundary + prop injection |
 | **019**  | Core API stability review + public usage matrix |
-| **020+** | Select via sprint decision checklist + backlog |
+| **020**  | Contact provider contract (no implementation) |
+| **021+** | Select via sprint decision checklist + backlog |
 
 ## Contributing / handoff
 

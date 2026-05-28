@@ -168,6 +168,9 @@ The contact form **does not send email**.
 - UI POSTs to **`/api/contact`**
 - Route intentionally returns **501** with `CONTACT_DELIVERY_NOT_CONFIGURED`
 - UI shows an honest “not configured” message
+- **No provider environment variables are required** — real delivery is not implemented
+
+Provider boundary and future adapter rules: [`contact-provider-contract.md`](contact-provider-contract.md).
 
 **Do not present contact delivery as production-ready** until a provider sprint implements real sending. For launch, ensure phone/email are visible and clients understand the form is a stub or wire delivery in a future sprint.
 
