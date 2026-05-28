@@ -1,3 +1,14 @@
-import { contactPageContent } from "@/content/pages/contact.content";
+export type ContactFormLabels = {
+  name: string;
+  email: string;
+  message: string;
+};
 
-export type ContactPageModel = typeof contactPageContent;
+/** Page-level contact copy consumed by `/contact` and `getContactPageContent()`. */
+export type ContactPageModel = {
+  title: string;
+  intro: string;
+  formLabels: ContactFormLabels;
+  officeNote: string;
+  formNote: string;
+};

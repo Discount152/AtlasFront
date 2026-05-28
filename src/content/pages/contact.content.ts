@@ -1,3 +1,5 @@
+import type { ContactPageModel } from "@/features/contact/types/contact.types";
+
 export const contactPageContent = {
   title: "Contact",
   intro:
@@ -11,4 +13,4 @@ export const contactPageContent = {
     "Studio visits are available by appointment once a project moves into the collaboration phase.",
   formNote:
     "The form POSTs to /api/contact. Delivery is a stub (501) until you wire email or a CRM—submissions are not sent anywhere yet.",
-} as const;
+} satisfies ContactPageModel;

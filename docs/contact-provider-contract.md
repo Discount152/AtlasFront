@@ -54,11 +54,9 @@ This document defines the **future provider boundary** so implementation sprints
 - Uses Core primitives only (`Label`, `Input`, `Textarea`, `FormMessage`, `Button`) — no provider SDKs
 - Labels and `formNote` come from props (route/content), not hardcoded provider logic
 
-### Contact content
+### Contact content types (Sprint 021)
 
-- Page copy: `src/content/pages/contact.content.ts`
-- `formNote` explicitly states 501 stub behavior
-- Helper: `getContactPageContent()` in `src/features/contact/data/`
+Page model types (`ContactPageModel`, `ContactFormLabels`) are **feature-owned** in `src/features/contact/types/`. Starter content in `src/content/pages/contact.content.ts` conforms via `satisfies ContactPageModel`. Provider delivery remains separate and **future-only** — see Provider configuration rules above.
 
 ---
 

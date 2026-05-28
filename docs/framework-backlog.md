@@ -51,7 +51,7 @@ After Now items or when a **client launch** forces priority.
 | Gallery client assets in content | deferred | Starter omits `image` by design | Client supplies files | Fork with `public/images/gallery/` |
 | Services `ServiceCard` component | deferred | Route UI sufficient today | Second consumer need | Homepage or embed reuse |
 | FAQ / testimonials / team reusable components | deferred | Route-owned UI at Level 3 | Reuse need | Second route or embed |
-| Decouple `ContactPageModel` from content `typeof` | deferred | Type hygiene | Contact contract sprint | Provider adapter design |
+| Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Favicon/OG asset baseline in starter | deferred | Deploy readiness | Asset supply | Client fork or launch sprint |
 | First **real** client fork (not dry run) | planned | Validate repeatability in prod | Client commitment | Business decision |
 | Versioning / changelog basics | planned | Multi-fork maintenance | Release process | 2+ active client forks |
@@ -131,4 +131,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 020.*
+*Framework backlog version: Sprint 021.*
