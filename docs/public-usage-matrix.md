@@ -54,7 +54,7 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | Semantic tokens (`globals.css`) | Core styles | Stable Core | Yes | semantic tokens | CSS variables in `globals.css` |
 | `src/app/sitemap.ts` | App convention | Evolving Core | Yes | route convention + content | Uses `getServices()` |
 | `src/app/robots.ts` | App convention | Evolving Core | Yes | route convention + config | |
-| `POST /api/contact` | App API | Evolving Core (contract) | Use carefully | route convention | **501 stub** — honest UI only |
+| `POST /api/contact` | App API | Evolving Core (contract) | Use carefully | route convention | **501 stub** — see [`contact-provider-contract.md`](contact-provider-contract.md) |
 | **services** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3; `getServices()`, `getServiceBySlug()` |
 | **gallery** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2; optional `image`; no upload/lightbox |
 | **faq** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
@@ -63,7 +63,7 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | **contact** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2 form; delivery **future-only** |
 | `GalleryCard` | gallery | Feature-Owned | Yes, feature-owned | props | No content imports |
 | `GalleryGrid` | gallery | Feature-Owned | Yes, feature-owned | props | Empty state built-in |
-| `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Posts to 501 API |
+| `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Posts to 501 API; [`contact-provider-contract.md`](contact-provider-contract.md) |
 | `getServices()` | services | Feature-Owned | Yes, feature-owned | feature content | |
 | `getServiceBySlug()` | services | Feature-Owned | Yes, feature-owned | feature content | |
 | `getGalleryItems()` | gallery | Feature-Owned | Yes, feature-owned | feature content | |
@@ -77,7 +77,7 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `Testimonial` type | testimonials | Feature-Owned | Yes, feature-owned | types | |
 | `TeamMember` type | team | Feature-Owned | Yes, feature-owned | types | |
 | `ContactPageModel` type | contact | Feature-Owned | Yes, feature-owned | types | |
-| Real contact delivery | — | Future-Only | No, future-only | not implemented | Provider TBD |
+| Real contact delivery | — | Future-Only | No, future-only | not implemented | See [`contact-provider-contract.md`](contact-provider-contract.md) |
 | CMS / admin / auth | — | Future-Only | No, future-only | not implemented | |
 | Ecommerce / booking / dashboard | — | Future-Only | No, future-only | not implemented | |
 | Package extraction / npm packages | — | Future-Only | No, future-only | not implemented | |
