@@ -1,0 +1,118 @@
+# Public usage matrix
+
+Practical guide: what AtlasFront developers can **safely reuse**, **customize**, or **must not treat as shipped** in client projects today.
+
+Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-api.md`](core-api.md), [`customization-map.md`](customization-map.md), [`feature-module-contract.md`](feature-module-contract.md).
+
+---
+
+## How to read this matrix
+
+- This is **not** a published package API guarantee or semver contract.
+- It is the **current internal/public usage guide** for safe reuse while AtlasFront matures.
+- **Classification** matches [`core-api-stability-review.md`](core-api-stability-review.md).
+- When in doubt, prefer content/config edits over Core code edits ([`core-boundary.md`](core-boundary.md)).
+
+**Safe To Use values:**
+
+| Value | Meaning |
+| ----- | ------- |
+| **Yes** | Safe for client sites; stable Core |
+| **Yes, with config** | Reusable; customize via `src/config/` or layout injection |
+| **Yes, feature-owned** | Use via feature module; customize content/helpers |
+| **Use carefully** | Evolving API or starter-coupled; review before fork |
+| **Starter/reference only** | Demo/reference site; do not treat as Core package API |
+| **No, future-only** | Not implemented |
+
+---
+
+## Matrix
+
+| API / Area | Owner | Classification | Safe To Use In Client Sites? | Customization Method | Notes |
+| ---------- | ----- | -------------- | -------------------------- | -------------------- | ----- |
+| `Button` | Core UI | Stable Core | Yes | props | Link mode via `href` |
+| `Card` | Core UI | Stable Core | Yes | props | |
+| `Badge` | Core UI | Stable Core | Yes | props | |
+| `Label` | Core UI | Stable Core | Yes | props | |
+| `Input` | Core UI | Stable Core | Yes | props | |
+| `Textarea` | Core UI | Stable Core | Yes | props | |
+| `FormMessage` | Core UI | Stable Core | Yes | props | |
+| `Container` | Core layout | Stable Core | Yes | props | Core-stable primitive |
+| `Section` | Core layout | Stable Core | Yes | props | Core-stable primitive |
+| `SiteHeader` | Core layout | Config-Coupled Reusable | Yes, with config | config injection | Props from `layout.tsx`; not a pure primitive |
+| `SiteFooter` | Core layout | Config-Coupled Reusable | Yes, with config | config injection | Props from `layout.tsx`; not a pure primitive |
+| `PageHeroSection` | Core sections | Stable Core | Yes | props | Pass copy from content |
+| `MarketingCtaSection` | Core sections | Stable Core | Yes | props | |
+| `HeroSection` | Core sections | Stable Core | Yes | props | |
+| `PrinciplesSection` | Core sections | Stable Core | Yes | props | |
+| `NextStepsSection` | Core sections | Stable Core | Yes | props | |
+| `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section |
+| `cn()` | Core lib | Stable Core | Yes | — | |
+| `buildPageMetadata()` | Core lib | Evolving Core | Use carefully | config + props | Uses `site.config`, `seo.config` |
+| `buildRootMetadata()` | Core lib | Evolving Core | Use carefully | config | Root layout |
+| `getCanonicalUrl()` | Core lib | Evolving Core | Use carefully | config | `NEXT_PUBLIC_SITE_URL` |
+| Semantic tokens (`globals.css`) | Core styles | Stable Core | Yes | semantic tokens | CSS variables in `globals.css` |
+| `src/app/sitemap.ts` | App convention | Evolving Core | Yes | route convention + content | Uses `getServices()` |
+| `src/app/robots.ts` | App convention | Evolving Core | Yes | route convention + config | |
+| `POST /api/contact` | App API | Evolving Core (contract) | Use carefully | route convention | **501 stub** — honest UI only |
+| **services** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3; `getServices()`, `getServiceBySlug()` |
+| **gallery** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2; optional `image`; no upload/lightbox |
+| **faq** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
+| **testimonials** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
+| **team** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
+| **contact** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2 form; delivery **future-only** |
+| `GalleryCard` | gallery | Feature-Owned | Yes, feature-owned | props | No content imports |
+| `GalleryGrid` | gallery | Feature-Owned | Yes, feature-owned | props | Empty state built-in |
+| `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Posts to 501 API |
+| `getServices()` | services | Feature-Owned | Yes, feature-owned | feature content | |
+| `getServiceBySlug()` | services | Feature-Owned | Yes, feature-owned | feature content | |
+| `getGalleryItems()` | gallery | Feature-Owned | Yes, feature-owned | feature content | |
+| `getFaqs()` | faq | Feature-Owned | Yes, feature-owned | feature content | |
+| `getTestimonials()` | testimonials | Feature-Owned | Yes, feature-owned | feature content | |
+| `getTeamMembers()` | team | Feature-Owned | Yes, feature-owned | feature content | |
+| `getContactPageContent()` | contact | Feature-Owned | Yes, feature-owned | feature content | |
+| `Service` type | services | Feature-Owned | Yes, feature-owned | types | |
+| `GalleryImage`, `GalleryItem` | gallery | Feature-Owned | Yes, feature-owned | types | |
+| `Faq` type | faq | Feature-Owned | Yes, feature-owned | types | |
+| `Testimonial` type | testimonials | Feature-Owned | Yes, feature-owned | types | |
+| `TeamMember` type | team | Feature-Owned | Yes, feature-owned | types | |
+| `ContactPageModel` type | contact | Feature-Owned | Yes, feature-owned | types | |
+| Real contact delivery | — | Future-Only | No, future-only | not implemented | Provider TBD |
+| CMS / admin / auth | — | Future-Only | No, future-only | not implemented | |
+| Ecommerce / booking / dashboard | — | Future-Only | No, future-only | not implemented | |
+| Package extraction / npm packages | — | Future-Only | No, future-only | not implemented | |
+| Generator / CLI | — | Future-Only | No, future-only | not implemented | |
+| Gallery lightbox / filters / upload | — | Future-Only | No, future-only | not implemented | |
+| AI automation | — | Future-Only | No, future-only | not implemented | |
+
+---
+
+## Things not yet public API
+
+Do **not** treat these as current AtlasFront capabilities:
+
+- Published **package exports** (`@atlasfront/*`)
+- **Generator** or **CLI** scaffold commands
+- **CMS**, admin/backoffice, auth, ecommerce, booking, dashboard
+- **Real contact provider delivery** (Resend, SendGrid, Postmark, SMTP, CRM)
+- **Gallery pipeline** — lightbox, filters, upload, image processing
+- **AI automation** or maintenance contributors
+- Default client **favicon/OG** assets (client supplies in fork)
+
+See [`framework-backlog.md`](framework-backlog.md) and [`package-extraction-notes.md`](package-extraction-notes.md).
+
+---
+
+## Rules for adding to the matrix
+
+Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md)):
+
+1. Solves a **reusable AtlasFront** problem (not starter polish alone)
+2. Has clear **ownership** (Core, config-coupled, feature, starter)
+3. Has documented **customization path** ([`customization-map.md`](customization-map.md))
+4. Avoids **provider lock-in** unless explicitly approved
+5. Updates [`core-api-stability-review.md`](core-api-stability-review.md) and related docs in the same sprint
+
+---
+
+*Matrix version: Sprint 019.*

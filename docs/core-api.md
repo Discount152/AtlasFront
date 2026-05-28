@@ -2,13 +2,15 @@
 
 Reference for AtlasFront’s **reusable Core foundation**—what starter routes and client forks should import, extend, and keep generic.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`architecture.md`](architecture.md), [`design-system.md`](design-system.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`architecture.md`](architecture.md), [`design-system.md`](design-system.md).
 
 ---
 
 ## 1. Purpose
 
 **AtlasFront Core** is the reusable website-building layer shared across the starter/reference site and future client projects.
+
+**Stability guide (Sprint 019):** For reuse safety tiers and a per-API matrix, see [`core-api-stability-review.md`](core-api-stability-review.md) and [`public-usage-matrix.md`](public-usage-matrix.md). This document describes **what exists**; those docs classify **how safe** each area is to reuse.
 
 Core provides:
 
@@ -277,4 +279,4 @@ Not implemented in Core today—future optional modules:
 
 ---
 
-*Core API doc version: Sprint 018.*
+*Core API doc version: Sprint 019.*
