@@ -13,7 +13,8 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 
 - Prefer **named exports**. Default exports are reserved for Next.js entry files (`page.tsx`, `layout.tsx`, `not-found.tsx`, etc.).
 - Use the `@/` path alias for all internal imports.
-- Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it (e.g. `ContactForm` in `src/features/contact/components/contact-form.tsx`).
+- Prefer **Server Components**; add `"use client"` only when browser-only APIs or local interactivity require it (e.g. `ContactForm`).
+- **`ContactForm`** remains a Client Component; it composes **`Label`**, **`Input`**, **`Textarea`**, **`FormMessage`**, and **`Button`**. Still posts to the **`/api/contact` stub**—no real delivery.
 - **Metadata routes** (`src/app/sitemap.ts`, `src/app/robots.ts`) stay server-only; keep absolute URLs rooted in `siteConfig.url` / `NEXT_PUBLIC_SITE_URL` (see `src/lib/metadata.ts`).
 - **`POST /api/contact`** is a **stub**: validate JSON safely, return **501** with `CONTACT_DELIVERY_NOT_CONFIGURED` until real delivery exists—never fake success in the UI.
 - **No broad barrel exports**—import explicit modules.
@@ -21,7 +22,7 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 
 ## Shared UI (Sprint 002+)
 
-- **`Button`**, **`Card`**, **`Badge`** live in `src/components/ui/` and use semantic tokens + `cn()`. Variants are plain string maps—**no `class-variance-authority`** until variant logic outgrows readable `cn` calls.
+- **`Button`**, **`Card`**, **`Badge`**, **`Label`**, **`Input`**, **`Textarea`**, **`FormMessage`** live in `src/components/ui/` and use semantic tokens + `cn()`.
 - **`Container`** and **`Section`** live in `src/components/layout/`—Server Components for consistent page width, padding, and homepage bands (Sprint 005).
 - **`PageHeroSection`** / **`MarketingCtaSection`** are the standard inner-page header + CTA patterns; homepage-only sections stay under `components/sections/`.
 - `Button` supports either a native `<button>` or a Next `<Link>` when `href` is provided.
@@ -31,7 +32,8 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 
 - Interactive controls use native elements (`button`, `a`) unless a custom widget is unavoidable.
 - Links navigate; buttons trigger actions.
-- Form controls have labels when forms ship.
+- Form controls have visible **`Label`** + matching `id`/`htmlFor`; status text uses **`FormMessage`** (`role="status"`, `aria-live="polite"`).
+- Disable in-flight forms with `<fieldset disabled>` + `aria-busy` on the form when appropriate.
 - Meaningful imagery includes descriptive `alt` text.
 - Focus states remain visible (semantic `ring` / outline in globals).
 - Palette choices target reasonable contrast in both light and dark system themes.

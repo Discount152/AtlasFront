@@ -72,11 +72,11 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         </p>
       </Card>
 
-      <div className="flex flex-wrap gap-3">
-        <Button href="/contact" variant="primary">
+      <div className="flex flex-col flex-wrap gap-3 sm:flex-row">
+        <Button href="/contact" variant="primary" className="w-full sm:w-auto">
           Book this engagement
         </Button>
-        <Button href="/services" variant="outline">
+        <Button href="/services" variant="outline" className="w-full sm:w-auto">
           Back to services
         </Button>
       </div>

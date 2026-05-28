@@ -23,8 +23,8 @@ export function SiteHeader({ className }: SiteHeaderProps) {
         >
           {siteConfig.name}
         </Link>
-        <nav aria-label="Primary">
-          <ul className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground sm:gap-4">
+        <nav aria-label="Primary" className="w-full sm:w-auto">
+          <ul className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground sm:gap-4">
             {navigationItems.map((item) => (
               <li key={item.href}>
                 <Link

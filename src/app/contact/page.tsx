@@ -25,7 +25,7 @@ export default function ContactPage() {
         description={content.intro}
       />
 
-      <div className="grid gap-10 lg:grid-cols-2">
+      <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
         <Card className="space-y-4">
           <h2 className="text-lg font-semibold text-foreground">Studio</h2>
           <dl className="space-y-3 text-sm text-muted-foreground">

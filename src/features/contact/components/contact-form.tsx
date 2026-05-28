@@ -2,6 +2,10 @@
 
 import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
+import { FormMessage } from "@/components/ui/form-message";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/cn";
 
 type ContactFormLabels = {
@@ -15,9 +19,6 @@ type ContactFormProps = {
   formNote: string;
   className?: string;
 };
-
-const fieldClass =
-  "mt-1 w-full rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm outline-none transition-colors placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring";
 
 type ContactApiNotConfigured = {
   ok?: boolean;
@@ -96,74 +97,41 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
 
   return (
     <div className={cn("space-y-6", className)}>
-      <p className="text-sm text-muted-foreground">{formNote}</p>
-      <form className="space-y-4" onSubmit={handleSubmit}>
-        <div>
-          <label
-            htmlFor="contact-name"
-            className="text-sm font-medium text-foreground"
-          >
-            {labels.name}
-          </label>
-          <input
-            id="contact-name"
-            name="name"
-            type="text"
-            autoComplete="name"
-            className={fieldClass}
-            required
-            disabled={pending}
-          />
-        </div>
-        <div>
-          <label
-            htmlFor="contact-email"
-            className="text-sm font-medium text-foreground"
-          >
-            {labels.email}
-          </label>
-          <input
-            id="contact-email"
-            name="email"
-            type="email"
-            autoComplete="email"
-            className={fieldClass}
-            required
-            disabled={pending}
-          />
-        </div>
-        <div>
-          <label
-            htmlFor="contact-message"
-            className="text-sm font-medium text-foreground"
-          >
-            {labels.message}
-          </label>
-          <textarea
-            id="contact-message"
-            name="message"
-            rows={5}
-            className={cn(fieldClass, "resize-y")}
-            required
-            disabled={pending}
-          />
-        </div>
-        <Button type="submit" variant="primary" disabled={pending}>
-          {pending ? "Sending…" : "Send message"}
-        </Button>
+      <p className="text-sm leading-relaxed text-muted-foreground">{formNote}</p>
+      <form className="space-y-4" onSubmit={handleSubmit} aria-busy={pending}>
+        <fieldset disabled={pending} className="space-y-4">
+          <div>
+            <Label htmlFor="contact-name">{labels.name}</Label>
+            <Input
+              id="contact-name"
+              name="name"
+              type="text"
+              autoComplete="name"
+              required
+            />
+          </div>
+          <div>
+            <Label htmlFor="contact-email">{labels.email}</Label>
+            <Input
+              id="contact-email"
+              name="email"
+              type="email"
+              autoComplete="email"
+              required
+            />
+          </div>
+          <div>
+            <Label htmlFor="contact-message">{labels.message}</Label>
+            <Textarea id="contact-message" name="message" rows={5} required />
+          </div>
+          <Button type="submit" variant="primary" className="w-full sm:w-auto">
+            {pending ? "Sending…" : "Send message"}
+          </Button>
+        </fieldset>
         {statusMessage ? (
-          <p
-            className={cn(
-              "text-sm",
-              statusTone === "error"
-                ? "text-destructive"
-                : "text-muted-foreground",
-            )}
-            role="status"
-            aria-live="polite"
-          >
+          <FormMessage tone={statusTone === "error" ? "error" : "default"}>
             {statusMessage}
-          </p>
+          </FormMessage>
         ) : null}
       </form>
     </div>

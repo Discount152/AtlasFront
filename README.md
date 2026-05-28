@@ -4,11 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 005 — complete.** Layer 1 polish: shared **`Container`** + **`Section`** layout primitives, consistent **`PageHeroSection`** / **`MarketingCtaSection`** usage across marketing routes, **`Badge`** variant support, homepage sections refactored onto layout primitives, semantic token audit (no raw palette classes in reusable UI), and doc updates for design-system expectations.
+**Sprint 006 — complete.** Form primitives (`Label`, `Input`, `Textarea`, `FormMessage`), `ContactForm` refactor onto those primitives (still **`POST /api/contact` 501 stub**), typography conventions documented, responsive QA pass (mobile-friendly CTA/button widths, contact grid alignment), and accessibility polish (`fieldset` disabled while pending, `FormMessage` pattern).
 
-**Sprint 004 — shipped earlier:** contact API stub, sitemap/robots, QA checklist, delivery-readiness docs.
-
-**Sprint 004B — shipped earlier:** canonical **`docs/project-direction.md`** strategic roadmap.
+**Sprint 005 — shipped earlier:** `Container` / `Section`, shared section patterns, token audit, Layer 1 layout polish.
 
 ## Stack
 
@@ -65,7 +63,7 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 - `src/app` — all marketing + legal routes
 - `src/components/layout` — header, footer, **`Container`**, **`Section`**
 - `src/components/sections` — homepage sections, `PageHeroSection`, `MarketingCtaSection`
-- `src/components/ui` — `Button`, `Card`, `Badge`
+- `src/components/ui` — `Button`, `Card`, `Badge`, **`Label`**, **`Input`**, **`Textarea`**, **`FormMessage`**
 - `src/config` — site, navigation, footer links, theme, SEO, features
 - `src/content` — **single source of truth** (pages vs feature folders: see `docs/content-architecture.md`)
 - `src/features/<name>/{components,data,types}` — feature UI when needed, thin data getters, types
@@ -98,7 +96,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **004**  | Contact API stub, sitemap + robots, QA checklist, URL consistency docs |
 | **004B** | Canonical project direction roadmap (`docs/project-direction.md`) |
 | **005**  | Design system polish — layout primitives, section reuse, token audit |
-| **006+** | Real contact delivery, repeatability prep, analytics, etc. |
+| **006**  | Form primitives, typography conventions, responsive + a11y polish |
+| **007+** | Real contact delivery, repeatability prep, analytics, etc. |
 
 ## Contributing / handoff
 

@@ -21,6 +21,7 @@ AtlasFront development follows a four-phase roadmap documented in [`project-dire
 - **Sprint 003:** testimonials, team, legal placeholder pages + light section reuse
 - **Sprint 004:** contact delivery **contract** (`/api/contact` stub + honest UI), `sitemap.ts` / `robots.ts`, QA checklist doc
 - **Sprint 005:** Layer 1 design-system polish — `Container` / `Section`, section reuse, semantic token audit
+- **Sprint 006:** form primitives, typography conventions, responsive + accessibility polish (contact still stub API)
 
 ## V1 service-business modules (in progress)
 

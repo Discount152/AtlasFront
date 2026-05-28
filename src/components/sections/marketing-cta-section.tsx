@@ -47,20 +47,26 @@ export function MarketingCtaSection({
           <h2
             id={titleId}
             className={cn(
-              "font-semibold text-foreground",
-              isStack ? "text-xl" : "text-2xl",
+              "font-semibold tracking-tight text-foreground",
+              isStack ? "text-xl" : "text-2xl sm:text-3xl",
             )}
           >
             {title}
           </h2>
-          <p className="max-w-xl text-muted-foreground">{body}</p>
+          <p className="max-w-xl text-base leading-7 text-muted-foreground">
+            {body}
+          </p>
         </div>
-        <div className="flex flex-wrap gap-3">
-          <Button href={ctaHref} variant="primary">
+        <div className="flex flex-wrap gap-3 sm:shrink-0">
+          <Button href={ctaHref} variant="primary" className="w-full sm:w-auto">
             {ctaLabel}
           </Button>
           {secondaryCtaHref && secondaryCtaLabel ? (
-            <Button href={secondaryCtaHref} variant="outline">
+            <Button
+              href={secondaryCtaHref}
+              variant="outline"
+              className="w-full sm:w-auto"
+            >
               {secondaryCtaLabel}
             </Button>
           ) : null}
