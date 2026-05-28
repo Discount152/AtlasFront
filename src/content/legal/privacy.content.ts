@@ -8,7 +8,7 @@ export const privacyContent = {
   sections: [
     {
       heading: "What we collect today",
-      body: "Sprint 003 ships static pages and a contact form UI without a backend. Submissions are not stored or emailed automatically.",
+      body: "The demo site uses static pages. The contact form POSTs to /api/contact but delivery is not configured (501)—submissions are not stored or emailed automatically.",
     },
     {
       heading: "Cookies and analytics",
@@ -16,7 +16,7 @@ export const privacyContent = {
     },
     {
       heading: "Contact form",
-      body: "The contact form is UI-only. It does not transmit data to AtlasFront authors or to third parties until you wire a provider in a future sprint.",
+      body: "The contact form posts to /api/contact. Delivery is a stub (501 not configured)—data is not sent to AtlasFront authors or third parties until you wire a provider in a future sprint.",
     },
   ],
   bullets: [

@@ -4,8 +4,8 @@
 
 AtlasFront development follows a four-phase roadmap documented in [`project-direction.md`](project-direction.md):
 
-1. **Phase 1 — Build the foundation** (current): reusable website-building layer—components, routes, content, metadata, SEO helpers, docs.
-2. **Phase 2 — Make it repeatable:** templates, setup workflows, clearer framework vs client boundaries, possible generator.
+1. **Phase 1 — Build the foundation** (current, wrapping up): reusable website-building layer—components, routes, content, metadata, SEO helpers, docs.
+2. **Phase 2 — Make it repeatable** (light docs started): templates, setup workflows, clearer framework vs client boundaries—**Sprint 007 ships manual guides only**; generator/monorepo still future.
 3. **Phase 3 — Add maintenance systems:** dependency/security workflows, testing, versioning, migrations, audits.
 4. **Phase 4 — Add AI and automation:** human-reviewed assistance only—after real processes exist.
 
@@ -22,6 +22,7 @@ AtlasFront development follows a four-phase roadmap documented in [`project-dire
 - **Sprint 004:** contact delivery **contract** (`/api/contact` stub + honest UI), `sitemap.ts` / `robots.ts`, QA checklist doc
 - **Sprint 005:** Layer 1 design-system polish — `Container` / `Section`, section reuse, semantic token audit
 - **Sprint 006:** form primitives, typography conventions, responsive + accessibility polish (contact still stub API)
+- **Sprint 007:** manual client setup guide, customization map, framework vs starter boundary docs (Phase 2 prep, no generator)
 
 ## V1 service-business modules (in progress)
 

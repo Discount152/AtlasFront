@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 006 — complete.** Form primitives (`Label`, `Input`, `Textarea`, `FormMessage`), `ContactForm` refactor onto those primitives (still **`POST /api/contact` 501 stub**), typography conventions documented, responsive QA pass (mobile-friendly CTA/button widths, contact grid alignment), and accessibility polish (`fieldset` disabled while pending, `FormMessage` pattern).
+**Sprint 007 — complete.** Manual client repeatability docs: [`docs/client-site-setup.md`](docs/client-site-setup.md), [`docs/customization-map.md`](docs/customization-map.md), [`docs/framework-vs-starter.md`](docs/framework-vs-starter.md). Clarifies framework vs starter boundaries, config/content customization, and manual clone/fork workflow—**no generator, monorepo, or real email delivery**.
 
-**Sprint 005 — shipped earlier:** `Container` / `Section`, shared section patterns, token audit, Layer 1 layout polish.
+**Sprint 006 — shipped earlier:** form primitives, typography conventions, responsive + a11y polish (contact still **501 stub**).
 
 ## Stack
 
@@ -69,9 +69,23 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 - `src/features/<name>/{components,data,types}` — feature UI when needed, thin data getters, types
 - `src/lib` — `cn`, `buildPageMetadata`, `getCanonicalUrl`
 - `src/styles` — semantic tokens + Tailwind `@theme`
-- `docs/` — architecture, workflows, roadmap, **`docs/qa-checklist.md`** for local QA
+- `docs/` — architecture, workflows, roadmap, QA, **client setup & customization guides**
 
 See `docs/architecture.md` for placement rules and non-goals.
+
+## Using AtlasFront for a client site
+
+AtlasFront is a **manual starter**—fork or clone this repo, then replace demo content and config. There is **no project generator** yet.
+
+| Doc | Purpose |
+| --- | ------- |
+| [`docs/client-site-setup.md`](docs/client-site-setup.md) | Step-by-step manual setup checklist |
+| [`docs/customization-map.md`](docs/customization-map.md) | What file to edit for each need |
+| [`docs/framework-vs-starter.md`](docs/framework-vs-starter.md) | Framework code vs demo/starter content |
+| [`docs/qa-checklist.md`](docs/qa-checklist.md) | Pre-handoff verification |
+| [`docs/project-direction.md`](docs/project-direction.md) | Strategic roadmap (Phases 1–4) |
+
+**Client-specific work** usually lives in `src/content/`, `src/config/`, and `public/`. **Framework improvements** live in `src/components/`, `src/features/`, `src/lib/`, and `src/styles/`.
 
 ## Project Direction
 
@@ -97,7 +111,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **004B** | Canonical project direction roadmap (`docs/project-direction.md`) |
 | **005**  | Design system polish — layout primitives, section reuse, token audit |
 | **006**  | Form primitives, typography conventions, responsive + a11y polish |
-| **007+** | Real contact delivery, repeatability prep, analytics, etc. |
+| **007**  | Client setup guides, customization map, framework vs starter docs |
+| **008+** | Real contact delivery, generator/tooling (future), analytics, etc. |
 
 ## Contributing / handoff
 

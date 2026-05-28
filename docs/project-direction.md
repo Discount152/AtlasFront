@@ -78,6 +78,8 @@ Focus on:
 
 **Sprint 006 (Phase 1):** form primitives (`Label`, `Input`, `Textarea`, `FormMessage`), typography conventions, responsive/accessibility polish—contact delivery remains a stub.
 
+**Sprint 007 (Phase 2 prep):** manual repeatability documentation—[`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md). No generator or monorepo.
+
 Do not overcomplicate this phase with advanced automation.
 
 ## Phase 2: Make it repeatable

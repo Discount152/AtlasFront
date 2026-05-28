@@ -13,7 +13,9 @@ AtlasFront is organized as a **layered system** (see [`project-direction.md`](pr
 | **3** | Maintenance layer | Later — dependency/security workflows, testing, versioning, migrations, audits |
 | **4** | AI/automation layer | Long-term — human-reviewed assistance only; no autonomous production rewrites |
 
-**Layers 2–4 are documented, not implemented.** Current code and sprints should stay focused on Layer 1 without blocking future extraction.
+**Layers 2–4 are documented, not implemented.** Sprint 007 adds **manual repeatability documentation** (setup guide, customization map)—still no generator, monorepo, or CLI.
+
+Repeatability docs: [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md).
 
 ### Layer 1 layout conventions (Sprint 005)
 
@@ -27,7 +29,7 @@ AtlasFront is organized as a **layered system** (see [`project-direction.md`](pr
 | Area                                | Role                                                                                 |
 | ----------------------------------- | ------------------------------------------------------------------------------------ |
 | `src/app`                           | App Router routes: marketing, legal (`/privacy`, `/terms`), `not-found`              |
-| `src/components/ui`                 | Minimal shared primitives (`Button`, `Card`, `Badge`) reused across routes           |
+| `src/components/ui`                 | Primitives: `Button`, `Card`, `Badge`, `Label`, `Input`, `Textarea`, `FormMessage` |
 | `src/components/layout`             | Header, footer, **`Container`**, **`Section`** (Sprint 005 layout primitives)      |
 | `src/components/sections`           | Homepage sections, `PageHeroSection`, `MarketingCtaSection` (thin reuse only)        |
 | `src/features/<feature>/components` | Feature-specific UI (e.g. `ContactForm` under `features/contact`)                    |
