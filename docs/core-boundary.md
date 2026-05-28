@@ -25,6 +25,8 @@ Sprint 013 decoupled homepage section props from `home.content.ts` types—secti
 
 Sprint 014 added [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md)—starter site is frozen for polish; Core is the product.
 
+Sprint 015 added [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) and [`module-maturity-checklist.md`](module-maturity-checklist.md)—formal maturity pass on all six feature modules; module improvements driven by reuse, not demo polish.
+
 ---
 
 ## 2. AtlasFront Core

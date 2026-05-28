@@ -94,11 +94,13 @@ Focus on:
 
 **Sprint 014 (Phase 2 refocus):** [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md)—explicitly deprioritize demo-site polish; prioritize Core/framework work.
 
+**Sprint 015 (Phase 2 module audit):** [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md)—classify all feature modules; prioritize improvements by reuse need, not demo polish.
+
 ### Framework-first priority (post–Sprint 011)
 
 After the starter/reference site validated the foundation, future work should prioritize **AtlasFront Core boundaries**, reusable module APIs, package/extraction readiness, and repeatable client setup—**not** polishing the demo website for its own sake.
 
-See [`framework-roadmap.md`](framework-roadmap.md) and [`starter-freeze-policy.md`](starter-freeze-policy.md) (Sprint 014).
+See [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), and [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) (Sprint 015).
 
 Do not overcomplicate this phase with advanced automation.
 

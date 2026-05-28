@@ -2,7 +2,7 @@
 
 Defines how **feature modules** are shaped, what they own, and how routes and Core should consume them.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 ---
 
@@ -163,15 +163,21 @@ Core (ui/, lib/)
 
 ## 6. Module maturity levels
 
+Full audit: [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md). Checklist: [`module-maturity-checklist.md`](module-maturity-checklist.md).
+
+**Do not force modules up the ladder before real reuse justifies it.**
+
 | Level | Description | Example today |
 | ----- | ----------- | ------------- |
 | **0 — Content only** | Records in content; route renders inline | Gallery grid UI in route (no feature component) |
-| **1 — Content + types/helpers** | Typed getters over content | services, faq, team, testimonials, gallery |
+| **1 — Content + types/helpers** | Typed getters over content | gallery (helpers only; UI in route) |
 | **2 — Reusable feature components** | Feature UI extracted | contact (`ContactForm`) |
 | **3 — Adapter-ready** | Getter interface stable; swap content source | services, faq (ready for CMS behind getters) |
 | **4 — Package candidate** | Stable API + tests + no starter coupling | None yet |
 
 ### Current classification
+
+Sprint 015 audit — see [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for gaps and recommended order.
 
 | Module | Level | Notes |
 | ------ | ----- | ----- |

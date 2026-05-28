@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 014 — complete.** Framework roadmap, starter freeze policy, and prioritized backlog—refocus on AtlasFront Core over demo-site polish.
+**Sprint 015 — complete.** Feature module maturity audit, module checklist, backlog refresh—classify all six modules; no implementation.
 
-**Sprint 013 — shipped earlier:** section prop decoupling, Core stability tiers.
+**Sprint 014 — shipped earlier:** framework roadmap, starter freeze policy, prioritized backlog.
 
 ## Stack
 
@@ -85,6 +85,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
 | [`docs/feature-module-contract.md`](docs/feature-module-contract.md) | Feature module shape, maturity, adapter rules |
+| [`docs/feature-module-maturity-audit.md`](docs/feature-module-maturity-audit.md) | Sprint 015 module maturity audit (levels, gaps, order) |
+| [`docs/module-maturity-checklist.md`](docs/module-maturity-checklist.md) | Reusable checklist for module audits |
 | [`docs/package-extraction-notes.md`](docs/package-extraction-notes.md) | Future package split notes (not implemented) |
 | [`docs/client-site-setup.md`](docs/client-site-setup.md) | Step-by-step manual setup checklist |
 | [`docs/customization-map.md`](docs/customization-map.md) | What file to edit for each need |
@@ -133,7 +135,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **012**  | Core API + feature module contract + extraction notes |
 | **013**  | Section prop decoupling + Core stability audit |
 | **014**  | Framework roadmap, starter freeze policy, backlog |
-| **015+** | Module maturity, contact/gallery contracts, real client fork, etc. |
+| **015**  | Feature module maturity audit + checklist |
+| **016+** | Gallery image pattern, contact provider contract, real client fork, etc. |
 
 ## Contributing / handoff
 

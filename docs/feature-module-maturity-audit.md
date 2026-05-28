@@ -1,0 +1,278 @@
+# Feature module maturity audit
+
+Sprint 015 audit of AtlasFront **feature modules** under `src/features/`—maturity levels, gaps, and prioritized improvement order.
+
+Related: [`feature-module-contract.md`](feature-module-contract.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
+
+---
+
+## 1. Purpose
+
+This audit evaluates current reusable feature modules and identifies **maturity gaps** before intentional implementation work.
+
+It answers:
+
+- What modules exist today?
+- What maturity level is each at?
+- What does the module own vs what stays in content/routes?
+- What must improve before a module is truly reusable or adapter-ready?
+- **Which module should be improved next?**
+
+This is **framework/library** work—not demo-site polish.
+
+---
+
+## 2. Maturity levels
+
+Reuses the model from [`feature-module-contract.md`](feature-module-contract.md):
+
+| Level | Name | Description |
+| ----- | ---- | ----------- |
+| **0** | Content only | Records in content; route renders UI inline |
+| **1** | Content + types/helpers | Typed getters read `src/content/` |
+| **2** | Reusable feature components | Feature UI extracted; generic props |
+| **3** | Adapter-ready | Helper contracts stable; CMS/API can replace internals |
+| **4** | Package/module candidate | Stable API, docs, limited coupling, multi-client need |
+
+**Do not force modules up the ladder** before real reuse justifies the work ([`module-maturity-checklist.md`](module-maturity-checklist.md)).
+
+---
+
+## 3. Module summary table
+
+| Module | Level | Module owns | Content / route owns | Main gaps | Recommended next step |
+| ------ | ----- | ----------- | -------------------- | --------- | --------------------- |
+| **services** | **3** | `Service` type, `getServices()`, `getServiceBySlug()` | Records + page framing in `src/content/`; list/detail UI in routes | No `ServiceCard` component; detail layout in route | Optional card component when second consumer exists |
+| **gallery** | **1** | `GalleryItem` type, `getGalleryItems()` | Page intro + grid UI + placeholder regions in route | No `src` on type; no `<Image>`; UI route-owned | **Gallery image pattern sprint** (highest module gap) |
+| **faq** | **3** | `Faq` type, `getFaqs()` | Page intro/CTA in content; accordion markup in route | No shared `FaqList` component | Defer component until reuse need |
+| **testimonials** | **3** | `Testimonial` type, `getTestimonials()` | Records + page disclaimer in content; card UI in route | No `TestimonialCard` component | Defer component until reuse need |
+| **team** | **3** | `TeamMember` type, `getTeamMembers()` | Records + page intro in content; card grid in route | No `TeamMemberCard`; no photo field on type | Add `photoSrc?` when assets exist |
+| **contact** | **2** | `ContactForm`, `ContactPageModel`, `getContactPageContent()` | Page copy in content; studio block in route; API in Core | No provider; type couples to content via `typeof` | **Contact provider contract sprint** when client launch needs email |
+
+---
+
+## 4. Per-module audit
+
+### Module: services
+
+**Path:** `src/features/services/`
+
+| Area | Detail |
+| ---- | ------ |
+| **Files** | `types/service.types.ts`, `data/get-services.ts`, `data/get-service-by-slug.ts` |
+| **Components** | None |
+| **Content source** | `src/content/services/services.content.ts` (records); `src/content/pages/services.content.ts` (page framing + detail labels) |
+| **Types** | `Service`: `slug`, `title`, `description`, optional `detailBody` |
+| **Helpers** | `getServices()`, `getServiceBySlug(slug)` — sync, read static content |
+| **Routes** | `/services`, `/services/[slug]`; `sitemap.ts`; homepage `PlannedModulesSection` sample |
+| **Dependencies** | Content only; no cross-feature imports |
+| **Reusable now** | Types + getters; stable slug lookup; detail body in content (Sprint 011) |
+| **Starter/reference-owned** | Service list cards, detail page layout, breadcrumb, CTAs from `servicesPageContent` |
+| **Maturity** | **Level 3** — adapter-ready getters; types sufficient for CMS swap |
+| **Gaps** | No feature components; no per-service rich fields (features list, pricing); no empty-state helper |
+| **Recommended next** | Keep Level 3 until CMS or second UI consumer; then consider `ServiceCard` / extended `Service` fields |
+
+---
+
+### Module: gallery
+
+**Path:** `src/features/gallery/`
+
+| Area | Detail |
+| ---- | ------ |
+| **Files** | `types/gallery.types.ts`, `data/get-gallery-items.ts` |
+| **Components** | None |
+| **Content source** | `src/content/gallery/gallery.content.ts` (`galleryPageContent` + `galleryItems`) |
+| **Types** | `GalleryItem`: `id`, `title`, `caption`, `imageAlt`, optional `category` — **no `src`** |
+| **Helpers** | `getGalleryItems()` |
+| **Routes** | `/gallery` — grid, placeholder `role="img"` regions, hardcoded route CTAs |
+| **Dependencies** | Content only |
+| **Reusable now** | Typed records + getter only |
+| **Starter/reference-owned** | Entire grid UI, placeholder visuals, bottom CTAs ("Discuss a shoot") |
+| **Maturity** | **Level 1** — helpers exist; UI and image pattern missing |
+| **Gaps** | No real image URL field; no `GalleryImage` / grid component; no lightbox (correctly deferred) |
+| **Recommended next** | **Priority module improvement:** add `src` to type, `<Image>` component in feature module, document in [`assets-and-media.md`](assets-and-media.md) |
+
+---
+
+### Module: faq
+
+**Path:** `src/features/faq/`
+
+| Area | Detail |
+| ---- | ------ |
+| **Files** | `types/faq.types.ts`, `data/get-faqs.ts` |
+| **Components** | None |
+| **Content source** | `src/content/faqs/faqs.content.ts` (page intro, CTA, `faqs` array) |
+| **Types** | `Faq`: `question`, `answer` |
+| **Helpers** | `getFaqs()` |
+| **Routes** | `/faq` — native `<details>` accordion inline; route footer note |
+| **Dependencies** | Content only |
+| **Reusable now** | Types + getter; accordion pattern proven in route |
+| **Starter/reference-owned** | Accordion markup, CTA section wiring, technical footer note |
+| **Maturity** | **Level 3** — getter/type stable for adapter |
+| **Gaps** | Accordion is route-owned; no shared component if multiple FAQ surfaces needed |
+| **Recommended next** | Defer `FaqAccordion` component until second route or embed needs it |
+
+---
+
+### Module: testimonials
+
+**Path:** `src/features/testimonials/`
+
+| Area | Detail |
+| ---- | ------ |
+| **Files** | `types/testimonial.types.ts`, `data/get-testimonials.ts` |
+| **Components** | None |
+| **Content source** | `src/content/testimonials/testimonials.content.ts` (records); `src/content/pages/testimonials.content.ts` (intro, disclaimer) |
+| **Types** | `Testimonial`: `id`, `quote`, `name`, `role`, `company`, optional `location` |
+| **Helpers** | `getTestimonials()` |
+| **Routes** | `/testimonials` — card grid inline; disclaimer from page content (Sprint 011) |
+| **Dependencies** | Content only |
+| **Reusable now** | Types + getter |
+| **Starter/reference-owned** | Card layout, footer attribution labels ("Source:", "Location:") |
+| **Maturity** | **Level 3** — adapter-ready data layer |
+| **Gaps** | No `TestimonialCard`; no rating/date fields; no verification flag |
+| **Recommended next** | Defer card component; extend type only when client needs fields |
+
+---
+
+### Module: team
+
+**Path:** `src/features/team/`
+
+| Area | Detail |
+| ---- | ------ |
+| **Files** | `types/team.types.ts`, `data/get-team-members.ts` |
+| **Components** | None |
+| **Content source** | `src/content/team/team.content.ts`; `src/content/pages/team.content.ts` |
+| **Types** | `TeamMember`: `id`, `name`, `role`, `bio`, optional `specialties[]` — **no photo** |
+| **Helpers** | `getTeamMembers()` |
+| **Routes** | `/team` — card grid inline |
+| **Dependencies** | Content only |
+| **Reusable now** | Types + getter |
+| **Starter/reference-owned** | Card grid markup, specialty badges |
+| **Maturity** | **Level 3** — adapter-ready data layer |
+| **Gaps** | No photo/`src` on type; no `TeamMemberCard` component |
+| **Recommended next** | Add optional `photoSrc` + alt when asset pattern exists; defer card until reuse |
+
+---
+
+### Module: contact
+
+**Path:** `src/features/contact/`
+
+| Area | Detail |
+| ---- | ------ |
+| **Files** | `types/contact.types.ts`, `data/get-contact-page-content.ts`, `components/contact-form.tsx` |
+| **Components** | `ContactForm` (client) — Core form primitives |
+| **Content source** | `src/content/pages/contact.content.ts` |
+| **Types** | `ContactPageModel` = `typeof contactPageContent` (**type imports content module**) |
+| **Helpers** | `getContactPageContent()` |
+| **API** | `POST /api/contact` in Core — **501** `CONTACT_DELIVERY_NOT_CONFIGURED` |
+| **Routes** | `/contact` — hero, studio info from `siteConfig`, form via `ContactForm` |
+| **Dependencies** | Core UI; Core API route; `siteConfig` in route (not module) |
+| **Reusable now** | Form component with honest 501 handling; getter for page model |
+| **Starter/reference-owned** | Studio address block in route; metadata imports content directly |
+| **Maturity** | **Level 2** — feature component exists; delivery not adapter-ready |
+| **Gaps** | No provider adapter; no rate limit/spam layer; type coupled to content shape via `typeof` |
+| **Recommended next** | Provider decision doc + env-gated API extension; decouple `ContactPageModel` to explicit type when stabilizing |
+
+**Future considerations (document only):** rate limiting, honeypot, provider webhooks, CRM adapter—none implemented.
+
+---
+
+## 5. Cross-module observations
+
+### Content ownership — consistent
+
+- All authored records live in `src/content/`.
+- All feature `data/` helpers import from content—**no duplicated arrays** in features.
+- Page-level framing split: `src/content/pages/*.content.ts` vs feature folders (services, gallery, faqs).
+
+### Helper naming — consistent
+
+Pattern: `getServices()`, `getGalleryItems()`, `getFaqs()`, `getTestimonials()`, `getTeamMembers()`, `getContactPageContent()`.
+
+### Types location — consistent
+
+Each module: `src/features/<name>/types/*.types.ts`.
+
+### Route composition — consistent pattern
+
+Routes import page content for metadata/heroes + feature helpers for records. Exceptions:
+
+- `/contact` metadata uses `contactPageContent` directly while page body uses `getContactPageContent()` — minor duplication of import path, not data duplication.
+- Gallery/FAQ routes include **hardcoded route CTAs or footer notes** — starter leakage in routes, not modules (document in backlog if needed).
+
+### Missing reusable feature components
+
+Only **contact** has a Level 2 component. Gallery, FAQ, testimonials, team, services keep UI in routes—**acceptable at Level 3** until reuse justifies extraction.
+
+### Adapter-readiness
+
+| Module | Adapter-ready data layer? | Blocker for CMS swap |
+| ------ | ------------------------- | -------------------- |
+| services | Yes | Async getters if CMS needs fetch |
+| gallery | Partial | Need `src` + image handling first |
+| faq | Yes | — |
+| testimonials | Yes | — |
+| team | Yes | Optional photo fields |
+| contact | No | Provider + decoupled types |
+
+### Spot check (Sprint 015)
+
+- No helpers import unrelated feature modules.
+- `contact.types.ts` imports content for `typeof` — only type-layer coupling; document for future explicit interface.
+- Routes generally use helpers for records; page content imported for framing — correct.
+
+---
+
+## 6. Recommended module improvement order
+
+### Now (highest framework leverage)
+
+1. **Gallery — image pattern** — Add `src` to `GalleryItem`, feature `GalleryGrid` or `GalleryImage`, wire `<Image>`. Biggest maturity gap; blocks portfolio clients.
+2. **Contact — provider contract decision** — Document env shape, error codes, adapter seam (no implementation required in audit sprint). Blocks production contact.
+
+### Next (when reuse or client demands)
+
+3. **Services — optional `ServiceCard`** — Only if homepage or index needs shared card outside `/services` route.
+4. **Team — photo fields + card** — When client supplies headshots ([`assets-and-media.md`](assets-and-media.md)).
+5. **FAQ / testimonials — shared list components** — Only if embedded elsewhere (homepage, service detail).
+
+### Later
+
+6. **CMS adapters** — Behind existing getters per module.
+7. **Level 4 packaging** — No module qualifies yet ([`package-extraction-notes.md`](package-extraction-notes.md)).
+8. **Contact hardening** — Rate limits, spam, CRM—after provider exists.
+
+---
+
+## 7. Decision rule
+
+> **Improve a module when it increases AtlasFront reuse, adapter readiness, or client-fork success—not when it only makes the starter website prettier.**
+
+Examples:
+
+- **Do:** Gallery `src` + component (enables real client galleries).
+- **Do:** Contact provider contract (enables production forms).
+- **Defer:** Prettier testimonial cards with no second consumer.
+- **Defer:** FAQ component extraction while single `/faq` route suffices.
+
+Align with [`starter-freeze-policy.md`](starter-freeze-policy.md).
+
+---
+
+## Known limitations (accurate)
+
+- Contact: **501** stub — no email delivery
+- Gallery: **placeholder regions** — no `src` / real images
+- Legal: placeholder copy — not counsel-approved
+- Assets: no default client favicon/OG
+- Packages: none — single repo
+- `PlannedModulesSection`: reference-specific (not a feature module)
+
+---
+
+*Audit date: Sprint 015. Re-run after major module implementation or first real client fork.*

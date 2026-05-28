@@ -2,7 +2,7 @@
 
 Roadmap for **AtlasFront as a reusable framework/library**—not for starter website polish.
 
-Related: [`project-direction.md`](project-direction.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md).
+Related: [`project-direction.md`](project-direction.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 ---
 
@@ -71,6 +71,7 @@ Phase 2 focus: manual fork path, boundaries, Core API clarity, module contracts�
 | Core API + feature module contract + extraction notes | Done | 012 |
 | Section prop decoupling + stability tiers | Done | 013 |
 | Framework roadmap + starter freeze + backlog | Done | 014 |
+| Feature module maturity audit + checklist | Done | 015 |
 
 The starter site has **done its job for this phase**: routing, tokens, sections, forms, metadata, deploy docs, and fork validation are proven.
 
@@ -81,7 +82,7 @@ The starter site has **done its job for this phase**: routing, tokens, sections,
 Prioritize work that improves AtlasFront as a **reusable system**:
 
 1. **Core API stability** — documented contracts, stable generic props ([`core-api.md`](core-api.md))
-2. **Feature module maturity** — types, getters, adapter readiness ([`feature-module-contract.md`](feature-module-contract.md))
+2. **Feature module maturity** — types, getters, adapter readiness ([`feature-module-contract.md`](feature-module-contract.md), audit: [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md))
 3. **Starter/reference boundary enforcement** — freeze policy, no demo drift ([`starter-freeze-policy.md`](starter-freeze-policy.md))
 4. **Content/config ownership clarity** — client forks edit content/config, not Core ([`core-boundary.md`](core-boundary.md))
 5. **Repeatability without generator** — setup, deploy, QA checklists; dry runs
@@ -121,10 +122,12 @@ Defer unless a **first real client launch** or **framework defect** forces the i
 
 ### Track B — Feature module maturity
 
-- Services module — Level 3 adapter-ready; detail body in content (Sprint 011)
-- Gallery module — Level 1; image `src` + component pattern pending
-- FAQ / testimonials / team — Level 3 helpers; inline route UI
-- Contact module — Level 2 `ContactForm`; API 501 stub; provider decision pending
+Sprint 015 audit complete — see [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) and [`module-maturity-checklist.md`](module-maturity-checklist.md).
+
+- Services — **Level 3**; detail body in content (Sprint 011)
+- Gallery — **Level 1**; image `src` + component pattern is top Now backlog item
+- FAQ / testimonials / team — **Level 3** helpers; inline route UI (components deferred)
+- Contact — **Level 2** `ContactForm`; API 501 stub; provider decision pending
 - Adapter-readiness rules ([`feature-module-contract.md`](feature-module-contract.md))
 
 ### Track C — Repeatability
@@ -167,18 +170,21 @@ When in doubt, check [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 ## 9. Recommended next implementation sprint
 
-After Sprint 014 review, choose **one** implementation track—do not combine large tracks in a single sprint.
+After Sprint 015, choose **one** implementation track—do not combine large tracks in a single sprint.
 
 | Option | Focus | When to choose |
 | ------ | ----- | -------------- |
 | **A — Header/footer config-coupling** | Pass nav/footer data as props vs reading config inside layout components | Core extraction readiness; reduces layout ↔ config coupling |
-| **B — Feature module maturity audit** | Formal maturity pass on all modules; gap list + doc updates | Before first real client fork or CMS planning |
 | **C — Contact module contract decision** | Provider choice, env shape, error codes—design doc + stub extension plan | First client needs working contact form |
 | **D — Gallery module contract decision** | `GalleryItem.src`, `<Image>` component, asset conventions in code | Portfolio-heavy client or module pattern validation |
 
-**Suggested default:** **Option B** (module maturity audit) if no client launch is imminent—low risk, framework-focused, informs C and D.
+**Suggested default:** **Option D** (gallery image pattern)—highest module maturity gap per Sprint 015 audit.
 
 **Option C** when a real client fork is next and contact delivery blocks launch.
+
+**Option A** when Core extraction or layout decoupling is the priority.
+
+~~Option B (module maturity audit)~~ — **complete** (Sprint 015).
 
 ---
 
@@ -193,4 +199,4 @@ After Sprint 014 review, choose **one** implementation track—do not combine la
 
 ---
 
-*Framework roadmap version: Sprint 014.*
+*Framework roadmap version: Sprint 015.*
