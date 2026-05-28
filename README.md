@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 015 — complete.** Feature module maturity audit, module checklist, backlog refresh—classify all six modules; no implementation.
+**Sprint 016 — complete.** Gallery module image pattern: `GalleryImage` type, `GalleryCard`/`GalleryGrid` components, route uses feature components.
 
-**Sprint 014 — shipped earlier:** framework roadmap, starter freeze policy, prioritized backlog.
+**Sprint 015 — shipped earlier:** feature module maturity audit + checklist.
 
 ## Stack
 
@@ -48,7 +48,7 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 | `/about`           | About content + CTA                                                  |
 | `/services`        | Page copy + `getServices()` grid                                     |
 | `/services/[slug]` | Static params; invalid slug → `notFound()`                           |
-| `/gallery`         | `getGalleryItems()` grid + placeholders                              |
+| `/gallery`         | `getGalleryItems()` + `GalleryGrid` / `GalleryCard` (placeholder when no `image`) |
 | `/faq`             | `getFaqs()` + native `<details>`                                     |
 | `/contact`         | Config + `getContactPageContent()` + `ContactForm` → **`POST /api/contact` stub** (501 until delivery exists) |
 | `/testimonials`    | `getTestimonials()` + page copy in `testimonials.content.ts` (pages) |
@@ -136,7 +136,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **013**  | Section prop decoupling + Core stability audit |
 | **014**  | Framework roadmap, starter freeze policy, backlog |
 | **015**  | Feature module maturity audit + checklist |
-| **016+** | Gallery image pattern, contact provider contract, real client fork, etc. |
+| **016**  | Gallery module image pattern + feature components |
+| **017+** | Contact provider contract, real client fork, etc. |
 
 ## Contributing / handoff
 

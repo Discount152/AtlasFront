@@ -41,7 +41,7 @@ Records exist; route renders UI inline; no feature folder required yet.
 - [ ] No cross-feature imports in helpers
 - [ ] Types do not import content unless explicitly documented (prefer standalone interfaces)
 
-**Current examples:** gallery (at Level 1 with UI still in route).
+**Current examples:** gallery (Level 2 — `GalleryCard` / `GalleryGrid`, Sprint 016).
 
 **Exit criteria to Level 2:** Same UI pattern reused in 2+ places OR complex UI worth isolating (e.g. contact form).
 
@@ -106,7 +106,7 @@ Level 3 data layers without Level 2 components is **intentional** for most modul
 | Module | Level |
 | ------ | ----- |
 | services | 3 |
-| gallery | 1 |
+| gallery | 2 |
 | faq | 3 |
 | testimonials | 3 |
 | team | 3 |
@@ -116,4 +116,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for g
 
 ---
 
-*Checklist version: Sprint 015.*
+*Checklist version: Sprint 016.*

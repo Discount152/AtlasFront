@@ -10,13 +10,12 @@ Related: [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy
 
 ## Now
 
-Framework-focused items for the next 1–2 sprints after Sprint 015.
+Framework-focused items for the next 1–2 sprints after Sprint 016.
 
 | Item | Status | Reason | Blocked by | Trigger |
 | ---- | ------ | ------ | ---------- | ------- |
-| Feature module maturity audit | done | Level 0–4 pass on all modules | — | Sprint 015 |
-| Module maturity checklist (formal doc) | done | Repeatable module sign-off | — | Sprint 015 |
-| Gallery image pattern (`src` + `<Image>`) | planned | Biggest module gap (Level 1); blocks portfolio clients | Contract design | Option D sprint or portfolio client |
+| Gallery image pattern (`src` + `<Image>`) | done | Level 2 components + type | — | Sprint 016 |
+| Gallery feature component (`GalleryGrid` / `GalleryCard`) | done | Route uses feature UI | — | Sprint 016 |
 | Contact provider adapter decision | planned | Level 2 form exists; API still 501 | Provider choice | Option C sprint or client launch |
 | Header/footer config-coupling decision | planned | Layout reads config directly today | Design choice | Core extraction or Option A sprint |
 | Core API stability review | planned | Confirm docs match code; gap list | — | Any Core-touching sprint |
@@ -30,7 +29,7 @@ After Now items or when a **client launch** forces priority.
 | Item | Status | Reason | Blocked by | Trigger |
 | ---- | ------ | ------ | ---------- | ------- |
 | Real contact delivery | deferred | Production need | Provider decision + env design | First client requires email |
-| Gallery feature component (`GalleryGrid` / `GalleryImage`) | deferred | Level 2 extraction | Image pattern (`src` field) | Same sprint as gallery image pattern |
+| Gallery client assets in content | deferred | Starter omits `image` by design | Client supplies files | Fork with `public/images/gallery/` |
 | Services `ServiceCard` component | deferred | Route UI sufficient today | Second consumer need | Homepage or embed reuse |
 | FAQ / testimonials / team reusable components | deferred | Route-owned UI at Level 3 | Reuse need | Second route or embed |
 | Decouple `ContactPageModel` from content `typeof` | deferred | Type hygiene | Contact contract sprint | Provider adapter design |
@@ -89,7 +88,7 @@ Ideas to remember—not roadmap commitments.
 These remain **accurate** until a Now/Next item closes them:
 
 - Contact: **501** stub — no email delivery
-- Gallery: **placeholder** regions — no real image pattern
+- Gallery: **placeholder when `image` omitted** — `<Image>` when `image.src` set; no lightbox/filters/upload
 - Legal: **placeholder** — not counsel-approved
 - Assets: no default client **favicon/OG**
 - Packages: **none** — single repo
@@ -111,4 +110,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 015.*
+*Framework backlog version: Sprint 016.*
