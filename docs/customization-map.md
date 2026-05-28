@@ -42,7 +42,11 @@ Sprint 010 fork leaks are **fixed in Core**. Client forks should edit content mo
 | Service detail section title + CTAs | `services.content.ts` (pages) → `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Testimonials demo disclaimer | `testimonials.content.ts` (pages) → `disclaimerBadge`, `disclaimerText` |
 
-Some generic hero eyebrows (e.g. “Modules”, “People”) may still live in route files—move to page content if a client needs to change them. See [`core-boundary.md`](core-boundary.md).
+Some generic hero eyebrows (e.g. “Modules”, “People”, “Visuals”, “Proof”, “Answers”) still live in route files—edit the route or move to page content if a client needs to change them. See [`core-boundary.md`](core-boundary.md) and Sprint 024 validation: [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md).
+
+| Route-level CTA (not in content yet) | Edit |
+| ---- | ---- |
+| Gallery page primary button label (`Discuss a shoot`) | `src/app/gallery/page.tsx` — move to content in a future sprint if reuse need appears |
 
 ## Safe customization areas
 
