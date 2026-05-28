@@ -11,9 +11,7 @@ AtlasFront separates **reusable framework code** from **starter/demo site conten
 | `src/features/*/data` | Thin readers over `src/content/` — swap for CMS adapters later |
 | `src/app/` | Route composition — should not hardcode client-specific copy |
 
-Future client projects fork or clone AtlasFront and **replace `src/content/`** (and relevant `src/config/` placeholders such as `site.config.ts`) while keeping framework primitives intact.
-
-Do not embed client-specific copy inside shared components unless it is clearly parameterized via props/content.
+Future client projects fork or clone AtlasFront and **replace `src/content/`** (and relevant `src/config/` placeholders such as `site.config.ts`) while keeping framework primitives intact. See [`client-site-setup.md`](client-site-setup.md) and [`framework-vs-starter.md`](framework-vs-starter.md).
 
 ## TypeScript-first
 

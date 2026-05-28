@@ -41,3 +41,13 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 ## Responsive expectations
 
 Layouts should be mobile-first, with breakpoints used for enhancement (`sm:`, `md:`, `lg:`). Avoid horizontal scroll on small screens for core navigation.
+
+## Client project workflow (Sprint 007)
+
+New client sites are created by **manual clone/fork/customize**—not a generator.
+
+- Setup checklist: [`client-site-setup.md`](client-site-setup.md)
+- File-level edit map: [`customization-map.md`](customization-map.md)
+- Framework vs demo boundary: [`framework-vs-starter.md`](framework-vs-starter.md)
+
+Do not embed client-specific copy in shared components; keep changes in `src/content/`, `src/config/`, and `public/` unless improving reusable Core.

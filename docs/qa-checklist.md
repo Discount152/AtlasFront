@@ -2,6 +2,8 @@
 
 Short manual pass before tagging a release or handing off a client build.
 
+For first-time client setup, see [`client-site-setup.md`](client-site-setup.md) and [`customization-map.md`](customization-map.md).
+
 ## Commands
 
 ```bash
