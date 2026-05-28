@@ -3,6 +3,7 @@ const publicSiteUrl =
 
 /**
  * Public-safe site configuration. Do not add secrets here (safe for client import later).
+ * `url` drives metadataBase, canonical URLs, `/sitemap.xml`, and `/robots.txt` via `NEXT_PUBLIC_SITE_URL`.
  */
 export const siteConfig = {
   name: "AtlasFront",

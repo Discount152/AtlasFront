@@ -1,0 +1,133 @@
+# Assets and media
+
+Conventions for **static assets** in AtlasFront-based client sites.
+
+Related: [`customization-map.md`](customization-map.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md).
+
+---
+
+## Asset locations
+
+### `public/`
+
+Files in `public/` are served from the site root. Example: `public/logo.svg` → `/logo.svg`.
+
+Current starter includes default Next.js placeholder SVGs (`next.svg`, etc.). **Replace these** for client projects—do not ship demo assets to production.
+
+### Recommended folder structure (client projects)
+
+Organize as you add real assets (create folders when needed—Core does not require them yet):
+
+```
+public/
+  favicon.ico              # or favicon.svg — browser tab icon
+  apple-touch-icon.png     # optional — iOS home screen
+  logos/
+    logo-mark.svg
+    logo-wordmark.svg
+  images/
+    gallery/
+      gallery-paint-correction-01.webp
+    team/
+      team-jordan-rivera.webp
+    og/
+      og-default.webp      # social preview default
+```
+
+Keep filenames **lowercase, hyphenated, descriptive**. Prefer **WebP** or **SVG** for web; use PNG where transparency or legacy support requires it.
+
+---
+
+## Gallery assets
+
+### Current Core behavior
+
+Gallery items live in `src/content/gallery/gallery.content.ts`. The `GalleryItem` type includes:
+
+- `id`, `title`, `caption`, `imageAlt`, optional `category`
+
+The gallery page currently renders **placeholder image regions** (semantic `role="img"` + `aria-label`)—not real `<img>` tags yet. Client projects should plan to add image paths when implementing real gallery media.
+
+### Recommended future item shape
+
+When wiring real images, extend content toward:
+
+| Field | Required | Notes |
+| ----- | -------- | ----- |
+| `src` | Yes | Path under `public/`, e.g. `/images/gallery/gallery-paint-correction-01.webp` |
+| `alt` | Yes | Descriptive alt text—every meaningful image needs it |
+| `category` | No | Grouping label (e.g. “Paint correction”, “Interior”) |
+| `title` | No | Visible title (currently required in Core type) |
+| `caption` / `description` | No | Supporting copy |
+| `featured` | No | Optional flag for homepage highlights |
+
+**Accessibility:** Never use filename alone as alt text. Describe what the image communicates (e.g. “Black sedan after paint correction, side profile in studio lighting”).
+
+### Image naming examples
+
+```
+gallery-paint-correction-before-after-01.webp
+gallery-ceramic-coating-hood-02.webp
+gallery-interior-detail-seats-03.webp
+```
+
+---
+
+## Team and brand assets
+
+| Asset | Typical path | Notes |
+| ----- | ------------ | ----- |
+| Logo mark | `public/logos/logo-mark.svg` | Used in header when implemented |
+| Wordmark | `public/logos/logo-wordmark.svg` | Full logo |
+| Team headshots | `public/images/team/team-{slug}.webp` | Match `team` member id/slug in content |
+
+Team members in content do not yet reference image `src` in Core—add when extending the `TeamMember` type for a client.
+
+---
+
+## Favicon and app icons checklist
+
+Before first client deploy, verify:
+
+- [ ] **Favicon** replaced (`public/favicon.ico` or App Router icon file if added later)
+- [ ] **Apple touch icon** added if targeting iOS bookmarks (optional)
+- [ ] **Browser tab title** correct (from metadata / `site.config.ts` + page titles)
+- [ ] Default **Next.js/Vercel SVGs** removed or replaced if they would appear in production
+- [ ] Logo files present for header/footer when design uses them
+
+---
+
+## Open Graph (social preview) guidance
+
+Social platforms read Open Graph tags from page metadata.
+
+**Today in Core:**
+
+- `buildPageMetadata` sets `openGraph.url` from canonical pathname + `metadataBase`
+- Default OG **image** is not customized per client yet—plan to add when ready
+
+**Recommended client setup:**
+
+1. Create a default share image (1200×630px is a common target)—store at e.g. `public/images/og/og-default.webp`
+2. Reference it in metadata when implemented (via `buildPageMetadata` `openGraph.images` or per-route overrides)
+3. Verify with platform debuggers after deploy (Facebook Sharing Debugger, LinkedIn Post Inspector, etc.)
+
+**Do not** add OG image generation libraries or image processing dependencies in this sprint—static assets only.
+
+---
+
+## What not to put in `public/`
+
+- Secrets or `.env` files
+- Unoptimized multi-megabyte originals (compress before deploy)
+- Client-provided files without license/usage rights documented
+
+---
+
+## Deployment reminder
+
+Asset URLs in metadata and sitemap depend on **`NEXT_PUBLIC_SITE_URL`**. After replacing assets or changing the production domain, rebuild and redeploy. See [`deployment-runbook.md`](deployment-runbook.md).
+
+---
+
+*Guide version: Sprint 009.*

@@ -57,8 +57,11 @@ Related: [`client-site-setup.md`](client-site-setup.md), [`template-readiness-au
 
 ## Deployment readiness
 
-- [ ] `.env.example` exists
-- [ ] `NEXT_PUBLIC_SITE_URL` documented (README + setup guide)
+- [ ] `.env.example` exists with comments for `NEXT_PUBLIC_SITE_URL`
+- [ ] `NEXT_PUBLIC_SITE_URL` documented (README + [`deployment-runbook.md`](deployment-runbook.md))
+- [ ] [`deployment-runbook.md`](deployment-runbook.md) reviewed for target host
+- [ ] [`first-deploy-checklist.md`](first-deploy-checklist.md) ready for production deploy
+- [ ] [`assets-and-media.md`](assets-and-media.md) reviewed for favicon/OG/gallery assets
 - [ ] Sitemap and robots use configured public URL (`siteConfig.url`)
 - [ ] No secrets committed to the repo
 - [ ] Contact delivery status documented: **stub only**, no email provider

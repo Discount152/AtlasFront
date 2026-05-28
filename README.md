@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 008 — complete.** First client-site **dry run** (Northstar Auto Detail), **template readiness audit**, and **starter readiness checklist**—validates manual reuse without a second app or generator. Conclusion: **yes, with minor manual edits** and documented caveats (contact 501 stub, legal placeholders, gallery assets).
+**Sprint 009 — complete.** Deployment runbook, asset/media conventions, first-deploy checklist, and commented `.env.example`—closes Sprint 008’s top readiness gap (env, URLs, sitemap/robots deploy notes, favicon/OG guidance). Contact delivery remains **501 stub**.
 
-**Sprint 007 — shipped earlier:** client setup guide, customization map, framework vs starter docs.
+**Sprint 008 — shipped earlier:** dry run, template readiness audit, starter checklist.
 
 ## Stack
 
@@ -28,7 +28,7 @@ Copy environment defaults:
 cp .env.example .env.local
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Open Graph, **`/sitemap.xml`**, and **`/robots.txt`** resolve to the same absolute public base.
+Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Open Graph, **`/sitemap.xml`**, and **`/robots.txt`** resolve to the same absolute public base. See [`.env.example`](.env.example) and [`docs/deployment-runbook.md`](docs/deployment-runbook.md).
 
 ## Scripts
 
@@ -87,6 +87,9 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/template-readiness-audit.md`](docs/template-readiness-audit.md) | Honest starter template assessment |
 | [`docs/starter-readiness-checklist.md`](docs/starter-readiness-checklist.md) | Pre-fork / pre-release sign-off |
 | [`docs/dry-runs/first-client-site-dry-run.md`](docs/dry-runs/first-client-site-dry-run.md) | Hypothetical client reuse simulation |
+| [`docs/deployment-runbook.md`](docs/deployment-runbook.md) | Deploy env, hosting, post-deploy QA |
+| [`docs/first-deploy-checklist.md`](docs/first-deploy-checklist.md) | First production deploy tick-list |
+| [`docs/assets-and-media.md`](docs/assets-and-media.md) | Gallery, favicon, OG asset conventions |
 
 **Client-specific work** usually lives in `src/content/`, `src/config/`, and `public/`. **Framework improvements** live in `src/components/`, `src/features/`, `src/lib/`, and `src/styles/`.
 
@@ -116,7 +119,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **006**  | Form primitives, typography conventions, responsive + a11y polish |
 | **007**  | Client setup guides, customization map, framework vs starter docs |
 | **008**  | Dry run, template readiness audit, starter checklist |
-| **009+** | Deployment runbook, contact delivery (future), gallery assets, etc. |
+| **009**  | Deployment runbook, env + asset readiness, first-deploy checklist |
+| **010+** | Real contact delivery, gallery image pattern, first real client fork, etc. |
 
 ## Contributing / handoff
 
