@@ -126,25 +126,37 @@ All live in `src/components/ui/`. **Framework-level**—no client-specific text 
 
 ## 5. Section components
 
-Located in `src/components/sections/`.
+Located in `src/components/sections/`. **Not every file here is package-extractable**—see stability tiers below (Sprint 013).
 
-### Cross-page (more Core-stable)
+### Section stability tiers
 
-| Component | Purpose | Stability |
-| --------- | ------- | --------- |
-| `PageHeroSection` | Inner-page hero (eyebrow, title, description) | **Stable** — props-driven, no content imports |
-| `MarketingCtaSection` | Bottom CTA block (title, body, primary/secondary links) | **Stable** — props-driven |
+| Tier | Meaning | Examples |
+| ---- | ------- | -------- |
+| **Core-stable** | Generic props; no content/config/feature imports | `PageHeroSection`, `MarketingCtaSection`, `HeroSection`, `PrinciplesSection`, `NextStepsSection` |
+| **Starter-coupled** | Reusable layout but reference-site purpose or default copy | `PlannedModulesSection` (roadmap demo; route prepares module lists) |
+| **Config-coupled layout** | Reads `src/config/` | `SiteHeader`, `SiteFooter` (in `layout/`, not `sections/`) |
+| **Feature-coupled** | Lives under `src/features/*/components/` | `ContactForm` |
+| **Route-owned** | One-off composition in `page.tsx` | Inline route markup not extracted to sections |
 
-### Homepage / starter-specific (less Core-stable)
+### Core-stable sections (generic props)
 
-| Component | Purpose | Stability |
-| --------- | ------- | --------- |
-| `HeroSection` | Homepage hero | **Starter-coupled** — props typed from `home.content.ts` |
-| `PrinciplesSection` | Homepage principles grid | **Starter-coupled** — props typed from `home.content.ts` |
-| `PlannedModulesSection` | Feature-flag roadmap + services preview | **Starter/reference** — reads `featuresConfig`, uses `Service` type |
-| `NextStepsSection` | Homepage closing CTA band | **Starter-coupled** — props typed from `home.content.ts` |
+| Component | Prop contract | Notes |
+| --------- | ------------- | ----- |
+| `PageHeroSection` | `eyebrow?`, `title`, `description` | Inner-page hero |
+| `MarketingCtaSection` | `title`, `body`, `ctaHref`, `ctaLabel`, optional secondary | Bottom CTA band |
+| `HeroSection` | `eyebrow?`, `title`, `description` | Homepage full-width hero (Sprint 013 decoupled) |
+| `PrinciplesSection` | `title`, `items: { title, body }[]` | Three-column principles grid |
+| `NextStepsSection` | `title`, `body` | Closing homepage band |
 
-**Rule:** Cross-page sections accept **generic props**. Homepage sections may type props from starter content modules today—that is acceptable for the reference site but **not fully extractable as Core** until props are decoupled from `src/content/` types (documented future cleanup).
+Routes pass content from `src/content/` into these props—the section does **not** import content types.
+
+### Starter-coupled section
+
+| Component | Purpose | Notes |
+| --------- | ------- | ----- |
+| `PlannedModulesSection` | Roadmap active/reserved modules + service preview list | **Decoupled Sprint 013** — accepts `activeModules`, `reservedModules`, `sampleServices` props; route reads `featuresConfig` and `getServices()`. Default heading strings are overridable via props. Reference-site section, not generic marketing Core. |
+
+**Rule:** Section components define their own exported prop types. Pages compose content + config + feature data and pass plain values—sections must not `import` from `@/content/`.
 
 ---
 
@@ -244,9 +256,9 @@ Not implemented in Core today—future optional modules:
 
 | Tier | Examples | Expectation |
 | ---- | -------- | ----------- |
-| **Stable Core** | `Button`, `Container`, `PageHeroSection`, `cn`, `buildPageMetadata` | Safe to reuse; API changes should be rare and documented |
+| **Stable Core** | `Button`, `Container`, `PageHeroSection`, `HeroSection`, `PrinciplesSection`, `cn`, `buildPageMetadata` | Safe to reuse; generic props |
 | **Config-coupled Core** | `SiteHeader`, `SiteFooter` | Reusable via `src/config/` edits |
-| **Starter-coupled sections** | `HeroSection`, `PlannedModulesSection` | May refactor before package extraction |
+| **Starter-coupled sections** | `PlannedModulesSection` | Generic list props; reference-site purpose; route prepares data |
 | **Contracts** | `/api/contact`, sitemap, robots | Shape stable; implementation may grow |
 
 ---
@@ -257,8 +269,9 @@ Not implemented in Core today—future optional modules:
 - Gallery uses **placeholder regions** — no real image pattern in Core yet
 - Legal content is **placeholder** — not counsel-approved
 - No default client **favicon/OG** assets
-- Homepage sections still import types from `src/content/` — future decoupling optional
+- Homepage sections no longer import `home.content.ts` types (Sprint 013)
+- `PlannedModulesSection` remains reference-site-specific; route owns config/feature wiring
 
 ---
 
-*Core API doc version: Sprint 012.*
+*Core API doc version: Sprint 013.*

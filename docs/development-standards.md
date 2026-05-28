@@ -24,7 +24,8 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 
 - **`Button`**, **`Card`**, **`Badge`**, **`Label`**, **`Input`**, **`Textarea`**, **`FormMessage`** live in `src/components/ui/` and use semantic tokens + `cn()`.
 - **`Container`** and **`Section`** live in `src/components/layout/`—Server Components for consistent page width, padding, and homepage bands (Sprint 005).
-- **`PageHeroSection`** / **`MarketingCtaSection`** are the standard inner-page header + CTA patterns; homepage-only sections stay under `components/sections/`.
+- **`PageHeroSection`** / **`MarketingCtaSection`** are the standard inner-page header + CTA patterns.
+- Homepage sections (`HeroSection`, `PrinciplesSection`, `NextStepsSection`, `PlannedModulesSection`) accept **generic props**—routes pass content; sections must not import `@/content/` (Sprint 013).
 - `Button` supports either a native `<button>` or a Next `<Link>` when `href` is provided.
 - **Do not** introduce icon packs, motion libraries, or shadcn until a sprint explicitly approves them.
 

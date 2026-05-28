@@ -21,6 +21,8 @@ Sprint 011 established this doc and moved visible starter copy out of route file
 
 Sprint 012 added [`core-api.md`](core-api.md) (Core consumption reference) and [`feature-module-contract.md`](feature-module-contract.md) (module shape, maturity, import rules). Future package split: [`package-extraction-notes.md`](package-extraction-notes.md)—not implemented.
 
+Sprint 013 decoupled homepage section props from `home.content.ts` types—sections define generic contracts; routes pass values. See section stability tiers in [`core-api.md`](core-api.md).
+
 ---
 
 ## 2. AtlasFront Core

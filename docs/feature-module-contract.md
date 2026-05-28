@@ -210,34 +210,42 @@ Routes adopt async data fetching when needed—types and component props stay th
 
 ---
 
-## 8. Import / boundary audit (Sprint 012)
+## 8. Import / boundary audit
 
-**Audited:** `src/app/`, `src/components/`, `src/features/`, `src/lib/`
+**Sprint 012 audit** — initial patterns documented below.
+
+**Sprint 013 re-audit** — `src/components/sections/` after prop decoupling:
+
+| Area | Result |
+| ---- | ------ |
+| `src/components/sections/` | **No** imports from `@/content/`, `@/config/`, or `@/features/` |
+| `src/components/ui/` | Clean — no content/config/feature imports |
+| `src/components/layout/` | `SiteHeader` / `SiteFooter` read `@/config/` only (documented config-coupled) |
+| `src/lib/` | Clean — no content/feature imports |
 
 ### Clean patterns observed
 
 - Routes compose `@/content/*` + `@/features/*/data` + Core components — **correct**
 - Feature `data/` helpers import only their own types + `src/content/*` — **correct**
-- No cross-feature imports (services does not import gallery) — **correct**
-- `src/lib/` does not import features or content — **correct**
-- UI primitives do not import features or content — **correct**
+- No cross-feature imports — **correct**
+- Section components accept generic props; homepage route prepares module lists — **correct (Sprint 013)**
 
-### Documented exceptions (future cleanup, not blockers)
+### Remaining documented exceptions
 
 | Location | Issue | Severity |
 | -------- | ----- | -------- |
-| `HeroSection`, `PrinciplesSection`, `NextStepsSection` | Import **types** from `@/content/pages/home.content` | Low — starter homepage coupling; decouple props to generic shapes later |
-| `PlannedModulesSection` | Imports `Service` **type** from `@/features/services/types` + reads `featuresConfig` | Low — reference-site section; could accept generic `{ slug, title }[]` |
-| `src/app/sitemap.ts` | Imports `getServices()` from features | Acceptable — Core metadata plumbing uses feature getter |
+| `SiteHeader`, `SiteFooter` | Import `@/config/*` | Acceptable — config-coupled layout |
+| `src/app/sitemap.ts` | Imports `getServices()` from features | Acceptable — metadata plumbing |
+| `PlannedModulesSection` | Reference-site roadmap UI with default demo headings | Low — starter-coupled purpose; data via props |
 
-**No fixes applied in Sprint 012** — patterns are documented; refactors deferred to avoid large changes during API clarification sprint.
+**Sprint 012 exceptions resolved in Sprint 013:** homepage sections no longer import `home.content.ts` types; `PlannedModulesSection` no longer reads `featuresConfig` or `Service` type internally.
 
 ### No violations found
 
-- Core UI does not import authored content strings
+- Core UI and generic sections do not import authored content
 - Feature modules do not duplicate content arrays in helpers
 - No cyclic feature ↔ feature dependencies
 
 ---
 
-*Feature module contract version: Sprint 012.*
+*Feature module contract version: Sprint 013.*

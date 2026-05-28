@@ -90,6 +90,8 @@ Focus on:
 
 **Sprint 012 (Phase 2 API clarity):** [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`package-extraction-notes.md`](package-extraction-notes.md)—document how Core and feature modules are consumed and extended.
 
+**Sprint 013 (Phase 2 Core stability):** section prop decoupling—generic section contracts, section stability tiers, import re-audit ([`core-api.md`](core-api.md)).
+
 ### Framework-first priority (post–Sprint 011)
 
 After the starter/reference site validated the foundation, future work should prioritize **AtlasFront Core boundaries**, reusable module APIs, package/extraction readiness, and repeatable client setup—**not** polishing the demo website for its own sake.
