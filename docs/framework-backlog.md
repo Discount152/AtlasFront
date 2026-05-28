@@ -35,7 +35,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Contact provider adapter decision | planned | Level 2 form exists; API still 501 | Provider choice | Option C sprint or client launch |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
 | Header/footer prop-injection refactor | done | Components no longer import `@/config/` | — | Sprint 018 |
-| Core API stability review | planned | Confirm docs match code; gap list | — | Any Core-touching sprint |
+| Core API stability review | done | Stability review + usage matrix | — | Sprint 019 |
+| Public usage matrix | done | Developer-facing reuse guide | — | Sprint 019 |
 
 ---
 
@@ -129,4 +130,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 018.*
+*Framework backlog version: Sprint 019.*

@@ -2,7 +2,7 @@
 
 Future-facing notes on how AtlasFront **might** split into packages—**no extraction is planned or implemented in this phase**.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md), [`project-direction.md`](project-direction.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`core-api.md`](core-api.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md), [`project-direction.md`](project-direction.md).
 
 ---
 
@@ -18,6 +18,8 @@ This is the right structure for Phase 1–2:
 - Monorepo overhead would slow iteration
 
 **Do not extract packages in current sprints.**
+
+**Prerequisites before extraction (Sprint 019):** Maintain accurate [`core-api-stability-review.md`](core-api-stability-review.md) and [`public-usage-matrix.md`](public-usage-matrix.md). Package boundaries should follow **Stable Core** and **Feature-Owned** classifications—not starter-specific or config-coupled layout without an injection story.
 
 ---
 

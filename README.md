@@ -4,9 +4,18 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 018 — complete.** Header/footer config boundary: `SiteHeader` and `SiteFooter` receive props from root layout; decision documented.
+**Sprint 019 — complete.** Core API stability review + public usage matrix—classify reuse safety without package extraction.
 
-**Sprint 017 — shipped earlier:** module governance + sprint/implementation rules.
+**Sprint 018 — shipped earlier:** header/footer config boundary + prop injection.
+
+## AtlasFront API stability
+
+AtlasFront tracks current reusable API stability in:
+
+- [`docs/core-api-stability-review.md`](docs/core-api-stability-review.md)
+- [`docs/public-usage-matrix.md`](docs/public-usage-matrix.md)
+
+These docs clarify which primitives, layout components, section patterns, app conventions, and feature modules are **stable**, **evolving**, **config-coupled**, **feature-owned**, **starter-specific**, or **future-only**.
 
 ## Stack
 
@@ -84,6 +93,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/framework-backlog.md`](docs/framework-backlog.md) | Now / Next / Later framework backlog |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
+| [`docs/core-api-stability-review.md`](docs/core-api-stability-review.md) | Stability classification by area (not package extraction) |
+| [`docs/public-usage-matrix.md`](docs/public-usage-matrix.md) | Developer matrix: safe reuse vs starter-only vs future-only |
 | [`docs/module-governance.md`](docs/module-governance.md) | How Core, modules, starter, and platform work are classified |
 | [`docs/sprint-decision-checklist.md`](docs/sprint-decision-checklist.md) | Pre-sprint green-light checklist |
 | [`docs/implementation-rules.md`](docs/implementation-rules.md) | Code, integration, and verification rules for implementation sprints |
@@ -142,7 +153,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **016**  | Gallery module image pattern + feature components |
 | **017**  | Module governance + sprint/implementation rules |
 | **018**  | Header/footer config boundary + prop injection |
-| **019+** | Select via sprint decision checklist + backlog |
+| **019**  | Core API stability review + public usage matrix |
+| **020+** | Select via sprint decision checklist + backlog |
 
 ## Contributing / handoff
 
