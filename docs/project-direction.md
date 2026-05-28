@@ -74,6 +74,8 @@ Focus on:
 
 **Mental model:** Build the car first. Do not build the robot mechanic yet.
 
+**Sprint 005 (Phase 1):** shared layout primitives (`Container`, `Section`), consistent page heroes/CTAs, UI primitive audit—still no repeatability or automation layers.
+
 Do not overcomplicate this phase with advanced automation.
 
 ## Phase 2: Make it repeatable

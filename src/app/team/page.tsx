@@ -1,5 +1,6 @@
 import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
 import { PageHeroSection } from "@/components/sections/page-hero-section";
+import { Container } from "@/components/layout/container";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { teamPageContent } from "@/content/pages/team.content";
@@ -16,7 +17,7 @@ export default function TeamPage() {
   const members = getTeamMembers();
 
   return (
-    <div className="mx-auto max-w-5xl space-y-12 px-4 py-12 sm:px-6 sm:py-16">
+    <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
         eyebrow="People"
         title={teamPageContent.title}
@@ -55,6 +56,6 @@ export default function TeamPage() {
         ctaHref={teamPageContent.ctaHref}
         ctaLabel={teamPageContent.ctaLabel}
       />
-    </div>
+    </Container>
   );
 }

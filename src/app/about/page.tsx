@@ -1,6 +1,7 @@
 import { aboutContent } from "@/content/pages/about.content";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { Container } from "@/components/layout/container";
+import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
+import { PageHeroSection } from "@/components/sections/page-hero-section";
 import { Card } from "@/components/ui/card";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -12,16 +13,12 @@ export const metadata = buildPageMetadata({
 
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-5xl space-y-16 px-4 py-12 sm:px-6 sm:py-16">
-      <header className="space-y-4">
-        <Badge>AtlasFront</Badge>
-        <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-          {aboutContent.title}
-        </h1>
-        <p className="max-w-3xl text-lg text-muted-foreground">
-          {aboutContent.intro}
-        </p>
-      </header>
+    <Container className="space-y-12 py-12 sm:py-16">
+      <PageHeroSection
+        eyebrow="AtlasFront"
+        title={aboutContent.title}
+        description={aboutContent.intro}
+      />
 
       <section className="space-y-6" aria-labelledby="values-heading">
         <h2
@@ -43,32 +40,15 @@ export default function AboutPage() {
         </ul>
       </section>
 
-      <section
-        className="rounded-2xl border border-border bg-surface-muted/40 p-8 sm:p-10"
-        aria-labelledby="about-cta-heading"
-      >
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="space-y-2">
-            <h2
-              id="about-cta-heading"
-              className="text-2xl font-semibold text-foreground"
-            >
-              {aboutContent.cta.title}
-            </h2>
-            <p className="max-w-xl text-muted-foreground">
-              {aboutContent.cta.body}
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <Button href={aboutContent.cta.primaryHref} variant="primary">
-              {aboutContent.cta.primaryLabel}
-            </Button>
-            <Button href={aboutContent.cta.secondaryHref} variant="outline">
-              {aboutContent.cta.secondaryLabel}
-            </Button>
-          </div>
-        </div>
-      </section>
-    </div>
+      <MarketingCtaSection
+        titleId="about-cta-heading"
+        title={aboutContent.cta.title}
+        body={aboutContent.cta.body}
+        ctaHref={aboutContent.cta.primaryHref}
+        ctaLabel={aboutContent.cta.primaryLabel}
+        secondaryCtaHref={aboutContent.cta.secondaryHref}
+        secondaryCtaLabel={aboutContent.cta.secondaryLabel}
+      />
+    </Container>
   );
 }

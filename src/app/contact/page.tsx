@@ -1,6 +1,7 @@
 import { contactPageContent } from "@/content/pages/contact.content";
 import { ContactForm } from "@/features/contact/components/contact-form";
-import { Badge } from "@/components/ui/badge";
+import { Container } from "@/components/layout/container";
+import { PageHeroSection } from "@/components/sections/page-hero-section";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { siteConfig } from "@/config/site.config";
@@ -17,16 +18,12 @@ export default function ContactPage() {
   const content = getContactPageContent();
 
   return (
-    <div className="mx-auto max-w-5xl space-y-12 px-4 py-12 sm:px-6 sm:py-16">
-      <header className="space-y-4">
-        <Badge>Contact</Badge>
-        <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-          {content.title}
-        </h1>
-        <p className="max-w-3xl text-lg text-muted-foreground">
-          {content.intro}
-        </p>
-      </header>
+    <Container className="space-y-12 py-12 sm:py-16">
+      <PageHeroSection
+        eyebrow="Contact"
+        title={content.title}
+        description={content.intro}
+      />
 
       <div className="grid gap-10 lg:grid-cols-2">
         <Card className="space-y-4">
@@ -88,6 +85,6 @@ export default function ContactPage() {
           </div>
         </Card>
       </div>
-    </div>
+    </Container>
   );
 }

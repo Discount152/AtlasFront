@@ -1,6 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/cn";
 
+/** Standard inner-page header — use on marketing/legal routes (homepage uses `HeroSection`). */
 export type PageHeroSectionProps = {
   eyebrow?: string;
   title: string;

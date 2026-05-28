@@ -19,9 +19,11 @@ If Prettier and ESLint ever conflict on a rule, **document the resolution here**
 - **No broad barrel exports**—import explicit modules.
 - Keep files small; avoid mega-components and premature abstraction.
 
-## Shared UI (Sprint 002)
+## Shared UI (Sprint 002+)
 
 - **`Button`**, **`Card`**, **`Badge`** live in `src/components/ui/` and use semantic tokens + `cn()`. Variants are plain string maps—**no `class-variance-authority`** until variant logic outgrows readable `cn` calls.
+- **`Container`** and **`Section`** live in `src/components/layout/`—Server Components for consistent page width, padding, and homepage bands (Sprint 005).
+- **`PageHeroSection`** / **`MarketingCtaSection`** are the standard inner-page header + CTA patterns; homepage-only sections stay under `components/sections/`.
 - `Button` supports either a native `<button>` or a Next `<Link>` when `href` is provided.
 - **Do not** introduce icon packs, motion libraries, or shadcn until a sprint explicitly approves them.
 

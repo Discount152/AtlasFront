@@ -1,5 +1,20 @@
 # Content architecture
 
+## Framework vs starter/demo content
+
+AtlasFront separates **reusable framework code** from **starter/demo site content**:
+
+| Area | Role |
+| ---- | ---- |
+| `src/components/`, `src/lib/`, `src/config/` (structure) | Framework — reusable across client projects |
+| `src/content/` | **Starter/demo content** — replace or adapt per client |
+| `src/features/*/data` | Thin readers over `src/content/` — swap for CMS adapters later |
+| `src/app/` | Route composition — should not hardcode client-specific copy |
+
+Future client projects fork or clone AtlasFront and **replace `src/content/`** (and relevant `src/config/` placeholders such as `site.config.ts`) while keeping framework primitives intact.
+
+Do not embed client-specific copy inside shared components unless it is clearly parameterized via props/content.
+
 ## TypeScript-first
 
 Authoring starts in **TypeScript modules** under `src/content/**` for structured, reviewable copy.

@@ -1,4 +1,6 @@
 import { galleryPageContent } from "@/content/gallery/gallery.content";
+import { Container } from "@/components/layout/container";
+import { PageHeroSection } from "@/components/sections/page-hero-section";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -15,21 +17,17 @@ export default function GalleryPage() {
   const items = getGalleryItems();
 
   return (
-    <div className="mx-auto max-w-5xl space-y-12 px-4 py-12 sm:px-6 sm:py-16">
-      <header className="space-y-4">
-        <Badge>Visuals</Badge>
-        <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-          {galleryPageContent.title}
-        </h1>
-        <p className="max-w-3xl text-lg text-muted-foreground">
-          {galleryPageContent.intro}
-        </p>
-      </header>
+    <Container className="space-y-12 py-12 sm:py-16">
+      <PageHeroSection
+        eyebrow="Visuals"
+        title={galleryPageContent.title}
+        description={galleryPageContent.intro}
+      />
 
-      <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((item) => (
           <li key={item.id}>
-            <Card className="flex h-full flex-col gap-4 p-0 overflow-hidden">
+            <Card className="flex h-full flex-col gap-4 overflow-hidden p-0">
               <div
                 role="img"
                 aria-label={item.imageAlt}
@@ -57,6 +55,6 @@ export default function GalleryPage() {
           View services
         </Button>
       </div>
-    </div>
+    </Container>
   );
 }

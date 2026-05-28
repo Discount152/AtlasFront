@@ -1,5 +1,6 @@
 import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
 import { PageHeroSection } from "@/components/sections/page-hero-section";
+import { Container } from "@/components/layout/container";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { testimonialsPageContent } from "@/content/pages/testimonials.content";
@@ -16,7 +17,7 @@ export default function TestimonialsPage() {
   const items = getTestimonials();
 
   return (
-    <div className="mx-auto max-w-5xl space-y-12 px-4 py-12 sm:px-6 sm:py-16">
+    <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
         eyebrow="Proof"
         title={testimonialsPageContent.title}
@@ -58,10 +59,12 @@ export default function TestimonialsPage() {
       />
 
       <p className="text-xs text-muted-foreground">
-        <Badge className="mr-2 align-middle border-dashed">Demo</Badge>
+        <Badge variant="dashed" className="mr-2 align-middle">
+          Demo
+        </Badge>
         Quotes are placeholder fiction for the starter—not verified
         endorsements.
       </p>
-    </div>
+    </Container>
   );
 }
