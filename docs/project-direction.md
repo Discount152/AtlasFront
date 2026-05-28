@@ -84,6 +84,8 @@ Focus on:
 
 **Sprint 009 (Phase 2 deploy readiness):** [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), commented `.env.example`.
 
+**Sprint 010 (Phase 2 fork validation):** real local copy dry run, [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md)—confirms manual copy/customize/build path works.
+
 Do not overcomplicate this phase with advanced automation.
 
 ## Phase 2: Make it repeatable

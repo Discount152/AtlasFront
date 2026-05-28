@@ -31,6 +31,20 @@ For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md)
 | Terms placeholder | `src/content/legal/terms.content.ts` |
 | Favicon, logos, OG images, static files | `public/` (see [`assets-and-media.md`](assets-and-media.md)) |
 
+## Page-level strings (starter scaffolding)
+
+Some visible copy lives in **route files**, not content modules. After replacing `src/content/`, check these on a client fork:
+
+| Visible issue | Edit |
+| ------------- | ---- |
+| About page eyebrow still says “AtlasFront” | `src/app/about/page.tsx` — change `eyebrow` prop or wire from `siteConfig.name` |
+| Service detail “What you get” body is generic starter text | `src/app/services/[slug]/page.tsx` |
+| Testimonials “Demo” badge + placeholder note | `src/app/testimonials/page.tsx` |
+
+Prefer moving these into content modules in Core when improving the framework; on client forks, edit the route file directly.
+
+Validated in [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
+
 ## Safe customization areas
 
 These are **expected** to change per client:

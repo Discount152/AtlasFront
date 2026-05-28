@@ -2,7 +2,7 @@
 
 **Hypothetical client only.** This document simulates using AtlasFront for a new project. **No codebase content was replaced.**
 
-Related: [`../client-site-setup.md`](../client-site-setup.md), [`../customization-map.md`](../customization-map.md), [`../template-readiness-audit.md`](../template-readiness-audit.md), [`../starter-readiness-checklist.md`](../starter-readiness-checklist.md).
+Related: [`../client-site-setup.md`](../client-site-setup.md), [`../customization-map.md`](../customization-map.md), [`../template-readiness-audit.md`](../template-readiness-audit.md), [`../starter-readiness-checklist.md`](../starter-readiness-checklist.md), [`first-real-client-fork-dry-run.md`](first-real-client-fork-dry-run.md).
 
 ---
 

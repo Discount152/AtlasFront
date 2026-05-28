@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 009 — complete.** Deployment runbook, asset/media conventions, first-deploy checklist, and commented `.env.example`—closes Sprint 008’s top readiness gap (env, URLs, sitemap/robots deploy notes, favicon/OG guidance). Contact delivery remains **501 stub**.
+**Sprint 010 — complete.** First **real local fork dry run** (Northstar Auto Detail copy outside repo)—validates manual setup path. Verdict: **yes, with minor manual edits** (three route files still have hardcoded starter strings).
 
-**Sprint 008 — shipped earlier:** dry run, template readiness audit, starter checklist.
+**Sprint 009 — shipped earlier:** deployment runbook, asset guide, first-deploy checklist.
 
 ## Stack
 
@@ -87,6 +87,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/template-readiness-audit.md`](docs/template-readiness-audit.md) | Honest starter template assessment |
 | [`docs/starter-readiness-checklist.md`](docs/starter-readiness-checklist.md) | Pre-fork / pre-release sign-off |
 | [`docs/dry-runs/first-client-site-dry-run.md`](docs/dry-runs/first-client-site-dry-run.md) | Hypothetical client reuse simulation |
+| [`docs/dry-runs/first-real-client-fork-dry-run.md`](docs/dry-runs/first-real-client-fork-dry-run.md) | Sprint 010 local fork validation (Northstar) |
 | [`docs/deployment-runbook.md`](docs/deployment-runbook.md) | Deploy env, hosting, post-deploy QA |
 | [`docs/first-deploy-checklist.md`](docs/first-deploy-checklist.md) | First production deploy tick-list |
 | [`docs/assets-and-media.md`](docs/assets-and-media.md) | Gallery, favicon, OG asset conventions |
@@ -120,7 +121,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **007**  | Client setup guides, customization map, framework vs starter docs |
 | **008**  | Dry run, template readiness audit, starter checklist |
 | **009**  | Deployment runbook, env + asset readiness, first-deploy checklist |
-| **010+** | Real contact delivery, gallery image pattern, first real client fork, etc. |
+| **010**  | First real client fork dry run (local copy validation) |
+| **011+** | Real contact delivery, gallery image pattern, route copy cleanup, etc. |
 
 ## Contributing / handoff
 
