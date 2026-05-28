@@ -7,7 +7,7 @@ AtlasFront is **two things in one repo**:
 
 This split keeps client projects fast to launch without polluting reusable Core code with one-off business copy.
 
-Related: [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md).
+Related: [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
 
 ## Framework / library pieces
 

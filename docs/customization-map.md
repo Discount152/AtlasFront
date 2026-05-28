@@ -2,7 +2,7 @@
 
 Quick reference: **what to edit** when standing up a new client site from AtlasFront.
 
-For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md). For framework vs demo boundaries, see [`framework-vs-starter.md`](framework-vs-starter.md).
+For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md). For framework vs demo boundaries, see [`framework-vs-starter.md`](framework-vs-starter.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
 
 ## Edit this for a new client
 

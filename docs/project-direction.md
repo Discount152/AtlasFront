@@ -80,6 +80,8 @@ Focus on:
 
 **Sprint 007 (Phase 2 prep):** manual repeatability documentation—[`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md). No generator or monorepo.
 
+**Sprint 008 (Phase 2 validation):** first client dry run, [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md)—confirms manual reuse works with documented caveats.
+
 Do not overcomplicate this phase with advanced automation.
 
 ## Phase 2: Make it repeatable

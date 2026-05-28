@@ -23,6 +23,7 @@ AtlasFront development follows a four-phase roadmap documented in [`project-dire
 - **Sprint 005:** Layer 1 design-system polish — `Container` / `Section`, section reuse, semantic token audit
 - **Sprint 006:** form primitives, typography conventions, responsive + accessibility polish (contact still stub API)
 - **Sprint 007:** manual client setup guide, customization map, framework vs starter boundary docs (Phase 2 prep, no generator)
+- **Sprint 008:** dry run (Northstar Auto Detail), template readiness audit, starter checklist (Phase 2 validation)
 
 ## V1 service-business modules (in progress)
 

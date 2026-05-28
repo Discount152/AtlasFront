@@ -4,7 +4,7 @@ AtlasFront is a **reusable website framework/starter**—not a hosted CMS or pro
 
 There is **no CLI scaffold** in Core today. Follow this checklist manually.
 
-See also: [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md).
+See also: [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
 
 ## Purpose
 
