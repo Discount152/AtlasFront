@@ -74,6 +74,7 @@ Phase 2 focus: manual fork path, boundaries, Core API clarity, module contracts�
 | Feature module maturity audit + checklist | Done | 015 |
 | Gallery module image pattern + components | Done | 016 |
 | Module governance + sprint/implementation rules | Done | 017 |
+| Header/footer config boundary + prop injection | Done | 018 |
 
 The starter site has **done its job for this phase**: routing, tokens, sections, forms, metadata, deploy docs, and fork validation are proven.
 
@@ -118,7 +119,7 @@ Defer unless a **first real client launch** or **framework defect** forces the i
 
 - Core API audit (ongoing—[`core-api.md`](core-api.md))
 - Section/component stability tiers (Sprint 013)
-- Layout/header/footer stability review — **config-coupling decision** (backlog Now)
+- Layout/header/footer boundary — **config-coupled layout via props** (Sprint 018; decision + refactor complete)
 - Config-coupled layout policy
 - Public component usage rules in docs
 
@@ -185,7 +186,7 @@ Instead:
 
 | Track | Focus | When checklist green-lights |
 | ----- | ----- | --------------------------- |
-| **A — Header/footer config-coupling** | Pass nav/footer data as props vs reading config inside layout | Core extraction readiness |
+| **A — Header/footer config-coupling** | ~~Complete Sprint 018~~ — props from `layout.tsx`; components config-free |
 | **C — Contact module contract decision** | Provider choice, env shape, error codes—**design doc only** | Real client needs contact; delivery still deferred until provider chosen |
 | **Core API stability review** | Docs vs code gap list | Any Core-touching need |
 
@@ -206,4 +207,4 @@ Provider **implementation** (Resend, SendGrid, SMTP, etc.) remains deferred unti
 
 ---
 
-*Framework roadmap version: Sprint 017.*
+*Framework roadmap version: Sprint 018.*

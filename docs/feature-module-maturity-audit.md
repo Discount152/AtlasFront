@@ -235,7 +235,7 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 ### Now (highest framework leverage — candidates)
 
 1. **Contact — provider contract decision** — Document env shape, error codes, adapter seam (design only; delivery deferred).
-2. **Header/footer config-coupling** — Layout decoupling for Core extraction readiness.
+2. **Header/footer config-coupling** — ~~Layout decoupling~~ complete (Sprint 018).
 
 ### Next (when reuse or client demands)
 

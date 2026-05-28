@@ -1,14 +1,19 @@
 import Link from "next/link";
-import { navigationItems } from "@/config/navigation.config";
-import { siteConfig } from "@/config/site.config";
 import { Container } from "@/components/layout/container";
 import { cn } from "@/lib/cn";
+import type { NavItem } from "@/types/global.types";
 
-type SiteHeaderProps = {
+export type SiteHeaderProps = {
+  siteName: string;
+  navigationItems: readonly NavItem[];
   className?: string;
 };
 
-export function SiteHeader({ className }: SiteHeaderProps) {
+export function SiteHeader({
+  siteName,
+  navigationItems,
+  className,
+}: SiteHeaderProps) {
   return (
     <header
       className={cn(
@@ -21,7 +26,7 @@ export function SiteHeader({ className }: SiteHeaderProps) {
           href="/"
           className="text-lg font-semibold tracking-tight text-foreground"
         >
-          {siteConfig.name}
+          {siteName}
         </Link>
         <nav aria-label="Primary" className="w-full sm:w-auto">
           <ul className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground sm:gap-4">
