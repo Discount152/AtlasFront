@@ -1,44 +1,48 @@
-import { featuresConfig } from "@/config/features.config";
-import type { Service } from "@/features/services/types/service.types";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/cn";
 
-type PlannedModulesSectionProps = {
-  title: string;
-  description: string;
-  sampleServices: Service[];
-  className?: string;
+/** Generic module list entry for roadmap-style sections. */
+export type ModuleListItem = {
+  label: string;
 };
 
-const moduleLabels: Record<keyof typeof featuresConfig, string> = {
-  services: "Services",
-  gallery: "Gallery",
-  faq: "FAQ",
-  testimonials: "Testimonials",
-  team: "Team",
-  contact: "Contact",
-  blog: "Blog",
-  booking: "Booking",
-  commerce: "Commerce",
-  admin: "Admin / backoffice",
+/** Minimal service preview row (slug + title only). */
+export type ServicePreviewItem = {
+  slug: string;
+  title: string;
+};
+
+/**
+ * Roadmap / module overview band.
+ * Starter/reference-site section — receives prepared lists from the route; does not read config or feature types.
+ */
+export type PlannedModulesSectionProps = {
+  title: string;
+  description: string;
+  activeModules: ModuleListItem[];
+  reservedModules: ModuleListItem[];
+  sampleServices: ServicePreviewItem[];
+  activeModulesHeading?: string;
+  reservedModulesHeading?: string;
+  samplePreviewTitle?: string;
+  samplePreviewDescription?: string;
+  className?: string;
 };
 
 export function PlannedModulesSection({
   title,
   description,
+  activeModules,
+  reservedModules,
   sampleServices,
+  activeModulesHeading = "Active in roadmap",
+  reservedModulesHeading = "Reserved for later sprints",
+  samplePreviewTitle = "Services module preview (data helpers)",
+  samplePreviewDescription = "Pulled via getServices() to prove content → helper wiring without duplicating copy.",
   className,
 }: PlannedModulesSectionProps) {
-  const activeModules = (
-    Object.entries(featuresConfig) as [keyof typeof featuresConfig, boolean][]
-  ).filter(([, enabled]) => enabled);
-
-  const reservedModules = (
-    Object.entries(featuresConfig) as [keyof typeof featuresConfig, boolean][]
-  ).filter(([, enabled]) => !enabled);
-
   return (
     <Section spacing="lg" tone="muted" className={cn(className)}>
       <Container className="space-y-10">
@@ -51,32 +55,32 @@ export function PlannedModulesSection({
         <div className="grid gap-8 lg:grid-cols-2">
           <Card className="space-y-4">
             <h3 className="text-sm font-semibold uppercase tracking-wide text-primary">
-              Active in roadmap
+              {activeModulesHeading}
             </h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              {activeModules.map(([key]) => (
-                <li key={key} className="flex items-center gap-2">
+              {activeModules.map((item) => (
+                <li key={item.label} className="flex items-center gap-2">
                   <span
                     className="inline-block size-2 rounded-full bg-success"
                     aria-hidden
                   />
-                  <span className="text-foreground">{moduleLabels[key]}</span>
+                  <span className="text-foreground">{item.label}</span>
                 </li>
               ))}
             </ul>
           </Card>
           <Card className="space-y-4">
             <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-              Reserved for later sprints
+              {reservedModulesHeading}
             </h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              {reservedModules.map(([key]) => (
-                <li key={key} className="flex items-center gap-2">
+              {reservedModules.map((item) => (
+                <li key={item.label} className="flex items-center gap-2">
                   <span
                     className="inline-block size-2 rounded-full bg-muted"
                     aria-hidden
                   />
-                  <span>{moduleLabels[key]}</span>
+                  <span>{item.label}</span>
                 </li>
               ))}
             </ul>
@@ -84,12 +88,10 @@ export function PlannedModulesSection({
         </div>
         <Card className="border-dashed border-border-strong bg-surface-elevated">
           <h3 className="text-sm font-semibold text-foreground">
-            Services module preview (data helpers)
+            {samplePreviewTitle}
           </h3>
           <p className="mt-2 text-sm text-muted-foreground">
-            Pulled via{" "}
-            <code className="font-mono text-foreground">getServices()</code> to
-            prove content → helper wiring without duplicating copy.
+            {samplePreviewDescription}
           </p>
           <ul className="mt-4 space-y-2 text-sm text-foreground">
             {sampleServices.map((service) => (

@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 012 — complete.** Core API doc, feature module contract, package extraction notes—framework/library consumption and extension patterns documented.
+**Sprint 013 — complete.** Section prop decoupling—homepage sections use generic props; no `home.content.ts` type imports in `components/sections/`.
 
-**Sprint 011 — shipped earlier:** Core boundary doc, content-driven route copy cleanup.
+**Sprint 012 — shipped earlier:** Core API, feature module contract, package extraction notes.
 
 ## Stack
 
@@ -128,7 +128,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **010**  | First real client fork dry run (local copy validation) |
 | **011**  | Core boundary doc, content-driven route copy cleanup |
 | **012**  | Core API + feature module contract + extraction notes |
-| **013+** | Real contact delivery, gallery image pattern, section decoupling, etc. |
+| **013**  | Section prop decoupling + Core stability audit |
+| **014+** | Real contact delivery, gallery image pattern, etc. |
 
 ## Contributing / handoff
 

@@ -84,7 +84,7 @@ Until then, **merge Core fixes upstream** to the AtlasFront repo; client forks p
 1. **Core before features** — extract stable UI/layout/lib first; feature modules second
 2. **Keep content in client apps** — `@atlasfront/content` might ship **interfaces**, not demo copy
 3. **Getters stay the seam** — CMS adapters replace helper internals; package boundaries follow module folders
-4. **Starter-coupled sections stay out of v1 packages** — decouple `HeroSection` props first (see [`core-api.md`](core-api.md))
+4. **Section stability tiers** (Sprint 013) — only **Core-stable** sections (`HeroSection`, `PrinciplesSection`, `PageHeroSection`, etc.) belong in early `@atlasfront/ui` or `@atlasfront/layout` packages; `PlannedModulesSection` is reference-site-specific
 5. **One breaking major** — document migration from single-repo fork to package consumption
 6. **No big-bang monorepo** — pilot one package (e.g. `@atlasfront/ui`) before splitting everything
 
@@ -110,4 +110,4 @@ Sprint 012 **documents** the path only.
 
 ---
 
-*Package extraction notes version: Sprint 012. No packages implemented.*
+*Package extraction notes version: Sprint 013. No packages implemented.*

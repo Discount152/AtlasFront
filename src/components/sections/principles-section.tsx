@@ -1,16 +1,22 @@
-import type { HomePrinciples } from "@/content/pages/home.content";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/cn";
 
-type PrinciplesSectionProps = {
-  principles: HomePrinciples;
+export type PrincipleItem = {
+  title: string;
+  body: string;
+};
+
+export type PrinciplesSectionProps = {
+  title: string;
+  items: readonly PrincipleItem[];
   className?: string;
 };
 
 export function PrinciplesSection({
-  principles,
+  title,
+  items,
   className,
 }: PrinciplesSectionProps) {
   return (
@@ -18,11 +24,11 @@ export function PrinciplesSection({
       <Container className="space-y-10">
         <div className="max-w-2xl space-y-3">
           <h2 className="text-3xl font-semibold tracking-tight text-foreground">
-            {principles.title}
+            {title}
           </h2>
         </div>
         <ul className="grid gap-6 md:grid-cols-3">
-          {principles.items.map((item) => (
+          {items.map((item) => (
             <li key={item.title}>
               <Card className="h-full">
                 <h3 className="text-lg font-semibold text-foreground">

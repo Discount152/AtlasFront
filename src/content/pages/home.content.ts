@@ -32,7 +32,3 @@ export const homeContent = {
     body: "Wire real routes, expand sections, and layer in modules sprint-by-sprint while keeping Core lean.",
   },
 } as const;
-
-export type HomeHero = (typeof homeContent)["hero"];
-export type HomePrinciples = (typeof homeContent)["principles"];
-export type HomeNextSteps = (typeof homeContent)["nextSteps"];
