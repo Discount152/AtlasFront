@@ -73,6 +73,19 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 
 See `docs/architecture.md` for placement rules and non-goals.
 
+## Project Direction
+
+AtlasFront is currently focused on becoming a clean, modular, reusable website framework/library for modern business websites.
+
+The long-term roadmap is:
+
+1. Build the foundation.
+2. Make it repeatable.
+3. Add maintenance systems.
+4. Add AI-assisted automation.
+
+See [`docs/project-direction.md`](docs/project-direction.md).
+
 ## Sprint status
 
 | Sprint   | Focus                                                            |

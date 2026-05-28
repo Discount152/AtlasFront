@@ -1,6 +1,19 @@
 # Architecture
 
-AtlasFront is a **modular, feature-shaped** Next.js starter in a **single repo**. Sprints **001–003** establish foundation, core marketing routes, proof/people/legal placeholders, and light shared sections—still no monorepo, CMS, or plugin runtime.
+AtlasFront is a **modular, feature-shaped** Next.js starter in a **single repo**. Sprints **001–004** establish foundation, core marketing routes, proof/people/legal placeholders, delivery-readiness stubs (contact API, sitemap, robots), and light shared sections—still no monorepo, CMS, or plugin runtime.
+
+## Layered architecture
+
+AtlasFront is organized as a **layered system** (see [`project-direction.md`](project-direction.md) for full strategy):
+
+| Layer | Name | Status |
+| ----- | ---- | ------ |
+| **1** | Website-building layer | **Current priority** — components, layouts, themes, routes, content, metadata/SEO helpers, forms, sections |
+| **2** | Repeatability layer | Later — templates, setup workflows, conventions, scaffold/generator possibilities |
+| **3** | Maintenance layer | Later — dependency/security workflows, testing, versioning, migrations, audits |
+| **4** | AI/automation layer | Long-term — human-reviewed assistance only; no autonomous production rewrites |
+
+**Layers 2–4 are documented, not implemented.** Current code and sprints should stay focused on Layer 1 without blocking future extraction.
 
 ## Folder purposes
 
@@ -64,6 +77,6 @@ Theme infrastructure is **Core**, not a business feature:
 - **Services:** `generateStaticParams` + `generateMetadata` on `/services/[slug]`; unknown slug calls `notFound()`.
 - **Gallery:** static grid; placeholder image regions; no lightbox/uploads in Core.
 - **FAQ:** native `<details>` / `<summary>`.
-- **Contact:** `ContactForm` is **UI-only** (`"use client"` for `preventDefault`); lives under **`src/features/contact/components/`**—no API route or email provider.
+- **Contact:** `ContactForm` POSTs to **`/api/contact`** (501 stub until delivery is configured); lives under **`src/features/contact/components/`**—no email provider.
 - **Testimonials / team:** list/detail cards read helpers; page intros live in `src/content/pages/*.content.ts` only.
 - **Privacy / terms:** long-form placeholder sections in **`src/content/legal/*.content.ts`**—plain TS, **no MDX** in Sprint 003.

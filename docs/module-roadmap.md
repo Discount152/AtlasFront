@@ -1,5 +1,16 @@
 # Module roadmap
 
+## Strategic phases
+
+AtlasFront development follows a four-phase roadmap documented in [`project-direction.md`](project-direction.md):
+
+1. **Phase 1 — Build the foundation** (current): reusable website-building layer—components, routes, content, metadata, SEO helpers, docs.
+2. **Phase 2 — Make it repeatable:** templates, setup workflows, clearer framework vs client boundaries, possible generator.
+3. **Phase 3 — Add maintenance systems:** dependency/security workflows, testing, versioning, migrations, audits.
+4. **Phase 4 — Add AI and automation:** human-reviewed assistance only—after real processes exist.
+
+**Current work belongs to Phase 1.** Prioritize reusable website-building foundations. CMS, admin, auth, ecommerce, dashboards, and similar modules remain **future optional** layers—not active sprint scope. AI automation is a **later roadmap layer** (Phase 4); do not implement it during foundation work.
+
 ## Core (always-on starter)
 
 - Design tokens and global styles
