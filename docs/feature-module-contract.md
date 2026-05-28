@@ -2,7 +2,7 @@
 
 Defines how **feature modules** are shaped, what they own, and how routes and Core should consume them.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md).
 
 ---
 
@@ -59,6 +59,8 @@ Current repo:
 **Type direction:** Feature types own the reusable shape; authored content **conforms** via `satisfies ContactPageModel` (or equivalent). Do not derive feature types from content objects.
 
 **Contact example (Sprint 021):** `ContactPageModel` and `ContactFormLabels` in `src/features/contact/types/`; `contactPageContent` in `src/content/pages/` satisfies the feature type.
+
+**Boundary audit (Sprint 022):** All six modules audited — see [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md). No urgent `types/` → content coupling remains.
 
 **Important:** Feature modules must **not duplicate** authored content arrays in `data/` files. Getters import from `src/content/**` and re-export or map—see `getServices()`, `getFaqs()`, etc.
 

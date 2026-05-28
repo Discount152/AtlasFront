@@ -19,8 +19,11 @@ Framework process docs—**not implementation work**.
 | Implementation rules | done | Code/integration/doc verification rules | — | Sprint 017 |
 | Provider contract governance | done | Contract-first rule in module-governance | — | Sprint 017 |
 | Module advancement process | done | module-maturity-checklist + governance §6 | — | Sprint 015–017 |
+| Feature content boundary audit | done | All modules audited; refactor ledger | — | Sprint 022 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** below—not an assumed default.
+
+Future module-specific boundary cleanups from [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) must be **green-lit individually**—not automatic.
 
 ---
 
@@ -34,6 +37,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Gallery feature component (`GalleryGrid` / `GalleryCard`) | done | Route uses feature UI | — | Sprint 016 |
 | Contact provider adapter decision | done | Contract documented; provider not selected | Real delivery sprint | Client launch or explicit provider sprint |
 | Contact provider implementation | deferred | Contract only (Sprint 020) | Provider selection + checklist | First client requires email |
+| Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
 | Header/footer prop-injection refactor | done | Components no longer import `@/config/` | — | Sprint 018 |
 | Core API stability review | done | Stability review + usage matrix | — | Sprint 019 |
@@ -51,7 +55,8 @@ After Now items or when a **client launch** forces priority.
 | Gallery client assets in content | deferred | Starter omits `image` by design | Client supplies files | Fork with `public/images/gallery/` |
 | Services `ServiceCard` component | deferred | Route UI sufficient today | Second consumer need | Homepage or embed reuse |
 | FAQ / testimonials / team reusable components | deferred | Route-owned UI at Level 3 | Reuse need | Second route or embed |
-| Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
+| Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
+| Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
 | Favicon/OG asset baseline in starter | deferred | Deploy readiness | Asset supply | Client fork or launch sprint |
 | First **real** client fork (not dry run) | planned | Validate repeatability in prod | Client commitment | Business decision |
 | Versioning / changelog basics | planned | Multi-fork maintenance | Release process | 2+ active client forks |
@@ -113,7 +118,7 @@ These remain **accurate** until a Now/Next item closes them:
 - Packages: **none** — single repo
 - `PlannedModulesSection`: **reference-specific** by design
 
-See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for per-module gaps. Contact contract: [`contact-provider-contract.md`](contact-provider-contract.md).
+See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for per-module gaps. Contact contract: [`contact-provider-contract.md`](contact-provider-contract.md). Content/type boundaries: [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md).
 
 ---
 
@@ -131,4 +136,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 021.*
+*Framework backlog version: Sprint 022.*

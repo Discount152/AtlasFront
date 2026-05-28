@@ -71,12 +71,12 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `getTestimonials()` | testimonials | Feature-Owned | Yes, feature-owned | feature content | |
 | `getTeamMembers()` | team | Feature-Owned | Yes, feature-owned | feature content | |
 | `getContactPageContent()` | contact | Feature-Owned | Yes, feature-owned | feature content | |
-| `Service` type | services | Feature-Owned | Yes, feature-owned | types | |
+| `Service` type / helpers | services | Feature-Owned | Yes, feature-owned | feature content/helper | Content uses `Service[]` — audit: feature-content-boundary-audit |
 | `GalleryImage`, `GalleryItem` | gallery | Feature-Owned | Yes, feature-owned | types | |
 | `Faq` type | faq | Feature-Owned | Yes, feature-owned | types | |
 | `Testimonial` type | testimonials | Feature-Owned | Yes, feature-owned | types | |
 | `TeamMember` type | team | Feature-Owned | Yes, feature-owned | types | |
-| `ContactPageModel` type | contact | Feature-Owned | Yes, feature-owned | types | Explicit feature type; content uses `satisfies` |
+| `ContactPageModel` type | contact | Feature-Owned | Yes, feature-owned | types | Explicit; content `satisfies` — see [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) |
 | Real contact delivery | — | Future-Only | No, future-only | not implemented | See [`contact-provider-contract.md`](contact-provider-contract.md) |
 | CMS / admin / auth | — | Future-Only | No, future-only | not implemented | |
 | Ecommerce / booking / dashboard | — | Future-Only | No, future-only | not implemented | |
