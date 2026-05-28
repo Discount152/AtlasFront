@@ -1,0 +1,196 @@
+# AtlasFront framework roadmap
+
+Roadmap for **AtlasFront as a reusable framework/library**—not for starter website polish.
+
+Related: [`project-direction.md`](project-direction.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md).
+
+---
+
+## 1. Purpose
+
+This document tracks **framework/library development**: Core API stability, feature modules, repeatability, and future extraction readiness.
+
+It does **not** track demo-site visual polish, fake marketing copy, or reference-site UX enhancements unless they expose a framework defect.
+
+Use [`starter-freeze-policy.md`](starter-freeze-policy.md) before any starter-site work. Use [`framework-backlog.md`](framework-backlog.md) for prioritized items.
+
+---
+
+## 2. Current product identity
+
+**AtlasFront is a reusable frontend framework/library and delivery foundation for building modern business websites.**
+
+It provides:
+
+- Reusable UI, layout, and section primitives
+- Feature-shaped modules (services, gallery, FAQ, contact, …)
+- Content/config architecture for client forks
+- Metadata, sitemap, robots, and contact delivery **contract**
+- Documentation and verification for manual repeatability
+
+**The starter/reference website** in this repo is:
+
+- A **reference implementation** and **test vehicle**
+- Proof that Core + modules compose into a credible marketing site
+- **Not** the main product, a final client site, or a place for endless demo polish
+
+---
+
+## 3. Current phase
+
+AtlasFront is between:
+
+| Phase | Status |
+| ----- | ------ |
+| **Phase 1 — Build the foundation** | Largely complete (Sprints 001–006) |
+| **Phase 2 — Make it repeatable** | In progress (Sprints 007–014) |
+| Phase 3 — Maintenance systems | Documented, not implemented |
+| Phase 4 — AI-assisted automation | Documented, not implemented |
+
+Phase 2 focus: manual fork path, boundaries, Core API clarity, module contracts—**without** generator, monorepo, or package extraction yet.
+
+---
+
+## 4. Completed foundation milestones
+
+| Area | Status | Key sprints / docs |
+| ---- | ------ | ------------------ |
+| Next.js / React / TypeScript / Tailwind foundation | Done | 001 |
+| Semantic token system + layout primitives | Done | 005 |
+| UI + form primitives | Done | 002, 006 |
+| Section patterns (generic props Sprint 013) | Done | 005, 013 |
+| Content architecture (`src/content/`) | Done | 001–003, 007 |
+| Metadata helpers + per-route SEO | Done | 002, 004 |
+| Sitemap + robots | Done | 004 |
+| Contact delivery **contract** (501 stub) | Done | 004 |
+| Starter/reference marketing + legal routes | Done | 002–003 |
+| Client setup + customization docs | Done | 007 |
+| Deployment + asset readiness | Done | 009 |
+| First fork dry run (hypothetical + real local copy) | Done | 008, 010 |
+| Core boundary + content-driven route copy | Done | 011 |
+| Core API + feature module contract + extraction notes | Done | 012 |
+| Section prop decoupling + stability tiers | Done | 013 |
+| Framework roadmap + starter freeze + backlog | Done | 014 |
+
+The starter site has **done its job for this phase**: routing, tokens, sections, forms, metadata, deploy docs, and fork validation are proven.
+
+---
+
+## 5. Current framework priorities
+
+Prioritize work that improves AtlasFront as a **reusable system**:
+
+1. **Core API stability** — documented contracts, stable generic props ([`core-api.md`](core-api.md))
+2. **Feature module maturity** — types, getters, adapter readiness ([`feature-module-contract.md`](feature-module-contract.md))
+3. **Starter/reference boundary enforcement** — freeze policy, no demo drift ([`starter-freeze-policy.md`](starter-freeze-policy.md))
+4. **Content/config ownership clarity** — client forks edit content/config, not Core ([`core-boundary.md`](core-boundary.md))
+5. **Repeatability without generator** — setup, deploy, QA checklists; dry runs
+6. **Package extraction readiness without extraction** — stability tiers, no premature monorepo ([`package-extraction-notes.md`](package-extraction-notes.md))
+7. **Future module planning** — CMS, delivery, gallery image pattern as **documented** tracks
+8. **Maintenance / versioning planning** — changelog, upgrade notes (backlog, not built)
+
+---
+
+## 6. Not current priorities
+
+Defer unless a **first real client launch** or **framework defect** forces the issue:
+
+| Deferred | Why |
+| -------- | --- |
+| Demo-site visual polish | Does not improve reusable Core |
+| Visual redesign / animations | Starter freeze |
+| Real contact delivery | Launch track—see backlog; not required for framework docs sprints |
+| Gallery image implementation | Module pattern validation—backlog until chosen |
+| CMS / admin / auth / ecommerce / booking | Phase 2+ modules |
+| Monorepo / package extraction | [`package-extraction-notes.md`](package-extraction-notes.md)—too early |
+| CLI / generator | After 2–3 manual forks prove pain |
+| AI automation / maintenance dashboards | Phase 4 |
+| New demo marketing pages | Starter freeze |
+
+---
+
+## 7. Near-term roadmap tracks
+
+### Track A — Core stabilization
+
+- Core API audit (ongoing—[`core-api.md`](core-api.md))
+- Section/component stability tiers (Sprint 013)
+- Layout/header/footer stability review — **config-coupling decision** (backlog Now)
+- Config-coupled layout policy
+- Public component usage rules in docs
+
+### Track B — Feature module maturity
+
+- Services module — Level 3 adapter-ready; detail body in content (Sprint 011)
+- Gallery module — Level 1; image `src` + component pattern pending
+- FAQ / testimonials / team — Level 3 helpers; inline route UI
+- Contact module — Level 2 `ContactForm`; API 501 stub; provider decision pending
+- Adapter-readiness rules ([`feature-module-contract.md`](feature-module-contract.md))
+
+### Track C — Repeatability
+
+- Manual client fork process ([`client-site-setup.md`](client-site-setup.md))
+- Setup + deploy checklists (009)
+- Dry-run validation (008, 010)
+- **Starter freeze policy** (Sprint 014)
+- Future generator criteria (document only)
+
+### Track D — Launch readiness (client-facing, not framework-only)
+
+- Contact delivery provider decision
+- Gallery image pattern
+- Favicon/OG asset baseline ([`assets-and-media.md`](assets-and-media.md))
+- Legal replacement workflow
+- Production deployment checklist ([`first-deploy-checklist.md`](first-deploy-checklist.md))
+
+### Track E — Future growth
+
+- CMS adapters
+- Admin / backoffice, auth, booking, ecommerce, analytics
+- Package extraction / monorepo
+- Maintenance systems
+- AI-assisted workflows (Phase 4)
+
+See [`framework-backlog.md`](framework-backlog.md) for Now / Next / Later items.
+
+---
+
+## 8. Decision rule
+
+> **If a task improves AtlasFront as a reusable system** (Core, modules, repeatability, documentation, adapter seams), **prioritize it**.
+>
+> **If a task only makes the starter website nicer**, **defer it** unless it exposes a framework boundary bug, breaks build/routes, or is required for a documented client launch.
+
+When in doubt, check [`starter-freeze-policy.md`](starter-freeze-policy.md).
+
+---
+
+## 9. Recommended next implementation sprint
+
+After Sprint 014 review, choose **one** implementation track—do not combine large tracks in a single sprint.
+
+| Option | Focus | When to choose |
+| ------ | ----- | -------------- |
+| **A — Header/footer config-coupling** | Pass nav/footer data as props vs reading config inside layout components | Core extraction readiness; reduces layout ↔ config coupling |
+| **B — Feature module maturity audit** | Formal maturity pass on all modules; gap list + doc updates | Before first real client fork or CMS planning |
+| **C — Contact module contract decision** | Provider choice, env shape, error codes—design doc + stub extension plan | First client needs working contact form |
+| **D — Gallery module contract decision** | `GalleryItem.src`, `<Image>` component, asset conventions in code | Portfolio-heavy client or module pattern validation |
+
+**Suggested default:** **Option B** (module maturity audit) if no client launch is imminent—low risk, framework-focused, informs C and D.
+
+**Option C** when a real client fork is next and contact delivery blocks launch.
+
+---
+
+## Known limitations (accurate)
+
+- Contact form: **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — no email
+- Gallery: **placeholder regions** — no real image pattern
+- Legal: **placeholder** copy — not counsel-approved
+- Assets: no default client **favicon/OG** in `public/`
+- Packages: **no extraction** — single repo
+- `PlannedModulesSection`: **reference-specific** by design
+
+---
+
+*Framework roadmap version: Sprint 014.*

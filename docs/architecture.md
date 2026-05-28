@@ -2,7 +2,7 @@
 
 AtlasFront is a **modular, feature-shaped** Next.js starter in a **single repo**. Sprints **001–004** establish foundation, core marketing routes, proof/people/legal placeholders, delivery-readiness stubs (contact API, sitemap, robots), and light shared sections—still no monorepo, CMS, or plugin runtime.
 
-**Framework API docs (Sprint 012–013):** [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`package-extraction-notes.md`](package-extraction-notes.md). Boundaries: [`core-boundary.md`](core-boundary.md). Sprint 013 decoupled section props from starter content types.
+**Framework API docs (Sprint 012–014):** [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`package-extraction-notes.md`](package-extraction-notes.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md). Boundaries: [`core-boundary.md`](core-boundary.md).
 
 ## Layered architecture
 

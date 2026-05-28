@@ -1,12 +1,12 @@
 # AtlasFront
 
-AtlasFront is a reusable **Next.js starter framework** for premium service-business websites. It layers opinionated architecture, semantic theming, and TypeScript-first content so new client projects start fast without becoming one-off chaos.
+AtlasFront is a reusable **Next.js framework/library** for premium service-business websites—not a demo site product. It layers opinionated architecture, semantic theming, and TypeScript-first content so client projects start fast without becoming one-off chaos.
 
 ## Current status
 
-**Sprint 013 — complete.** Section prop decoupling—homepage sections use generic props; no `home.content.ts` type imports in `components/sections/`.
+**Sprint 014 — complete.** Framework roadmap, starter freeze policy, and prioritized backlog—refocus on AtlasFront Core over demo-site polish.
 
-**Sprint 012 — shipped earlier:** Core API, feature module contract, package extraction notes.
+**Sprint 013 — shipped earlier:** section prop decoupling, Core stability tiers.
 
 ## Stack
 
@@ -79,6 +79,9 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 
 | Doc | Purpose |
 | --- | ------- |
+| [`docs/framework-roadmap.md`](docs/framework-roadmap.md) | Framework/library development roadmap (not demo polish) |
+| [`docs/starter-freeze-policy.md`](docs/starter-freeze-policy.md) | When starter/reference work is allowed vs deferred |
+| [`docs/framework-backlog.md`](docs/framework-backlog.md) | Now / Next / Later framework backlog |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
 | [`docs/feature-module-contract.md`](docs/feature-module-contract.md) | Feature module shape, maturity, adapter rules |
@@ -129,7 +132,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **011**  | Core boundary doc, content-driven route copy cleanup |
 | **012**  | Core API + feature module contract + extraction notes |
 | **013**  | Section prop decoupling + Core stability audit |
-| **014+** | Real contact delivery, gallery image pattern, etc. |
+| **014**  | Framework roadmap, starter freeze policy, backlog |
+| **015+** | Module maturity, contact/gallery contracts, real client fork, etc. |
 
 ## Contributing / handoff
 
