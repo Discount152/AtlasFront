@@ -36,7 +36,7 @@ Related: [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dr
 - **Metadata:** `buildPageMetadata`, `NEXT_PUBLIC_SITE_URL` integration
 - **Sitemap / robots:** Dynamic from config + `getServices()`
 - **Contact contract:** POST `/api/contact`, validation, honest 501 UI
-- **Docs:** Project direction, architecture, QA checklist, client setup trilogy (Sprint 007), this audit (Sprint 008)
+- **Docs:** Project direction, architecture, QA checklist, client setup trilogy (Sprint 007), audits + dry runs, **Core boundary** (Sprint 011)
 - **Deployment:** [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md)
 - **Assets:** [`assets-and-media.md`](assets-and-media.md) (gallery, favicon, OG conventions)
 - **Environment:** commented `.env.example` for `NEXT_PUBLIC_SITE_URL`
@@ -48,11 +48,10 @@ Related: [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dr
 Remaining gaps before scaling to many concurrent clients (not blockers for first fork):
 
 1. **Gallery real-image pattern** — Documented conventions exist; Core still uses placeholder regions until image `src` is wired
-2. **Per-service detail content** — Detail pages still use generic placeholder body in route file; extend `Service` type when needed
-3. **Page-level starter strings** — About eyebrow, service detail body, testimonials demo note live in `src/app/` (documented Sprint 010)
-4. **Optional nav feature flags** — Document how to hide team/testimonials from nav when client does not need them
-5. **Contact stub client communication** — One-pager snippet for SOW (partially covered in deployment runbook)
-6. **Default OG image in metadata** — Asset guide exists; per-client OG wiring still manual
+2. **Optional nav feature flags** — Document how to hide team/testimonials from nav when client does not need them
+3. **Contact stub client communication** — One-pager snippet for SOW (partially covered in deployment runbook)
+4. **Default OG image in metadata** — Asset guide exists; per-client OG wiring still manual
+5. **Generic hero eyebrows in routes** — Some pages still use section labels in route files (“Modules”, “People”); move to content if clients need to change them
 
 None of these block **starting** a client repo or **first deploy** with current docs.
 
@@ -115,7 +114,7 @@ AtlasFront is **template-ready for manual reuse** as a local service-business ma
 
 First hypothetical client dry run: [**Yes, with minor manual edits**](dry-runs/first-client-site-dry-run.md).
 
-First **real local fork** dry run (Sprint 010): [**Yes, with minor manual edits**](dry-runs/first-real-client-fork-dry-run.md)—config/content path validated; three route files need starter-string cleanup on client forks.
+First **real local fork** dry run (Sprint 010): [**Yes, with minor manual edits**](dry-runs/first-real-client-fork-dry-run.md)—config/content path validated. Sprint 011 fixed route-copy leaks ([`core-boundary.md`](core-boundary.md)).
 
 Proceed to real client forks using existing docs; address “needs minor improvement” items before scaling to many concurrent clients.
 

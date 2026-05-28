@@ -2,7 +2,7 @@
 
 Quick reference: **what to edit** when standing up a new client site from AtlasFront.
 
-For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md). For framework vs demo boundaries, see [`framework-vs-starter.md`](framework-vs-starter.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
+For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md). For Core vs starter boundaries, see [`core-boundary.md`](core-boundary.md) and [`framework-vs-starter.md`](framework-vs-starter.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
 
 ## Edit this for a new client
 
@@ -17,12 +17,12 @@ For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md)
 | SEO defaults | `src/config/seo.config.ts` |
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
 | Homepage copy | `src/content/pages/home.content.ts` |
-| About page copy | `src/content/pages/about.content.ts` |
-| Services page framing | `src/content/pages/services.content.ts` |
-| Service line items | `src/content/services/services.content.ts` |
+| About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
+| Services page framing + detail labels | `src/content/pages/services.content.ts` — `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
+| Service line items + detail body | `src/content/services/services.content.ts` — `detailBody` per service |
 | Gallery page + items | `src/content/gallery/gallery.content.ts` |
 | FAQ page + items | `src/content/faqs/faqs.content.ts` |
-| Testimonials page intro | `src/content/pages/testimonials.content.ts` |
+| Testimonials page intro + disclaimer | `src/content/pages/testimonials.content.ts` — `disclaimerBadge`, `disclaimerText` |
 | Testimonial records | `src/content/testimonials/testimonials.content.ts` |
 | Team page intro | `src/content/pages/team.content.ts` |
 | Team member records | `src/content/team/team.content.ts` |
@@ -31,19 +31,18 @@ For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md)
 | Terms placeholder | `src/content/legal/terms.content.ts` |
 | Favicon, logos, OG images, static files | `public/` (see [`assets-and-media.md`](assets-and-media.md)) |
 
-## Page-level strings (starter scaffolding)
+## Route copy (Sprint 011 — content-driven)
 
-Some visible copy lives in **route files**, not content modules. After replacing `src/content/`, check these on a client fork:
+Sprint 010 fork leaks are **fixed in Core**. Client forks should edit content modules, not route files, for:
 
-| Visible issue | Edit |
-| ------------- | ---- |
-| About page eyebrow still says “AtlasFront” | `src/app/about/page.tsx` — change `eyebrow` prop or wire from `siteConfig.name` |
-| Service detail “What you get” body is generic starter text | `src/app/services/[slug]/page.tsx` |
-| Testimonials “Demo” badge + placeholder note | `src/app/testimonials/page.tsx` |
+| Need | Edit |
+| ---- | ---- |
+| About hero eyebrow | `about.content.ts` → `eyebrow` |
+| Service detail body | `services.content.ts` → `detailBody` per service |
+| Service detail section title + CTAs | `services.content.ts` (pages) → `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
+| Testimonials demo disclaimer | `testimonials.content.ts` (pages) → `disclaimerBadge`, `disclaimerText` |
 
-Prefer moving these into content modules in Core when improving the framework; on client forks, edit the route file directly.
-
-Validated in [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
+Some generic hero eyebrows (e.g. “Modules”, “People”) may still live in route files—move to page content if a client needs to change them. See [`core-boundary.md`](core-boundary.md).
 
 ## Safe customization areas
 

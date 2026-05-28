@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Container } from "@/components/layout/container";
 import { PageHeroSection } from "@/components/sections/page-hero-section";
+import { servicesPageContent } from "@/content/pages/services.content";
 import { defaultSeoConfig } from "@/config/seo.config";
 import { getServiceBySlug } from "@/features/services/data/get-service-by-slug";
 import { getServices } from "@/features/services/data/get-services";
@@ -64,20 +65,22 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       <PageHeroSection title={service.title} description={service.description} />
 
       <Card>
-        <h2 className="text-lg font-semibold text-foreground">What you get</h2>
-        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          Sprint 002 uses static TypeScript content for this service. Replace
-          copy per client, or swap the data helper for a CMS adapter when that
-          module ships.
-        </p>
+        <h2 className="text-lg font-semibold text-foreground">
+          {servicesPageContent.detailSectionTitle}
+        </h2>
+        {service.detailBody ? (
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            {service.detailBody}
+          </p>
+        ) : null}
       </Card>
 
       <div className="flex flex-col flex-wrap gap-3 sm:flex-row">
         <Button href="/contact" variant="primary" className="w-full sm:w-auto">
-          Book this engagement
+          {servicesPageContent.detailPrimaryCtaLabel}
         </Button>
         <Button href="/services" variant="outline" className="w-full sm:w-auto">
-          Back to services
+          {servicesPageContent.detailSecondaryCtaLabel}
         </Button>
       </div>
     </Container>

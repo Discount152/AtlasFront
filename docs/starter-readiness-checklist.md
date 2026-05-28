@@ -67,7 +67,7 @@ Related: [`client-site-setup.md`](client-site-setup.md), [`template-readiness-au
 - [ ] Contact delivery status documented: **stub only**, no email provider
 - [ ] Client informed that legal copy must be replaced before production launch
 - [ ] Manual fork path reviewed ([`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md))
-- [ ] Page-level starter strings checked on client fork (about, service detail, testimonials)
+- [ ] [`core-boundary.md`](core-boundary.md) reviewed for fork vs Core edits
 
 ---
 

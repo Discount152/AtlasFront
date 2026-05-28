@@ -59,11 +59,12 @@ export default function TestimonialsPage() {
       />
 
       <p className="text-xs text-muted-foreground">
-        <Badge variant="dashed" className="mr-2 align-middle">
-          Demo
-        </Badge>
-        Quotes are placeholder fiction for the starter—not verified
-        endorsements.
+        {testimonialsPageContent.disclaimerBadge ? (
+          <Badge variant="dashed" className="mr-2 align-middle">
+            {testimonialsPageContent.disclaimerBadge}
+          </Badge>
+        ) : null}
+        {testimonialsPageContent.disclaimerText}
       </p>
     </Container>
   );

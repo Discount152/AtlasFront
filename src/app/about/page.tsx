@@ -15,7 +15,7 @@ export default function AboutPage() {
   return (
     <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="AtlasFront"
+        eyebrow={aboutContent.eyebrow}
         title={aboutContent.title}
         description={aboutContent.intro}
       />
