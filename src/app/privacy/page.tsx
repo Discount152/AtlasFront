@@ -1,4 +1,5 @@
 import { PageHeroSection } from "@/components/sections/page-hero-section";
+import { Container } from "@/components/layout/container";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { privacyContent } from "@/content/legal/privacy.content";
@@ -12,7 +13,7 @@ export const metadata = buildPageMetadata({
 
 export default function PrivacyPage() {
   return (
-    <div className="mx-auto max-w-3xl space-y-10 px-4 py-12 sm:px-6 sm:py-16">
+    <Container size="narrow" className="space-y-10 py-12 sm:py-16">
       <PageHeroSection
         eyebrow="Legal (demo)"
         title={privacyContent.title}
@@ -24,7 +25,7 @@ export default function PrivacyPage() {
           Last updated {privacyContent.lastUpdated}
         </p>
         <p className="text-sm text-foreground">{privacyContent.disclaimer}</p>
-        <Badge className="border-dashed">Placeholder policy</Badge>
+        <Badge variant="dashed">Placeholder policy</Badge>
       </Card>
 
       <div className="space-y-8">
@@ -47,6 +48,6 @@ export default function PrivacyPage() {
       </ul>
 
       <p className="text-sm text-muted-foreground">{privacyContent.closing}</p>
-    </div>
+    </Container>
   );
 }

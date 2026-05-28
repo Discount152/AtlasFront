@@ -15,13 +15,20 @@ AtlasFront is organized as a **layered system** (see [`project-direction.md`](pr
 
 **Layers 2–4 are documented, not implemented.** Current code and sprints should stay focused on Layer 1 without blocking future extraction.
 
+### Layer 1 layout conventions (Sprint 005)
+
+- **`Container`** — page width + horizontal padding; marketing routes wrap main content in `<Container className="space-y-12 py-12 sm:py-16">`.
+- **`Section`** — full-width homepage bands (`spacing`, `tone`); pairs with inner `Container`.
+- **`PageHeroSection`** — inner-page headers; **`MarketingCtaSection`** — bottom CTAs.
+- Reusable UI uses **semantic tokens** only (see `docs/design-system.md`).
+
 ## Folder purposes
 
 | Area                                | Role                                                                                 |
 | ----------------------------------- | ------------------------------------------------------------------------------------ |
 | `src/app`                           | App Router routes: marketing, legal (`/privacy`, `/terms`), `not-found`              |
 | `src/components/ui`                 | Minimal shared primitives (`Button`, `Card`, `Badge`) reused across routes           |
-| `src/components/layout`             | Header, footer (`footer.config.ts` for explore + legal links)                        |
+| `src/components/layout`             | Header, footer, **`Container`**, **`Section`** (Sprint 005 layout primitives)      |
 | `src/components/sections`           | Homepage sections, `PageHeroSection`, `MarketingCtaSection` (thin reuse only)        |
 | `src/features/<feature>/components` | Feature-specific UI (e.g. `ContactForm` under `features/contact`)                    |
 | `src/features/<feature>/data`       | Thin getters reading `src/content`                                                   |

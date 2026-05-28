@@ -1,4 +1,6 @@
 import type { HomeHero } from "@/content/pages/home.content";
+import { Container } from "@/components/layout/container";
+import { Section } from "@/components/layout/section";
 import { cn } from "@/lib/cn";
 
 type HeroSectionProps = {
@@ -6,15 +8,11 @@ type HeroSectionProps = {
   className?: string;
 };
 
+/** Homepage hero — full-width band; marketing pages use `PageHeroSection` instead. */
 export function HeroSection({ hero, className }: HeroSectionProps) {
   return (
-    <section
-      className={cn(
-        "border-b border-border bg-surface px-4 py-16 sm:px-6 sm:py-24",
-        className,
-      )}
-    >
-      <div className="mx-auto max-w-3xl space-y-6 text-center sm:text-left">
+    <Section spacing="lg" tone="elevated" className={cn(className)}>
+      <Container size="narrow" className="space-y-6 text-center sm:text-left">
         <p className="text-sm font-medium uppercase tracking-wide text-primary">
           {hero.eyebrow}
         </p>
@@ -24,7 +22,7 @@ export function HeroSection({ hero, className }: HeroSectionProps) {
         <p className="text-pretty text-lg text-muted-foreground sm:text-xl">
           {hero.subtitle}
         </p>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

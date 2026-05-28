@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { Container } from "@/components/layout/container";
+import { PageHeroSection } from "@/components/sections/page-hero-section";
 import { defaultSeoConfig } from "@/config/seo.config";
 import { getServiceBySlug } from "@/features/services/data/get-service-by-slug";
 import { getServices } from "@/features/services/data/get-services";
@@ -46,7 +48,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
   }
 
   return (
-    <div className="mx-auto max-w-3xl space-y-10 px-4 py-12 sm:px-6 sm:py-16">
+    <Container size="narrow" className="space-y-10 py-12 sm:py-16">
       <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
         <ol className="flex flex-wrap gap-2">
           <li>
@@ -59,12 +61,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         </ol>
       </nav>
 
-      <header className="space-y-4">
-        <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-          {service.title}
-        </h1>
-        <p className="text-lg text-muted-foreground">{service.description}</p>
-      </header>
+      <PageHeroSection title={service.title} description={service.description} />
 
       <Card>
         <h2 className="text-lg font-semibold text-foreground">What you get</h2>
@@ -83,6 +80,6 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           Back to services
         </Button>
       </div>
-    </div>
+    </Container>
   );
 }

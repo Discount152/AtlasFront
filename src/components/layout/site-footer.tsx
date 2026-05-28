@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { footerExploreLinks, footerLegalLinks } from "@/config/footer.config";
 import { siteConfig } from "@/config/site.config";
+import { Container } from "@/components/layout/container";
 import { cn } from "@/lib/cn";
 
 type SiteFooterProps = {
@@ -15,7 +16,7 @@ export function SiteFooter({ className }: SiteFooterProps) {
         className,
       )}
     >
-      <div className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6">
+      <Container className="flex flex-col gap-6 py-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} {siteConfig.name}.{" "}
@@ -63,7 +64,7 @@ export function SiteFooter({ className }: SiteFooterProps) {
             ))}
           </div>
         </nav>
-      </div>
+      </Container>
     </footer>
   );
 }

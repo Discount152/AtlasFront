@@ -1,5 +1,8 @@
 import { featuresConfig } from "@/config/features.config";
 import type { Service } from "@/features/services/types/service.types";
+import { Container } from "@/components/layout/container";
+import { Section } from "@/components/layout/section";
+import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/cn";
 
 type PlannedModulesSectionProps = {
@@ -37,13 +40,8 @@ export function PlannedModulesSection({
   ).filter(([, enabled]) => !enabled);
 
   return (
-    <section
-      className={cn(
-        "border-y border-border bg-surface-muted/40 px-4 py-16 sm:px-6 sm:py-20",
-        className,
-      )}
-    >
-      <div className="mx-auto max-w-5xl space-y-10">
+    <Section spacing="lg" tone="muted" className={cn(className)}>
+      <Container className="space-y-10">
         <div className="max-w-3xl space-y-3">
           <h2 className="text-3xl font-semibold tracking-tight text-foreground">
             {title}
@@ -51,7 +49,7 @@ export function PlannedModulesSection({
           <p className="text-lg text-muted-foreground">{description}</p>
         </div>
         <div className="grid gap-8 lg:grid-cols-2">
-          <div className="space-y-4 rounded-xl border border-border bg-surface p-6">
+          <Card className="space-y-4">
             <h3 className="text-sm font-semibold uppercase tracking-wide text-primary">
               Active in roadmap
             </h3>
@@ -66,8 +64,8 @@ export function PlannedModulesSection({
                 </li>
               ))}
             </ul>
-          </div>
-          <div className="space-y-4 rounded-xl border border-border bg-surface p-6">
+          </Card>
+          <Card className="space-y-4">
             <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
               Reserved for later sprints
             </h3>
@@ -82,9 +80,9 @@ export function PlannedModulesSection({
                 </li>
               ))}
             </ul>
-          </div>
+          </Card>
         </div>
-        <div className="rounded-xl border border-dashed border-border-strong bg-surface-elevated p-6">
+        <Card className="border-dashed border-border-strong bg-surface-elevated">
           <h3 className="text-sm font-semibold text-foreground">
             Services module preview (data helpers)
           </h3>
@@ -101,8 +99,8 @@ export function PlannedModulesSection({
               </li>
             ))}
           </ul>
-        </div>
-      </div>
-    </section>
+        </Card>
+      </Container>
+    </Section>
   );
 }

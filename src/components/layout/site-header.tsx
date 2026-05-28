@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { navigationItems } from "@/config/navigation.config";
 import { siteConfig } from "@/config/site.config";
+import { Container } from "@/components/layout/container";
 import { cn } from "@/lib/cn";
 
 type SiteHeaderProps = {
@@ -15,7 +16,7 @@ export function SiteHeader({ className }: SiteHeaderProps) {
         className,
       )}
     >
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
+      <Container className="flex flex-wrap items-center justify-between gap-4 py-4">
         <Link
           href="/"
           className="text-lg font-semibold tracking-tight text-foreground"
@@ -36,7 +37,7 @@ export function SiteHeader({ className }: SiteHeaderProps) {
             ))}
           </ul>
         </nav>
-      </div>
+      </Container>
     </header>
   );
 }

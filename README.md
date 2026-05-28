@@ -4,9 +4,11 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 004 — complete.** Adds manual QA expectations (`docs/qa-checklist.md`), a **`POST /api/contact` stub** that returns **501** with `CONTACT_DELIVERY_NOT_CONFIGURED` (no email, no providers, no secrets), `ContactForm` wired to that endpoint with honest “not configured” messaging, **`src/app/sitemap.ts`** and **`src/app/robots.ts`** using `siteConfig.url` / `NEXT_PUBLIC_SITE_URL`, and doc updates for delivery readiness. No new npm dependencies.
+**Sprint 005 — complete.** Layer 1 polish: shared **`Container`** + **`Section`** layout primitives, consistent **`PageHeroSection`** / **`MarketingCtaSection`** usage across marketing routes, **`Badge`** variant support, homepage sections refactored onto layout primitives, semantic token audit (no raw palette classes in reusable UI), and doc updates for design-system expectations.
 
-**Sprint 003 — shipped earlier:** `/testimonials`, `/team`, `/privacy`, `/terms` (TypeScript legal placeholders, not MDX), shared `PageHeroSection` + `MarketingCtaSection`, `footer.config.ts`, and `ContactForm` under `src/features/contact/components/`.
+**Sprint 004 — shipped earlier:** contact API stub, sitemap/robots, QA checklist, delivery-readiness docs.
+
+**Sprint 004B — shipped earlier:** canonical **`docs/project-direction.md`** strategic roadmap.
 
 ## Stack
 
@@ -61,7 +63,7 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 ## High-level structure
 
 - `src/app` — all marketing + legal routes
-- `src/components/layout` — header, footer (footer reads `footer.config.ts`)
+- `src/components/layout` — header, footer, **`Container`**, **`Section`**
 - `src/components/sections` — homepage sections, `PageHeroSection`, `MarketingCtaSection`
 - `src/components/ui` — `Button`, `Card`, `Badge`
 - `src/config` — site, navigation, footer links, theme, SEO, features
@@ -94,7 +96,9 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **002**  | GitHub sync, core marketing routes, primitives, metadata         |
 | **003**  | Testimonials, team, legal placeholders, nav/footer, arch cleanup |
 | **004**  | Contact API stub, sitemap + robots, QA checklist, URL consistency docs |
-| **005+** | Real contact delivery, analytics, SEO hardening, MDX/legal workflow, etc. |
+| **004B** | Canonical project direction roadmap (`docs/project-direction.md`) |
+| **005**  | Design system polish — layout primitives, section reuse, token audit |
+| **006+** | Real contact delivery, repeatability prep, analytics, etc. |
 
 ## Contributing / handoff
 

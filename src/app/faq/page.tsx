@@ -1,6 +1,7 @@
 import { faqPageContent } from "@/content/faqs/faqs.content";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { Container } from "@/components/layout/container";
+import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
+import { PageHeroSection } from "@/components/sections/page-hero-section";
 import { getFaqs } from "@/features/faq/data/get-faqs";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -14,14 +15,12 @@ export default function FaqPage() {
   const items = getFaqs();
 
   return (
-    <div className="mx-auto max-w-3xl space-y-12 px-4 py-12 sm:px-6 sm:py-16">
-      <header className="space-y-4">
-        <Badge>Answers</Badge>
-        <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-          {faqPageContent.title}
-        </h1>
-        <p className="text-lg text-muted-foreground">{faqPageContent.intro}</p>
-      </header>
+    <Container size="narrow" className="space-y-12 py-12 sm:py-16">
+      <PageHeroSection
+        eyebrow="Answers"
+        title={faqPageContent.title}
+        description={faqPageContent.intro}
+      />
 
       <section aria-labelledby="faq-list-heading">
         <h2 id="faq-list-heading" className="sr-only">
@@ -52,28 +51,18 @@ export default function FaqPage() {
         </div>
       </section>
 
-      <section
-        className="rounded-2xl border border-border bg-surface-muted/40 p-8"
-        aria-labelledby="faq-cta-heading"
-      >
-        <div className="space-y-4">
-          <h2
-            id="faq-cta-heading"
-            className="text-xl font-semibold text-foreground"
-          >
-            {faqPageContent.ctaTitle}
-          </h2>
-          <p className="text-muted-foreground">{faqPageContent.ctaBody}</p>
-          <Button href="/contact" variant="primary">
-            Contact
-          </Button>
-        </div>
-      </section>
+      <MarketingCtaSection
+        layout="stack"
+        titleId="faq-cta-heading"
+        title={faqPageContent.ctaTitle}
+        body={faqPageContent.ctaBody}
+        ctaHref="/contact"
+        ctaLabel="Contact"
+      />
 
       <p className="text-xs text-muted-foreground">
-        FAQs use the native details/summary pattern—no extra client bundle for
-        Sprint 002.
+        FAQs use the native details/summary pattern—no extra client bundle.
       </p>
-    </div>
+    </Container>
   );
 }
