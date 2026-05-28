@@ -2,7 +2,7 @@
 
 How the **starter/reference website** in this repo should be treated going forward.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`core-boundary.md`](core-boundary.md), [`framework-backlog.md`](framework-backlog.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`core-boundary.md`](core-boundary.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 ---
 
@@ -107,9 +107,11 @@ These exceptions fix **framework or repeatability** issues—they are not licens
 | --- | --- |
 | [`framework-roadmap.md`](framework-roadmap.md) | What to build next at framework level |
 | [`framework-backlog.md`](framework-backlog.md) | Prioritized backlog |
+| [`module-governance.md`](module-governance.md) | Work classification and advancement rules |
+| [`sprint-decision-checklist.md`](sprint-decision-checklist.md) | Pre-sprint gate |
 | [`core-boundary.md`](core-boundary.md) | Where client vs Core edits go |
 | [`starter-readiness-checklist.md`](starter-readiness-checklist.md) | Pre-fork sign-off |
 
 ---
 
-*Starter freeze policy version: Sprint 014.*
+*Starter freeze policy version: Sprint 017.*

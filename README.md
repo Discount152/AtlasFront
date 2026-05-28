@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 016 — complete.** Gallery module image pattern: `GalleryImage` type, `GalleryCard`/`GalleryGrid` components, route uses feature components.
+**Sprint 017 — complete.** Module governance, sprint decision checklist, implementation rules—framework growth criteria without new features.
 
-**Sprint 015 — shipped earlier:** feature module maturity audit + checklist.
+**Sprint 016 — shipped earlier:** gallery module image pattern + feature components.
 
 ## Stack
 
@@ -84,6 +84,9 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/framework-backlog.md`](docs/framework-backlog.md) | Now / Next / Later framework backlog |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
+| [`docs/module-governance.md`](docs/module-governance.md) | How Core, modules, starter, and platform work are classified |
+| [`docs/sprint-decision-checklist.md`](docs/sprint-decision-checklist.md) | Pre-sprint green-light checklist |
+| [`docs/implementation-rules.md`](docs/implementation-rules.md) | Code, integration, and verification rules for implementation sprints |
 | [`docs/feature-module-contract.md`](docs/feature-module-contract.md) | Feature module shape, maturity, adapter rules |
 | [`docs/feature-module-maturity-audit.md`](docs/feature-module-maturity-audit.md) | Sprint 015 module maturity audit (levels, gaps, order) |
 | [`docs/module-maturity-checklist.md`](docs/module-maturity-checklist.md) | Reusable checklist for module audits |
@@ -137,8 +140,9 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **014**  | Framework roadmap, starter freeze policy, backlog |
 | **015**  | Feature module maturity audit + checklist |
 | **016**  | Gallery module image pattern + feature components |
-| **017+** | Contact provider contract, real client fork, etc. |
+| **017**  | Module governance + sprint/implementation rules |
+| **018+** | Select via sprint decision checklist + backlog (not preset) |
 
 ## Contributing / handoff
 
-Use the sprint brief plus `docs/cursor-workflow.md` for scope and verification. Prefer small, explicit imports—no repository-wide barrel files.
+Use the sprint brief plus [`docs/cursor-workflow.md`](docs/cursor-workflow.md) for scope and verification. Before implementation sprints, run [`docs/sprint-decision-checklist.md`](docs/sprint-decision-checklist.md). Prefer small, explicit imports—no repository-wide barrel files.
