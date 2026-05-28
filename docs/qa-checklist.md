@@ -39,7 +39,23 @@ Click primary nav and footer links; confirm destinations match expectations.
 
 - Submit with empty required fields (browser should block submit when native validation is on).
 - Submit with sample valid data: expect a clear **not configured** message, not a success toast.
-- Confirm duplicate rapid submits do not stack requests awkwardly (submit disabled while pending).
+- Confirm duplicate rapid submits do not stack requests awkwardly (`fieldset` disabled + submit label changes to “Sending…”).
+- Confirm **`FormMessage`** appears with error tone for 501 responses.
+
+## Responsive smoke test (Sprint 006)
+
+At roughly **375px**, **768px**, and **1280px** widths, spot-check:
+
+- `/` — homepage bands stack/read cleanly
+- `/services` — service grid and CTA buttons
+- `/services/brand-positioning` — breadcrumb + action buttons
+- `/gallery` — image grid
+- `/faq` — details/summary and stacked CTA
+- `/contact` — two-column form layout stacks on narrow viewports
+- `/team` — member card grid
+- `/privacy` — legal readability
+
+Watch for horizontal scroll, cramped nav, or full-width CTA overflow. See typography/responsive notes in `docs/design-system.md`.
 
 ## SEO plumbing
 

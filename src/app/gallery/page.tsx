@@ -47,11 +47,11 @@ export default function GalleryPage() {
         ))}
       </ul>
 
-      <div className="flex flex-wrap gap-3">
-        <Button href="/contact" variant="primary">
+      <div className="flex flex-col flex-wrap gap-3 sm:flex-row">
+        <Button href="/contact" variant="primary" className="w-full sm:w-auto">
           Discuss a shoot
         </Button>
-        <Button href="/services" variant="outline">
+        <Button href="/services" variant="outline" className="w-full sm:w-auto">
           View services
         </Button>
       </div>

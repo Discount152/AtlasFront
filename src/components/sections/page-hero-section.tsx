@@ -21,7 +21,9 @@ export function PageHeroSection({
       <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
         {title}
       </h1>
-      <p className="max-w-3xl text-lg text-muted-foreground">{description}</p>
+      <p className="max-w-3xl text-lg leading-7 text-muted-foreground">
+        {description}
+      </p>
     </header>
   );
 }

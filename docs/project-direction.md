@@ -76,6 +76,8 @@ Focus on:
 
 **Sprint 005 (Phase 1):** shared layout primitives (`Container`, `Section`), consistent page heroes/CTAs, UI primitive audit—still no repeatability or automation layers.
 
+**Sprint 006 (Phase 1):** form primitives (`Label`, `Input`, `Textarea`, `FormMessage`), typography conventions, responsive/accessibility polish—contact delivery remains a stub.
+
 Do not overcomplicate this phase with advanced automation.
 
 ## Phase 2: Make it repeatable
