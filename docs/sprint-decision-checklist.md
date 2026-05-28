@@ -1,0 +1,102 @@
+# Sprint decision checklist
+
+Use **before writing or starting** a future AtlasFront engineering sprint prompt.
+
+Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+
+---
+
+## Sprint classification
+
+Check **one primary** category (secondary tags OK):
+
+- [ ] **Core framework work** — UI/layout/sections, tokens, metadata, shared utilities, Core docs
+- [ ] **Feature module work** — `src/features/<name>/` types, helpers, components
+- [ ] **Starter/reference validation** — route composition, demo content, fork baseline fixes
+- [ ] **Client-specific work** — belongs in a client fork, not Core (usually **stop**)
+- [ ] **Future platform work** — CMS, auth, generator, monorepo, automation (usually **defer**)
+- [ ] **Maintenance/automation work** — deps, CI, audits (Phase 3+ unless blocking build)
+
+---
+
+## Required questions
+
+Answer before green-lighting:
+
+1. **What reusable AtlasFront problem does this solve?**
+2. **Which module or Core area does it affect?**
+3. **Is this needed for framework reuse or only demo polish?**
+4. **Can this be documented before implemented?** (Governance/docs sprints may be docs-only.)
+5. **Does this require a real client need?** (If yes, is that need confirmed?)
+6. **Does this add dependencies?** (If yes, justify in sprint packet.)
+7. **Does this introduce provider lock-in?** (If yes, is provider chosen?)
+8. **Does this move us toward or away from the roadmap?** (See [`framework-roadmap.md`](framework-roadmap.md), [`project-direction.md`](project-direction.md).)
+
+---
+
+## Green-light criteria
+
+A sprint is **green-lit** if:
+
+- [ ] It improves **reuse** (Core stability, module maturity, fork/deploy repeatability)
+- [ ] It has **clear scope** (goal + tasks)
+- [ ] It has **clear non-goals** (explicit deferrals)
+- [ ] It **avoids unnecessary dependencies**
+- [ ] It **updates docs** when behavior or contracts change
+- [ ] It does **not blur** Core / feature / starter / client boundaries
+
+---
+
+## Red flags
+
+**Rewrite the sprint** if it:
+
+- Mainly makes the starter site prettier
+- Adds fake client content to the Core repo
+- Adds a provider before a provider decision doc
+- Adds a feature “because it might be useful someday”
+- Adds platform complexity too early (CMS, CLI, monorepo without trigger)
+- Touches many modules without one clear reason
+- Implements production capability without honest limitations in docs
+
+---
+
+## Required output (every future sprint)
+
+Every sprint handoff packet should include:
+
+| Section | Purpose |
+| ------- | ------- |
+| **Goal** | One-sentence framework outcome |
+| **Scope** | What is in |
+| **Non-goals** | What is explicitly out |
+| **Affected module/Core area** | e.g. gallery, contact, Core layout |
+| **Acceptance criteria** | Verifiable done state |
+| **Verification commands** | `pnpm lint`, `typecheck`, `build`, route smoke if code changes |
+| **Report-back format** | Structured completion summary |
+
+---
+
+## Selecting implementation candidates
+
+**Do not assume** the next sprint must be contact delivery, gallery polish, or starter redesign.
+
+Instead:
+
+1. Review [`framework-backlog.md`](framework-backlog.md) (Now / Next / Later).
+2. Run this checklist against candidate items.
+3. Pick **one** track with the strongest reuse benefit and clearest scope.
+4. Document provider/integration work as **contract-first** when applicable.
+
+Example **implementation candidates** (not automatic next steps):
+
+- Contact provider **contract decision** (design only — not delivery)
+- Header/footer config-coupling (Core boundary)
+- Core API stability review
+- Module component extraction when second consumer exists
+
+Use [`module-governance.md`](module-governance.md) for advancement and stop rules.
+
+---
+
+*Checklist version: Sprint 017.*

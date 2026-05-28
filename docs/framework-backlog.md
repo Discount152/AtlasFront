@@ -2,15 +2,31 @@
 
 Structured backlog for **AtlasFront framework/library** work. **Not implemented here**—tracking only.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 **Status key:** `done` | `active` | `planned` | `deferred` | `blocked`
 
 ---
 
+## Governance (Sprint 017)
+
+Framework process docs—**not implementation work**.
+
+| Item | Status | Reason | Blocked by | Trigger |
+| ---- | ------ | ------ | ---------- | ------- |
+| Module governance doc | done | Core/feature/starter/client/platform classification | — | Sprint 017 |
+| Sprint decision checklist | done | Pre-sprint green-light / red-flag gate | — | Sprint 017 |
+| Implementation rules | done | Code/integration/doc verification rules | — | Sprint 017 |
+| Provider contract governance | done | Contract-first rule in module-governance | — | Sprint 017 |
+| Module advancement process | done | module-maturity-checklist + governance §6 | — | Sprint 015–017 |
+
+**Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** below—not an assumed default.
+
+---
+
 ## Now
 
-Framework-focused items for the next 1–2 sprints after Sprint 016.
+Implementation **candidates** for upcoming sprints (select via sprint decision checklist—not automatic).
 
 | Item | Status | Reason | Blocked by | Trigger |
 | ---- | ------ | ------ | ---------- | ------- |
@@ -100,14 +116,16 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ## How to use this backlog
 
-1. Pick from **Now** for framework sprints (see [`framework-roadmap.md`](framework-roadmap.md) Option A–D).
-2. Use [`module-maturity-checklist.md`](module-maturity-checklist.md) before promoting a module level.
-3. Move items to **Next** when a client launch or fork forces them.
-4. Do **not** pull Parking Lot items without explicit product decision.
-5. Mark items `done` in sprint report-backs; update this file in the sprint that completes them.
+1. Run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) before starting a sprint.
+2. Pick from **Now** when checklist green-lights an item (see [`module-governance.md`](module-governance.md)).
+3. Use [`module-maturity-checklist.md`](module-maturity-checklist.md) before promoting a module level.
+4. Follow [`implementation-rules.md`](implementation-rules.md) during implementation sprints.
+5. Move items to **Next** when a client launch or fork forces them.
+6. Do **not** pull Parking Lot items without explicit product decision.
+7. Mark items `done` in sprint report-backs; update this file in the sprint that completes them.
 
-**Decision rule:** Improve a module when it increases AtlasFront reuse—not when it only makes the starter website prettier ([`feature-module-maturity-audit.md`](feature-module-maturity-audit.md)).
+**Decision rule:** Improve a module when it increases AtlasFront reuse—not when it only makes the starter website prettier ([`module-governance.md`](module-governance.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md)).
 
 ---
 
-*Framework backlog version: Sprint 016.*
+*Framework backlog version: Sprint 017.*

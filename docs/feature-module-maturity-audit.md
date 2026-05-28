@@ -2,7 +2,7 @@
 
 Sprint 015 audit of AtlasFront **feature modules** under `src/features/`—maturity levels, gaps, and prioritized improvement order.
 
-Related: [`feature-module-contract.md`](feature-module-contract.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
+Related: [`feature-module-contract.md`](feature-module-contract.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
 
 ---
 
@@ -230,23 +230,25 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 
 ## 6. Recommended module improvement order
 
-### Now (highest framework leverage)
+**Not automatic next sprints**—select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and [`framework-backlog.md`](framework-backlog.md).
 
-1. **Contact — provider contract decision** — Document env shape, error codes, adapter seam. Blocks production contact.
+### Now (highest framework leverage — candidates)
+
+1. **Contact — provider contract decision** — Document env shape, error codes, adapter seam (design only; delivery deferred).
 2. **Header/footer config-coupling** — Layout decoupling for Core extraction readiness.
 
 ### Next (when reuse or client demands)
 
 3. **Gallery — client assets** — Add `image` objects to content when `public/images/gallery/` files exist.
 4. **Services — optional `ServiceCard`** — Only if homepage or index needs shared card outside `/services` route.
-4. **Team — photo fields + card** — When client supplies headshots ([`assets-and-media.md`](assets-and-media.md)).
-5. **FAQ / testimonials — shared list components** — Only if embedded elsewhere (homepage, service detail).
+5. **Team — photo fields + card** — When client supplies headshots ([`assets-and-media.md`](assets-and-media.md)).
+6. **FAQ / testimonials — shared list components** — Only if embedded elsewhere (homepage, service detail).
 
 ### Later
 
-6. **CMS adapters** — Behind existing getters per module.
-7. **Level 4 packaging** — No module qualifies yet ([`package-extraction-notes.md`](package-extraction-notes.md)).
-8. **Contact hardening** — Rate limits, spam, CRM—after provider exists.
+7. **CMS adapters** — Behind existing getters per module.
+8. **Level 4 packaging** — No module qualifies yet ([`package-extraction-notes.md`](package-extraction-notes.md)).
+9. **Contact hardening** — Rate limits, spam, CRM—after provider exists.
 
 ---
 
@@ -261,7 +263,7 @@ Examples:
 - **Defer:** Prettier testimonial cards with no second consumer.
 - **Defer:** FAQ component extraction while single `/faq` route suffices.
 
-Align with [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Align with [`starter-freeze-policy.md`](starter-freeze-policy.md) and [`module-governance.md`](module-governance.md).
 
 ---
 

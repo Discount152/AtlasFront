@@ -2,7 +2,7 @@
 
 Reference for AtlasFront’s **reusable Core foundation**—what starter routes and client forks should import, extend, and keep generic.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`architecture.md`](architecture.md), [`design-system.md`](design-system.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`architecture.md`](architecture.md), [`design-system.md`](design-system.md).
 
 ---
 

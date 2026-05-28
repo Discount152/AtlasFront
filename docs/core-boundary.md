@@ -27,6 +27,8 @@ Sprint 014 added [`framework-roadmap.md`](framework-roadmap.md), [`starter-freez
 
 Sprint 015 added [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) and [`module-maturity-checklist.md`](module-maturity-checklist.md)—formal maturity pass on all six feature modules; module improvements driven by reuse, not demo polish.
 
+Sprint 017 added [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), and [`implementation-rules.md`](implementation-rules.md)—governance for Core vs module vs starter vs client work.
+
 ---
 
 ## 2. AtlasFront Core

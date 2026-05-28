@@ -2,7 +2,7 @@
 
 Roadmap for **AtlasFront as a reusable framework/library**—not for starter website polish.
 
-Related: [`project-direction.md`](project-direction.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
+Related: [`project-direction.md`](project-direction.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 ---
 
@@ -73,6 +73,7 @@ Phase 2 focus: manual fork path, boundaries, Core API clarity, module contracts�
 | Framework roadmap + starter freeze + backlog | Done | 014 |
 | Feature module maturity audit + checklist | Done | 015 |
 | Gallery module image pattern + components | Done | 016 |
+| Module governance + sprint/implementation rules | Done | 017 |
 
 The starter site has **done its job for this phase**: routing, tokens, sections, forms, metadata, deploy docs, and fork validation are proven.
 
@@ -169,19 +170,28 @@ When in doubt, check [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 ---
 
-## 9. Recommended next implementation sprint
+## 9. Choosing the next implementation sprint
 
-After Sprint 015, choose **one** implementation track—do not combine large tracks in a single sprint.
+After Sprint 017, **do not assume** a fixed next sprint (contact delivery, gallery polish, starter redesign).
 
-| Option | Focus | When to choose |
-| ------ | ----- | -------------- |
-| **A — Header/footer config-coupling** | Pass nav/footer data as props vs reading config inside layout components | Core extraction readiness; reduces layout ↔ config coupling |
-| **C — Contact module contract decision** | Provider choice, env shape, error codes—design doc + stub extension plan | First client needs working contact form |
-| **D — Gallery module contract decision** | `GalleryItem.src`, `<Image>` component, asset conventions in code | Portfolio-heavy client or module pattern validation |
+Instead:
 
-**Suggested default:** **Option C** (contact provider contract)—gallery image pattern complete (Sprint 016).
+1. Review [`framework-backlog.md`](framework-backlog.md) (Now / Next).
+2. Run [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+3. Apply [`module-governance.md`](module-governance.md) (starter gate, module advancement, provider rule).
+4. Choose **one** track with clear reuse benefit—do not combine large tracks in a single sprint.
 
-**Option D** ~~(gallery image pattern)~~ — **complete** (Sprint 016).
+### Example implementation candidates (not automatic)
+
+| Track | Focus | When checklist green-lights |
+| ----- | ----- | --------------------------- |
+| **A — Header/footer config-coupling** | Pass nav/footer data as props vs reading config inside layout | Core extraction readiness |
+| **C — Contact module contract decision** | Provider choice, env shape, error codes—**design doc only** | Real client needs contact; delivery still deferred until provider chosen |
+| **Core API stability review** | Docs vs code gap list | Any Core-touching need |
+
+**Completed tracks:** Option B (module maturity audit, Sprint 015); Option D (gallery image pattern, Sprint 016); Sprint 017 governance docs.
+
+Provider **implementation** (Resend, SendGrid, SMTP, etc.) remains deferred until contract decision + explicit sprint approval.
 
 ---
 
@@ -196,4 +206,4 @@ After Sprint 015, choose **one** implementation track—do not combine large tra
 
 ---
 
-*Framework roadmap version: Sprint 016.*
+*Framework roadmap version: Sprint 017.*

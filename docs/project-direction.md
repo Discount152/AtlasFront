@@ -96,11 +96,13 @@ Focus on:
 
 **Sprint 015 (Phase 2 module audit):** [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md)—classify all feature modules; prioritize improvements by reuse need, not demo polish.
 
+**Sprint 017 (Phase 2 governance):** [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md)—growth rules; future implementation sprints must pass the decision checklist.
+
 ### Framework-first priority (post–Sprint 011)
 
 After the starter/reference site validated the foundation, future work should prioritize **AtlasFront Core boundaries**, reusable module APIs, package/extraction readiness, and repeatable client setup—**not** polishing the demo website for its own sake.
 
-See [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), and [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) (Sprint 015).
+See [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-governance.md`](module-governance.md), and [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 Do not overcomplicate this phase with advanced automation.
 
