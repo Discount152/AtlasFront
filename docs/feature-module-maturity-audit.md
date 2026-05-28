@@ -2,7 +2,7 @@
 
 Sprint 015 audit of AtlasFront **feature modules** under `src/features/`—maturity levels, gaps, and prioritized improvement order.
 
-Related: [`feature-module-contract.md`](feature-module-contract.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
+Related: [`feature-module-contract.md`](feature-module-contract.md), [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
 
 ---
 
@@ -220,10 +220,11 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 | team | Yes | Optional photo fields |
 | contact | No | Provider + decoupled types |
 
-### Spot check (Sprint 015; contact types Sprint 021)
+### Spot check (Sprint 015; contact types Sprint 021; full audit Sprint 022)
 
 - No helpers import unrelated feature modules.
-- ~~`contact.types.ts` imports content for `typeof`~~ — **resolved Sprint 021**; explicit `ContactPageModel`.
+- ~~`contact.types.ts` imports content for `typeof`~~ — **resolved Sprint 021**.
+- **Sprint 022:** All six modules **Clean** — no `types/` → `@/content/` imports. See [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md).
 - Routes generally use helpers for records; page content imported for framing — correct.
 
 ---
