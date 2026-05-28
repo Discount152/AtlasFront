@@ -48,10 +48,11 @@ Related: [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dr
 Remaining gaps before scaling to many concurrent clients (not blockers for first fork):
 
 1. **Gallery real-image pattern** — Documented conventions exist; Core still uses placeholder regions until image `src` is wired
-2. **Per-service detail content** — Detail pages still use generic placeholder body; extend `Service` type when needed
-3. **Optional nav feature flags** — Document how to hide team/testimonials from nav when client does not need them
-4. **Contact stub client communication** — One-pager snippet for SOW (partially covered in deployment runbook)
-5. **Default OG image in metadata** — Asset guide exists; per-client OG wiring still manual
+2. **Per-service detail content** — Detail pages still use generic placeholder body in route file; extend `Service` type when needed
+3. **Page-level starter strings** — About eyebrow, service detail body, testimonials demo note live in `src/app/` (documented Sprint 010)
+4. **Optional nav feature flags** — Document how to hide team/testimonials from nav when client does not need them
+5. **Contact stub client communication** — One-pager snippet for SOW (partially covered in deployment runbook)
+6. **Default OG image in metadata** — Asset guide exists; per-client OG wiring still manual
 
 None of these block **starting** a client repo or **first deploy** with current docs.
 
@@ -113,6 +114,8 @@ Do **not** implement in Sprint 008—roadmap fuel only:
 AtlasFront is **template-ready for manual reuse** as a local service-business marketing starter, with **documented limitations**.
 
 First hypothetical client dry run: [**Yes, with minor manual edits**](dry-runs/first-client-site-dry-run.md).
+
+First **real local fork** dry run (Sprint 010): [**Yes, with minor manual edits**](dry-runs/first-real-client-fork-dry-run.md)—config/content path validated; three route files need starter-string cleanup on client forks.
 
 Proceed to real client forks using existing docs; address “needs minor improvement” items before scaling to many concurrent clients.
 

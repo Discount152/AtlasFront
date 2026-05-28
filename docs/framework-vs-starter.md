@@ -7,7 +7,7 @@ AtlasFront is **two things in one repo**:
 
 This split keeps client projects fast to launch without polluting reusable Core code with one-off business copy.
 
-Related: [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
+Related: [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
 
 ## Framework / library pieces
 
@@ -38,6 +38,8 @@ Proof-of-concept content and configuration for the sample business:
 | `src/config/` | `site.config.ts`, `navigation.config.ts`, … | Demo business identity and nav |
 | `public/` | Favicon, static images | Demo assets |
 | `src/app/*/page.tsx` | Route files | Compose framework + **starter** content (usually minimal logic) |
+
+Some route files still contain **hardcoded starter strings** (e.g. about page eyebrow, service detail placeholder body, testimonials demo note). These are starter scaffolding—not reusable framework API. Client forks must edit the route file or wait for a Core improvement that moves copy into content modules. See [`customization-map.md`](customization-map.md) and [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
 
 **When to change starter pieces:** anything **specific to one client**—name, services, testimonials, legal disclaimers, phone number, brand assets.
 
