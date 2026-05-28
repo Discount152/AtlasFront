@@ -4,9 +4,11 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 020 — complete.** Contact provider contract documented; delivery still 501 stub; no provider selected.
+**Sprint 023 — complete.** Phase 1 exit review + repeatability readiness gate. AtlasFront is transitioning from foundation work toward **controlled Phase 2 repeatability validation** (client-fork readiness)—not package extraction or new feature implementation.
 
-**Sprint 019 — shipped earlier:** Core API stability review + public usage matrix.
+**Sprint 022 — shipped earlier:** Feature content boundary audit (all six modules Clean).
+
+**Contact delivery:** Still 501 stub; no provider selected. See [`docs/contact-provider-contract.md`](docs/contact-provider-contract.md).
 
 ## AtlasFront API stability
 
@@ -119,6 +121,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/deployment-runbook.md`](docs/deployment-runbook.md) | Deploy env, hosting, post-deploy QA |
 | [`docs/first-deploy-checklist.md`](docs/first-deploy-checklist.md) | First production deploy tick-list |
 | [`docs/assets-and-media.md`](docs/assets-and-media.md) | Gallery, favicon, OG asset conventions |
+| [`docs/phase-1-exit-review.md`](docs/phase-1-exit-review.md) | Phase 1 foundation completion assessment |
+| [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md) | Pre–client-fork readiness gate (Phase 2) |
 
 **Client-specific work** usually lives in `src/content/`, `src/config/`, and `public/`. **Framework improvements** live in `src/components/`, `src/features/`, `src/lib/`, and `src/styles/`.
 
@@ -160,7 +164,10 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **018**  | Header/footer config boundary + prop injection |
 | **019**  | Core API stability review + public usage matrix |
 | **020**  | Contact provider contract (no implementation) |
-| **021+** | Select via sprint decision checklist + backlog |
+| **021**  | Contact content type decoupling |
+| **022**  | Feature content boundary audit |
+| **023**  | Phase 1 exit review + repeatability readiness gate |
+| **024+** | Select via sprint decision checklist + backlog |
 
 ## Contributing / handoff
 

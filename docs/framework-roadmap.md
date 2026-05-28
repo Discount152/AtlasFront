@@ -2,7 +2,7 @@
 
 Roadmap for **AtlasFront as a reusable framework/library**—not for starter website polish.
 
-Related: [`project-direction.md`](project-direction.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
+Related: [`project-direction.md`](project-direction.md), [`phase-1-exit-review.md`](phase-1-exit-review.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 ---
 
@@ -42,12 +42,14 @@ AtlasFront is between:
 
 | Phase | Status |
 | ----- | ------ |
-| **Phase 1 — Build the foundation** | Largely complete (Sprints 001–006) |
-| **Phase 2 — Make it repeatable** | In progress (Sprints 007–014) |
+| **Phase 1 — Build the foundation** | **Mostly complete and documented** (Sprints 001–022; exit review Sprint 023) |
+| **Phase 2 — Make it repeatable** | **Next controlled focus** — validation via client-fork readiness (Sprints 007–023 groundwork; not complete) |
 | Phase 3 — Maintenance systems | Documented, not implemented |
 | Phase 4 — AI-assisted automation | Documented, not implemented |
 
-Phase 2 focus: manual fork path, boundaries, Core API clarity, module contracts—**without** generator, monorepo, or package extraction yet.
+Phase 1 foundation is mostly complete and documented. **Phase 2 repeatability validation** is the next controlled focus—manual fork path, boundaries, Core API clarity, module contracts—**without** generator, monorepo, or package extraction yet.
+
+See [`phase-1-exit-review.md`](phase-1-exit-review.md) and [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md).
 
 ---
 
@@ -75,6 +77,11 @@ Phase 2 focus: manual fork path, boundaries, Core API clarity, module contracts�
 | Gallery module image pattern + components | Done | 016 |
 | Module governance + sprint/implementation rules | Done | 017 |
 | Header/footer config boundary + prop injection | Done | 018 |
+| Core API stability review + public usage matrix | Done | 019 |
+| Contact provider contract (no delivery) | Done | 020 |
+| Contact content type decoupling | Done | 021 |
+| Feature content boundary audit | Done | 022 |
+| Phase 1 exit review + repeatability gate | Done | 023 |
 
 The starter site has **done its job for this phase**: routing, tokens, sections, forms, metadata, deploy docs, and fork validation are proven.
 
@@ -207,4 +214,4 @@ Provider **implementation** (Resend, SendGrid, SMTP, etc.) remains deferred unti
 
 ---
 
-*Framework roadmap version: Sprint 018.*
+*Framework roadmap version: Sprint 023.*
