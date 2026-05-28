@@ -2,7 +2,7 @@
 
 Honest assessment of AtlasFront as a **manual client starter template** (Sprint 008).
 
-Related: [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md).
+Related: [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md).
 
 ---
 
@@ -20,7 +20,7 @@ Related: [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dr
 | Contact flow | UI + 501 stub; no delivery | 3 |
 | Responsive behavior | QA documented; mobile CTA patterns | 4 |
 | Documentation | Setup, map, boundary, QA, dry run | 5 |
-| Deployment readiness | Generic; env documented lightly | 3 |
+| Deployment readiness | Generic; **runbook added Sprint 009** | 4 |
 
 **Overall:** Suitable as a **starting point** for local service-business marketing sites with documented caveats.
 
@@ -37,23 +37,23 @@ Related: [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dr
 - **Sitemap / robots:** Dynamic from config + `getServices()`
 - **Contact contract:** POST `/api/contact`, validation, honest 501 UI
 - **Docs:** Project direction, architecture, QA checklist, client setup trilogy (Sprint 007), this audit (Sprint 008)
-- **Verification:** lint, typecheck, build scripts
+- **Deployment:** [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md)
+- **Assets:** [`assets-and-media.md`](assets-and-media.md) (gallery, favicon, OG conventions)
+- **Environment:** commented `.env.example` for `NEXT_PUBLIC_SITE_URL`
 
 ---
 
 ## Needs minor improvement
 
-Small gaps before **first paid client handoff** (documentation or polish—not new features):
+Remaining gaps before scaling to many concurrent clients (not blockers for first fork):
 
-1. **Deployment runbook** — Add platform-specific deploy + env checklist (Vercel or host of choice)
-2. **`.env.example` comments** — Explain production URL impact on OG, sitemap, robots
-3. **Gallery assets** — Document recommended image sizes/formats and how to replace placeholder regions
-4. **Favicon / OG defaults** — Checklist for replacing Next default assets in `public/` and metadata
-5. **Contact stub client communication** — One-pager snippet for SOW: “form captures intent; email delivery Phase X”
-6. **Optional page toggles** — Document how to hide team/testimonials from nav when client does not need them (config-only)
-7. **Service detail body** — Detail pages still use generic “Sprint 002” placeholder body; clients need per-service content fields or MDX later
+1. **Gallery real-image pattern** — Documented conventions exist; Core still uses placeholder regions until image `src` is wired
+2. **Per-service detail content** — Detail pages still use generic placeholder body; extend `Service` type when needed
+3. **Optional nav feature flags** — Document how to hide team/testimonials from nav when client does not need them
+4. **Contact stub client communication** — One-pager snippet for SOW (partially covered in deployment runbook)
+5. **Default OG image in metadata** — Asset guide exists; per-client OG wiring still manual
 
-None of these block **starting** a client repo.
+None of these block **starting** a client repo or **first deploy** with current docs.
 
 ---
 
@@ -98,16 +98,13 @@ Correctly **out of Core** today:
 
 Do **not** implement in Sprint 008—roadmap fuel only:
 
-1. **Deployment + env runbook** (highest leverage for real client)
-2. **Gallery real-image pattern** (Image component + content field for `src`)
-3. **Per-service detail content** (extend `Service` type with optional long body / features list)
-4. **`.env.example` documentation** (production URL, future contact secrets placeholder comments)
-5. **Optional nav feature flags** (hide team/testimonials without deleting routes)
-6. **Contact delivery sprint** (env-gated provider—after dry-run validation)
-7. **Favicon/OG starter assets** (documented swap procedure)
-8. **Case study route template** (optional module for portfolio-heavy clients)
-9. **Client handoff PDF/checklist export** (optional; starter-readiness checklist may suffice)
-10. **Light generator sketch** (Phase 2—only after 2–3 manual client forks)
+1. **Gallery real-image pattern** (Image component + content `src` field)
+2. **Per-service detail content** (extend `Service` type with optional long body / features list)
+3. **Optional nav feature flags** (hide team/testimonials without deleting routes)
+4. **Contact delivery sprint** (env-gated provider—after first real client fork)
+5. **Case study route template** (optional module for portfolio-heavy clients)
+6. **Client handoff PDF/checklist export** (optional; existing checklists may suffice)
+7. **Light generator sketch** (Phase 2—only after 2–3 manual client forks)
 
 ---
 
@@ -121,4 +118,4 @@ Proceed to real client forks using existing docs; address “needs minor improve
 
 ---
 
-*Audit date: Sprint 008. Refresh after major Core changes or first real client fork.*
+*Audit date: Sprint 008 (updated Sprint 009 for deployment/asset docs). Refresh after major Core changes or first real client fork.*

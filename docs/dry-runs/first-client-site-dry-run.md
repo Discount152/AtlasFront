@@ -136,8 +136,7 @@ Honest blockers for a **production** Northstar launch (not for starting the proj
 1. **Legal copy** — privacy/terms are demo placeholders; cannot go live without professional review.
 2. **Contact delivery** — form returns 501; no email/CRM until a future delivery sprint (client must use phone/email prominently or accept stub during build phase).
 3. **Gallery images** — placeholder image regions only; real before/after photos must be supplied and wired (content + `public/` or future asset workflow).
-4. **Manual process** — no generator; team must follow [`client-site-setup.md`](../client-site-setup.md) without skipping steps.
-5. **Deployment runbook** — hosting steps are generic (install/build/deploy); no AtlasFront-specific deploy doc yet (minor gap, not a hard blocker).
+4. **Manual process** — no generator; team must follow [`client-site-setup.md`](../client-site-setup.md) and [`deployment-runbook.md`](../deployment-runbook.md).
 
 **Not blockers for starting the build:** CMS, booking, ecommerce, auth, analytics—all correctly out of scope.
 
@@ -145,11 +144,8 @@ Honest blockers for a **production** Northstar launch (not for starting the proj
 
 ## Nice-to-haves
 
-- Deployment platform guide (e.g. Vercel env + domain checklist)
-- `.env.example` comments explaining production URL requirements
-- Gallery: real `<Image>` pattern with documented asset conventions
-- Optional “team page off” nav pattern documented when client has no team
-- Favicon/OG asset checklist in setup guide
+- Gallery: real `<Image>` pattern with content `src` field (conventions in [`assets-and-media.md`](../assets-and-media.md))
+- Optional “team page off” nav pattern when client has no team
 - Contact delivery (future sprint)—Resend/SMTP with env flag
 - Case-study route template for deep before/after stories
 - Lightbox for gallery (future module)

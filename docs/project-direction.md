@@ -82,6 +82,8 @@ Focus on:
 
 **Sprint 008 (Phase 2 validation):** first client dry run, [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md)—confirms manual reuse works with documented caveats.
 
+**Sprint 009 (Phase 2 deploy readiness):** [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), commented `.env.example`.
+
 Do not overcomplicate this phase with advanced automation.
 
 ## Phase 2: Make it repeatable

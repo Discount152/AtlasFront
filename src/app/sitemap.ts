@@ -15,6 +15,7 @@ const STATIC_PATHS = [
   "/terms",
 ] as const;
 
+/** Sitemap URLs use `siteConfig.url` (`NEXT_PUBLIC_SITE_URL`). Rebuild after changing production origin. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteConfig.url.replace(/\/$/, "");
   const lastModified = new Date();
