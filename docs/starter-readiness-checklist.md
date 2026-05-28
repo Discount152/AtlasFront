@@ -2,7 +2,9 @@
 
 Use before declaring AtlasFront ready for a **new client fork** or before tagging a **starter release**.
 
-Related: [`client-site-setup.md`](client-site-setup.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`qa-checklist.md`](qa-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
+Run the full [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) before a real client fork—this checklist covers technical/content readiness; the gate covers Phase 2 acceptance of limitations and fork rules.
+
+Related: [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`qa-checklist.md`](qa-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
 
 ---
 
@@ -91,4 +93,4 @@ When adapting for a specific client, also complete:
 
 ---
 
-*Checklist version: Sprint 008.*
+*Checklist version: Sprint 023.*

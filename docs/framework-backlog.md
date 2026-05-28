@@ -20,6 +20,7 @@ Framework process docs—**not implementation work**.
 | Provider contract governance | done | Contract-first rule in module-governance | — | Sprint 017 |
 | Module advancement process | done | module-maturity-checklist + governance §6 | — | Sprint 015–017 |
 | Feature content boundary audit | done | All modules audited; refactor ledger | — | Sprint 022 |
+| Phase 1 exit review + repeatability readiness gate | done | Foundation gate + fork checklist | — | Sprint 023 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** below—not an assumed default.
 
@@ -58,7 +59,8 @@ After Now items or when a **client launch** forces priority.
 | Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
 | Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
 | Favicon/OG asset baseline in starter | deferred | Deploy readiness | Asset supply | Client fork or launch sprint |
-| First **real** client fork (not dry run) | planned | Validate repeatability in prod | Client commitment | Business decision |
+| First **real** client fork (not dry run) | planned | Validate repeatability in prod | Client commitment + repeatability gate | Business decision; see [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
+| Controlled client fork validation sprint | planned | Documented fork path proof in realistic context | Client or realistic scenario commitment | Repeatability gate Yellow/Green outcome |
 | Versioning / changelog basics | planned | Multi-fork maintenance | Release process | 2+ active client forks |
 | Generic hero eyebrows → page content | deferred | Minor route strings remain | Low priority | Client fork complaint |
 | Service detail rich body fields | deferred | Optional long copy per service | Type design | Content-heavy client |
@@ -136,4 +138,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 022.*
+*Framework backlog version: Sprint 023.*
