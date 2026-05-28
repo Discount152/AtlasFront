@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 007 — complete.** Manual client repeatability docs: [`docs/client-site-setup.md`](docs/client-site-setup.md), [`docs/customization-map.md`](docs/customization-map.md), [`docs/framework-vs-starter.md`](docs/framework-vs-starter.md). Clarifies framework vs starter boundaries, config/content customization, and manual clone/fork workflow—**no generator, monorepo, or real email delivery**.
+**Sprint 008 — complete.** First client-site **dry run** (Northstar Auto Detail), **template readiness audit**, and **starter readiness checklist**—validates manual reuse without a second app or generator. Conclusion: **yes, with minor manual edits** and documented caveats (contact 501 stub, legal placeholders, gallery assets).
 
-**Sprint 006 — shipped earlier:** form primitives, typography conventions, responsive + a11y polish (contact still **501 stub**).
+**Sprint 007 — shipped earlier:** client setup guide, customization map, framework vs starter docs.
 
 ## Stack
 
@@ -84,6 +84,9 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/framework-vs-starter.md`](docs/framework-vs-starter.md) | Framework code vs demo/starter content |
 | [`docs/qa-checklist.md`](docs/qa-checklist.md) | Pre-handoff verification |
 | [`docs/project-direction.md`](docs/project-direction.md) | Strategic roadmap (Phases 1–4) |
+| [`docs/template-readiness-audit.md`](docs/template-readiness-audit.md) | Honest starter template assessment |
+| [`docs/starter-readiness-checklist.md`](docs/starter-readiness-checklist.md) | Pre-fork / pre-release sign-off |
+| [`docs/dry-runs/first-client-site-dry-run.md`](docs/dry-runs/first-client-site-dry-run.md) | Hypothetical client reuse simulation |
 
 **Client-specific work** usually lives in `src/content/`, `src/config/`, and `public/`. **Framework improvements** live in `src/components/`, `src/features/`, `src/lib/`, and `src/styles/`.
 
@@ -112,7 +115,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **005**  | Design system polish — layout primitives, section reuse, token audit |
 | **006**  | Form primitives, typography conventions, responsive + a11y polish |
 | **007**  | Client setup guides, customization map, framework vs starter docs |
-| **008+** | Real contact delivery, generator/tooling (future), analytics, etc. |
+| **008**  | Dry run, template readiness audit, starter checklist |
+| **009+** | Deployment runbook, contact delivery (future), gallery assets, etc. |
 
 ## Contributing / handoff
 

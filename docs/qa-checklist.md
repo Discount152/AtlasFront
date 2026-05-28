@@ -2,7 +2,7 @@
 
 Short manual pass before tagging a release or handing off a client build.
 
-For first-time client setup, see [`client-site-setup.md`](client-site-setup.md) and [`customization-map.md`](customization-map.md).
+For first-time client setup, see [`client-site-setup.md`](client-site-setup.md) and [`customization-map.md`](customization-map.md). Before declaring starter-ready, see [`starter-readiness-checklist.md`](starter-readiness-checklist.md) and [`template-readiness-audit.md`](template-readiness-audit.md).
 
 ## Commands
 
