@@ -4,7 +4,7 @@ AtlasFront is a **reusable website framework/starter**—not a hosted CMS or pro
 
 There is **no CLI scaffold** in Core today. Follow this checklist manually.
 
-See also: [`core-boundary.md`](core-boundary.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
+See also: [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
 
 ## Purpose
 

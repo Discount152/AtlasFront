@@ -88,6 +88,8 @@ Focus on:
 
 **Sprint 011 (Phase 2 boundary cleanup):** [`core-boundary.md`](core-boundary.md), content-driven route copy—refocus on AtlasFront Core over demo-site polish.
 
+**Sprint 012 (Phase 2 API clarity):** [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`package-extraction-notes.md`](package-extraction-notes.md)—document how Core and feature modules are consumed and extended.
+
 ### Framework-first priority (post–Sprint 011)
 
 After the starter/reference site validated the foundation, future work should prioritize **AtlasFront Core boundaries**, reusable module APIs, package/extraction readiness, and repeatable client setup—**not** polishing the demo website for its own sake.

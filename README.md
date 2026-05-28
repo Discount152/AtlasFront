@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js starter framework** for premium service-busin
 
 ## Current status
 
-**Sprint 011 — complete.** Core boundary doc + content-driven route copy (about eyebrow, service `detailBody`, testimonials disclaimer)—Sprint 010 fork leaks fixed in content layer.
+**Sprint 012 — complete.** Core API doc, feature module contract, package extraction notes—framework/library consumption and extension patterns documented.
 
-**Sprint 010 — shipped earlier:** first real local fork dry run validated manual setup path.
+**Sprint 011 — shipped earlier:** Core boundary doc, content-driven route copy cleanup.
 
 ## Stack
 
@@ -80,6 +80,9 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | Doc | Purpose |
 | --- | ------- |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
+| [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
+| [`docs/feature-module-contract.md`](docs/feature-module-contract.md) | Feature module shape, maturity, adapter rules |
+| [`docs/package-extraction-notes.md`](docs/package-extraction-notes.md) | Future package split notes (not implemented) |
 | [`docs/client-site-setup.md`](docs/client-site-setup.md) | Step-by-step manual setup checklist |
 | [`docs/customization-map.md`](docs/customization-map.md) | What file to edit for each need |
 | [`docs/framework-vs-starter.md`](docs/framework-vs-starter.md) | Framework code vs demo/starter content |
@@ -124,7 +127,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **009**  | Deployment runbook, env + asset readiness, first-deploy checklist |
 | **010**  | First real client fork dry run (local copy validation) |
 | **011**  | Core boundary doc, content-driven route copy cleanup |
-| **012+** | Real contact delivery, gallery image pattern, package extraction sketch, etc. |
+| **012**  | Core API + feature module contract + extraction notes |
+| **013+** | Real contact delivery, gallery image pattern, section decoupling, etc. |
 
 ## Contributing / handoff
 
