@@ -38,7 +38,7 @@ Current repo:
 | Module | `types/` | `data/` | `components/` |
 | ------ | -------- | ------- | ------------- |
 | services | yes | yes | — |
-| gallery | yes | yes | — |
+| gallery | yes | yes | yes |
 | faq | yes | yes | — |
 | testimonials | yes | yes | — |
 | team | yes | yes | — |
@@ -105,12 +105,13 @@ Core (ui/, lib/)
 
 | Owns | Content-owned |
 | ---- | ------------- |
-| `GalleryItem` type | Items + page intro in `src/content/gallery/gallery.content.ts` |
-| `getGalleryItems()` | Alt text, titles, captions |
+| `GalleryImage`, `GalleryItem` types | Items + page intro in `src/content/gallery/gallery.content.ts` |
+| `getGalleryItems()` | Titles, descriptions, optional `image` per item |
+| `GalleryCard`, `GalleryGrid` | Alt text via `image.alt` when image provided |
 
-**Future:** `<GalleryImage>` component, real `src` field, lightbox module.
+**Current (Sprint 016):** Optional `image: { src, alt }` on items; `<Image>` when set; placeholder text when omitted. Starter items omit `image`.
 
-**Current gap:** UI uses placeholder regions—no image URLs in type yet.
+**Future:** Lightbox, filters—deferred; no upload pipeline.
 
 ---
 
@@ -170,8 +171,8 @@ Full audit: [`feature-module-maturity-audit.md`](feature-module-maturity-audit.m
 | Level | Description | Example today |
 | ----- | ----------- | ------------- |
 | **0 — Content only** | Records in content; route renders inline | Gallery grid UI in route (no feature component) |
-| **1 — Content + types/helpers** | Typed getters over content | gallery (helpers only; UI in route) |
-| **2 — Reusable feature components** | Feature UI extracted | contact (`ContactForm`) |
+| **1 — Content + types/helpers** | Typed getters over content | — (gallery moved to Level 2) |
+| **2 — Reusable feature components** | Feature UI extracted | gallery (`GalleryCard`, `GalleryGrid`), contact (`ContactForm`) |
 | **3 — Adapter-ready** | Getter interface stable; swap content source | services, faq (ready for CMS behind getters) |
 | **4 — Package candidate** | Stable API + tests + no starter coupling | None yet |
 
@@ -182,7 +183,7 @@ Sprint 015 audit — see [`feature-module-maturity-audit.md`](feature-module-mat
 | Module | Level | Notes |
 | ------ | ----- | ----- |
 | services | 3 | Getters + types; detail body in content (Sprint 011) |
-| gallery | 1 | Helpers only; image UI not extracted |
+| gallery | 2 | `GalleryCard` / `GalleryGrid`; optional `image`; Sprint 016 |
 | faq | 3 | Helpers; route uses native details |
 | testimonials | 3 | Helpers; cards inline in route |
 | team | 3 | Helpers; cards inline in route |

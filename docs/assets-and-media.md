@@ -40,26 +40,34 @@ Keep filenames **lowercase, hyphenated, descriptive**. Prefer **WebP** or **SVG*
 
 ## Gallery assets
 
-### Current Core behavior
+### Current Core behavior (Sprint 016)
 
 Gallery items live in `src/content/gallery/gallery.content.ts`. The `GalleryItem` type includes:
 
-- `id`, `title`, `caption`, `imageAlt`, optional `category`
+- `id`, `title`, optional `description`, optional `category`, optional `featured`
+- optional `image` — `{ src, alt, width?, height? }` when real assets exist
 
-The gallery page currently renders **placeholder image regions** (semantic `role="img"` + `aria-label`)—not real `<img>` tags yet. Client projects should plan to add image paths when implementing real gallery media.
+Feature components (`GalleryCard`, `GalleryGrid`) in `src/features/gallery/components/` render items:
 
-### Recommended future item shape
+- **With `image`:** Next.js `<Image>` using `image.src` and required `image.alt`
+- **Without `image`:** semantic placeholder text (`Image placeholder for {title}`) for starter/demo content
 
-When wiring real images, extend content toward:
+Starter gallery items **omit `image`** until a client adds files under `public/images/gallery/`. Real client sites should provide both `src` and `alt` for every meaningful photo.
+
+### Recommended item shape
 
 | Field | Required | Notes |
 | ----- | -------- | ----- |
-| `src` | Yes | Path under `public/`, e.g. `/images/gallery/gallery-paint-correction-01.webp` |
-| `alt` | Yes | Descriptive alt text—every meaningful image needs it |
+| `id` | Yes | Stable key |
+| `title` | Yes | Visible heading |
+| `image.src` | When showing a photo | Path under `public/`, e.g. `/images/gallery/gallery-paint-correction-01.webp` |
+| `image.alt` | When `image` exists | Descriptive alt text—required whenever `image` is set |
+| `description` | No | Supporting copy (formerly `caption` in early starter) |
 | `category` | No | Grouping label (e.g. “Paint correction”, “Interior”) |
-| `title` | No | Visible title (currently required in Core type) |
-| `caption` / `description` | No | Supporting copy |
 | `featured` | No | Optional flag for homepage highlights |
+| `image.width` / `image.height` | No | Optional; layout uses aspect ratio container when omitted |
+
+**Not in scope:** lightbox, filters, upload pipeline, CMS sync, image processing libraries.
 
 **Accessibility:** Never use filename alone as alt text. Describe what the image communicates (e.g. “Black sedan after paint correction, side profile in studio lighting”).
 
@@ -130,4 +138,4 @@ Asset URLs in metadata and sitemap depend on **`NEXT_PUBLIC_SITE_URL`**. After r
 
 ---
 
-*Guide version: Sprint 009.*
+*Guide version: Sprint 016.*

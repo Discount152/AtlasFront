@@ -43,7 +43,7 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | Module | Level | Module owns | Content / route owns | Main gaps | Recommended next step |
 | ------ | ----- | ----------- | -------------------- | --------- | --------------------- |
 | **services** | **3** | `Service` type, `getServices()`, `getServiceBySlug()` | Records + page framing in `src/content/`; list/detail UI in routes | No `ServiceCard` component; detail layout in route | Optional card component when second consumer exists |
-| **gallery** | **1** | `GalleryItem` type, `getGalleryItems()` | Page intro + grid UI + placeholder regions in route | No `src` on type; no `<Image>`; UI route-owned | **Gallery image pattern sprint** (highest module gap) |
+| **gallery** | **2** | `GalleryImage`, `GalleryItem`, `getGalleryItems()`, `GalleryCard`, `GalleryGrid` | Page intro + route CTAs in content/route | Lightbox/filters/upload; starter items omit `image` | Defer lightbox until client need |
 | **faq** | **3** | `Faq` type, `getFaqs()` | Page intro/CTA in content; accordion markup in route | No shared `FaqList` component | Defer component until reuse need |
 | **testimonials** | **3** | `Testimonial` type, `getTestimonials()` | Records + page disclaimer in content; card UI in route | No `TestimonialCard` component | Defer component until reuse need |
 | **team** | **3** | `TeamMember` type, `getTeamMembers()` | Records + page intro in content; card grid in route | No `TeamMemberCard`; no photo field on type | Add `photoSrc?` when assets exist |
@@ -80,18 +80,18 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 
 | Area | Detail |
 | ---- | ------ |
-| **Files** | `types/gallery.types.ts`, `data/get-gallery-items.ts` |
-| **Components** | None |
+| **Files** | `types/gallery.types.ts`, `data/get-gallery-items.ts`, `components/gallery-card.tsx`, `components/gallery-grid.tsx` |
+| **Components** | `GalleryCard`, `GalleryGrid` |
 | **Content source** | `src/content/gallery/gallery.content.ts` (`galleryPageContent` + `galleryItems`) |
-| **Types** | `GalleryItem`: `id`, `title`, `caption`, `imageAlt`, optional `category` — **no `src`** |
+| **Types** | `GalleryImage` (`src`, `alt`, optional dimensions); `GalleryItem`: `id`, `title`, optional `description`, `category`, `featured`, optional `image` |
 | **Helpers** | `getGalleryItems()` |
-| **Routes** | `/gallery` — grid, placeholder `role="img"` regions, hardcoded route CTAs |
+| **Routes** | `/gallery` — uses `GalleryGrid`; placeholder when `image` omitted |
 | **Dependencies** | Content only |
-| **Reusable now** | Typed records + getter only |
-| **Starter/reference-owned** | Entire grid UI, placeholder visuals, bottom CTAs ("Discuss a shoot") |
-| **Maturity** | **Level 1** — helpers exist; UI and image pattern missing |
-| **Gaps** | No real image URL field; no `GalleryImage` / grid component; no lightbox (correctly deferred) |
-| **Recommended next** | **Priority module improvement:** add `src` to type, `<Image>` component in feature module, document in [`assets-and-media.md`](assets-and-media.md) |
+| **Reusable now** | Types, getters, card/grid components; `<Image>` when `image` provided |
+| **Starter/reference-owned** | Route CTAs ("Discuss a shoot"); starter items omit `image` |
+| **Maturity** | **Level 2** — feature components extracted (Sprint 016) |
+| **Gaps** | No lightbox, filters, or upload; starter has no real gallery assets yet |
+| **Recommended next** | Add `image` to content when client supplies `public/images/gallery/` assets; defer lightbox |
 
 ---
 
@@ -207,14 +207,14 @@ Routes import page content for metadata/heroes + feature helpers for records. Ex
 
 ### Missing reusable feature components
 
-Only **contact** has a Level 2 component. Gallery, FAQ, testimonials, team, services keep UI in routes—**acceptable at Level 3** until reuse justifies extraction.
+Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, team, services keep list/card UI in routes—**acceptable at Level 3** until reuse justifies extraction.
 
 ### Adapter-readiness
 
 | Module | Adapter-ready data layer? | Blocker for CMS swap |
 | ------ | ------------------------- | -------------------- |
 | services | Yes | Async getters if CMS needs fetch |
-| gallery | Partial | Need `src` + image handling first |
+| gallery | Yes | Starter items may omit `image`; add assets in `public/` for production |
 | faq | Yes | — |
 | testimonials | Yes | — |
 | team | Yes | Optional photo fields |
@@ -232,12 +232,13 @@ Only **contact** has a Level 2 component. Gallery, FAQ, testimonials, team, serv
 
 ### Now (highest framework leverage)
 
-1. **Gallery — image pattern** — Add `src` to `GalleryItem`, feature `GalleryGrid` or `GalleryImage`, wire `<Image>`. Biggest maturity gap; blocks portfolio clients.
-2. **Contact — provider contract decision** — Document env shape, error codes, adapter seam (no implementation required in audit sprint). Blocks production contact.
+1. **Contact — provider contract decision** — Document env shape, error codes, adapter seam. Blocks production contact.
+2. **Header/footer config-coupling** — Layout decoupling for Core extraction readiness.
 
 ### Next (when reuse or client demands)
 
-3. **Services — optional `ServiceCard`** — Only if homepage or index needs shared card outside `/services` route.
+3. **Gallery — client assets** — Add `image` objects to content when `public/images/gallery/` files exist.
+4. **Services — optional `ServiceCard`** — Only if homepage or index needs shared card outside `/services` route.
 4. **Team — photo fields + card** — When client supplies headshots ([`assets-and-media.md`](assets-and-media.md)).
 5. **FAQ / testimonials — shared list components** — Only if embedded elsewhere (homepage, service detail).
 
@@ -267,7 +268,7 @@ Align with [`starter-freeze-policy.md`](starter-freeze-policy.md).
 ## Known limitations (accurate)
 
 - Contact: **501** stub — no email delivery
-- Gallery: **placeholder regions** — no `src` / real images
+- Gallery: **placeholder when `image` omitted** — starter items have no real assets; `<Image>` renders when `image` is set
 - Legal: placeholder copy — not counsel-approved
 - Assets: no default client favicon/OG
 - Packages: none — single repo
@@ -275,4 +276,4 @@ Align with [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 ---
 
-*Audit date: Sprint 015. Re-run after major module implementation or first real client fork.*
+*Audit date: Sprint 015; gallery Level 2 update: Sprint 016.*

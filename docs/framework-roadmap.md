@@ -72,6 +72,7 @@ Phase 2 focus: manual fork path, boundaries, Core API clarity, module contracts�
 | Section prop decoupling + stability tiers | Done | 013 |
 | Framework roadmap + starter freeze + backlog | Done | 014 |
 | Feature module maturity audit + checklist | Done | 015 |
+| Gallery module image pattern + components | Done | 016 |
 
 The starter site has **done its job for this phase**: routing, tokens, sections, forms, metadata, deploy docs, and fork validation are proven.
 
@@ -125,7 +126,7 @@ Defer unless a **first real client launch** or **framework defect** forces the i
 Sprint 015 audit complete — see [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) and [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 - Services — **Level 3**; detail body in content (Sprint 011)
-- Gallery — **Level 1**; image `src` + component pattern is top Now backlog item
+- Gallery — **Level 2**; `GalleryImage` type, `GalleryCard`/`GalleryGrid`, optional `image` (Sprint 016)
 - FAQ / testimonials / team — **Level 3** helpers; inline route UI (components deferred)
 - Contact — **Level 2** `ContactForm`; API 501 stub; provider decision pending
 - Adapter-readiness rules ([`feature-module-contract.md`](feature-module-contract.md))
@@ -178,20 +179,16 @@ After Sprint 015, choose **one** implementation track—do not combine large tra
 | **C — Contact module contract decision** | Provider choice, env shape, error codes—design doc + stub extension plan | First client needs working contact form |
 | **D — Gallery module contract decision** | `GalleryItem.src`, `<Image>` component, asset conventions in code | Portfolio-heavy client or module pattern validation |
 
-**Suggested default:** **Option D** (gallery image pattern)—highest module maturity gap per Sprint 015 audit.
+**Suggested default:** **Option C** (contact provider contract)—gallery image pattern complete (Sprint 016).
 
-**Option C** when a real client fork is next and contact delivery blocks launch.
-
-**Option A** when Core extraction or layout decoupling is the priority.
-
-~~Option B (module maturity audit)~~ — **complete** (Sprint 015).
+**Option D** ~~(gallery image pattern)~~ — **complete** (Sprint 016).
 
 ---
 
 ## Known limitations (accurate)
 
 - Contact form: **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — no email
-- Gallery: **placeholder regions** — no real image pattern
+- Gallery: **placeholder when `image` omitted** — `<Image>` when `image` set; no lightbox/filters
 - Legal: **placeholder** copy — not counsel-approved
 - Assets: no default client **favicon/OG** in `public/`
 - Packages: **no extraction** — single repo
@@ -199,4 +196,4 @@ After Sprint 015, choose **one** implementation track—do not combine large tra
 
 ---
 
-*Framework roadmap version: Sprint 015.*
+*Framework roadmap version: Sprint 016.*

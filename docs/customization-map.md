@@ -20,7 +20,7 @@ For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md)
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
 | Services page framing + detail labels | `src/content/pages/services.content.ts` — `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Service line items + detail body | `src/content/services/services.content.ts` — `detailBody` per service |
-| Gallery page + items | `src/content/gallery/gallery.content.ts` |
+| Gallery page + items | `src/content/gallery/gallery.content.ts` — optional `image: { src, alt }` per item; omit `image` until assets exist in `public/images/gallery/` |
 | FAQ page + items | `src/content/faqs/faqs.content.ts` |
 | Testimonials page intro + disclaimer | `src/content/pages/testimonials.content.ts` — `disclaimerBadge`, `disclaimerText` |
 | Testimonial records | `src/content/testimonials/testimonials.content.ts` |
