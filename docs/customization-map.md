@@ -13,7 +13,8 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | Primary navigation | `src/config/navigation.config.ts` |
 | Footer explore + legal links | `src/config/footer.config.ts` |
 | Theme notes / defaults | `src/config/theme.config.ts` |
-| Brand color tokens | `src/styles/globals.css` (CSS variables) |
+| Brand color tokens | `src/styles/globals.css` (CSS variables on `:root`) — see [`visual-preset-strategy.md`](visual-preset-strategy.md) |
+| Visual preset names (concept metadata) | `src/config/visual-presets.config.ts` — **no runtime styling** |
 | SEO defaults | `src/config/seo.config.ts` |
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
 | Homepage copy (framework reference) | `src/content/pages/home.content.ts` |

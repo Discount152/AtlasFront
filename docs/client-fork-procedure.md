@@ -204,8 +204,9 @@ Recommended sequence:
 11. **Team / testimonials** — real or clearly labeled placeholders
 12. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
 13. **Assets** — favicon, logo, OG under `public/`
-14. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
-15. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
+14. **Brand tokens / aesthetic** — `src/styles/globals.css`; document whether edits are simple token customization or a future visual preset candidate — [`visual-preset-strategy.md`](visual-preset-strategy.md)
+15. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
+16. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
 
 ---
 
@@ -265,4 +266,4 @@ For **public launch**, continue to [`client-launch-readiness-checklist.md`](clie
 
 ---
 
-*Client fork procedure version: Sprint 030.*
+*Client fork procedure version: Sprint 032.*

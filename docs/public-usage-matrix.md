@@ -51,7 +51,8 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
 | Recipe optional feature slots | Client recipe | Evolving recipe capability | Yes, with content customization | omit content keys or empty arrays | Content-driven only; no global feature switcher |
 | Recipe feature-slot controls (config) | — | Future-Only | No, future-only | not implemented | Global toggles — Stage B+ — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
-| Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C; no runtime switcher |
+| Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`visual-preset-strategy.md`](visual-preset-strategy.md) Stage C1–C3; no runtime switcher |
+| `visual-presets.config.ts` | Config metadata | Concept metadata | Reference only | concept registry | Preset names/labels; **no styling side effects** — Sprint 032 |
 | Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
 | `cn()` | Core lib | Stable Core | Yes | — | |
 | `buildPageMetadata()` | Core lib | Evolving Core | Use carefully | config + props | Uses `site.config`, `seo.config` |
@@ -105,7 +106,7 @@ Do **not** treat these as current AtlasFront capabilities:
 - **AI automation** or maintenance contributors
 - Default client **favicon/OG** assets (client supplies in fork)
 - **Homepage layout recipes** — `serviceBusiness` manual recipe exists; config-selected templates future-only
-- **Recipe feature-slot controls** and **visual preset switching** — future-only — [`recipe-variant-strategy.md`](recipe-variant-strategy.md)
+- **Recipe feature-slot controls** and **visual preset switching** — future-only — [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`visual-preset-strategy.md`](visual-preset-strategy.md)
 
 See [`framework-backlog.md`](framework-backlog.md) and [`package-extraction-notes.md`](package-extraction-notes.md).
 
@@ -123,4 +124,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 031.*
+*Matrix version: Sprint 032.*

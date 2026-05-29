@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 031 — complete.** serviceBusiness optional feature slots — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md).
+**Sprint 032 — complete.** Visual preset strategy + token contract — see [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
-**Sprint 030 — shipped earlier:** Recipe preview route — [`/recipes/service-business`](http://localhost:3000/recipes/service-business).
+**Sprint 031 — shipped earlier:** serviceBusiness optional feature slots — [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md).
 
 **Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): studio portfolio homepage recipe, local business homepage recipe, config-selected homepage recipe strategy (later).
 
@@ -106,6 +106,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/layout-composition-roadmap.md`](docs/layout-composition-roadmap.md) | Composition layers and homepage recipe roadmap |
 | [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md) | Reusable client homepage recipes (`serviceBusiness`, etc.) |
 | [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md) | Future recipe, feature-slot, and visual preset direction |
+| [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md) | Visual preset token contract and adoption stages |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
 | [`docs/core-api-stability-review.md`](docs/core-api-stability-review.md) | Stability classification by area (not package extraction) |
@@ -190,7 +191,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **029**  | Client starter homepage recipe — `serviceBusiness` + variant strategy |
 | **030**  | serviceBusiness recipe preview route (`/recipes/service-business`) |
 | **031**  | serviceBusiness optional feature slots (content-driven) |
-| **032+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **032**  | Visual preset strategy + token contract |
+| **033+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 
