@@ -2,7 +2,7 @@
 
 Reusable client-facing homepage compositions for AtlasFront client forks.
 
-Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
 Sprint 029 — first recipe implemented; **not a full template engine**.
 
@@ -18,6 +18,7 @@ It makes clear:
 - Recipes are **optional building blocks** for client forks.
 - The upstream **`/` homepage remains the framework/reference homepage** — not replaced by client recipes.
 - Client forks may **swap** `src/app/page.tsx` to use a recipe when appropriate.
+- Future **feature-slot** and **visual preset** direction is documented in [`recipe-variant-strategy.md`](recipe-variant-strategy.md) — **not implemented yet**.
 
 ---
 
@@ -81,8 +82,11 @@ export default function HomePage() {
 
 ### Limitations
 
+- No recipe preview route yet (may come in a future sprint)
 - No recipe registry or `homepageTemplate` config key yet
 - No config-selected template switching
+- No feature-slot toggles via config yet
+- No visual preset switching yet — client styling via `globals.css` only
 - No generator/CLI scaffold
 - No CMS integration
 - No automatic route swapping in upstream main
@@ -99,6 +103,9 @@ export default function HomePage() {
 | **localBusiness** | Location/hours/reviews emphasis |
 | **productBrand** | Product/catalog emphasis |
 | **landingPage** | Single-offer conversion |
+| **Visual presets** | Token/aesthetic bundles — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
+| **Feature-slot controls** | Optional section toggles within recipes |
+| **Config-selected recipe switch** | `homepage.recipe` in config — Stage D |
 
 Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client need appears.
 

@@ -1,0 +1,185 @@
+# Recipe Variant Strategy
+
+Future direction for **modular homepage recipes**, **optional feature slots**, and **visual aesthetic presets**.
+
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`customization-map.md`](customization-map.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+
+Sprint 029 — **strategy only**; switching systems **not implemented**.
+
+---
+
+## Purpose
+
+This document defines how AtlasFront should eventually support:
+
+- **Different page structures** (recipes) without every client inheriting the same homepage rhythm
+- **Optional sections** (feature slots) within a recipe
+- **Aesthetic direction** (visual presets) without rebuilding layout from scratch
+
+It makes clear:
+
+- This is **strategy**, not implementation.
+- AtlasFront does **not** yet have a full template engine.
+- AtlasFront does **not** yet have config-selected recipes.
+- AtlasFront does **not** yet have visual preset switching or a runtime theme switcher.
+- The goal is to avoid every client site looking **structurally and visually identical** while keeping the foundation shared.
+
+Sprint 029 implements **`serviceBusiness` as a manual recipe only** — see [`client-homepage-recipes.md`](client-homepage-recipes.md).
+
+---
+
+## Three-Layer Model
+
+### 1. Recipe — page structure / composition
+
+The **ordered layout** of a homepage or page type.
+
+| Recipe ID | Best for |
+| --------- | -------- |
+| `frameworkReference` | AtlasFront reference site (current `/`) |
+| `serviceBusiness` | Local/service businesses — **implemented Sprint 029** |
+| `studioPortfolio` | Gallery-forward creative studios |
+| `localBusiness` | Location/hours/reviews emphasis |
+| `productBrand` | Small product/catalog brands |
+| `landingPage` | Single-offer conversion |
+
+Recipes compose Core/section primitives and content modules. They are **not** a separate UI system.
+
+### 2. Feature slots — optional sections within a recipe
+
+Toggleable or omittable **bands** inside a recipe composition.
+
+| Slot ID | Typical content |
+| ------- | --------------- |
+| `hero` | Service or portfolio hero |
+| `valueProps` | Trust/value cards |
+| `servicesPreview` | Service line preview |
+| `galleryPreview` | Featured work grid |
+| `featuredWork` | Portfolio highlight |
+| `process` | How-it-works steps |
+| `testimonialsPreview` | Social proof band |
+| `faqPreview` | Top questions |
+| `hoursLocation` | Local trust block |
+| `contactCta` | Conversion band → `/contact` |
+
+**Today:** `serviceBusiness` includes a fixed section order. Slots are **documented conceptually** — not config-toggleable yet.
+
+### 3. Visual presets — aesthetic / token direction
+
+Named **token and surface direction** applied on top of shared layout — not a separate component library.
+
+| Preset ID | Direction |
+| --------- | --------- |
+| `cleanProfessional` | Neutral, high clarity, service-business default |
+| `boldDark` | Strong contrast, confident tone |
+| `warmLocal` | Approachable, community/local feel |
+| `editorialPremium` | Typographic, restrained luxury |
+| `minimalLuxury` | Spacious, muted palette |
+| `studioCreative` | Gallery-forward, expressive accents |
+
+**Today:** Client forks customize `src/styles/globals.css` tokens manually. **No preset registry or runtime switcher.**
+
+---
+
+## Future Config Shape — Concept Only
+
+**Not implemented.** Illustrative future shape for client site config:
+
+```typescript
+export const clientSiteConfig = {
+  homepage: {
+    recipe: "serviceBusiness",
+    visualPreset: "cleanProfessional",
+    sections: {
+      hero: true,
+      valueProps: true,
+      servicesPreview: true,
+      process: true,
+      testimonialsPreview: true,
+      galleryPreview: false,
+      contactCta: true,
+    },
+  },
+} as const;
+```
+
+| Field | Meaning |
+| ----- | ------- |
+| `recipe` | Which homepage composition to render |
+| `visualPreset` | Which token/aesthetic bundle to apply |
+| `sections` | Which feature slots are enabled |
+
+This would live in `src/config/` **only after** recipes and presets are implemented and validated — not before.
+
+---
+
+## Why Not Build This Yet
+
+| Reason | Detail |
+| ------ | ------ |
+| **One recipe exists** | Only `serviceBusiness` is implemented; abstractions would be speculative |
+| **Manual adoption works** | Client forks import component + content today |
+| **Friction should drive design** | Repeated fork edits reveal real slot/preset needs |
+| **Brittle abstraction risk** | Config switching before recipes exist creates maintenance debt |
+| **Starter freeze** | Visual preset marketplace or switcher is out of scope ([`starter-freeze-policy.md`](starter-freeze-policy.md)) |
+
+---
+
+## Staged Path
+
+| Stage | Name | Status |
+| ----- | ---- | ------ |
+| **A** | Manual recipes | **Current** — components + content; client fork swaps `page.tsx` |
+| **B** | Optional section props | **Future** — e.g. omit testimonials via props or content flags |
+| **C** | Visual token presets | **Future** — named token bundles in `globals.css` or config |
+| **D** | Config-selected recipe + preset | **Future** — `homepage.recipe` + `visualPreset` in config |
+| **E** | Generator / CLI | **Deferred** — scaffold after manual path is boring |
+
+Stages **B–D** require evidence from client forks. Stage **E** remains deferred per [`package-extraction-notes.md`](package-extraction-notes.md).
+
+---
+
+## Rules For Future Implementation
+
+When implementing Stages B–D:
+
+1. **One small capability at a time** — e.g. optional testimonials before full slot registry
+2. **Never force one layout** — default client recipe must not be `frameworkReference`
+3. **Keep content in `src/content/`** — slots read authored copy, not hardcoded strings
+4. **Keep config in `src/config/`** — selection keys belong here when implemented
+5. **Keep visual tokens centralized** — presets adjust CSS variables, not duplicate components
+6. **Avoid provider/dependency lock-in** — no theme marketplace SDKs
+7. **Update** [`public-usage-matrix.md`](public-usage-matrix.md) and [`client-fork-procedure.md`](client-fork-procedure.md) when behavior ships
+8. **Keep recipe components props-driven** — no direct client content imports in recipe files
+
+---
+
+## Current Decision
+
+| Decision | Status |
+| -------- | ------ |
+| Implement `serviceBusiness` manual recipe | **Yes** — Sprint 029 |
+| Feature-slot config switching | **No** — future Stage B |
+| Visual preset switching | **No** — future Stage C |
+| Config-selected recipe | **No** — future Stage D |
+| Generator / CLI | **Deferred** — Stage E |
+| Runtime visual preset switcher | **No** |
+| Template registry | **No** |
+| CMS / drag-and-drop builder | **No** |
+
+---
+
+## Review Triggers
+
+Revisit this doc before:
+
+- Adding `studioPortfolio` or `localBusiness` recipes
+- Implementing visual token presets
+- Adding config-selected recipe or section toggles
+- Building generator/CLI
+- Package extraction planning
+- When client forks repeatedly edit the same slot order across projects
+
+---
+
+*Recipe variant strategy version: Sprint 029.*

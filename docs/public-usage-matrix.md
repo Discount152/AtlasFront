@@ -2,7 +2,7 @@
 
 Practical guide: what AtlasFront developers can **safely reuse**, **customize**, or **must not treat as shipped** in client projects today.
 
-Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-api.md`](core-api.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`feature-module-contract.md`](feature-module-contract.md).
+Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-api.md`](core-api.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`feature-module-contract.md`](feature-module-contract.md).
 
 ---
 
@@ -48,6 +48,9 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `NextStepsSection` | Core sections | Stable Core | Yes | props | |
 | `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section — **not for default client homepage** |
 | `ServiceBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `service-business-home.content.ts` | First client homepage recipe — not stable package API; see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| Recipe feature-slot controls | — | Future-Only | No, future-only | not implemented | Optional section toggles — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage B |
+| Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C; no runtime switcher |
+| Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
 | `cn()` | Core lib | Stable Core | Yes | — | |
 | `buildPageMetadata()` | Core lib | Evolving Core | Use carefully | config + props | Uses `site.config`, `seo.config` |
 | `buildRootMetadata()` | Core lib | Evolving Core | Use carefully | config | Root layout |
@@ -99,7 +102,8 @@ Do **not** treat these as current AtlasFront capabilities:
 - **Gallery pipeline** — lightbox, filters, upload, image processing
 - **AI automation** or maintenance agents
 - Default client **favicon/OG** assets (client supplies in fork)
-- **Homepage layout recipes** / config-selected templates (future-only — see [`layout-composition-roadmap.md`](layout-composition-roadmap.md))
+- **Homepage layout recipes** — `serviceBusiness` manual recipe exists; config-selected templates future-only
+- **Recipe feature-slot controls** and **visual preset switching** — future-only — [`recipe-variant-strategy.md`](recipe-variant-strategy.md)
 
 See [`framework-backlog.md`](framework-backlog.md) and [`package-extraction-notes.md`](package-extraction-notes.md).
 

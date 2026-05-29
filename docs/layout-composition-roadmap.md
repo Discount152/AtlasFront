@@ -2,7 +2,7 @@
 
 Tracks how AtlasFront evolves from **one reference homepage composition** toward **multiple reusable layout recipes**.
 
-Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`feature-module-contract.md`](feature-module-contract.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`client-fork-procedure.md`](client-fork-procedure.md).
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`feature-module-contract.md`](feature-module-contract.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md).
 
 Sprint 028 — roadmap only; **no recipes implemented**.
 
@@ -110,6 +110,8 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **3** | Two or three homepage recipes | **Future** — e.g. `studioPortfolio`, `localBusiness` |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
+
+**Variant strategy (recipes + feature slots + visual presets):** documented in [`recipe-variant-strategy.md`](recipe-variant-strategy.md) — Stages A–E; **Stage A only** today.
 
 ---
 

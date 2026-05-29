@@ -4,7 +4,7 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 029 — complete.** Client starter homepage recipe (`serviceBusiness`) — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md).
+**Sprint 029 — complete.** Client starter homepage recipe (`serviceBusiness`) + recipe variant strategy — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md) and [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md).
 
 **Sprint 028 — shipped earlier:** Homepage template strategy + layout composition roadmap — [`docs/homepage-template-strategy.md`](docs/homepage-template-strategy.md), [`docs/layout-composition-roadmap.md`](docs/layout-composition-roadmap.md).
 
@@ -104,6 +104,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/homepage-template-strategy.md`](docs/homepage-template-strategy.md) | Reference vs client homepage boundary; variant concepts |
 | [`docs/layout-composition-roadmap.md`](docs/layout-composition-roadmap.md) | Composition layers and homepage recipe roadmap |
 | [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md) | Reusable client homepage recipes (`serviceBusiness`, etc.) |
+| [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md) | Future recipe, feature-slot, and visual preset direction |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
 | [`docs/core-api-stability-review.md`](docs/core-api-stability-review.md) | Stability classification by area (not package extraction) |

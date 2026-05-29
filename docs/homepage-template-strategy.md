@@ -2,7 +2,7 @@
 
 How AtlasFront should think about homepage templates and client-site homepage variation.
 
-Related: [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`core-boundary.md`](core-boundary.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md).
+Related: [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`core-boundary.md`](core-boundary.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md).
 
 Sprint 028 — strategy only; **no template system implemented**.
 
@@ -173,7 +173,9 @@ Client forks that need a different homepage **today** may use the **`serviceBusi
 | Implement template system | **No** — full engine still deferred |
 | Redesign reference homepage for polish | **No** — [`starter-freeze-policy.md`](starter-freeze-policy.md) |
 | Keep `PlannedModulesSection` reference-specific | **Yes** |
-| First client recipe (`serviceBusiness`) | **Implemented Sprint 029** — optional for client forks; `/` unchanged in main |
+| First client recipe (`serviceBusiness`) | **Implemented Sprint 029** — manual recipe; optional for client forks; `/` unchanged in main |
+| Feature-slot switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage B |
+| Visual preset switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C |
 | Next implementation candidate | **studioPortfolio** or **localBusiness** (not automatic) |
 
 ---

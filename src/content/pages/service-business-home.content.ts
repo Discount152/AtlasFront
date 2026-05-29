@@ -91,7 +91,7 @@ export const serviceBusinessHomeContent = {
   },
   cta: {
     title: "Ready to get started?",
-    body: "Contact us to discuss your project. Form delivery is not configured in the starter — expect a 501 stub until a provider sprint.",
+    body: "Contact us to discuss your project. Contact form delivery must be configured before public launch.",
     ctaHref: "/contact",
     ctaLabel: "Contact us",
     secondaryCtaHref: "/services",
