@@ -132,7 +132,7 @@ This would live in `src/config/` **only after** recipes and presets are implemen
 | Stage | Name | Status |
 | ----- | ---- | ------ |
 | **A** | Manual recipes | **Current** — components + content; client fork swaps `page.tsx` |
-| **B** | Optional section props | **Future** — e.g. omit testimonials via props or content flags |
+| **B** | Optional section props / content-driven slot omission | **Started** — Sprint 031 — `serviceBusiness` optional slots via content shape |
 | **C** | Visual token presets | **Future** — named token bundles in `globals.css` or config |
 | **D** | Config-selected recipe + preset | **Future** — `homepage.recipe` + `visualPreset` in config |
 | **E** | Generator / CLI | **Deferred** — scaffold after manual path is boring |
@@ -161,8 +161,9 @@ When implementing Stages B–D:
 | Decision | Status |
 | -------- | ------ |
 | Implement `serviceBusiness` manual recipe | **Yes** — Sprint 029 |
-| Recipe preview route (`/recipes/service-business`) | **Yes** — Sprint 030 — inspection only |
-| Feature-slot config switching | **No** — future Stage B |
+| Recipe preview route (`/recipes/service-business`) | **Yes** — Sprint 030 |
+| Content-driven optional feature slots (`serviceBusiness`) | **Yes** — Sprint 031 — no global switcher |
+| Feature-slot config switching | **No** — Stage B partial only |
 | Visual preset switching | **No** — future Stage C |
 | Config-selected recipe | **No** — future Stage D |
 | Generator / CLI | **Deferred** — Stage E |
@@ -185,4 +186,4 @@ Revisit this doc before:
 
 ---
 
-*Recipe variant strategy version: Sprint 030.*
+*Recipe variant strategy version: Sprint 031.*

@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 030 — complete.** serviceBusiness recipe preview route — [`/recipes/service-business`](http://localhost:3000/recipes/service-business) — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md).
+**Sprint 031 — complete.** serviceBusiness optional feature slots — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md).
 
-**Sprint 029 — shipped earlier:** Client starter homepage recipe + variant strategy — [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md), [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md).
+**Sprint 030 — shipped earlier:** Recipe preview route — [`/recipes/service-business`](http://localhost:3000/recipes/service-business).
 
 **Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): studio portfolio homepage recipe, local business homepage recipe, config-selected homepage recipe strategy (later).
 
@@ -189,7 +189,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **028**  | Homepage template strategy + layout composition roadmap |
 | **029**  | Client starter homepage recipe — `serviceBusiness` + variant strategy |
 | **030**  | serviceBusiness recipe preview route (`/recipes/service-business`) |
-| **031+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **031**  | serviceBusiness optional feature slots (content-driven) |
+| **032+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

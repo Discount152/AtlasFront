@@ -7,7 +7,50 @@ import { PrinciplesSection } from "@/components/sections/principles-section";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/cn";
-import type { ServiceBusinessHomepageProps } from "./service-business-homepage.types";
+import type {
+  ServiceBusinessCtaSection,
+  ServiceBusinessHomepageProps,
+  ServiceBusinessProcessSection,
+  ServiceBusinessServicesPreviewSection,
+  ServiceBusinessTestimonialsPreviewSection,
+  ServiceBusinessValuePropsSection,
+} from "./service-business-homepage.types";
+
+function hasValuePropsSection(
+  section: ServiceBusinessValuePropsSection | undefined,
+): section is ServiceBusinessValuePropsSection {
+  return Boolean(section && section.items.length > 0);
+}
+
+function hasServicesPreviewSection(
+  section: ServiceBusinessServicesPreviewSection | undefined,
+): section is ServiceBusinessServicesPreviewSection {
+  return Boolean(section && section.items.length > 0);
+}
+
+function hasProcessSection(
+  section: ServiceBusinessProcessSection | undefined,
+): section is ServiceBusinessProcessSection {
+  return Boolean(section && section.steps.length > 0);
+}
+
+function hasTestimonialsPreviewSection(
+  section: ServiceBusinessTestimonialsPreviewSection | undefined,
+): section is ServiceBusinessTestimonialsPreviewSection {
+  return Boolean(section && section.items.length > 0);
+}
+
+function hasCtaSection(
+  section: ServiceBusinessCtaSection | undefined,
+): section is ServiceBusinessCtaSection {
+  return Boolean(
+    section &&
+      section.title &&
+      section.body &&
+      section.ctaHref &&
+      section.ctaLabel,
+  );
+}
 
 /** Client-facing homepage recipe for local/service businesses — not the framework reference homepage. */
 export function ServiceBusinessHomepage({
@@ -45,123 +88,133 @@ export function ServiceBusinessHomepage({
         </Section>
       ) : null}
 
-      <PrinciplesSection title={valueProps.title} items={valueProps.items} />
+      {hasValuePropsSection(valueProps) ? (
+        <PrinciplesSection title={valueProps.title} items={valueProps.items} />
+      ) : null}
 
-      <Section spacing="lg" tone="default">
-        <Container className="space-y-10">
-          <div className="max-w-2xl space-y-3">
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground">
-              {servicesPreview.title}
-            </h2>
-            {servicesPreview.description ? (
-              <p className="text-base text-muted-foreground">
-                {servicesPreview.description}
-              </p>
-            ) : null}
-          </div>
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {servicesPreview.items.map((item) => (
-              <li key={item.title}>
-                <Card className="flex h-full flex-col justify-between gap-4">
-                  <div className="space-y-2">
+      {hasServicesPreviewSection(servicesPreview) ? (
+        <Section spacing="lg" tone="default">
+          <Container className="space-y-10">
+            <div className="max-w-2xl space-y-3">
+              <h2 className="text-3xl font-semibold tracking-tight text-foreground">
+                {servicesPreview.title}
+              </h2>
+              {servicesPreview.description ? (
+                <p className="text-base text-muted-foreground">
+                  {servicesPreview.description}
+                </p>
+              ) : null}
+            </div>
+            <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {servicesPreview.items.map((item) => (
+                <li key={item.title}>
+                  <Card className="flex h-full flex-col justify-between gap-4">
+                    <div className="space-y-2">
+                      <h3 className="text-lg font-semibold text-foreground">
+                        <Link
+                          href={item.href}
+                          className="text-foreground underline-offset-4 hover:underline"
+                        >
+                          {item.title}
+                        </Link>
+                      </h3>
+                      <p className="text-sm leading-relaxed text-muted-foreground">
+                        {item.description}
+                      </p>
+                    </div>
+                    <Button href={item.href} variant="outline">
+                      Learn more
+                    </Button>
+                  </Card>
+                </li>
+              ))}
+            </ul>
+            <div>
+              <Button href={servicesPreview.viewAllHref} variant="secondary">
+                {servicesPreview.viewAllLabel}
+              </Button>
+            </div>
+          </Container>
+        </Section>
+      ) : null}
+
+      {hasProcessSection(process) ? (
+        <Section spacing="lg" tone="muted">
+          <Container className="space-y-10">
+            <div className="max-w-2xl space-y-3">
+              <h2 className="text-3xl font-semibold tracking-tight text-foreground">
+                {process.title}
+              </h2>
+              {process.description ? (
+                <p className="text-base text-muted-foreground">
+                  {process.description}
+                </p>
+              ) : null}
+            </div>
+            <ol className="grid gap-6 md:grid-cols-3">
+              {process.steps.map((step) => (
+                <li key={step.title}>
+                  <Card className="h-full">
                     <h3 className="text-lg font-semibold text-foreground">
-                      <Link
-                        href={item.href}
-                        className="text-foreground underline-offset-4 hover:underline"
-                      >
-                        {item.title}
-                      </Link>
+                      {step.title}
                     </h3>
-                    <p className="text-sm leading-relaxed text-muted-foreground">
-                      {item.description}
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {step.body}
                     </p>
-                  </div>
-                  <Button href={item.href} variant="outline">
-                    Learn more
-                  </Button>
-                </Card>
-              </li>
-            ))}
-          </ul>
-          <div>
-            <Button href={servicesPreview.viewAllHref} variant="secondary">
-              {servicesPreview.viewAllLabel}
-            </Button>
-          </div>
-        </Container>
-      </Section>
+                  </Card>
+                </li>
+              ))}
+            </ol>
+          </Container>
+        </Section>
+      ) : null}
 
-      <Section spacing="lg" tone="muted">
-        <Container className="space-y-10">
-          <div className="max-w-2xl space-y-3">
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground">
-              {process.title}
-            </h2>
-            {process.description ? (
-              <p className="text-base text-muted-foreground">
-                {process.description}
-              </p>
-            ) : null}
-          </div>
-          <ol className="grid gap-6 md:grid-cols-3">
-            {process.steps.map((step) => (
-              <li key={step.title}>
-                <Card className="h-full">
-                  <h3 className="text-lg font-semibold text-foreground">
-                    {step.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                    {step.body}
-                  </p>
-                </Card>
-              </li>
-            ))}
-          </ol>
-        </Container>
-      </Section>
+      {hasTestimonialsPreviewSection(testimonialsPreview) ? (
+        <Section spacing="lg" tone="default">
+          <Container className="space-y-10">
+            <div className="max-w-2xl space-y-3">
+              <h2 className="text-3xl font-semibold tracking-tight text-foreground">
+                {testimonialsPreview.title}
+              </h2>
+              {testimonialsPreview.description ? (
+                <p className="text-base text-muted-foreground">
+                  {testimonialsPreview.description}
+                </p>
+              ) : null}
+            </div>
+            <ul className="grid gap-6 md:grid-cols-2">
+              {testimonialsPreview.items.map((item, index) => (
+                <li key={`${item.attribution}-${index}`}>
+                  <Card className="h-full">
+                    <blockquote className="text-sm leading-relaxed text-muted-foreground">
+                      &ldquo;{item.quote}&rdquo;
+                    </blockquote>
+                    <p className="mt-4 text-sm font-medium text-foreground">
+                      {item.attribution}
+                    </p>
+                  </Card>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </Section>
+      ) : null}
 
-      <Section spacing="lg" tone="default">
-        <Container className="space-y-10">
-          <div className="max-w-2xl space-y-3">
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground">
-              {testimonialsPreview.title}
-            </h2>
-            {testimonialsPreview.description ? (
-              <p className="text-base text-muted-foreground">
-                {testimonialsPreview.description}
-              </p>
-            ) : null}
-          </div>
-          <ul className="grid gap-6 md:grid-cols-2">
-            {testimonialsPreview.items.map((item, index) => (
-              <li key={`${item.attribution}-${index}`}>
-                <Card className="h-full">
-                  <blockquote className="text-sm leading-relaxed text-muted-foreground">
-                    &ldquo;{item.quote}&rdquo;
-                  </blockquote>
-                  <p className="mt-4 text-sm font-medium text-foreground">
-                    {item.attribution}
-                  </p>
-                </Card>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </Section>
-
-      <Section spacing="lg" tone="default">
-        <Container>
-          <MarketingCtaSection
-            titleId="service-business-home-cta"
-            title={cta.title}
-            body={cta.body}
-            ctaHref={cta.ctaHref}
-            ctaLabel={cta.ctaLabel}
-            secondaryCtaHref={cta.secondaryCtaHref}
-            secondaryCtaLabel={cta.secondaryCtaLabel}
-          />
-        </Container>
-      </Section>
+      {hasCtaSection(cta) ? (
+        <Section spacing="lg" tone="default">
+          <Container>
+            <MarketingCtaSection
+              titleId="service-business-home-cta"
+              title={cta.title}
+              body={cta.body}
+              ctaHref={cta.ctaHref}
+              ctaLabel={cta.ctaLabel}
+              secondaryCtaHref={cta.secondaryCtaHref}
+              secondaryCtaLabel={cta.secondaryCtaLabel}
+            />
+          </Container>
+        </Section>
+      ) : null}
     </div>
   );
 }

@@ -76,7 +76,7 @@ Homepage compositions — ordered section + content bindings:
 - `productBrandHomepage` — future
 - `landingPageHomepage` — future
 
-Recipes are **not** a template engine — client forks import component + content explicitly.
+Recipes are **not** a template engine — client forks import component + content explicitly. **`serviceBusiness`** supports optional slots by omitting content keys (Sprint 031).
 
 ---
 
@@ -108,6 +108,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **1** | Document strategy | **Done** — Sprint 028 |
 | **2** | Client starter homepage candidate | **Done** — Sprint 029 — `serviceBusiness` recipe |
 | **2b** | Recipe preview route | **Done** — Sprint 030 — `/recipes/service-business` |
+| **2c** | Content-driven optional slots | **Done** — Sprint 031 — `serviceBusiness` optional sections via content |
 | **3** | Two or three homepage recipes | **Future** — e.g. `studioPortfolio`, `localBusiness` |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
@@ -182,4 +183,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 030.*
+*Layout composition roadmap version: Sprint 031.*

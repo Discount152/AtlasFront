@@ -1,6 +1,7 @@
 import type { ServiceBusinessHomeContent } from "@/components/recipes/homepage/service-business-homepage.types";
 
-/** Generic starter copy for the serviceBusiness homepage recipe — replace in client forks. */
+/** Generic starter copy for the serviceBusiness homepage recipe — replace in client forks.
+ *  Omit optional keys (valueProps, servicesPreview, process, testimonialsPreview, cta) to hide sections. */
 export const serviceBusinessHomeContent = {
   hero: {
     eyebrow: "Local service business",

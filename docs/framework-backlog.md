@@ -55,9 +55,10 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client starter homepage recipe (`serviceBusiness`) | done | Phase 2 Lane 4 — first client layout recipe | — | Sprint 029 |
 | Recipe variant strategy doc (feature slots + visual presets) | done | Future modular direction without implementation | — | Sprint 029 |
 | serviceBusiness recipe preview route | done | Local inspection at `/recipes/service-business` | — | Sprint 030 |
+| serviceBusiness optional feature slots | done | Content-driven section omission | — | Sprint 031 |
 | Studio portfolio homepage recipe | planned | Gallery-forward clients | Sprint decision checklist | Tattoo/salon/artist fork need |
 | Local business homepage recipe | planned | Location/hours emphasis | After studio or client need | — |
-| Optional feature-slot controls | planned | Stage B — recipe section toggles | 2+ recipes exist | Repeated slot omission in forks |
+| Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031 | Repeated fork need for config flags |
 | Visual preset token strategy | planned | Stage C — named aesthetic bundles | Token audit | Client brand diversity need |
 | Config-selected homepage recipe strategy | planned | Stage D — repeatability | Template registry design | 2+ forks with similar composition edits |
 | Asset starter pack / favicon / OG guidance | planned | Phase 2 Lane 3 | Sprint decision checklist | Client fork or launch prep |
@@ -154,4 +155,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 030.*
+*Framework backlog version: Sprint 031.*
