@@ -19,7 +19,7 @@ export default function TeamPage() {
   return (
     <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="People"
+        eyebrow={teamPageContent.eyebrow}
         title={teamPageContent.title}
         description={teamPageContent.intro}
       />

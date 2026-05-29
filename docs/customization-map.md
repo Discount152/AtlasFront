@@ -18,35 +18,38 @@ For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md)
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
 | Homepage copy | `src/content/pages/home.content.ts` |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
-| Services page framing + detail labels | `src/content/pages/services.content.ts` — `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
+| Services page framing + hero eyebrow + detail labels | `src/content/pages/services.content.ts` — `eyebrow`, `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Service line items + detail body | `src/content/services/services.content.ts` — `detailBody` per service |
-| Gallery page + items | `src/content/gallery/gallery.content.ts` — optional `image: { src, alt }` per item; omit `image` until assets exist in `public/images/gallery/` |
-| FAQ page + items | `src/content/faqs/faqs.content.ts` |
-| Testimonials page intro + disclaimer | `src/content/pages/testimonials.content.ts` — `disclaimerBadge`, `disclaimerText` |
+| Gallery page hero, CTAs + items | `src/content/gallery/gallery.content.ts` — `eyebrow`, `ctaPrimary`, `ctaSecondary`; optional `image: { src, alt }` per item |
+| FAQ page + items | `src/content/faqs/faqs.content.ts` — `eyebrow` on page content |
+| Testimonials page intro + disclaimer | `src/content/pages/testimonials.content.ts` — `eyebrow`, `disclaimerBadge`, `disclaimerText` |
 | Testimonial records | `src/content/testimonials/testimonials.content.ts` |
-| Team page intro | `src/content/pages/team.content.ts` |
+| Team page intro | `src/content/pages/team.content.ts` — `eyebrow` |
 | Team member records | `src/content/team/team.content.ts` |
-| Contact page copy | `src/content/pages/contact.content.ts` |
-| Privacy placeholder | `src/content/legal/privacy.content.ts` |
-| Terms placeholder | `src/content/legal/terms.content.ts` |
+| Contact page copy | `src/content/pages/contact.content.ts` — `eyebrow`, form labels, notes |
+| Privacy placeholder | `src/content/legal/privacy.content.ts` — `eyebrow` |
+| Terms placeholder | `src/content/legal/terms.content.ts` — `eyebrow` |
 | Favicon, logos, OG images, static files | `public/` (see [`assets-and-media.md`](assets-and-media.md)) |
 
-## Route copy (Sprint 011 — content-driven)
+## Route copy (Sprint 011 / 025 — content-driven)
 
-Sprint 010 fork leaks are **fixed in Core**. Client forks should edit content modules, not route files, for:
+Sprint 010 fork leaks are **fixed in Core**. Sprint 025 moved remaining page hero eyebrows and gallery CTAs into content modules. Client forks should edit content modules, not route files, for:
 
 | Need | Edit |
 | ---- | ---- |
 | About hero eyebrow | `about.content.ts` → `eyebrow` |
+| Services hero eyebrow | `services.content.ts` (pages) → `eyebrow` |
+| Gallery hero eyebrow + page CTAs | `gallery.content.ts` → `eyebrow`, `ctaPrimary`, `ctaSecondary` |
+| FAQ hero eyebrow | `faqs.content.ts` → `eyebrow` |
+| Contact hero eyebrow | `contact.content.ts` → `eyebrow` |
+| Testimonials hero eyebrow | `testimonials.content.ts` (pages) → `eyebrow` |
+| Team hero eyebrow | `team.content.ts` (pages) → `eyebrow` |
+| Legal hero eyebrow | `privacy.content.ts` / `terms.content.ts` → `eyebrow` |
 | Service detail body | `services.content.ts` → `detailBody` per service |
 | Service detail section title + CTAs | `services.content.ts` (pages) → `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Testimonials demo disclaimer | `testimonials.content.ts` (pages) → `disclaimerBadge`, `disclaimerText` |
 
-Some generic hero eyebrows (e.g. “Modules”, “People”, “Visuals”, “Proof”, “Answers”) still live in route files—edit the route or move to page content if a client needs to change them. See [`core-boundary.md`](core-boundary.md) and Sprint 024 validation: [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md).
-
-| Route-level CTA (not in content yet) | Edit |
-| ---- | ---- |
-| Gallery page primary button label (`Discuss a shoot`) | `src/app/gallery/page.tsx` — move to content in a future sprint if reuse need appears |
+Service detail pages (`/services/[slug]`) have no hero eyebrow today. Homepage `PlannedModulesSection` remains reference-specific—see [`core-boundary.md`](core-boundary.md).
 
 ## Safe customization areas
 

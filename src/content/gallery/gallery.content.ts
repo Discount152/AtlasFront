@@ -1,9 +1,18 @@
 import type { GalleryItem } from "@/features/gallery/types/gallery.types";
 
 export const galleryPageContent = {
+  eyebrow: "Visuals",
   title: "Gallery",
   intro:
     "Visual placeholders for case studies and studio work. Swap in real photography when assets are ready—no upload pipeline in Core yet.",
+  ctaPrimary: {
+    label: "Discuss a shoot",
+    href: "/contact",
+  },
+  ctaSecondary: {
+    label: "View services",
+    href: "/services",
+  },
 } as const;
 
 /**

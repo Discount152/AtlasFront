@@ -15,7 +15,7 @@ export default function TermsPage() {
   return (
     <Container size="narrow" className="space-y-10 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="Legal (demo)"
+        eyebrow={termsContent.eyebrow}
         title={termsContent.title}
         description={termsContent.summary}
       />

@@ -20,7 +20,7 @@ export default function ServicesPage() {
   return (
     <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="Modules"
+        eyebrow={servicesPageContent.eyebrow}
         title={servicesPageContent.title}
         description={servicesPageContent.intro}
       />

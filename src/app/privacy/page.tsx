@@ -15,7 +15,7 @@ export default function PrivacyPage() {
   return (
     <Container size="narrow" className="space-y-10 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="Legal (demo)"
+        eyebrow={privacyContent.eyebrow}
         title={privacyContent.title}
         description={privacyContent.summary}
       />

@@ -20,7 +20,7 @@ export default function ContactPage() {
   return (
     <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="Contact"
+        eyebrow={content.eyebrow}
         title={content.title}
         description={content.intro}
       />

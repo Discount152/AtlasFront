@@ -17,7 +17,7 @@ export default function FaqPage() {
   return (
     <Container size="narrow" className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="Answers"
+        eyebrow={faqPageContent.eyebrow}
         title={faqPageContent.title}
         description={faqPageContent.intro}
       />

@@ -3,6 +3,7 @@
  * `src/content/testimonials/testimonials.content.ts`.
  */
 export const testimonialsPageContent = {
+  eyebrow: "Proof",
   title: "Testimonials",
   description:
     "What partners say about shipping structured sites with AtlasFront-style workflows.",

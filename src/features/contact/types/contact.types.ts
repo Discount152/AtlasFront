@@ -6,6 +6,7 @@ export type ContactFormLabels = {
 
 /** Page-level contact copy consumed by `/contact` and `getContactPageContent()`. */
 export type ContactPageModel = {
+  eyebrow: string;
   title: string;
   intro: string;
   formLabels: ContactFormLabels;
