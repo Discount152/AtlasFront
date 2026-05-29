@@ -16,8 +16,9 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | Brand color tokens | `src/styles/globals.css` (CSS variables) |
 | SEO defaults | `src/config/seo.config.ts` |
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
-| Homepage copy | `src/content/pages/home.content.ts` |
-| Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; deeper layout change than content swap — see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
+| Homepage copy (framework reference) | `src/content/pages/home.content.ts` |
+| **serviceBusiness recipe copy** | `src/content/pages/service-business-home.content.ts` — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to `ServiceBusinessHomepage` — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
 | Services page framing + hero eyebrow + detail labels | `src/content/pages/services.content.ts` — `eyebrow`, `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Service line items + detail body | `src/content/services/services.content.ts` — `detailBody` per service |
@@ -52,7 +53,7 @@ Sprint 010 fork leaks are **fixed in Core**. Sprint 025 moved remaining page her
 
 Service detail pages (`/services/[slug]`) have no hero eyebrow today.
 
-**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition** (Hero → Principles → Planned modules → Next steps). Swapping `home.content.ts` changes copy but not that rhythm. Client forks needing a substantially different homepage structure should edit `src/app/page.tsx` in the **client copy** and document whether the change is one-off or a reusable layout recipe candidate — see [`homepage-template-strategy.md`](homepage-template-strategy.md) and [`layout-composition-roadmap.md`](layout-composition-roadmap.md). `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
+**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition**. Client forks may replace it with the **`serviceBusiness` recipe** — import `ServiceBusinessHomepage` and customize `service-business-home.content.ts` ([`client-homepage-recipes.md`](client-homepage-recipes.md)). Do **not** replace `/` in AtlasFront main. `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
 
 ## Safe customization areas
 

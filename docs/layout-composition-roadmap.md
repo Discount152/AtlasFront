@@ -65,18 +65,18 @@ Examples: `GalleryGrid`, `GalleryCard`, `ContactForm`, service list helpers via 
 
 **Role:** Feature-owned UI + data getters — see [`feature-module-contract.md`](feature-module-contract.md).
 
-### 5. Page recipes (future)
+### 5. Page recipes
 
-Conceptual homepage compositions — **not implemented**:
+Homepage compositions — ordered section + content bindings:
 
-- `frameworkReferenceHomepage` — **current**
-- `serviceBusinessHomepage`
-- `studioPortfolioHomepage`
-- `localBusinessHomepage`
-- `productBrandHomepage`
-- `landingPageHomepage`
+- `frameworkReferenceHomepage` — **`/` in upstream main** (`src/app/page.tsx`)
+- `serviceBusinessHomepage` — **implemented Sprint 029** — `ServiceBusinessHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
+- `studioPortfolioHomepage` — future
+- `localBusinessHomepage` — future
+- `productBrandHomepage` — future
+- `landingPageHomepage` — future
 
-Recipes are **ordered lists of section + data bindings**, not new primitives.
+Recipes are **not** a template engine — client forks import component + content explicitly.
 
 ---
 
@@ -105,9 +105,9 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | Stage | Name | Status |
 | ----- | ---- | ------ |
 | **0** | One reference homepage composition | **Current** |
-| **1** | Document strategy | **Sprint 028** — this doc + [`homepage-template-strategy.md`](homepage-template-strategy.md) |
-| **2** | Client starter homepage candidate | **Backlog** — implement `serviceBusiness` recipe (one new composition) |
-| **3** | Two or three homepage recipes | **Future** — e.g. `serviceBusiness`, `studioPortfolio`, `localBusiness` |
+| **1** | Document strategy | **Done** — Sprint 028 |
+| **2** | Client starter homepage candidate | **Done** — Sprint 029 — `serviceBusiness` recipe only |
+| **3** | Two or three homepage recipes | **Future** — e.g. `studioPortfolio`, `localBusiness` |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
 
@@ -118,7 +118,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | Recipe | Priority | Why | Implementation risk |
 | ------ | -------- | --- | ------------------- |
 | **frameworkReference** | N/A (exists) | AtlasFront reference site | — |
-| **serviceBusiness** | **High** | Common first client type; moderate complexity | Low–medium — compose existing sections |
+| **serviceBusiness** | **Implemented** | Common first client type | Low–medium — compose existing sections |
 | **studioPortfolio** | High / medium | Artists, tattoo, salon, photo — gallery-forward | Medium — may need gallery preview section pattern |
 | **localBusiness** | Medium | Location/hours/reviews emphasis | Medium |
 | **productBrand** | Later | Catalog-oriented clients | Medium–high |
@@ -157,18 +157,13 @@ When implementing Stage 2+:
 
 ## Recommended Next Implementation Candidate
 
-**Client starter homepage recipe — `serviceBusiness`** (not automatic)
+**Studio portfolio homepage recipe** or **local business homepage recipe** (not automatic)
 
-**Why:**
+**Why studioPortfolio:** Gallery-forward creative businesses (artists, tattoo, salon, photographer).
 
-- Matches common Phase 2 client use case
-- Lower complexity than portfolio or product recipes
-- Improves differentiation without abandoning shared Core
-- Can replace reference sections (`PlannedModulesSection`, framework `NextSteps` copy) with client-appropriate bands
+**Why localBusiness:** Location/hours/reviews emphasis for small shops.
 
-**Alternate future candidate:** **Studio portfolio homepage recipe** — for gallery-forward creative businesses (artists, tattoo, salon, photographer).
-
-Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) after a real client or fork documents homepage friction.
+Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond `serviceBusiness`.
 
 ---
 
@@ -184,4 +179,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 028.*
+*Layout composition roadmap version: Sprint 029.*
