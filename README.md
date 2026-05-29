@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 033 — complete.** Manual visual preset adoption + theme token audit — see [`docs/manual-visual-preset-adoption.md`](docs/manual-visual-preset-adoption.md) and [`docs/theme-token-audit.md`](docs/theme-token-audit.md).
+**Sprint 034 — complete.** Visual QA + token change safety gate — see [`docs/visual-qa-checklist.md`](docs/visual-qa-checklist.md) and [`docs/token-change-safety-gate.md`](docs/token-change-safety-gate.md).
+
+**Sprint 033 — shipped earlier:** Manual visual preset adoption + theme token audit — [`docs/manual-visual-preset-adoption.md`](docs/manual-visual-preset-adoption.md), [`docs/theme-token-audit.md`](docs/theme-token-audit.md).
 
 **Sprint 032 — shipped earlier:** Visual preset strategy — [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
@@ -108,6 +110,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md) | Future recipe, feature-slot, and visual preset direction |
 | [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md) | Visual preset token contract and adoption stages |
 | [`docs/manual-visual-preset-adoption.md`](docs/manual-visual-preset-adoption.md) | Stage C1 — manual client fork visual workflow |
+| [`docs/visual-qa-checklist.md`](docs/visual-qa-checklist.md) | Visual QA + contrast gate after token/visual changes |
+| [`docs/token-change-safety-gate.md`](docs/token-change-safety-gate.md) | Before/after token change safety process |
 | [`docs/theme-token-audit.md`](docs/theme-token-audit.md) | Current theme/token surface audit |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
@@ -195,7 +199,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **031**  | serviceBusiness optional feature slots (content-driven) |
 | **032**  | Visual preset strategy + token contract |
 | **033**  | Manual visual preset adoption + theme token audit |
-| **034+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **034**  | Visual QA checklist + token change safety gate |
+| **035+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

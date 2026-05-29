@@ -204,9 +204,10 @@ Recommended sequence:
 11. **Team / testimonials** — real or clearly labeled placeholders
 12. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
 13. **Assets** — favicon, logo, OG under `public/`
-14. **Brand tokens / aesthetic** — `src/styles/globals.css`; follow [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md); document preset direction and contrast results
-15. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
-16. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
+14. **Brand tokens / aesthetic** — `src/styles/globals.css`; follow [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`token-change-safety-gate.md`](token-change-safety-gate.md); document preset direction
+15. **Visual QA** — [`visual-qa-checklist.md`](visual-qa-checklist.md) after token/visual changes
+16. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
+17. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
 
 ---
 
@@ -257,6 +258,8 @@ Before calling the copy ready for **local review**:
 - [ ] Client content updated (`src/content/`)
 - [ ] Assets added or explicitly deferred with documented placeholders
 - [ ] Contact 501 limitation documented on contact page
+- [ ] Token changes followed [`token-change-safety-gate.md`](token-change-safety-gate.md)
+- [ ] [`visual-qa-checklist.md`](visual-qa-checklist.md) completed when tokens/branding changed
 - [ ] [`local-preview-checklist.md`](local-preview-checklist.md) completed
 - [ ] Route smoke completed
 - [ ] `git status --short` reviewed — changes classified by zone

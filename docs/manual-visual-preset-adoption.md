@@ -2,9 +2,9 @@
 
 How to **manually apply a visual direction** to an AtlasFront **client fork** using existing semantic tokens.
 
-Related: [`visual-preset-strategy.md`](visual-preset-strategy.md), [`theme-token-audit.md`](theme-token-audit.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`visual-preset-strategy.md`](visual-preset-strategy.md), [`theme-token-audit.md`](theme-token-audit.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
-Sprint 033 — **Stage C1 manual workflow**; **not** runtime preset switching.
+Sprint 033 — **Stage C1 manual workflow**; Sprint 034 adds **visual QA + token safety gate**; **not** runtime preset switching.
 
 ---
 
@@ -54,8 +54,9 @@ Also use when:
 | 4 | Client brand direction is **known** (even if assets are deferred) |
 | 5 | Logo / favicon / OG assets are **available or explicitly deferred** |
 | 6 | A **concept visual direction** is selected (name from [`visual-preset-strategy.md`](visual-preset-strategy.md) or client brief) |
-| 7 | You will run **contrast/readability checks** after token edits |
-| 8 | [`client-intake-packet.md`](client-intake-packet.md) reviewed if first fork |
+| 7 | You will run **[`token-change-safety-gate.md`](token-change-safety-gate.md)** before/after token edits |
+| 8 | You will run **[`visual-qa-checklist.md`](visual-qa-checklist.md)** after token/visual changes |
+| 9 | [`client-intake-packet.md`](client-intake-packet.md) reviewed if first fork |
 
 ---
 
@@ -124,12 +125,13 @@ If a visual direction **requires** centralized radius/shadow/typography tokens, 
 4. **Adjust semantic tokens** — edit `:root` (and dark overrides if needed) in **`src/styles/globals.css`**.
 5. **Adjust theme config only if appropriate** — update `theme.config.ts` **notes/preview hints**; do not expect it to apply colors automatically.
 6. **Add/replace assets** in **`public/`** — logo, favicon, OG (see [`assets-and-media.md`](assets-and-media.md)).
-7. **Run** `pnpm lint`, `pnpm typecheck`, `pnpm build`.
+7. **Run** `pnpm lint`, `pnpm typecheck`, `pnpm build` — see [`token-change-safety-gate.md`](token-change-safety-gate.md).
 8. **Run local preview** — [`local-preview-checklist.md`](local-preview-checklist.md).
-9. **Check key routes** — `/`, primary client homepage (recipe if used), `/services`, `/contact`, header/footer on mobile.
-10. **Check contrast/readability** — section below; fix before handoff.
-11. **Record changed files** — use report template below.
-12. **Classify framework candidates** — repeated token bundles → backlog **static preset files** (Stage C2); one-off → client fork only.
+9. **Run visual QA** — [`visual-qa-checklist.md`](visual-qa-checklist.md) (routes, contrast, components, assets, contact).
+10. **Check key routes** — route review set in [`token-change-safety-gate.md`](token-change-safety-gate.md).
+11. **Check contrast/readability** — section below + visual QA checklist; fix before handoff.
+12. **Record changed files** — use report templates in this doc and token safety gate.
+13. **Classify framework candidates** — repeated token bundles → backlog **static preset files** (Stage C2); one-off → client fork only.
 
 ---
 
@@ -165,7 +167,7 @@ Manual checks after token changes — **not formal WCAG certification** unless y
 | Links | Visible in body copy and nav hover states |
 | Footer / nav | `SiteHeader` / `SiteFooter` legibility |
 
-Use [`local-preview-checklist.md`](local-preview-checklist.md) visual section. If contrast fails, adjust tokens — do not patch with one-off inline colors in routes.
+Use [`visual-qa-checklist.md`](visual-qa-checklist.md) for the full contrast/component pass and [`local-preview-checklist.md`](local-preview-checklist.md) for local draft readiness. If contrast fails, adjust tokens — do not patch with one-off inline colors in routes.
 
 ---
 
@@ -231,8 +233,8 @@ Repeated manual patterns may justify ( **not automatic** ):
 | **C3** | Config-selected visual preset |
 | **C4** | Generator / CLI integration |
 
-Until then, **manual token editing + this checklist** is the supported path. See [`visual-preset-strategy.md`](visual-preset-strategy.md).
+Until then, **manual token editing + [`token-change-safety-gate.md`](token-change-safety-gate.md) + [`visual-qa-checklist.md`](visual-qa-checklist.md)** is the supported path. See [`visual-preset-strategy.md`](visual-preset-strategy.md).
 
 ---
 
-*Manual visual preset adoption version: Sprint 033.*
+*Manual visual preset adoption version: Sprint 034 (C1 workflow; safety gate cross-links).*

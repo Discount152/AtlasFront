@@ -147,6 +147,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 - Maintain [`visual-preset-strategy.md`](visual-preset-strategy.md) — **done Sprint 032** (Stage C0)
 - Manual visual preset adoption — **done Sprint 033** — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md) (Stage C1)
+- Visual QA + token change safety gate — **done Sprint 034** — [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md)
 - Named visual token preset files (Stage C2 — future)
 - Config-selected recipe + preset (Stage D — future)
 
@@ -184,6 +185,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **serviceBusiness optional feature slots** | 6 | Content-driven section omission | Recipe types + component | Low | **Done (Sprint 031)** |
 | **Visual preset strategy + token contract** | 6 | Aesthetic direction without switcher | Docs + concept metadata | Low | **Done (Sprint 032)** |
 | **Manual visual preset adoption + theme token audit** | 6 | Stage C1 client fork visual workflow | Docs | Low | **Done (Sprint 033)** |
+| **Visual QA checklist + token change safety gate** | 6 | Stage C1 contrast/readability safety before C2 | Docs | Low | **Done (Sprint 034)** |
 | **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |

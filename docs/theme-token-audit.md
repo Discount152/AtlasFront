@@ -2,7 +2,7 @@
 
 Current AtlasFront **theme/token surface** for visual preset and client branding work.
 
-Related: [`visual-preset-strategy.md`](visual-preset-strategy.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`customization-map.md`](customization-map.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md).
+Related: [`visual-preset-strategy.md`](visual-preset-strategy.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`customization-map.md`](customization-map.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
 Sprint 033 — audit snapshot; **no styling changes**.
 
@@ -154,11 +154,13 @@ Desired changes outside these gaps → document as **token-contract extension** 
 
 1. **Keep using semantic tokens** — edit variables, not component class strings in Core.
 2. **Follow** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) for client forks.
-3. **Avoid hardcoding client colors** in `src/components/`.
-4. **Defer static preset token files (Stage C2)** until repeated client need is documented.
-5. **Run contrast checks** in local preview before any Stage C2 implementation.
-6. **Update this audit** when `globals.css` token set changes materially.
+3. **Run** [`token-change-safety-gate.md`](token-change-safety-gate.md) before/after token edits.
+4. **Run** [`visual-qa-checklist.md`](visual-qa-checklist.md) for contrast and component review.
+5. **Avoid hardcoding client colors** in `src/components/`.
+6. **Defer static preset token files (Stage C2)** until repeated client need is documented and static preset readiness criteria pass.
+7. **Run contrast checks** in local preview before any Stage C2 implementation.
+8. **Update this audit** when `globals.css` token set changes materially.
 
 ---
 
-*Theme token audit version: Sprint 033.*
+*Theme token audit version: Sprint 034.*

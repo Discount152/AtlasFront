@@ -54,6 +54,8 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`visual-preset-strategy.md`](visual-preset-strategy.md) Stage C1–C3; no runtime switcher |
 | `visual-presets.config.ts` | Config metadata | Concept metadata | Reference only | concept registry | Preset names/labels; **no styling side effects** |
 | Manual visual preset adoption | Docs | Guidance | Yes, in client forks | [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | Stage C1 workflow; not runtime API |
+| Visual QA checklist | Docs | Guidance / safety | Yes, in client forks | [`visual-qa-checklist.md`](visual-qa-checklist.md) | Post token/visual change review; not runtime API |
+| Token change safety gate | Docs | Guidance / safety | Yes, in client forks | [`token-change-safety-gate.md`](token-change-safety-gate.md) | Before/after token edits; not runtime API |
 | Theme token audit | Docs | Documentation | Reference | [`theme-token-audit.md`](theme-token-audit.md) | Token surface snapshot |
 | Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
 | `cn()` | Core lib | Stable Core | Yes | — | |

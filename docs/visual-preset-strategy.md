@@ -2,7 +2,7 @@
 
 How AtlasFront should approach reusable **visual aesthetic directions** built on semantic design tokens.
 
-Related: [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md), [`customization-map.md`](customization-map.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`theme-token-audit.md`](theme-token-audit.md), [`customization-map.md`](customization-map.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 032 — **strategy and contract only**; **no runtime visual-preset switching**.
 
@@ -144,10 +144,11 @@ Client forks adopt a desired aesthetic **today** by:
 
 1. Edit **`src/styles/globals.css`** — adjust `:root` semantic variables (and dark overrides if needed).
 2. Optionally note direction in client repo docs — map edits to a preset **name** for team clarity.
-3. Review contrast/readability — [`local-preview-checklist.md`](local-preview-checklist.md) visual checks.
-4. **Do not** hardcode client hex in Core components — tokens only.
+3. Run [`token-change-safety-gate.md`](token-change-safety-gate.md) before/after edits.
+4. Run [`visual-qa-checklist.md`](visual-qa-checklist.md) for contrast/readability and component review.
+5. **Do not** hardcode client hex in Core components — tokens only.
 
-**Manual adoption today:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md). **Token reference:** [`theme-token-audit.md`](theme-token-audit.md).
+**Manual adoption today:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md). **Safety gates:** [`token-change-safety-gate.md`](token-change-safety-gate.md), [`visual-qa-checklist.md`](visual-qa-checklist.md). **Token reference:** [`theme-token-audit.md`](theme-token-audit.md).
 
 If a client needs a distinct aesthetic, classify work as:
 
@@ -206,8 +207,8 @@ Recipes and presets compose — neither replaces the other.
 | Stage | Name | Status |
 | ----- | ---- | ------ |
 | **C0** | Strategy + token contract | **Sprint 032** — this doc |
-| **C1** | Manual preset adoption guidance | **Sprint 033** — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) + [`theme-token-audit.md`](theme-token-audit.md) |
-| **C2** | Static preset token files | **Future** |
+| **C1** | Manual preset adoption + visual QA / token safety gate | **Sprint 033–034** — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md) |
+| **C2** | Static preset token files | **Future** — requires static preset readiness criteria in [`token-change-safety-gate.md`](token-change-safety-gate.md) |
 | **C3** | Config-selected preset | **Future** — `visual.preset` applies one bundle at build/layout |
 | **C4** | Generator / CLI integration | **Deferred** |
 
@@ -250,7 +251,7 @@ When implementing C1–C3:
 
 Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
-**Completed C1:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) + [`theme-token-audit.md`](theme-token-audit.md) (Sprint 033).
+**Completed C1:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) + [`theme-token-audit.md`](theme-token-audit.md) (Sprint 033) + [`visual-qa-checklist.md`](visual-qa-checklist.md) + [`token-change-safety-gate.md`](token-change-safety-gate.md) (Sprint 034).
 
 ---
 
@@ -266,4 +267,4 @@ Revisit before:
 
 ---
 
-*Visual preset strategy version: Sprint 033.*
+*Visual preset strategy version: Sprint 034.*
