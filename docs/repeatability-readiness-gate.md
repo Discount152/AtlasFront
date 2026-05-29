@@ -2,7 +2,7 @@
 
 Checklist gate for using AtlasFront as the basis for a **client site** or **repeatable delivery workflow**.
 
-Related: [`phase-1-exit-review.md`](phase-1-exit-review.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`phase-1-exit-review.md`](phase-1-exit-review.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 024 — gate validated via controlled fork dry run. See [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md).
 
@@ -164,9 +164,13 @@ Sprint 023 was **Yellow — Green-leaning** (strong foundation, fork unproven). 
 
 ## Recommended Next Action
 
-**Run a real client fork** when client commitment exists, using this gate and [`client-site-setup.md`](client-site-setup.md).
+When repeatability is **Green**, follow this sequence for a real client engagement:
 
-Controlled validation is complete ([`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md)). Before public launch:
+1. **Intake** — Complete [`client-intake-packet.md`](client-intake-packet.md) (identity, scope, contact/legal decisions, assets, deployment).
+2. **Fork** — Copy AtlasFront and customize per [`client-site-setup.md`](client-site-setup.md) and [`customization-map.md`](customization-map.md).
+3. **Launch** — Before public go-live, run [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+
+Controlled validation is complete ([`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md)). Launch still requires client decisions on:
 
 - Accept or schedule contact provider work if email delivery is required
 - Replace legal placeholders with counsel-approved copy
@@ -191,4 +195,4 @@ Revisit this gate:
 
 ---
 
-*Repeatability readiness gate version: Sprint 024.*
+*Repeatability readiness gate version: Sprint 026.*

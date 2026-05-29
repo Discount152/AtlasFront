@@ -2,7 +2,9 @@
 
 Concise tick-list for the **first deployment** of an AtlasFront-based site.
 
-Related: [`deployment-runbook.md`](deployment-runbook.md), [`qa-checklist.md`](qa-checklist.md), [`assets-and-media.md`](assets-and-media.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+For full **client launch** gates (legal, contact, assets, sign-off), use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+
+Related: [`deployment-runbook.md`](deployment-runbook.md), [`qa-checklist.md`](qa-checklist.md), [`assets-and-media.md`](assets-and-media.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 ---
 

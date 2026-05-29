@@ -4,9 +4,11 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 024 — complete.** Controlled client fork validation (Harbor & Pine Studio scenario). Repeatability gate outcome updated to **Green**. Validation copy lives outside main repo—not committed.
+**Sprint 026 — complete.** Real client intake packet + client launch readiness checklist.
 
-**Sprint 023 — shipped earlier:** Phase 1 exit review + repeatability readiness gate.
+**Sprint 025 — shipped earlier:** Route hero eyebrows and gallery CTAs moved into `src/content/`.
+
+**Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). Before a real client fork, complete [`docs/client-intake-packet.md`](docs/client-intake-packet.md); before public launch, [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
 **Contact delivery:** Still 501 stub; no provider selected. See [`docs/contact-provider-contract.md`](docs/contact-provider-contract.md).
 
@@ -110,6 +112,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/module-maturity-checklist.md`](docs/module-maturity-checklist.md) | Reusable checklist for module audits |
 | [`docs/package-extraction-notes.md`](docs/package-extraction-notes.md) | Future package split notes (not implemented) |
 | [`docs/client-site-setup.md`](docs/client-site-setup.md) | Step-by-step manual setup checklist |
+| [`docs/client-intake-packet.md`](docs/client-intake-packet.md) | Pre-fork client intake (identity, scope, assets, contact, legal) |
+| [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md) | Pre-launch gate (client site, not framework) |
 | [`docs/customization-map.md`](docs/customization-map.md) | What file to edit for each need |
 | [`docs/framework-vs-starter.md`](docs/framework-vs-starter.md) | Framework code vs demo/starter content |
 | [`docs/qa-checklist.md`](docs/qa-checklist.md) | Pre-handoff verification |
@@ -169,7 +173,9 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **022**  | Feature content boundary audit |
 | **023**  | Phase 1 exit review + repeatability readiness gate |
 | **024**  | Controlled client fork validation (Harbor & Pine) |
-| **025+** | Select via sprint decision checklist + backlog |
+| **025**  | Route copy leakage cleanup (eyebrows + gallery CTAs) |
+| **026**  | Real client intake + launch readiness packet |
+| **027+** | Select via sprint decision checklist + backlog |
 
 ## Contributing / handoff
 
