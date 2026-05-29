@@ -2,7 +2,7 @@
 
 How AtlasFront should approach reusable **visual aesthetic directions** built on semantic design tokens.
 
-Related: [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`customization-map.md`](customization-map.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md), [`customization-map.md`](customization-map.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 032 — **strategy and contract only**; **no runtime visual-preset switching**.
 
@@ -147,7 +147,7 @@ Client forks adopt a desired aesthetic **today** by:
 3. Review contrast/readability — [`local-preview-checklist.md`](local-preview-checklist.md) visual checks.
 4. **Do not** hardcode client hex in Core components — tokens only.
 
-There is **no** `visualPreset: "cleanProfessional"` config key that applies styles yet.
+**Manual adoption today:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md). **Token reference:** [`theme-token-audit.md`](theme-token-audit.md).
 
 If a client needs a distinct aesthetic, classify work as:
 
@@ -206,8 +206,8 @@ Recipes and presets compose — neither replaces the other.
 | Stage | Name | Status |
 | ----- | ---- | ------ |
 | **C0** | Strategy + token contract | **Sprint 032** — this doc |
-| **C1** | Manual preset adoption guidance | **Future** — checklist doc / customization-map expansion |
-| **C2** | Static preset token files | **Future** — e.g. token bundles applied manually or via copy-paste |
+| **C1** | Manual preset adoption guidance | **Sprint 033** — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) + [`theme-token-audit.md`](theme-token-audit.md) |
+| **C2** | Static preset token files | **Future** |
 | **C3** | Config-selected preset | **Future** — `visual.preset` applies one bundle at build/layout |
 | **C4** | Generator / CLI integration | **Deferred** |
 
@@ -244,15 +244,13 @@ When implementing C1–C3:
 
 ## Recommended Next Candidate (not automatic)
 
-**Manual visual preset adoption checklist** (Stage C1)
+**Static visual preset token files** (Stage C2) — after manual adoption patterns repeat across client forks.
 
-- Document step-by-step token edits per preset direction
-- Tie to contrast review in local preview
-- Low risk; no runtime machinery
-
-**Alternate:** **Static visual preset token files** (Stage C2) — after a client fork proves repeated token bundles.
+**Alternate:** Contrast/accessibility tooling pass before C2 ships.
 
 Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+
+**Completed C1:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) + [`theme-token-audit.md`](theme-token-audit.md) (Sprint 033).
 
 ---
 
@@ -268,4 +266,4 @@ Revisit before:
 
 ---
 
-*Visual preset strategy version: Sprint 032.*
+*Visual preset strategy version: Sprint 033.*

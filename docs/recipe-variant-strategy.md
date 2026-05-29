@@ -79,7 +79,7 @@ Named **token and surface direction** applied on top of shared layout — not a 
 | `minimalLuxury` | Spacious, muted palette |
 | `studioCreative` | Gallery-forward, expressive accents |
 
-**Today:** Client forks customize `src/styles/globals.css` tokens manually. **No preset registry or runtime switcher.** Strategy: [`visual-preset-strategy.md`](visual-preset-strategy.md). Concept names: `src/config/visual-presets.config.ts` (metadata only).
+**Today:** Client forks customize `src/styles/globals.css` tokens manually. **Manual workflow:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md). **Token audit:** [`theme-token-audit.md`](theme-token-audit.md). Concept names: `src/config/visual-presets.config.ts` (metadata only).
 
 ---
 
@@ -186,4 +186,4 @@ Revisit this doc before:
 
 ---
 
-*Recipe variant strategy version: Sprint 032.*
+*Recipe variant strategy version: Sprint 033.*
