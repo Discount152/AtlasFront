@@ -46,7 +46,8 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `HeroSection` | Core sections | Stable Core | Yes | props | |
 | `PrinciplesSection` | Core sections | Stable Core | Yes | props | |
 | `NextStepsSection` | Core sections | Stable Core | Yes | props | |
-| `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section — **not for default client homepage**; see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
+| `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section — **not for default client homepage** |
+| `ServiceBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `service-business-home.content.ts` | First client homepage recipe — not stable package API; see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | `cn()` | Core lib | Stable Core | Yes | — | |
 | `buildPageMetadata()` | Core lib | Evolving Core | Use carefully | config + props | Uses `site.config`, `seo.config` |
 | `buildRootMetadata()` | Core lib | Evolving Core | Use carefully | config | Root layout |
@@ -116,4 +117,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 028.*
+*Matrix version: Sprint 029.*

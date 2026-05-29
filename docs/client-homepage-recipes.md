@@ -1,0 +1,118 @@
+# Client Homepage Recipes
+
+Reusable client-facing homepage compositions for AtlasFront client forks.
+
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
+
+Sprint 029 — first recipe implemented; **not a full template engine**.
+
+---
+
+## Purpose
+
+This doc tracks **optional homepage recipes** — composable page layouts built from Core/section primitives and content modules.
+
+It makes clear:
+
+- Recipes are **not** a full template engine, registry, or CLI output.
+- Recipes are **optional building blocks** for client forks.
+- The upstream **`/` homepage remains the framework/reference homepage** — not replaced by client recipes.
+- Client forks may **swap** `src/app/page.tsx` to use a recipe when appropriate.
+
+---
+
+## Current Recipes
+
+| Recipe | Status | Best for | Route / usage | Notes |
+| ------ | ------ | -------- | ------------- | ----- |
+| **frameworkReference** | Existing | AtlasFront reference site | `/` — `src/app/page.tsx` + `home.content.ts` | Module roadmap; not default client homepage |
+| **serviceBusiness** | Implemented (Sprint 029) | Local/service businesses | Component import — no upstream route | First client starter recipe |
+
+---
+
+## serviceBusiness Recipe
+
+### Purpose
+
+A client-facing homepage rhythm for local/service businesses: detailers, trades, salons, consultants, studios, fitness/coaching, small agencies, and similar providers.
+
+Generic starter copy — **not** tied to one client brand.
+
+### Intended clients
+
+- Auto detailers, repair shops, salons, consultants, trades, studios, coaching/fitness, small agencies, local professional services
+
+### Sections (in order)
+
+1. Service-focused hero (optional primary/secondary CTAs)
+2. Trust/value cards (`PrinciplesSection`)
+3. Services preview (content-driven cards)
+4. Process / how-it-works
+5. Testimonials preview (placeholder slots)
+6. Contact CTA (`MarketingCtaSection` → `/contact`)
+
+### Files
+
+| File | Role |
+| ---- | ---- |
+| `src/components/recipes/homepage/service-business-homepage.tsx` | Recipe component |
+| `src/components/recipes/homepage/service-business-homepage.types.ts` | Content/props types |
+| `src/content/pages/service-business-home.content.ts` | Generic starter copy |
+
+### How to use in a client fork
+
+1. Copy or keep the recipe files in the client repo (they ship in AtlasFront main).
+2. Customize `src/content/pages/service-business-home.content.ts` with client copy, services, and real testimonials.
+3. Replace `src/app/page.tsx` in the **client copy** (not AtlasFront main) to render the recipe:
+
+```tsx
+import { ServiceBusinessHomepage } from "@/components/recipes/homepage/service-business-homepage";
+import { serviceBusinessHomeContent } from "@/content/pages/service-business-home.content";
+
+export default function HomePage() {
+  return <ServiceBusinessHomepage content={serviceBusinessHomeContent} />;
+}
+```
+
+4. Run [`local-preview-checklist.md`](local-preview-checklist.md) — confirm the site no longer reads like the framework reference homepage unless intentional.
+5. Document whether further layout changes are one-off or candidates for a new recipe ([`homepage-template-strategy.md`](homepage-template-strategy.md)).
+
+**Upstream AtlasFront main:** keep `/` as the framework reference homepage. Do not replace it in main unless product direction explicitly changes.
+
+### Limitations
+
+- No recipe registry or `homepageTemplate` config key yet
+- No config-selected template switching
+- No generator/CLI scaffold
+- No CMS integration
+- No automatic route swapping in upstream main
+- Contact delivery still **501 stub** — CTA links to `/contact` honestly
+- Recipe API is **evolving** — not a stable published package export
+
+---
+
+## Future Candidates (not automatic)
+
+| Recipe | Notes |
+| ------ | ----- |
+| **studioPortfolio** | Gallery-forward — tattoo, salon, artist, photographer |
+| **localBusiness** | Location/hours/reviews emphasis |
+| **productBrand** | Product/catalog emphasis |
+| **landingPage** | Single-offer conversion |
+
+Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client need appears.
+
+---
+
+## Review Triggers
+
+Revisit when:
+
+- A client fork needs a second recipe pattern
+- Repeated manual `page.tsx` edits suggest config-selected recipes (Stage 4)
+- Public usage matrix or Core boundaries change
+- Generator/CLI or package extraction is planned
+
+---
+
+*Client homepage recipes version: Sprint 029.*

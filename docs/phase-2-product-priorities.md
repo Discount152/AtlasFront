@@ -131,7 +131,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Improve content/config boundary clarity
 - Clarify **starter-specific sections** (e.g. `PlannedModulesSection` on reference homepage)
 - Document homepage variant candidates and composition roadmap — **done Sprint 028**
-- Future: implement one client starter homepage recipe (`serviceBusiness`) before a template engine
+- Implement first client homepage recipe (`serviceBusiness`) — **done Sprint 029**
 - Keep starter copy honest about 501 contact and placeholder legal
 
 **Do not:** Redesign the starter for visual polish.
@@ -159,10 +159,10 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | Candidate | Lane | Why it matters | Scope | Risk | Recommendation |
 | --------- | ---- | -------------- | ----- | ---- | -------------- |
 | **Client fork procedure hardening + local preview checklist** | 1 | Next real client needs a repeatable, documented fork path | Docs | Low | **Done (Sprint 027)** — [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md) |
-| **Homepage template strategy + layout composition roadmap** | 4 | Prevent every client site inheriting reference homepage rhythm | Docs | Low | **Done (Sprint 028)** — [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md) |
-| **Client starter homepage recipe (`serviceBusiness`)** | 4 | Differentiate client homepages without template engine | One route composition + content | Medium | **Future implementation candidate** — not automatic |
-| **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** — after serviceBusiness or real client need |
-| **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** — after homepage strategy (Sprint 028) |
+| **Homepage template strategy + layout composition roadmap** | 4 | Prevent every client site inheriting reference homepage rhythm | Docs | Low | **Done (Sprint 028)** |
+| **Client starter homepage recipe (`serviceBusiness`)** | 4 | Differentiate client homepages without template engine | Recipe component + content | Medium | **Done (Sprint 029)** — [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** |
+| **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
 | Public usage matrix maintenance pass | 5 | Keep reuse rules accurate after any Core touch | Docs audit | Low | After Core changes |
@@ -171,15 +171,16 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 029 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 030 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Client starter homepage recipe (`serviceBusiness`)** | 4 | First layout recipe; requires implementation sprint |
-| **Asset starter pack / favicon / OG guidance** | 3 | Docs-only; deferred from Sprint 028 in favor of homepage strategy |
+| **Studio portfolio homepage recipe** | 4 | Second layout recipe; gallery-forward |
+| **Local business homepage recipe** | 4 | Location/hours emphasis |
+| **Asset starter pack / favicon / OG guidance** | 3 | Docs-only |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Completed:** Sprint 028 — [`homepage-template-strategy.md`](homepage-template-strategy.md) + [`layout-composition-roadmap.md`](layout-composition-roadmap.md). Sprint 027 — fork + local preview docs.
+**Completed:** Sprint 029 — `serviceBusiness` recipe ([`client-homepage-recipes.md`](client-homepage-recipes.md)). Sprint 028 — homepage strategy docs.
 
 ---
 
@@ -243,4 +244,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 028.*
+*Phase 2 product priorities version: Sprint 029.*

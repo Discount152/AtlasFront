@@ -28,6 +28,7 @@ Framework process docs—**not implementation work**.
 | Phase 2 product priorities doc | done | Priority lanes + next sprint guidance | — | Sprint 026 |
 | Client fork procedure + local preview checklist | done | Manual fork path + local draft gate | — | Sprint 027 |
 | Homepage template strategy + layout composition roadmap | done | Reference vs client homepage boundary | — | Sprint 028 |
+| Client starter homepage recipe (`serviceBusiness`) | done | First client layout recipe | — | Sprint 029 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
@@ -51,8 +52,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Core API stability review | done | Stability review + usage matrix | — | Sprint 019 |
 | Public usage matrix | done | Developer-facing reuse guide | — | Sprint 019 |
 | Client fork procedure hardening + local preview checklist | done | Phase 2 Lane 1 | — | Sprint 027 |
-| Client starter homepage recipe (`serviceBusiness`) | planned | Phase 2 Lane 4 — first client layout recipe | Sprint decision checklist; real client or fork friction | Homepage looks like reference after content swap |
-| Studio portfolio homepage recipe | planned | Gallery-forward clients | After or alongside serviceBusiness | Tattoo/salon/artist fork need |
+| Client starter homepage recipe (`serviceBusiness`) | done | Phase 2 Lane 4 — first client layout recipe | — | Sprint 029 |
+| Studio portfolio homepage recipe | planned | Gallery-forward clients | Sprint decision checklist | Tattoo/salon/artist fork need |
+| Local business homepage recipe | planned | Location/hours emphasis | After studio or client need | — |
 | Config-selected homepage recipe strategy | planned | Repeatability after manual recipes | Template registry design | 2+ forks with similar composition edits |
 | Asset starter pack / favicon / OG guidance | planned | Phase 2 Lane 3 | Sprint decision checklist | Client fork or launch prep |
 
@@ -148,4 +150,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 028.*
+*Framework backlog version: Sprint 029.*

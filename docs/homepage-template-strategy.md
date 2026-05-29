@@ -146,12 +146,12 @@ Across all homepage variants:
 
 Near-term sequence:
 
-1. **Document** reference vs client-starter boundary (this doc + [`layout-composition-roadmap.md`](layout-composition-roadmap.md)) — **Sprint 028**
-2. **Define** homepage variant candidates (above)
-3. **Backlog** one simple client homepage recipe (`serviceBusiness`) for future implementation
-4. **Later** implement that recipe in a governed sprint before any config registry or generator
+1. **Document** reference vs client-starter boundary — **Sprint 028**
+2. **Define** homepage variant candidates — **Sprint 028**
+3. **Implement** first client homepage recipe (`serviceBusiness`) — **Sprint 029** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
+4. **Later** add more recipes or config registry only after repeated need
 
-Client forks that need a different homepage **today** may edit `src/app/page.tsx` in the **client copy** — document whether the change is one-off or a reusable recipe candidate ([`client-fork-procedure.md`](client-fork-procedure.md)).
+Client forks that need a different homepage **today** may use the **`serviceBusiness` recipe** in the client copy's `src/app/page.tsx` — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Document whether further changes are one-off or reusable recipe candidates ([`client-fork-procedure.md`](client-fork-procedure.md)).
 
 ---
 
@@ -170,10 +170,11 @@ Client forks that need a different homepage **today** may edit `src/app/page.tsx
 
 | Decision | Status |
 | -------- | ------ |
-| Implement template system | **No** — strategy and backlog first |
+| Implement template system | **No** — full engine still deferred |
 | Redesign reference homepage for polish | **No** — [`starter-freeze-policy.md`](starter-freeze-policy.md) |
 | Keep `PlannedModulesSection` reference-specific | **Yes** |
-| Next implementation candidate | **Client starter homepage recipe — `serviceBusiness`** (not automatic) |
+| First client recipe (`serviceBusiness`) | **Implemented Sprint 029** — optional for client forks; `/` unchanged in main |
+| Next implementation candidate | **studioPortfolio** or **localBusiness** (not automatic) |
 
 ---
 
@@ -189,4 +190,4 @@ Revisit this doc:
 
 ---
 
-*Homepage template strategy version: Sprint 028.*
+*Homepage template strategy version: Sprint 029.*
