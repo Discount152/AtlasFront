@@ -1,0 +1,242 @@
+# Phase 2 Product Priorities
+
+Defines AtlasFront’s next product-building priorities after Phase 1 foundation work and repeatability validation.
+
+Related: [`project-direction.md`](project-direction.md), [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md).
+
+Sprint 026 — product direction reset after informal repeatability validation.
+
+---
+
+## Purpose
+
+This document defines **what AtlasFront should build next** in Phase 2.
+
+It makes clear:
+
+- **AtlasFront is the product** — reusable framework/library and delivery foundation.
+- **The starter/reference site is not the product** — it proves composition; it is not the main investment target.
+- **Phase 2 is about making AtlasFront repeatable and useful for real client delivery** — workflow, boundaries, and honest limitations.
+- **This document does not implement features** — it prioritizes and gates work.
+- **This document does not authorize deferred systems automatically** — contact delivery, CMS, packages, and CLI remain gated separately.
+
+---
+
+## Current State
+
+Clean baseline at commit `0290e0b` (and forward from this doc):
+
+| Area | Status |
+| ---- | ------ |
+| **Phase 1 foundation** | Mostly complete — Core, modules, content architecture, metadata, deploy docs, governance |
+| **Repeatability gate** | **Green** — see [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md); Harbor & Pine controlled validation (Sprint 024) |
+| **Starter/reference site** | **Frozen** — except framework-relevant fixes per [`starter-freeze-policy.md`](starter-freeze-policy.md) |
+| **Contact delivery** | Documented **501 stub** only — [`contact-provider-contract.md`](contact-provider-contract.md) |
+| **Package extraction** | **Deferred** — [`package-extraction-notes.md`](package-extraction-notes.md) |
+| **Generator / CLI** | **Deferred** — manual fork path documented |
+| **CMS / admin / auth / ecommerce / booking** | **Future-only** — not Phase 2 scope |
+
+Informal repeatability has been proven: a developer can fork AtlasFront, customize `src/content/` and `src/config/`, add assets under `public/`, preserve framework boundaries, and produce a client-style site that builds and passes QA—without Core or route-structure changes.
+
+---
+
+## What Phase 2 Means
+
+**Phase 2 = Make AtlasFront repeatable.**
+
+### Repeatability **does** mean (today)
+
+- A developer can **clone or fork** AtlasFront into a separate client repo
+- **Customize content** in `src/content/`
+- **Customize config** in `src/config/`
+- **Add client assets** in documented `public/` locations
+- **Preserve framework boundaries** — client work stays in content/config/assets unless a reusable fix belongs in Core
+- **Build and review** a client-style site locally (`pnpm lint`, `typecheck`, `build`, route smoke)
+- **Avoid hidden framework changes** inside client-only work
+
+Supported by: [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md).
+
+### Repeatability **does not yet** mean
+
+| Not included | Why |
+| ------------ | --- |
+| Published **npm package** | No extraction yet |
+| **CLI / generator** | Manual path sufficient; pain threshold not met |
+| **CMS** | Getter contracts exist; adapters deferred |
+| **Admin UI** | Out of scope |
+| **One-click deploy** | Manual runbook only |
+| **Automated client onboarding** | Docs + manual process |
+| **Contact provider delivery by default** | 501 stub until launch need + provider sprint |
+
+Phase 2 is **not complete** when this doc ships—it defines the **priority lanes** for continuing Phase 2 work.
+
+---
+
+## Priority Lanes
+
+### Lane 1 — Client Delivery Workflow
+
+**Purpose:** Make it easier to use AtlasFront for real client projects without adding platform complexity.
+
+**Possible work:**
+
+- Improve [`client-site-setup.md`](client-site-setup.md) — step-by-step fork procedure
+- Harden manual fork procedure (copy vs clone, remote handling, baseline verification)
+- Add **local preview checklist** — dev server, route smoke, contact stub honesty
+- Improve [`client-intake-packet.md`](client-intake-packet.md) and [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) cross-links
+- Document safe customization boundaries ([`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md))
+
+**Do not:** Create generator/CLI yet.
+
+---
+
+### Lane 2 — Contact Delivery Decision Path
+
+**Purpose:** Prepare for real contact delivery without rushing provider lock-in.
+
+**Possible work:**
+
+- Use existing [`contact-provider-contract.md`](contact-provider-contract.md)
+- Define **provider selection criteria** (when Resend vs SMTP vs CRM webhook is justified)
+- Decide **when a provider sprint** is green-lit ([`sprint-decision-checklist.md`](sprint-decision-checklist.md))
+- Document required env vars **only after** provider selection—no fake secrets in starter
+
+**Do not:** Implement provider SDKs or delivery until a real client launch requires it.
+
+---
+
+### Lane 3 — Asset / Brand Starter Pack
+
+**Purpose:** Improve client readiness around favicon, OG image, logo, and gallery placeholders.
+
+**Possible work:**
+
+- Clarify asset slots in [`assets-and-media.md`](assets-and-media.md)
+- Safe default **placeholder asset guidance** (SVG/lightweight, client-supplied before launch)
+- Asset replacement checklist tied to launch readiness
+- Document gallery `image` field wiring without adding heavy media to Core
+
+**Do not:** Add copyrighted or heavy generic media to the starter repo.
+
+---
+
+### Lane 4 — Starter Quality Without Starter Polish
+
+**Purpose:** Fix only starter issues that improve AtlasFront reuse—not demo aesthetics.
+
+**Possible work:**
+
+- Remove remaining **route-copy leakage** if found ([`feature-content-boundary-audit.md`](feature-content-boundary-audit.md))
+- Improve content/config boundary clarity
+- Clarify **starter-specific sections** (e.g. reference-only homepage modules)
+- Keep starter copy honest about 501 contact and placeholder legal
+
+**Do not:** Redesign the starter for visual polish.
+
+---
+
+### Lane 5 — Future Extraction Readiness
+
+**Purpose:** Keep package extraction possible later without doing it now.
+
+**Possible work:**
+
+- Maintain [`core-api-stability-review.md`](core-api-stability-review.md) and [`public-usage-matrix.md`](public-usage-matrix.md)
+- Avoid accidental provider lock-in in Core
+- Avoid broad barrels and unclear module ownership ([`module-governance.md`](module-governance.md))
+
+**Do not:** Extract packages or create `@atlasfront/*` yet.
+
+---
+
+## Recommended Near-Term Sprint Candidates
+
+Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **not automatic**.
+
+| Candidate | Lane | Why it matters | Scope | Risk | Recommendation |
+| --------- | ---- | -------------- | ----- | ---- | -------------- |
+| **Client fork procedure hardening + local preview checklist** | 1 | Next real client needs a repeatable, documented fork path | Docs + optional small QA checklist | Low | **Recommended next (Sprint 027)** |
+| Local preview QA checklist | 1 | Closes gap between `pnpm build` and “reviewable locally” | Docs only | Low | Combine with fork hardening |
+| Asset starter pack / favicon / OG guidance | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | Sprint 028 candidate |
+| Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
+| Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
+| Public usage matrix maintenance pass | 5 | Keep reuse rules accurate after any Core touch | Docs audit | Low | After Core changes |
+
+---
+
+## Recommended Next Sprint
+
+**Sprint 027 — Client Fork Procedure Hardening + Local Preview Checklist**
+
+**Reason:**
+
+- Supports Phase 2 repeatability directly
+- Does **not** implement deferred systems (contact, CMS, packages, CLI)
+- Helps the **next real client project** without platform complexity
+- Improves workflow documentation—low risk, high leverage
+
+**Implementation vs documentation:** Primarily **documentation/governance** with optional checklist additions—not Core refactors.
+
+---
+
+## Explicit Deferrals
+
+Do **not** start these without explicit sprint green-light and trigger from backlog:
+
+| Deferred | Notes |
+| -------- | ----- |
+| Real contact delivery | Provider selection + adapter sprint |
+| Provider SDKs (Resend, SendGrid, SMTP, Nodemailer, etc.) | After provider decision |
+| Package extraction / monorepo | [`package-extraction-notes.md`](package-extraction-notes.md) |
+| Generator / CLI | After 2–3 manual forks document pain |
+| CMS / admin / auth / ecommerce / booking / dashboard | Phase 2+ modules |
+| AI automation | Phase 4 |
+| Starter visual redesign | [`starter-freeze-policy.md`](starter-freeze-policy.md) |
+| Fake client content in upstream starter | Client forks only |
+
+---
+
+## Decision Rules
+
+Future sprints must pass:
+
+1. [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — green-light / red-flag
+2. [`module-governance.md`](module-governance.md) — work classification
+3. [`implementation-rules.md`](implementation-rules.md) — if implementation touches code
+
+**Decision rule (from roadmap):**
+
+> If a task improves AtlasFront as a **reusable system**, prioritize it.
+> If a task only makes the starter website nicer, defer it unless it exposes a framework defect.
+
+---
+
+## Review Triggers
+
+Revisit this document:
+
+| When | Why |
+| ---- | --- |
+| **After a real client project** | Capture fork friction; update lanes |
+| **Before contact provider implementation** | Confirm Lane 2 criteria met |
+| **Before package extraction** | Confirm Lane 5 stability |
+| **Before generator/CLI** | Confirm manual path pain threshold |
+| **Before CMS/admin/ecommerce/dashboard** | Confirm product direction shift |
+
+Also revisit [`framework-backlog.md`](framework-backlog.md) and [`framework-roadmap.md`](framework-roadmap.md) when priorities shift.
+
+---
+
+## What “Continue Building AtlasFront” Means (From This Baseline)
+
+From the clean baseline:
+
+1. **Pick one lane** from this doc via sprint decision checklist.
+2. **Prefer workflow and boundary improvements** over starter polish.
+3. **Keep client-specific work out of upstream Core** unless it benefits all forks.
+4. **Treat contact, assets, and legal as launch decisions**—not default framework features.
+5. **Document before automating** — CLI, packages, and CMS come after repeatability is boring.
+
+---
+
+*Phase 2 product priorities version: Sprint 026.*
