@@ -2,7 +2,7 @@
 
 Quick reference: **what to edit** when standing up a new client site from AtlasFront.
 
-For the full manual workflow, see [`client-site-setup.md`](client-site-setup.md). For Core vs starter boundaries, see [`core-boundary.md`](core-boundary.md) and [`framework-vs-starter.md`](framework-vs-starter.md). For framework change rules, see [`module-governance.md`](module-governance.md) and [`implementation-rules.md`](implementation-rules.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
+For the full manual workflow, see [`client-fork-procedure.md`](client-fork-procedure.md) and [`client-site-setup.md`](client-site-setup.md). For local draft review, see [`local-preview-checklist.md`](local-preview-checklist.md). For Core vs starter boundaries, see [`core-boundary.md`](core-boundary.md) and [`framework-vs-starter.md`](framework-vs-starter.md). For framework change rules, see [`module-governance.md`](module-governance.md) and [`implementation-rules.md`](implementation-rules.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
 
 ## Edit this for a new client
 
@@ -53,7 +53,7 @@ Service detail pages (`/services/[slug]`) have no hero eyebrow today. Homepage `
 
 ## Safe customization areas
 
-These are **expected** to change per client:
+These are **expected** to change per client (see [`client-fork-procedure.md`](client-fork-procedure.md)):
 
 - `src/content/` — all authored copy and structured records
 - `src/config/` — site identity, navigation, SEO, feature toggles

@@ -155,9 +155,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 | Candidate | Lane | Why it matters | Scope | Risk | Recommendation |
 | --------- | ---- | -------------- | ----- | ---- | -------------- |
-| **Client fork procedure hardening + local preview checklist** | 1 | Next real client needs a repeatable, documented fork path | Docs + optional small QA checklist | Low | **Recommended next (Sprint 027)** |
-| Local preview QA checklist | 1 | Closes gap between `pnpm build` and “reviewable locally” | Docs only | Low | Combine with fork hardening |
-| Asset starter pack / favicon / OG guidance | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | Sprint 028 candidate |
+| **Client fork procedure hardening + local preview checklist** | 1 | Next real client needs a repeatable, documented fork path | Docs | Low | **Done (Sprint 027)** — [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md) |
+| **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Recommended next (Sprint 028 candidate)** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
 | Public usage matrix maintenance pass | 5 | Keep reuse rules accurate after any Core touch | Docs audit | Low | After Core changes |
@@ -166,16 +165,19 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 027 — Client Fork Procedure Hardening + Local Preview Checklist**
+**Sprint 028 candidate — Asset starter pack / favicon / OG guidance** (Lane 3)
+
+Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **not automatic**.
 
 **Reason:**
 
-- Supports Phase 2 repeatability directly
-- Does **not** implement deferred systems (contact, CMS, packages, CLI)
-- Helps the **next real client project** without platform complexity
-- Improves workflow documentation—low risk, high leverage
+- Fork and local preview workflow is now documented (Sprint 027)
+- Asset gaps remain a common launch blocker
+- Docs-only scope; no provider or package work
 
-**Implementation vs documentation:** Primarily **documentation/governance** with optional checklist additions—not Core refactors.
+**Alternative when needed:** Contact provider selection criteria (Lane 2) when a real client requires email at launch.
+
+**Completed:** Sprint 027 — [`client-fork-procedure.md`](client-fork-procedure.md) + [`local-preview-checklist.md`](local-preview-checklist.md).
 
 ---
 
@@ -239,4 +241,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 026.*
+*Phase 2 product priorities version: Sprint 027.*

@@ -2,7 +2,7 @@
 
 Determines whether a **customized AtlasFront client site** is ready for **public launch**—distinct from framework or starter readiness.
 
-Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
 Sprint 026 — launch gate documentation only.
 
@@ -24,6 +24,8 @@ This checklist covers **client-specific** launch gates:
 **Framework readiness** (AtlasFront repeatability) is covered by [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) and [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
 Complete [`client-intake-packet.md`](client-intake-packet.md) **before** the fork; use **this checklist** before pointing production DNS at the site.
+
+**Local preview ≠ public launch.** A client copy may pass [`local-preview-checklist.md`](local-preview-checklist.md) (draft reviewable in browser) while still failing this launch gate (legal, assets, contact delivery, production URL).
 
 ---
 

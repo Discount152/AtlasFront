@@ -1,0 +1,267 @@
+# Client Fork Procedure
+
+Safe manual process for creating a **client-site copy** from AtlasFront.
+
+Related: [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md).
+
+Sprint 027 — canonical manual fork procedure.
+
+---
+
+## Purpose
+
+This document describes how to create a **separate client copy** from AtlasFront and customize it safely.
+
+It makes clear:
+
+- **AtlasFront main** is the reusable framework/starter **source** — do not convert it into a client site.
+- A **client fork / client copy** is where client-specific work happens (content, config, assets, client styling).
+- This is the **manual workflow** — not a generator, CLI, or package install.
+- Follow [`local-preview-checklist.md`](local-preview-checklist.md) after customization for local review readiness.
+
+For post-customization setup steps (env, deploy), also see [`client-site-setup.md`](client-site-setup.md).
+
+---
+
+## Terms
+
+| Term | Meaning |
+| ---- | ------- |
+| **AtlasFront main** | The reusable framework/starter repository — Core, modules, reference routes, and docs. |
+| **Client fork / client copy** | A separate folder or Git repo created from AtlasFront and customized for **one** client or project. |
+| **Client customization** | Changes to content, config, assets, and client-specific styling — expected in the client copy only. |
+| **Framework change** | A reusable improvement that belongs in AtlasFront main because it helps **future** client projects — not one-off client hacks. |
+
+---
+
+## Pre-Fork Checklist
+
+Complete **in AtlasFront main** before creating a client copy:
+
+| # | Check |
+| - | ----- |
+| 1 | Working tree is **clean** (`git status`) |
+| 2 | On intended branch (usually `main`) |
+| 3 | Latest `main` pulled (`git pull`) |
+| 4 | `pnpm lint` passes |
+| 5 | `pnpm typecheck` passes |
+| 6 | `pnpm build` passes |
+| 7 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
+| 8 | Contact delivery expectations clarified (501 stub OK for preview, or provider sprint scheduled before launch) |
+| 9 | Legal copy responsibility clarified (client/legal replaces placeholders) |
+| 10 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred) |
+| 11 | Deployment target known or explicitly deferred |
+
+Also review [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) if this is the first real client fork.
+
+---
+
+## Recommended Folder Structure
+
+Keep AtlasFront main and client copies as **siblings** — not nested inside AtlasFront:
+
+```txt
+Frameworks/
+  AtlasFront/                  ← reusable source (never the client site)
+  atlasfront-client-example/   ← one client copy (rename per client)
+```
+
+Use a descriptive client folder name (e.g. `atlasfront-acme-studio`). **Do not** customize inside `AtlasFront/` itself.
+
+---
+
+## Creating A Client Copy
+
+### Option A — Fresh clone (recommended when Git history should start fresh)
+
+```powershell
+cd C:\Users\ekfkn\OneDrive\Desktop\Frameworks
+git clone https://github.com/Discount152/AtlasFront atlasfront-client-example
+cd atlasfront-client-example
+```
+
+**Prevent accidental push back to AtlasFront:**
+
+```powershell
+git remote remove origin
+git remote -v
+```
+
+**Expected:** `git remote -v` prints nothing.
+
+Optionally initialize a **new** remote for the client repo later:
+
+```powershell
+git remote add origin <client-repo-url>
+```
+
+### Option B — Copy existing local folder (no Git history preserved)
+
+Use when you already have AtlasFront locally and want a clean copy without clone:
+
+```powershell
+cd C:\Users\ekfkn\OneDrive\Desktop\Frameworks
+robocopy .\AtlasFront .\atlasfront-client-example /E /XD node_modules .next .git
+```
+
+Robocopy exit codes **0–7** mean success.
+
+Then:
+
+```powershell
+cd atlasfront-client-example
+git init
+pnpm install
+```
+
+**Why exclude `node_modules`, `.next`, `.git`:**
+
+- Avoid copying heavy/generated folders
+- Avoid preserving AtlasFront Git history and remotes in the client copy
+- Force fresh install and client-specific Git setup
+
+---
+
+## Baseline Client Copy Verification
+
+Run **inside the client copy** before any customization:
+
+```bash
+pnpm install
+pnpm lint
+pnpm typecheck
+pnpm build
+```
+
+| Result | Action |
+| ------ | ------ |
+| **All pass** | Proceed to customization |
+| **Any fail** | **Stop** — diagnose baseline before editing content/config. Do not patch around a broken baseline with client-only hacks. |
+
+Record the AtlasFront commit hash used as the copy source (`git rev-parse --short HEAD` in main before copy, or note clone timestamp).
+
+---
+
+## Safe Customization Zones
+
+**Preferred** — normal client work stays here:
+
+| Zone | Purpose |
+| ---- | ------- |
+| `src/content/` | Client copy, page framing, service records, FAQ, legal placeholders |
+| `src/config/` | Site identity, navigation, footer, SEO, theme notes, feature flags |
+| `public/` | Logos, favicon, OG images, gallery files (see [`assets-and-media.md`](assets-and-media.md)) |
+| `.env.local` | `NEXT_PUBLIC_SITE_URL` and future secrets — **never commit** real secrets |
+
+See [`customization-map.md`](customization-map.md) for file-level mapping.
+
+---
+
+## Conditional Customization Zones
+
+Touch only when the client truly needs it — document why:
+
+| Zone | When OK | Caution |
+| ---- | ------- | ------- |
+| `src/styles/` | Client brand tokens in `globals.css` | Keep changes client-specific unless promoting reusable token patterns |
+| `src/app/` | Rare route wiring for client-only needs | Usually indicates missing content/config coverage — consider framework backlog |
+| `src/components/` | Almost never in client fork | Likely **framework change** — see decision path below |
+| `src/features/` | Almost never in client fork | Likely **module work** — see decision path below |
+
+---
+
+## Do-Not-Touch During Normal Client Customization
+
+Not forbidden forever — but **requires a reason** and documentation:
+
+| Area | Why leave alone |
+| ---- | --------------- |
+| `package.json` / `pnpm-lock.yaml` | Dependency changes affect all projects; no client-only deps without approval |
+| `src/lib/` | Shared metadata/helpers — framework surface |
+| Core UI/layout primitives (`src/components/ui/`, `src/components/layout/`) | Reusable across all clients |
+| Feature module internals (`src/features/*/components/`, getters unless content-driven) | Module contracts |
+| Route structure (`src/app/` tree) | Adding/removing routes affects sitemap, nav, framework patterns |
+| Provider/API internals (`src/app/api/contact/`) | Contact delivery is a **separate sprint** — see [`contact-provider-contract.md`](contact-provider-contract.md) |
+
+If you must touch these, classify the change (client-specific vs framework) before merging.
+
+---
+
+## Client Customization Order
+
+Recommended sequence:
+
+1. **Site config** — `src/config/site.config.ts`
+2. **Navigation / footer** — `navigation.config.ts`, `footer.config.ts`
+3. **SEO / metadata defaults** — `seo.config.ts`, `.env.local` → `NEXT_PUBLIC_SITE_URL`
+4. **Homepage content** — `src/content/pages/home.content.ts`
+5. **Core pages** — about, services page framing, contact copy
+6. **Service records** — `src/content/services/services.content.ts` (slugs drive `/services/[slug]`)
+7. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/`
+8. **FAQ** — `src/content/faqs/faqs.content.ts`
+9. **Contact copy** — honest about 501 stub in `contact.content.ts`
+10. **Team / testimonials** — real or clearly labeled placeholders
+11. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
+12. **Assets** — favicon, logo, OG under `public/`
+13. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
+14. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
+
+---
+
+## Contact Form Rule
+
+| Rule | Detail |
+| ---- | ------ |
+| **Default behavior** | Contact form POSTs to `/api/contact`; delivery is **not implemented** |
+| **Expected response** | Valid submissions return **501** with `CONTACT_DELIVERY_NOT_CONFIGURED` |
+| **Client copy** | Document limitation in contact page copy — do not imply email is sent |
+| **Real delivery** | Requires a **separate provider implementation sprint** — see [`contact-provider-contract.md`](contact-provider-contract.md) |
+| **Do not** | Hide provider SDK wiring inside “client customization” without framework review |
+
+Test with [`local-preview-checklist.md`](local-preview-checklist.md) contact API smoke.
+
+---
+
+## What To Do If A Client Fork Needs Framework Changes
+
+```txt
+Is the change reusable for future AtlasFront client projects?
+├── YES → Document as AtlasFront backlog candidate; implement in AtlasFront main via governed sprint
+├── NO  → Keep in client copy only; document in client repo notes
+└── UNSURE → Do not bury it — report and classify before shipping
+```
+
+| Signal | Likely classification |
+| ------ | --------------------- |
+| New prop on shared section component | Framework change |
+| Copy edit in `src/content/` | Client customization |
+| New route in `src/app/` | Framework or scope change — justify |
+| Provider SDK in client copy only | **Avoid** — use contact provider sprint in main |
+| Theme tokens in `globals.css` | Client customization (client copy) |
+
+Use [`module-governance.md`](module-governance.md) and [`sprint-decision-checklist.md`](sprint-decision-checklist.md) before porting client hacks back to AtlasFront main.
+
+---
+
+## Final Client Fork Checklist
+
+Before calling the copy ready for **local review**:
+
+- [ ] Client copy created **outside** AtlasFront main
+- [ ] `git remote -v` checked — AtlasFront origin **removed** or replaced with client remote
+- [ ] Baseline `pnpm install` / lint / typecheck / build pass **before** customization
+- [ ] Post-customization lint / typecheck / build pass
+- [ ] Client config updated (`src/config/`)
+- [ ] Client content updated (`src/content/`)
+- [ ] Assets added or explicitly deferred with documented placeholders
+- [ ] Contact 501 limitation documented on contact page
+- [ ] [`local-preview-checklist.md`](local-preview-checklist.md) completed
+- [ ] Route smoke completed
+- [ ] `git status --short` reviewed — changes classified by zone
+- [ ] **No accidental edits** committed to AtlasFront main
+
+For **public launch**, continue to [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+
+---
+
+*Client fork procedure version: Sprint 027.*

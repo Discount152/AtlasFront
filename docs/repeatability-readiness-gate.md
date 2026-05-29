@@ -2,7 +2,7 @@
 
 Checklist gate for using AtlasFront as the basis for a **client site** or **repeatable delivery workflow**.
 
-Related: [`phase-1-exit-review.md`](phase-1-exit-review.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`phase-1-exit-review.md`](phase-1-exit-review.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 024 — gate validated via controlled fork dry run. See [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md).
 
@@ -167,8 +167,9 @@ Sprint 023 was **Yellow — Green-leaning** (strong foundation, fork unproven). 
 When repeatability is **Green**, follow this sequence for a real client engagement:
 
 1. **Intake** — Complete [`client-intake-packet.md`](client-intake-packet.md) (identity, scope, contact/legal decisions, assets, deployment).
-2. **Fork** — Copy AtlasFront and customize per [`client-site-setup.md`](client-site-setup.md) and [`customization-map.md`](customization-map.md).
-3. **Launch** — Before public go-live, run [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+2. **Fork** — Create client copy per [`client-fork-procedure.md`](client-fork-procedure.md); customize per [`client-site-setup.md`](client-site-setup.md) and [`customization-map.md`](customization-map.md).
+3. **Local preview** — Run [`local-preview-checklist.md`](local-preview-checklist.md) before stakeholder review.
+4. **Launch** — Before public go-live, run [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 Controlled validation is complete ([`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md)). Launch still requires client decisions on:
 
