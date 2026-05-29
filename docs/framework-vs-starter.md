@@ -7,7 +7,7 @@ AtlasFront is **two things in one repo**:
 
 This split keeps client projects fast to launch without polluting reusable Core code with one-off business copy.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`content-architecture.md`](content-architecture.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md).
 
 ## Framework / library pieces
 
@@ -39,6 +39,8 @@ Proof-of-concept content and configuration for the sample business:
 | `public/` | Favicon, static images | Demo assets |
 | `src/app/*/page.tsx` | Route files | Compose framework + **starter** content (minimal logic; no hardcoded client copy) |
 
+The upstream **`/` homepage** is a **framework/reference composition** — it demonstrates AtlasFront modules and roadmap (`PlannedModulesSection`). It is **not** the default long-term client homepage. Future **client starter homepages** are layout recipes (e.g. `serviceBusiness`, `studioPortfolio`) — documented in [`homepage-template-strategy.md`](homepage-template-strategy.md); **not implemented yet**. Not every homepage section belongs on every client site.
+
 Sprint 011 moved visible starter strings (about eyebrow, service detail body, testimonials disclaimer) into `src/content/`. See [`core-boundary.md`](core-boundary.md) and [`customization-map.md`](customization-map.md).
 
 **When to change starter pieces:** anything **specific to one client**—name, services, testimonials, legal disclaimers, phone number, brand assets.
@@ -67,7 +69,7 @@ Sprint 011 moved visible starter strings (about eyebrow, service detail body, te
 - **Not a npm package** — manual clone/fork/customize
 - **Not a CMS** — content lives in TypeScript modules until a CMS module ships
 
-Phase 2 ([`project-direction.md`](project-direction.md)) may add templates and generator tooling **later**. Sprint 014 [`starter-freeze-policy.md`](starter-freeze-policy.md) limits demo-site work to framework-validating changes only.
+Phase 2 ([`project-direction.md`](project-direction.md)) may add homepage layout recipes and generator tooling **later**. Sprint 014 [`starter-freeze-policy.md`](starter-freeze-policy.md) limits demo-site work to framework-validating changes only.
 
 ## Contact, sitemap, robots (reality check)
 

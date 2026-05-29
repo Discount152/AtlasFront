@@ -85,6 +85,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Add **local preview checklist** — dev server, route smoke, contact stub honesty
 - Improve [`client-intake-packet.md`](client-intake-packet.md) and [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) cross-links
 - Document safe customization boundaries ([`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md))
+- Homepage/layout recipe strategy — see [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md)
 
 **Do not:** Create generator/CLI yet.
 
@@ -128,7 +129,9 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 - Remove remaining **route-copy leakage** if found ([`feature-content-boundary-audit.md`](feature-content-boundary-audit.md))
 - Improve content/config boundary clarity
-- Clarify **starter-specific sections** (e.g. reference-only homepage modules)
+- Clarify **starter-specific sections** (e.g. `PlannedModulesSection` on reference homepage)
+- Document homepage variant candidates and composition roadmap — **done Sprint 028**
+- Future: implement one client starter homepage recipe (`serviceBusiness`) before a template engine
 - Keep starter copy honest about 501 contact and placeholder legal
 
 **Do not:** Redesign the starter for visual polish.
@@ -156,7 +159,10 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | Candidate | Lane | Why it matters | Scope | Risk | Recommendation |
 | --------- | ---- | -------------- | ----- | ---- | -------------- |
 | **Client fork procedure hardening + local preview checklist** | 1 | Next real client needs a repeatable, documented fork path | Docs | Low | **Done (Sprint 027)** — [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md) |
-| **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Recommended next (Sprint 028 candidate)** |
+| **Homepage template strategy + layout composition roadmap** | 4 | Prevent every client site inheriting reference homepage rhythm | Docs | Low | **Done (Sprint 028)** — [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md) |
+| **Client starter homepage recipe (`serviceBusiness`)** | 4 | Differentiate client homepages without template engine | One route composition + content | Medium | **Future implementation candidate** — not automatic |
+| **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** — after serviceBusiness or real client need |
+| **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** — after homepage strategy (Sprint 028) |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
 | Public usage matrix maintenance pass | 5 | Keep reuse rules accurate after any Core touch | Docs audit | Low | After Core changes |
@@ -165,19 +171,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 028 candidate — Asset starter pack / favicon / OG guidance** (Lane 3)
+**Sprint 029 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
-Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **not automatic**.
+| Candidate | Lane | Notes |
+| --------- | ---- | ----- |
+| **Client starter homepage recipe (`serviceBusiness`)** | 4 | First layout recipe; requires implementation sprint |
+| **Asset starter pack / favicon / OG guidance** | 3 | Docs-only; deferred from Sprint 028 in favor of homepage strategy |
+| **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Reason:**
-
-- Fork and local preview workflow is now documented (Sprint 027)
-- Asset gaps remain a common launch blocker
-- Docs-only scope; no provider or package work
-
-**Alternative when needed:** Contact provider selection criteria (Lane 2) when a real client requires email at launch.
-
-**Completed:** Sprint 027 — [`client-fork-procedure.md`](client-fork-procedure.md) + [`local-preview-checklist.md`](local-preview-checklist.md).
+**Completed:** Sprint 028 — [`homepage-template-strategy.md`](homepage-template-strategy.md) + [`layout-composition-roadmap.md`](layout-composition-roadmap.md). Sprint 027 — fork + local preview docs.
 
 ---
 
@@ -241,4 +243,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 027.*
+*Phase 2 product priorities version: Sprint 028.*

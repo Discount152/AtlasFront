@@ -2,7 +2,7 @@
 
 Quick reference: **what to edit** when standing up a new client site from AtlasFront.
 
-For the full manual workflow, see [`client-fork-procedure.md`](client-fork-procedure.md) and [`client-site-setup.md`](client-site-setup.md). For local draft review, see [`local-preview-checklist.md`](local-preview-checklist.md). For Core vs starter boundaries, see [`core-boundary.md`](core-boundary.md) and [`framework-vs-starter.md`](framework-vs-starter.md). For framework change rules, see [`module-governance.md`](module-governance.md) and [`implementation-rules.md`](implementation-rules.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
+For the full manual workflow, see [`client-fork-procedure.md`](client-fork-procedure.md) and [`client-site-setup.md`](client-site-setup.md). For local draft review, see [`local-preview-checklist.md`](local-preview-checklist.md). For homepage/layout strategy, see [`homepage-template-strategy.md`](homepage-template-strategy.md). For Core vs starter boundaries, see [`core-boundary.md`](core-boundary.md) and [`framework-vs-starter.md`](framework-vs-starter.md). For framework change rules, see [`module-governance.md`](module-governance.md) and [`implementation-rules.md`](implementation-rules.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
 
 ## Edit this for a new client
 
@@ -17,6 +17,7 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | SEO defaults | `src/config/seo.config.ts` |
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
 | Homepage copy | `src/content/pages/home.content.ts` |
+| Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; deeper layout change than content swap — see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
 | Services page framing + hero eyebrow + detail labels | `src/content/pages/services.content.ts` — `eyebrow`, `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Service line items + detail body | `src/content/services/services.content.ts` — `detailBody` per service |
@@ -49,7 +50,9 @@ Sprint 010 fork leaks are **fixed in Core**. Sprint 025 moved remaining page her
 | Service detail section title + CTAs | `services.content.ts` (pages) → `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Testimonials demo disclaimer | `testimonials.content.ts` (pages) → `disclaimerBadge`, `disclaimerText` |
 
-Service detail pages (`/services/[slug]`) have no hero eyebrow today. Homepage `PlannedModulesSection` remains reference-specific—see [`core-boundary.md`](core-boundary.md).
+Service detail pages (`/services/[slug]`) have no hero eyebrow today.
+
+**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition** (Hero → Principles → Planned modules → Next steps). Swapping `home.content.ts` changes copy but not that rhythm. Client forks needing a substantially different homepage structure should edit `src/app/page.tsx` in the **client copy** and document whether the change is one-off or a reusable layout recipe candidate — see [`homepage-template-strategy.md`](homepage-template-strategy.md) and [`layout-composition-roadmap.md`](layout-composition-roadmap.md). `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
 
 ## Safe customization areas
 

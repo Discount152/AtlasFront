@@ -4,11 +4,11 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 027 — complete.** Client fork procedure + local preview checklist — see [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md) and [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md).
+**Sprint 028 — complete.** Homepage template strategy + layout composition roadmap — see [`docs/homepage-template-strategy.md`](docs/homepage-template-strategy.md) and [`docs/layout-composition-roadmap.md`](docs/layout-composition-roadmap.md).
 
-**Sprint 026 — shipped earlier:** Phase 2 product priorities — [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md).
+**Sprint 027 — shipped earlier:** Client fork procedure + local preview checklist — [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md), [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md).
 
-**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Recommended next:** Sprint 028 candidate — asset starter pack / favicon / OG guidance (see [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md)).
+**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future implementation candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): client starter homepage recipe (`serviceBusiness`), studio portfolio homepage recipe, config-selected homepage recipe strategy (later).
 
 **Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). **Fork:** [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md). **Local preview:** [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md). Before public launch: [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
@@ -101,6 +101,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/framework-roadmap.md`](docs/framework-roadmap.md) | Framework/library development roadmap (not demo polish) |
 | [`docs/starter-freeze-policy.md`](docs/starter-freeze-policy.md) | When starter/reference work is allowed vs deferred |
 | [`docs/framework-backlog.md`](docs/framework-backlog.md) | Now / Next / Later framework backlog |
+| [`docs/homepage-template-strategy.md`](docs/homepage-template-strategy.md) | Reference vs client homepage boundary; variant concepts |
+| [`docs/layout-composition-roadmap.md`](docs/layout-composition-roadmap.md) | Composition layers and homepage recipe roadmap |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
 | [`docs/core-api-stability-review.md`](docs/core-api-stability-review.md) | Stability classification by area (not package extraction) |
@@ -181,7 +183,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **025**  | Route copy leakage cleanup (eyebrows + gallery CTAs) |
 | **026**  | Phase 2 product priorities + client intake + launch readiness packet |
 | **027**  | Client fork procedure + local preview checklist |
-| **028+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **028**  | Homepage template strategy + layout composition roadmap |
+| **029+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

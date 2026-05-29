@@ -2,7 +2,7 @@
 
 Safe manual process for creating a **client-site copy** from AtlasFront.
 
-Related: [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md).
+Related: [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md).
 
 Sprint 027 — canonical manual fork procedure.
 
@@ -164,7 +164,7 @@ Touch only when the client truly needs it — document why:
 | Zone | When OK | Caution |
 | ---- | ------- | ------- |
 | `src/styles/` | Client brand tokens in `globals.css` | Keep changes client-specific unless promoting reusable token patterns |
-| `src/app/` | Rare route wiring for client-only needs | Usually indicates missing content/config coverage — consider framework backlog |
+| `src/app/` | Rare route wiring for client-only needs; **homepage composition** when client needs different section order than reference | Usually indicates missing content/config coverage or a layout recipe need — see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
 | `src/components/` | Almost never in client fork | Likely **framework change** — see decision path below |
 | `src/features/` | Almost never in client fork | Likely **module work** — see decision path below |
 
@@ -195,16 +195,17 @@ Recommended sequence:
 2. **Navigation / footer** — `navigation.config.ts`, `footer.config.ts`
 3. **SEO / metadata defaults** — `seo.config.ts`, `.env.local` → `NEXT_PUBLIC_SITE_URL`
 4. **Homepage content** — `src/content/pages/home.content.ts`
-5. **Core pages** — about, services page framing, contact copy
-6. **Service records** — `src/content/services/services.content.ts` (slugs drive `/services/[slug]`)
-7. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/`
-8. **FAQ** — `src/content/faqs/faqs.content.ts`
-9. **Contact copy** — honest about 501 stub in `contact.content.ts`
-10. **Team / testimonials** — real or clearly labeled placeholders
-11. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
-12. **Assets** — favicon, logo, OG under `public/`
-13. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
-14. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
+5. **Homepage composition** — if client needs a different section rhythm than the reference homepage, edit `src/app/page.tsx` in the client copy; document whether the change is a **one-off client composition** or a **reusable AtlasFront layout recipe candidate** ([`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md))
+6. **Core pages** — about, services page framing, contact copy
+7. **Service records** — `src/content/services/services.content.ts` (slugs drive `/services/[slug]`)
+8. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/`
+9. **FAQ** — `src/content/faqs/faqs.content.ts`
+10. **Contact copy** — honest about 501 stub in `contact.content.ts`
+11. **Team / testimonials** — real or clearly labeled placeholders
+12. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
+13. **Assets** — favicon, logo, OG under `public/`
+14. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
+15. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
 
 ---
 
@@ -264,4 +265,4 @@ For **public launch**, continue to [`client-launch-readiness-checklist.md`](clie
 
 ---
 
-*Client fork procedure version: Sprint 027.*
+*Client fork procedure version: Sprint 028.*

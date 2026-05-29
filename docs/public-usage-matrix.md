@@ -2,7 +2,7 @@
 
 Practical guide: what AtlasFront developers can **safely reuse**, **customize**, or **must not treat as shipped** in client projects today.
 
-Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-api.md`](core-api.md), [`customization-map.md`](customization-map.md), [`feature-module-contract.md`](feature-module-contract.md).
+Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-api.md`](core-api.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`feature-module-contract.md`](feature-module-contract.md).
 
 ---
 
@@ -46,7 +46,7 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `HeroSection` | Core sections | Stable Core | Yes | props | |
 | `PrinciplesSection` | Core sections | Stable Core | Yes | props | |
 | `NextStepsSection` | Core sections | Stable Core | Yes | props | |
-| `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section |
+| `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section — **not for default client homepage**; see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
 | `cn()` | Core lib | Stable Core | Yes | — | |
 | `buildPageMetadata()` | Core lib | Evolving Core | Use carefully | config + props | Uses `site.config`, `seo.config` |
 | `buildRootMetadata()` | Core lib | Evolving Core | Use carefully | config | Root layout |
@@ -98,6 +98,7 @@ Do **not** treat these as current AtlasFront capabilities:
 - **Gallery pipeline** — lightbox, filters, upload, image processing
 - **AI automation** or maintenance contributors
 - Default client **favicon/OG** assets (client supplies in fork)
+- **Homepage layout recipes** / config-selected templates (future-only — see [`layout-composition-roadmap.md`](layout-composition-roadmap.md))
 
 See [`framework-backlog.md`](framework-backlog.md) and [`package-extraction-notes.md`](package-extraction-notes.md).
 
@@ -115,4 +116,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 019.*
+*Matrix version: Sprint 028.*
