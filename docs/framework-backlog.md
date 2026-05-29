@@ -53,9 +53,12 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Public usage matrix | done | Developer-facing reuse guide | — | Sprint 019 |
 | Client fork procedure hardening + local preview checklist | done | Phase 2 Lane 1 | — | Sprint 027 |
 | Client starter homepage recipe (`serviceBusiness`) | done | Phase 2 Lane 4 — first client layout recipe | — | Sprint 029 |
+| Recipe variant strategy doc (feature slots + visual presets) | done | Future modular direction without implementation | — | Sprint 029 |
 | Studio portfolio homepage recipe | planned | Gallery-forward clients | Sprint decision checklist | Tattoo/salon/artist fork need |
 | Local business homepage recipe | planned | Location/hours emphasis | After studio or client need | — |
-| Config-selected homepage recipe strategy | planned | Repeatability after manual recipes | Template registry design | 2+ forks with similar composition edits |
+| Optional feature-slot controls | planned | Stage B — recipe section toggles | 2+ recipes exist | Repeated slot omission in forks |
+| Visual preset token strategy | planned | Stage C — named aesthetic bundles | Token audit | Client brand diversity need |
+| Config-selected homepage recipe strategy | planned | Stage D — repeatability | Template registry design | 2+ forks with similar composition edits |
 | Asset starter pack / favicon / OG guidance | planned | Phase 2 Lane 3 | Sprint decision checklist | Client fork or launch prep |
 
 ---

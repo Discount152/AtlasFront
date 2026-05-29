@@ -153,6 +153,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | ---- | -- |
 | Homepage first impression acceptable for draft review | |
 | Homepage section rhythm — not unintentionally identical to AtlasFront reference (Planned modules / framework roadmap bands) unless intentional | |
+| Visual aesthetic — does the client need a different look than default tokens? | If yes: client `globals.css` styling or future visual preset candidate — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
 | Nav readable | |
 | Button contrast usable | |
 | Card/body text readable | |
