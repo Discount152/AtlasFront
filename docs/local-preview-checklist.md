@@ -79,6 +79,7 @@ Open each route; expect **HTTP 200** (or valid XML/text for sitemap/robots):
 | Route | OK | Notes |
 | ----- | -- | ----- |
 | `/` | | |
+| `/recipes/service-business` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | `/about` | | |
 | `/services` | | |
 | `/services/[known-service-slug]` | | Use slugs from client `services.content.ts` |
@@ -235,4 +236,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 029.*
+*Local preview checklist version: Sprint 030.*

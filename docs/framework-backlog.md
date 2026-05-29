@@ -54,6 +54,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client fork procedure hardening + local preview checklist | done | Phase 2 Lane 1 | — | Sprint 027 |
 | Client starter homepage recipe (`serviceBusiness`) | done | Phase 2 Lane 4 — first client layout recipe | — | Sprint 029 |
 | Recipe variant strategy doc (feature slots + visual presets) | done | Future modular direction without implementation | — | Sprint 029 |
+| serviceBusiness recipe preview route | done | Local inspection at `/recipes/service-business` | — | Sprint 030 |
 | Studio portfolio homepage recipe | planned | Gallery-forward clients | Sprint decision checklist | Tattoo/salon/artist fork need |
 | Local business homepage recipe | planned | Location/hours emphasis | After studio or client need | — |
 | Optional feature-slot controls | planned | Stage B — recipe section toggles | 2+ recipes exist | Repeated slot omission in forks |
@@ -153,4 +154,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 029.*
+*Framework backlog version: Sprint 030.*

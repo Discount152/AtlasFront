@@ -4,7 +4,28 @@ Reusable client-facing homepage compositions for AtlasFront client forks.
 
 Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 029 — first recipe implemented; **not a full template engine**.
+Sprint 030 — preview route added; **not a full template engine**.
+
+---
+
+## Preview Route
+
+The **serviceBusiness** recipe can be previewed locally at:
+
+**`/recipes/service-business`**
+
+| Detail | Value |
+| ------ | ----- |
+| Route file | `src/app/recipes/service-business/page.tsx` |
+| Purpose | Framework/reference inspection only |
+| Sitemap | **Excluded** — not in `STATIC_PATHS` in `src/app/sitemap.ts` |
+| Primary nav | **Not linked** — direct URL access only |
+
+This route is **not** a client site or production homepage. The upstream **`/` homepage remains the framework/reference homepage**.
+
+To view locally: `pnpm dev`, then open `http://localhost:3000/recipes/service-business` (adjust port if needed).
+
+Client forks use the recipe by importing the component and content into their own `src/app/page.tsx` — see [How to use in a client fork](#how-to-use-in-a-client-fork) below.
 
 ---
 
@@ -27,7 +48,7 @@ It makes clear:
 | Recipe | Status | Best for | Route / usage | Notes |
 | ------ | ------ | -------- | ------------- | ----- |
 | **frameworkReference** | Existing | AtlasFront reference site | `/` — `src/app/page.tsx` + `home.content.ts` | Module roadmap; not default client homepage |
-| **serviceBusiness** | Implemented (Sprint 029) | Local/service businesses | Component import — no upstream route | First client starter recipe |
+| **serviceBusiness** | Implemented (Sprint 029) | Local/service businesses | `/recipes/service-business` preview + component import for client forks | Preview route Sprint 030; not in primary nav |
 
 ---
 
@@ -59,6 +80,7 @@ Generic starter copy — **not** tied to one client brand.
 | `src/components/recipes/homepage/service-business-homepage.tsx` | Recipe component |
 | `src/components/recipes/homepage/service-business-homepage.types.ts` | Content/props types |
 | `src/content/pages/service-business-home.content.ts` | Generic starter copy |
+| `src/app/recipes/service-business/page.tsx` | Framework/reference preview route (Sprint 030) |
 
 ### How to use in a client fork
 
@@ -82,7 +104,7 @@ export default function HomePage() {
 
 ### Limitations
 
-- No recipe preview route yet (may come in a future sprint)
+- Preview route is for **inspection only** — not a substitute for client fork homepage adoption
 - No recipe registry or `homepageTemplate` config key yet
 - No config-selected template switching
 - No feature-slot toggles via config yet
@@ -122,4 +144,4 @@ Revisit when:
 
 ---
 
-*Client homepage recipes version: Sprint 029.*
+*Client homepage recipes version: Sprint 030.*

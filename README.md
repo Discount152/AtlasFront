@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 029 — complete.** Client starter homepage recipe (`serviceBusiness`) + recipe variant strategy — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md) and [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md).
+**Sprint 030 — complete.** serviceBusiness recipe preview route — [`/recipes/service-business`](http://localhost:3000/recipes/service-business) — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md).
 
-**Sprint 028 — shipped earlier:** Homepage template strategy + layout composition roadmap — [`docs/homepage-template-strategy.md`](docs/homepage-template-strategy.md), [`docs/layout-composition-roadmap.md`](docs/layout-composition-roadmap.md).
+**Sprint 029 — shipped earlier:** Client starter homepage recipe + variant strategy — [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md), [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md).
 
 **Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): studio portfolio homepage recipe, local business homepage recipe, config-selected homepage recipe strategy (later).
 
@@ -63,7 +63,8 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 
 | Path               | Notes                                                                |
 | ------------------ | -------------------------------------------------------------------- |
-| `/`                | Starter homepage                                                     |
+| `/`                | Framework/reference homepage |
+| `/recipes/service-business` | **Recipe preview** — serviceBusiness homepage (not in primary nav or sitemap) |
 | `/about`           | About content + CTA                                                  |
 | `/services`        | Page copy + `getServices()` grid                                     |
 | `/services/[slug]` | Static params; invalid slug → `notFound()`                           |
@@ -186,8 +187,9 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **026**  | Phase 2 product priorities + client intake + launch readiness packet |
 | **027**  | Client fork procedure + local preview checklist |
 | **028**  | Homepage template strategy + layout composition roadmap |
-| **029**  | Client starter homepage recipe — `serviceBusiness` |
-| **030+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **029**  | Client starter homepage recipe — `serviceBusiness` + variant strategy |
+| **030**  | serviceBusiness recipe preview route (`/recipes/service-business`) |
+| **031+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

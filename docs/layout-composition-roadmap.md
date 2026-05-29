@@ -106,7 +106,8 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | ----- | ---- | ------ |
 | **0** | One reference homepage composition | **Current** |
 | **1** | Document strategy | **Done** — Sprint 028 |
-| **2** | Client starter homepage candidate | **Done** — Sprint 029 — `serviceBusiness` recipe only |
+| **2** | Client starter homepage candidate | **Done** — Sprint 029 — `serviceBusiness` recipe |
+| **2b** | Recipe preview route | **Done** — Sprint 030 — `/recipes/service-business` |
 | **3** | Two or three homepage recipes | **Future** — e.g. `studioPortfolio`, `localBusiness` |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
@@ -181,4 +182,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 029.*
+*Layout composition roadmap version: Sprint 030.*
