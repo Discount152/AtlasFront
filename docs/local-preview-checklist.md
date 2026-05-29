@@ -155,11 +155,11 @@ If a **future provider sprint** has been implemented, update expectations and do
 | ---- | -- |
 | Homepage first impression acceptable for draft review | |
 | Homepage section rhythm — not unintentionally identical to AtlasFront reference (Planned modules / framework roadmap bands) unless intentional | |
-| Visual aesthetic — does the client need a different look than default tokens? | If yes: follow [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) |
-| Text contrast readable (body, muted, on cards) | |
+| Visual aesthetic — does the client need a different look than default tokens? | If yes: follow [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) + [`token-change-safety-gate.md`](token-change-safety-gate.md) |
+| Text contrast readable (body, muted, on cards) | Full pass: [`visual-qa-checklist.md`](visual-qa-checklist.md) |
 | Button and link contrast usable | |
 | Card surfaces distinct from page background | |
-| Brand fit — site does not unintentionally look like upstream AtlasFront starter | See [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) contrast section |
+| Brand fit — site does not unintentionally look like upstream AtlasFront starter | See [`visual-qa-checklist.md`](visual-qa-checklist.md) first-impression section |
 | Nav readable | |
 | Button contrast usable | |
 | Card/body text readable | |

@@ -13,7 +13,8 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | Primary navigation | `src/config/navigation.config.ts` |
 | Footer explore + legal links | `src/config/footer.config.ts` |
 | Theme notes / defaults | `src/config/theme.config.ts` |
-| Brand color tokens | `src/styles/globals.css` (CSS variables on `:root`) — see [`visual-preset-strategy.md`](visual-preset-strategy.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) |
+| Brand color tokens | `src/styles/globals.css` (CSS variables on `:root`) — see [`visual-preset-strategy.md`](visual-preset-strategy.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`token-change-safety-gate.md`](token-change-safety-gate.md) |
+| Visual QA after token changes | [`visual-qa-checklist.md`](visual-qa-checklist.md) |
 | Visual preset names (concept metadata) | `src/config/visual-presets.config.ts` — **no runtime styling** |
 | Theme/token reference audit | [`theme-token-audit.md`](theme-token-audit.md) |
 | SEO defaults | `src/config/seo.config.ts` |

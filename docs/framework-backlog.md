@@ -58,6 +58,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | serviceBusiness optional feature slots | done | Content-driven section omission | — | Sprint 031 |
 | Visual preset strategy + token contract | done | Stage C0 — [`visual-preset-strategy.md`](visual-preset-strategy.md) | — | Sprint 032 |
 | Manual visual preset adoption + theme token audit | done | Stage C1 — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | — | Sprint 033 |
+| Visual QA checklist + token change safety gate | done | Stage C1 safety layer — [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md) | — | Sprint 034 |
 | Studio portfolio homepage recipe | planned | Gallery-forward clients | Sprint decision checklist | Tattoo/salon/artist fork need |
 | Local business homepage recipe | planned | Location/hours emphasis | After studio or client need | — |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031 | Repeated fork need for config flags |

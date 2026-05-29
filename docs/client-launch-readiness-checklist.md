@@ -2,7 +2,7 @@
 
 Determines whether a **customized AtlasFront client site** is ready for **public launch**—distinct from framework or starter readiness.
 
-Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
 Sprint 026 — launch gate documentation only.
 
@@ -105,6 +105,7 @@ Status values: **Ready** | **Not ready** | **Accepted limitation** | **N/A**
 | `pnpm typecheck` passes | | Developer | |
 | `pnpm build` passes | | Developer | |
 | Route smoke on production or staging URL | | Developer | [`qa-checklist.md`](qa-checklist.md) |
+| Visual QA completed after token/branding changes | | Developer | [`visual-qa-checklist.md`](visual-qa-checklist.md) — supporting review, not launch approval alone |
 | Mobile / responsive pass | | Developer | |
 | Accessibility basics checked | | Developer | |
 | Forms checked (honest 501 or real delivery) | | Developer | |
