@@ -25,8 +25,9 @@ Framework process docs—**not implementation work**.
 | Route hero eyebrows → page content | done | Eyebrows in content modules | — | Sprint 025 |
 | Gallery page CTAs → content | done | `ctaPrimary` / `ctaSecondary` in gallery content | — | Sprint 025 |
 | Client intake packet + launch readiness checklist | done | Pre-fork intake + pre-launch gate docs | — | Sprint 026 |
+| Phase 2 product priorities doc | done | Priority lanes + next sprint guidance | — | Sprint 026 |
 
-**Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** below—not an assumed default.
+**Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
 Future module-specific boundary cleanups from [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) must be **green-lit individually**—not automatic.
 
@@ -47,6 +48,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Header/footer prop-injection refactor | done | Components no longer import `@/config/` | — | Sprint 018 |
 | Core API stability review | done | Stability review + usage matrix | — | Sprint 019 |
 | Public usage matrix | done | Developer-facing reuse guide | — | Sprint 019 |
+| Client fork procedure hardening + local preview checklist | planned | Phase 2 Lane 1 — recommended Sprint 027 | Sprint decision checklist | Next real client fork |
 
 ---
 
@@ -140,4 +142,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 026.*
+*Framework backlog version: Sprint 026 (Phase 2 priorities locked).*

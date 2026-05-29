@@ -4,9 +4,11 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 026 — complete.** Real client intake packet + client launch readiness checklist.
+**Sprint 026 — complete.** Phase 2 product priorities locked — see [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md). Also shipped this phase: client intake packet + client launch readiness checklist.
 
 **Sprint 025 — shipped earlier:** Route hero eyebrows and gallery CTAs moved into `src/content/`.
+
+**Phase 2 focus:** Make AtlasFront repeatable for real client delivery — see [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md). **Recommended next:** Sprint 027 — client fork procedure hardening + local preview checklist.
 
 **Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). Before a real client fork, complete [`docs/client-intake-packet.md`](docs/client-intake-packet.md); before public launch, [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
@@ -128,6 +130,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/assets-and-media.md`](docs/assets-and-media.md) | Gallery, favicon, OG asset conventions |
 | [`docs/phase-1-exit-review.md`](docs/phase-1-exit-review.md) | Phase 1 foundation completion assessment |
 | [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md) | Pre–client-fork readiness gate (Phase 2) |
+| [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) | Phase 2 priority lanes and next-sprint guidance |
 
 **Client-specific work** usually lives in `src/content/`, `src/config/`, and `public/`. **Framework improvements** live in `src/components/`, `src/features/`, `src/lib/`, and `src/styles/`.
 
@@ -174,8 +177,9 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **023**  | Phase 1 exit review + repeatability readiness gate |
 | **024**  | Controlled client fork validation (Harbor & Pine) |
 | **025**  | Route copy leakage cleanup (eyebrows + gallery CTAs) |
-| **026**  | Real client intake + launch readiness packet |
-| **027+** | Select via sprint decision checklist + backlog |
+| **026**  | Phase 2 product priorities + client intake + launch readiness packet |
+| **027**  | Client fork procedure hardening + local preview checklist (recommended) |
+| **028+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

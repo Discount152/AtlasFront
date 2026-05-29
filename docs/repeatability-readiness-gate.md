@@ -2,7 +2,7 @@
 
 Checklist gate for using AtlasFront as the basis for a **client site** or **repeatable delivery workflow**.
 
-Related: [`phase-1-exit-review.md`](phase-1-exit-review.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`phase-1-exit-review.md`](phase-1-exit-review.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 024 — gate validated via controlled fork dry run. See [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md).
 
@@ -176,7 +176,7 @@ Controlled validation is complete ([`dry-runs/controlled-client-fork-validation.
 - Replace legal placeholders with counsel-approved copy
 - Supply favicon, OG, and gallery assets per [`assets-and-media.md`](assets-and-media.md)
 
-Do **not** polish the starter in upstream AtlasFront or implement deferred systems unless explicitly green-lit.
+Do **not** polish the starter in upstream AtlasFront or implement deferred systems unless explicitly green-lit. Phase 2 execution priorities: [`phase-2-product-priorities.md`](phase-2-product-priorities.md).
 
 ---
 

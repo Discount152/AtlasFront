@@ -2,7 +2,7 @@
 
 How the **starter/reference website** in this repo should be treated going forward.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`core-boundary.md`](core-boundary.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`core-boundary.md`](core-boundary.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 ---
 
@@ -112,8 +112,9 @@ These exceptions fix **framework or repeatability** issues—they are not licens
 | [`core-boundary.md`](core-boundary.md) | Where client vs Core edits go |
 | [`starter-readiness-checklist.md`](starter-readiness-checklist.md) | Pre-fork sign-off |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Phase 2 gate before client fork |
+| [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Phase 2 lanes — avoids starter polish drift |
 | [`phase-1-exit-review.md`](phase-1-exit-review.md) | Phase 1 completion assessment |
 
 ---
 
-*Starter freeze policy version: Sprint 023.*
+*Starter freeze policy version: Sprint 026.*
