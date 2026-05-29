@@ -2,7 +2,7 @@
 
 How the **starter/reference website** in this repo should be treated going forward.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`core-boundary.md`](core-boundary.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+Related: [`framework-roadmap.md`](framework-roadmap.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`core-boundary.md`](core-boundary.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 ---
 
@@ -49,6 +49,7 @@ Starter changes are allowed **only** when they support AtlasFront:
 - Fixes **stale demo leakage** into Core or routes
 - Fixes **broken route or build** behavior
 - Improves **starter repeatability** (docs, checklists, dry runs)
+- Documents **homepage/layout strategy** without redesigning the reference homepage for visual polish (Sprint 028)
 
 Allowed work should land as **content/config changes** or **Core/module improvements**—not one-off demo-only hacks in shared components.
 
@@ -117,4 +118,4 @@ These exceptions fix **framework or repeatability** issues—they are not licens
 
 ---
 
-*Starter freeze policy version: Sprint 026.*
+*Starter freeze policy version: Sprint 028.*

@@ -2,7 +2,7 @@
 
 Determines whether a customized **AtlasFront client copy** is ready to be opened locally and reviewed as a **draft**.
 
-Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md).
+Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md).
 
 Sprint 027 — local review gate (not public launch).
 
@@ -134,6 +134,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | Site name correct (header, metadata, footer) | |
 | Location / service area correct where applicable | |
 | Homepage is client-specific — no obvious starter/demo copy | |
+| Homepage layout — does it still look too much like the **reference** homepage (module roadmap, framework principles rhythm)? | If yes for draft: acceptable or backlog layout recipe? — see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
 | About page client-specific | |
 | Services listing client-specific | |
 | Service detail pages render for all active slugs | |
@@ -150,6 +151,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | Item | OK |
 | ---- | -- |
 | Homepage first impression acceptable for draft review | |
+| Homepage section rhythm — not unintentionally identical to AtlasFront reference (Planned modules / framework roadmap bands) unless intentional | |
 | Nav readable | |
 | Button contrast usable | |
 | Card/body text readable | |
@@ -231,4 +233,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 027.*
+*Local preview checklist version: Sprint 028.*
