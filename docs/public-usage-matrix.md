@@ -47,9 +47,10 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `PrinciplesSection` | Core sections | Stable Core | Yes | props | |
 | `NextStepsSection` | Core sections | Stable Core | Yes | props | |
 | `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section — **not for default client homepage** |
-| `ServiceBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `service-business-home.content.ts` | First client homepage recipe — not stable package API; see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| `ServiceBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `service-business-home.content.ts` | Optional slots via content omission (Sprint 031); not stable package API |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
-| Recipe feature-slot controls | — | Future-Only | No, future-only | not implemented | Optional section toggles — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage B |
+| Recipe optional feature slots | Client recipe | Evolving recipe capability | Yes, with content customization | omit content keys or empty arrays | Content-driven only; no global feature switcher |
+| Recipe feature-slot controls (config) | — | Future-Only | No, future-only | not implemented | Global toggles — Stage B+ — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
 | Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C; no runtime switcher |
 | Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
 | `cn()` | Core lib | Stable Core | Yes | — | |
@@ -122,4 +123,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 030.*
+*Matrix version: Sprint 031.*

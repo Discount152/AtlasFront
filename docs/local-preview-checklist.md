@@ -135,6 +135,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | Site name correct (header, metadata, footer) | |
 | Location / service area correct where applicable | |
 | Homepage recipe selection — reference homepage vs `serviceBusiness` recipe | | See [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| Homepage recipe omitted sections — intentional? | | Optional slots are content-driven; confirm missing bands are deliberate, not accidental |
 | Homepage is client-specific — no obvious starter/demo copy | |
 | Homepage layout — does it still look too much like the **reference** homepage (module roadmap, framework principles rhythm)? | If yes for draft: acceptable or backlog layout recipe? — see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
 | About page client-specific | |
@@ -236,4 +237,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 030.*
+*Local preview checklist version: Sprint 031.*

@@ -17,7 +17,7 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | SEO defaults | `src/config/seo.config.ts` |
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
 | Homepage copy (framework reference) | `src/content/pages/home.content.ts` |
-| **serviceBusiness recipe copy** | `src/content/pages/service-business-home.content.ts` — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| **serviceBusiness recipe copy** | `src/content/pages/service-business-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | **serviceBusiness recipe preview** (AtlasFront main only) | `/recipes/service-business` — inspection route; **not** for client production homepage |
 | Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to `ServiceBusinessHomepage` — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |

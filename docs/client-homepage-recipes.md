@@ -4,7 +4,7 @@ Reusable client-facing homepage compositions for AtlasFront client forks.
 
 Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 030 — preview route added; **not a full template engine**.
+Sprint 031 — optional feature slots; **not a full template engine**.
 
 ---
 
@@ -73,6 +73,32 @@ Generic starter copy — **not** tied to one client brand.
 5. Testimonials preview (placeholder slots)
 6. Contact CTA (`MarketingCtaSection` → `/contact`)
 
+### Optional feature slots
+
+The `serviceBusiness` recipe supports **content-driven optional sections**. Only **`hero` is required**.
+
+| Slot | Content key | Omission behavior |
+| ---- | ----------- | ----------------- |
+| Value props | `valueProps` | Omit key or use empty `items` — section not rendered |
+| Services preview | `servicesPreview` | Omit key or use empty `items` — section not rendered |
+| Process | `process` | Omit key or use empty `steps` — section not rendered |
+| Testimonials preview | `testimonialsPreview` | Omit key or use empty `items` — section not rendered |
+| Contact CTA | `cta` | Omit key — band not rendered |
+
+**This is not a runtime feature switcher.** Client forks omit sections by editing `service-business-home.content.ts` (or passing a slimmer content object) — no config flags or global registry.
+
+Example — hero + services + CTA only:
+
+```typescript
+export const serviceBusinessHomeContent = {
+  hero: { /* ... */ },
+  servicesPreview: { /* ... */ },
+  cta: { /* ... */ },
+} satisfies ServiceBusinessHomeContent;
+```
+
+The upstream preview route keeps **full** generic content so all sections remain visible at `/recipes/service-business`.
+
 ### Files
 
 | File | Role |
@@ -107,7 +133,7 @@ export default function HomePage() {
 - Preview route is for **inspection only** — not a substitute for client fork homepage adoption
 - No recipe registry or `homepageTemplate` config key yet
 - No config-selected template switching
-- No feature-slot toggles via config yet
+- No feature-slot toggles via config yet — **content-driven omission only** (Sprint 031)
 - No visual preset switching yet — client styling via `globals.css` only
 - No generator/CLI scaffold
 - No CMS integration
@@ -144,4 +170,4 @@ Revisit when:
 
 ---
 
-*Client homepage recipes version: Sprint 030.*
+*Client homepage recipes version: Sprint 031.*

@@ -152,7 +152,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 **Do not:** Runtime visual switcher, theme marketplace, drag-and-drop builder, or CMS visual editor.
 
-**Completed Sprint 029:** Strategy doc only — Stages B–E remain future.
+**Completed Sprint 029:** Strategy doc only — Stages C–E remain future. **Sprint 031:** Stage B started — content-driven slot omission for `serviceBusiness` only.
 
 ---
 
@@ -181,6 +181,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Client starter homepage recipe (`serviceBusiness`)** | 4 | Differentiate client homepages without template engine | Recipe component + content | Medium | **Done (Sprint 029)** |
 | **Recipe variant strategy (feature slots + visual presets)** | 6 | Document modular direction without premature abstraction | Docs | Low | **Done (Sprint 029)** |
 | **serviceBusiness recipe preview route** | 4 | Local visual inspection without replacing `/` | Route + docs | Low | **Done (Sprint 030)** |
+| **serviceBusiness optional feature slots** | 6 | Content-driven section omission | Recipe types + component | Low | **Done (Sprint 031)** |
 | **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
@@ -200,7 +201,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Asset starter pack / favicon / OG guidance** | 3 | Docs-only |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Completed:** Sprint 030 — recipe preview route. Sprint 029 — `serviceBusiness` recipe + variant strategy. Sprint 028 — homepage strategy docs.
+**Completed:** Sprint 031 — optional feature slots. Sprint 030 — recipe preview route. Sprint 029 — recipe + variant strategy.
 
 ---
 
@@ -264,4 +265,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 030.*
+*Phase 2 product priorities version: Sprint 031.*
