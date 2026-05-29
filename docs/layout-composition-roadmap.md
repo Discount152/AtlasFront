@@ -109,11 +109,12 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **2** | Client starter homepage candidate | **Done** — Sprint 029 — `serviceBusiness` recipe |
 | **2b** | Recipe preview route | **Done** — Sprint 030 — `/recipes/service-business` |
 | **2c** | Content-driven optional slots | **Done** — Sprint 031 — `serviceBusiness` optional sections via content |
+| **C0** | Visual preset strategy | **Done** — Sprint 032 — [`visual-preset-strategy.md`](visual-preset-strategy.md) |
 | **3** | Two or three homepage recipes | **Future** — e.g. `studioPortfolio`, `localBusiness` |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
 
-**Variant strategy (recipes + feature slots + visual presets):** documented in [`recipe-variant-strategy.md`](recipe-variant-strategy.md) — Stages A–E; **Stage A only** today.
+**Variant strategy (recipes + feature slots + visual presets):** documented in [`recipe-variant-strategy.md`](recipe-variant-strategy.md) and [`visual-preset-strategy.md`](visual-preset-strategy.md) — Stage C0 complete; switching not implemented.
 
 ---
 
@@ -183,4 +184,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 031.*
+*Layout composition roadmap version: Sprint 032.*

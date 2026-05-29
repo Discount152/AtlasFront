@@ -155,7 +155,11 @@ If a **future provider sprint** has been implemented, update expectations and do
 | ---- | -- |
 | Homepage first impression acceptable for draft review | |
 | Homepage section rhythm — not unintentionally identical to AtlasFront reference (Planned modules / framework roadmap bands) unless intentional | |
-| Visual aesthetic — does the client need a different look than default tokens? | If yes: client `globals.css` styling or future visual preset candidate — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
+| Visual aesthetic — does the client need a different look than default tokens? | If yes: client `globals.css` styling or future visual preset — see [`visual-preset-strategy.md`](visual-preset-strategy.md) |
+| Text contrast readable (body, muted, on cards) | |
+| Button and link contrast usable | |
+| Card surfaces distinct from page background | |
+| Brand fit — site does not unintentionally look like upstream AtlasFront starter | |
 | Nav readable | |
 | Button contrast usable | |
 | Card/body text readable | |
@@ -237,4 +241,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 031.*
+*Local preview checklist version: Sprint 032.*

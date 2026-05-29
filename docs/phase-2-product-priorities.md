@@ -145,14 +145,14 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 **Possible work (future — not automatic):**
 
-- Maintain [`recipe-variant-strategy.md`](recipe-variant-strategy.md) as strategy evolves
-- Optional section props within recipes (Stage B)
-- Named visual token presets in `globals.css` (Stage C)
-- Config-selected recipe + preset (Stage D)
+- Maintain [`visual-preset-strategy.md`](visual-preset-strategy.md) — **done Sprint 032** (Stage C0)
+- Optional section props within recipes (Stage B — started Sprint 031)
+- Named visual token preset files (Stage C2 — future)
+- Config-selected recipe + preset (Stage D — future)
 
 **Do not:** Runtime visual switcher, theme marketplace, drag-and-drop builder, or CMS visual editor.
 
-**Completed Sprint 029:** Strategy doc only — Stages C–E remain future. **Sprint 031:** Stage B started — content-driven slot omission for `serviceBusiness` only.
+**Completed:** Sprint 032 — visual preset strategy (C0). Sprint 031 — content-driven slots (B partial). Sprint 029 — variant strategy doc.
 
 ---
 
@@ -182,6 +182,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Recipe variant strategy (feature slots + visual presets)** | 6 | Document modular direction without premature abstraction | Docs | Low | **Done (Sprint 029)** |
 | **serviceBusiness recipe preview route** | 4 | Local visual inspection without replacing `/` | Route + docs | Low | **Done (Sprint 030)** |
 | **serviceBusiness optional feature slots** | 6 | Content-driven section omission | Recipe types + component | Low | **Done (Sprint 031)** |
+| **Visual preset strategy + token contract** | 6 | Aesthetic direction without switcher | Docs + concept metadata | Low | **Done (Sprint 032)** — [`visual-preset-strategy.md`](visual-preset-strategy.md) |
 | **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
@@ -201,7 +202,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Asset starter pack / favicon / OG guidance** | 3 | Docs-only |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Completed:** Sprint 031 — optional feature slots. Sprint 030 — recipe preview route. Sprint 029 — recipe + variant strategy.
+**Completed:** Sprint 032 — visual preset strategy. Sprint 031 — optional feature slots. Sprint 030 — recipe preview route.
 
 ---
 
@@ -265,4 +266,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 031.*
+*Phase 2 product priorities version: Sprint 032.*

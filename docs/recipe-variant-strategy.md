@@ -2,7 +2,7 @@
 
 Future direction for **modular homepage recipes**, **optional feature slots**, and **visual aesthetic presets**.
 
-Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`customization-map.md`](customization-map.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`customization-map.md`](customization-map.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 029 — **strategy only**; switching systems **not implemented**.
 
@@ -79,7 +79,7 @@ Named **token and surface direction** applied on top of shared layout — not a 
 | `minimalLuxury` | Spacious, muted palette |
 | `studioCreative` | Gallery-forward, expressive accents |
 
-**Today:** Client forks customize `src/styles/globals.css` tokens manually. **No preset registry or runtime switcher.**
+**Today:** Client forks customize `src/styles/globals.css` tokens manually. **No preset registry or runtime switcher.** Strategy: [`visual-preset-strategy.md`](visual-preset-strategy.md). Concept names: `src/config/visual-presets.config.ts` (metadata only).
 
 ---
 
@@ -133,7 +133,7 @@ This would live in `src/config/` **only after** recipes and presets are implemen
 | ----- | ---- | ------ |
 | **A** | Manual recipes | **Current** — components + content; client fork swaps `page.tsx` |
 | **B** | Optional section props / content-driven slot omission | **Started** — Sprint 031 — `serviceBusiness` optional slots via content shape |
-| **C** | Visual token presets | **Future** — named token bundles in `globals.css` or config |
+| **C** | Visual token presets | **C0 started** — Sprint 032 — [`visual-preset-strategy.md`](visual-preset-strategy.md); switching **not implemented** |
 | **D** | Config-selected recipe + preset | **Future** — `homepage.recipe` + `visualPreset` in config |
 | **E** | Generator / CLI | **Deferred** — scaffold after manual path is boring |
 
@@ -164,7 +164,7 @@ When implementing Stages B–D:
 | Recipe preview route (`/recipes/service-business`) | **Yes** — Sprint 030 |
 | Content-driven optional feature slots (`serviceBusiness`) | **Yes** — Sprint 031 — no global switcher |
 | Feature-slot config switching | **No** — Stage B partial only |
-| Visual preset switching | **No** — future Stage C |
+| Visual preset switching | **No** — future Stage C; strategy Sprint 032 |
 | Config-selected recipe | **No** — future Stage D |
 | Generator / CLI | **Deferred** — Stage E |
 | Runtime visual preset switcher | **No** |
@@ -186,4 +186,4 @@ Revisit this doc before:
 
 ---
 
-*Recipe variant strategy version: Sprint 031.*
+*Recipe variant strategy version: Sprint 032.*
