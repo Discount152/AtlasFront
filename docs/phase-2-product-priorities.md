@@ -179,7 +179,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Client fork procedure hardening + local preview checklist** | 1 | Next real client needs a repeatable, documented fork path | Docs | Low | **Done (Sprint 027)** — [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md) |
 | **Homepage template strategy + layout composition roadmap** | 4 | Prevent every client site inheriting reference homepage rhythm | Docs | Low | **Done (Sprint 028)** |
 | **Client starter homepage recipe (`serviceBusiness`)** | 4 | Differentiate client homepages without template engine | Recipe component + content | Medium | **Done (Sprint 029)** |
-| **Recipe variant strategy (feature slots + visual presets)** | 6 | Document modular direction without premature abstraction | Docs | Low | **Done (Sprint 029)** — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
+| **Recipe variant strategy (feature slots + visual presets)** | 6 | Document modular direction without premature abstraction | Docs | Low | **Done (Sprint 029)** |
+| **serviceBusiness recipe preview route** | 4 | Local visual inspection without replacing `/` | Route + docs | Low | **Done (Sprint 030)** |
 | **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
@@ -199,7 +200,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Asset starter pack / favicon / OG guidance** | 3 | Docs-only |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Completed:** Sprint 029 — `serviceBusiness` recipe + [`recipe-variant-strategy.md`](recipe-variant-strategy.md). Sprint 028 — homepage strategy docs.
+**Completed:** Sprint 030 — recipe preview route. Sprint 029 — `serviceBusiness` recipe + variant strategy. Sprint 028 — homepage strategy docs.
 
 ---
 
@@ -263,4 +264,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 029.*
+*Phase 2 product priorities version: Sprint 030.*

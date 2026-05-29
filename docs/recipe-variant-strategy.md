@@ -6,6 +6,8 @@ Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`lay
 
 Sprint 029 — **strategy only**; switching systems **not implemented**.
 
+**Preview routes (Sprint 030):** `/recipes/service-business` renders the `serviceBusiness` recipe for **local inspection**. Preview routes are **not** config-selected recipe switching, **not** client sites, and **not** linked in primary navigation by default.
+
 ---
 
 ## Purpose
@@ -159,6 +161,7 @@ When implementing Stages B–D:
 | Decision | Status |
 | -------- | ------ |
 | Implement `serviceBusiness` manual recipe | **Yes** — Sprint 029 |
+| Recipe preview route (`/recipes/service-business`) | **Yes** — Sprint 030 — inspection only |
 | Feature-slot config switching | **No** — future Stage B |
 | Visual preset switching | **No** — future Stage C |
 | Config-selected recipe | **No** — future Stage D |
@@ -182,4 +185,4 @@ Revisit this doc before:
 
 ---
 
-*Recipe variant strategy version: Sprint 029.*
+*Recipe variant strategy version: Sprint 030.*
