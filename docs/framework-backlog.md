@@ -57,13 +57,13 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | serviceBusiness recipe preview route | done | Local inspection at `/recipes/service-business` | — | Sprint 030 |
 | serviceBusiness optional feature slots | done | Content-driven section omission | — | Sprint 031 |
 | Visual preset strategy + token contract | done | Stage C0 — [`visual-preset-strategy.md`](visual-preset-strategy.md) | — | Sprint 032 |
+| Manual visual preset adoption + theme token audit | done | Stage C1 — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | — | Sprint 033 |
 | Studio portfolio homepage recipe | planned | Gallery-forward clients | Sprint decision checklist | Tattoo/salon/artist fork need |
 | Local business homepage recipe | planned | Location/hours emphasis | After studio or client need | — |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031 | Repeated fork need for config flags |
-| Manual visual preset adoption checklist | planned | Stage C1 | Sprint decision checklist | Client brand diversity need |
-| Static visual preset token files | planned | Stage C2 | Strategy + repeated fork need | 2+ forks same aesthetic |
-| Config-selected visual preset | planned | Stage C3 | Static preset files | Repeated manual preset application |
-| Contrast/accessibility review pass | planned | Preset quality gate | Visual preset work | Before preset files ship |
+| Static visual preset token files | planned | Stage C2 | Manual adoption patterns repeat | 2+ forks same aesthetic |
+| Config-selected visual preset | planned | Stage C3 | Static preset files | Repeated manual application |
+| Contrast/accessibility review pass | planned | Before C2 preset files | Manual adoption in use | Preset file sprint |
 | Config-selected homepage recipe strategy | planned | Stage D — repeatability | Template registry design | 2+ forks with similar composition edits |
 | Asset starter pack / favicon / OG guidance | planned | Phase 2 Lane 3 | Sprint decision checklist | Client fork or launch prep |
 
@@ -159,4 +159,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 032.*
+*Framework backlog version: Sprint 033.*

@@ -52,7 +52,9 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | Recipe optional feature slots | Client recipe | Evolving recipe capability | Yes, with content customization | omit content keys or empty arrays | Content-driven only; no global feature switcher |
 | Recipe feature-slot controls (config) | — | Future-Only | No, future-only | not implemented | Global toggles — Stage B+ — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
 | Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`visual-preset-strategy.md`](visual-preset-strategy.md) Stage C1–C3; no runtime switcher |
-| `visual-presets.config.ts` | Config metadata | Concept metadata | Reference only | concept registry | Preset names/labels; **no styling side effects** — Sprint 032 |
+| `visual-presets.config.ts` | Config metadata | Concept metadata | Reference only | concept registry | Preset names/labels; **no styling side effects** |
+| Manual visual preset adoption | Docs | Guidance | Yes, in client forks | [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | Stage C1 workflow; not runtime API |
+| Theme token audit | Docs | Documentation | Reference | [`theme-token-audit.md`](theme-token-audit.md) | Token surface snapshot |
 | Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
 | `cn()` | Core lib | Stable Core | Yes | — | |
 | `buildPageMetadata()` | Core lib | Evolving Core | Use carefully | config + props | Uses `site.config`, `seo.config` |
@@ -124,4 +126,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 032.*
+*Matrix version: Sprint 033.*

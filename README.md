@@ -4,9 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 032 — complete.** Visual preset strategy + token contract — see [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
+**Sprint 033 — complete.** Manual visual preset adoption + theme token audit — see [`docs/manual-visual-preset-adoption.md`](docs/manual-visual-preset-adoption.md) and [`docs/theme-token-audit.md`](docs/theme-token-audit.md).
 
-**Sprint 031 — shipped earlier:** serviceBusiness optional feature slots — [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md).
+**Sprint 032 — shipped earlier:** Visual preset strategy — [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
 **Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): studio portfolio homepage recipe, local business homepage recipe, config-selected homepage recipe strategy (later).
 
@@ -107,6 +107,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md) | Reusable client homepage recipes (`serviceBusiness`, etc.) |
 | [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md) | Future recipe, feature-slot, and visual preset direction |
 | [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md) | Visual preset token contract and adoption stages |
+| [`docs/manual-visual-preset-adoption.md`](docs/manual-visual-preset-adoption.md) | Stage C1 — manual client fork visual workflow |
+| [`docs/theme-token-audit.md`](docs/theme-token-audit.md) | Current theme/token surface audit |
 | [`docs/core-boundary.md`](docs/core-boundary.md) | Core vs feature vs starter vs client boundary |
 | [`docs/core-api.md`](docs/core-api.md) | Reusable Core API reference (UI, layout, helpers) |
 | [`docs/core-api-stability-review.md`](docs/core-api-stability-review.md) | Stability classification by area (not package extraction) |
@@ -192,7 +194,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **030**  | serviceBusiness recipe preview route (`/recipes/service-business`) |
 | **031**  | serviceBusiness optional feature slots (content-driven) |
 | **032**  | Visual preset strategy + token contract |
-| **033+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **033**  | Manual visual preset adoption + theme token audit |
+| **034+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 
