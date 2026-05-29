@@ -1,0 +1,201 @@
+# Client Launch Readiness Checklist
+
+Determines whether a **customized AtlasFront client site** is ready for **public launch**—distinct from framework or starter readiness.
+
+Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+
+Sprint 026 — launch gate documentation only.
+
+---
+
+## Purpose
+
+A client fork can **build successfully** (`pnpm build` passes) but still **not** be launch-ready.
+
+This checklist covers **client-specific** launch gates:
+
+- Final or approved copy
+- Legal responsibility
+- Brand assets
+- Contact delivery expectations
+- SEO / metadata on production domain
+- QA and deployment verification
+
+**Framework readiness** (AtlasFront repeatability) is covered by [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) and [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+
+Complete [`client-intake-packet.md`](client-intake-packet.md) **before** the fork; use **this checklist** before pointing production DNS at the site.
+
+---
+
+## Launch Gate Outcomes
+
+| Outcome | Meaning | When |
+| ------- | ------- | ---- |
+| **Green** | Ready to launch publicly | All hard blockers resolved; accepted limitations documented |
+| **Yellow** | Launch only with **written acceptance** of documented limitations | e.g. no contact delivery yet, gallery placeholders, analytics deferred |
+| **Red** | **Do not launch** | Hard blocker present |
+
+Record outcome and date in the sign-off section below.
+
+---
+
+## Pre-Launch Checklist
+
+Status values: **Ready** | **Not ready** | **Accepted limitation** | **N/A**
+
+### Content
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| All launch-scope pages have final or client-approved copy | | Content / Client | |
+| Service listing and detail pages reviewed | | Client | |
+| Contact page copy reviewed (including 501 stub honesty if applicable) | | Client / Developer | |
+| Testimonials approved for publication (permission to quote) | | Client | |
+| Team info approved | | Client | |
+| No unwanted starter/demo AtlasFront copy remains visible | | Developer | |
+
+### Branding / Assets
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| Logo installed | | Developer | `public/logos/` |
+| Favicon installed | | Developer | |
+| OG default image installed or metadata wired | | Developer | |
+| Gallery images installed **or** omission intentionally accepted | | Client / Developer | |
+| Alt text reviewed for meaningful images | | Client / Developer | |
+| Image rights / licensing confirmed | | Client | |
+
+### Contact
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| Contact delivery decision documented | | Client | See intake packet |
+| If form required at launch: provider implemented and tested end-to-end | | Developer | Separate sprint |
+| If form not required: limitation accepted in writing | | Client | 501 stub OK for preview only |
+| Recipient inbox confirmed (when delivery exists) | | Client | |
+| Spam / rate-limit needs decided | | Client / Developer | Post-provider |
+| User-facing success/error messaging verified | | Developer | No fake success on 501 |
+
+### Legal
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| Privacy policy approved (not starter placeholder) | | Client / Legal | |
+| Terms approved (not starter placeholder) | | Client / Legal | |
+| Cookie / analytics decision made and reflected in policy if needed | | Client / Legal | |
+| Client acknowledged legal responsibility | | Client | Not AtlasFront counsel |
+
+### SEO / Metadata
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| Site title and description reviewed | | Client | `site.config`, page metadata |
+| Production `NEXT_PUBLIC_SITE_URL` configured | | Developer | |
+| `/sitemap.xml` checked on production origin | | Developer | |
+| `/robots.txt` checked | | Developer | |
+| OG / social preview spot-checked | | Developer | |
+
+### QA
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| `pnpm lint` passes | | Developer | |
+| `pnpm typecheck` passes | | Developer | |
+| `pnpm build` passes | | Developer | |
+| Route smoke on production or staging URL | | Developer | [`qa-checklist.md`](qa-checklist.md) |
+| Mobile / responsive pass | | Developer | |
+| Accessibility basics checked | | Developer | |
+| Forms checked (honest 501 or real delivery) | | Developer | |
+| 404 / not-found behavior checked | | Developer | |
+
+### Deployment
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| Deployment target confirmed | | Developer | |
+| Environment variables configured on host | | Developer | |
+| Domain / DNS configured | | Client / Developer | |
+| Preview build checked | | Developer | |
+| Production build checked | | Developer | |
+| Rollback plan known | | Developer | [`deployment-runbook.md`](deployment-runbook.md) |
+
+### Framework Boundary
+
+| Requirement | Status | Owner | Notes |
+| ----------- | ------ | ----- | ----- |
+| Client changes stayed in content/config/assets where possible | | Developer | |
+| Framework changes separated and documented | | Developer | |
+| No hidden Core refactors in client repo | | Developer | |
+| No undocumented provider lock-in | | Developer | |
+| No starter-only polish merged as framework work | | Developer | |
+
+---
+
+## Hard Launch Blockers
+
+Do **not** launch publicly while any of these remain:
+
+| Blocker | Why |
+| ------- | --- |
+| Broken build (`pnpm build` fails) | Site may not deploy reliably |
+| Broken main routes (500/404 on core pages) | User-facing failure |
+| Missing **final** legal copy (starter placeholders only) | Compliance / client risk |
+| Contact form implies success when delivery is **501** not configured | Misleading UX |
+| Wrong production domain / canonical URL | SEO and trust damage |
+| Missing critical client identity (wrong business name, contact info) | Brand harm |
+| Unapproved client copy (demo quotes, wrong services) | Client relationship risk |
+| Provider secrets exposed in repo or client bundle | Security |
+| Starter/demo AtlasFront content accidentally visible | Unprofessional launch |
+
+---
+
+## Accepted Limitations
+
+These may be **Yellow** launch only if **documented and client-approved**:
+
+| Limitation | Typical acceptance |
+| ---------- | ------------------ |
+| No working contact form yet | Mailto/phone prominent; provider sprint scheduled |
+| Gallery images omitted | Placeholder UI acceptable short-term |
+| Placeholder team photos | Text-only team cards |
+| Temporary legal copy | **Private preview only**—not public marketing launch |
+| Analytics deferred | No tracking until consent stack decided |
+| Non-critical pages held for later | Nav/footer hides deferred routes |
+
+---
+
+## Final Launch Sign-Off
+
+| Role | Name | Approval (Y/N) | Date | Notes |
+| ---- | ---- | ---------------- | ---- | ----- |
+| Client / business owner | | | | |
+| Developer | | | | |
+| Content reviewer | | | | |
+| Legal reviewer (if applicable) | | | | |
+| Deployment owner | | | | |
+
+**Launch gate outcome:** Green / Yellow / Red
+
+**Accepted limitations (if Yellow):**
+
+---
+
+## Post-Launch Checks
+
+Within 24–48 hours of launch:
+
+- [ ] Homepage loads on production domain
+- [ ] Key routes load (`/about`, `/services`, `/contact`, etc.)
+- [ ] Contact path works **as documented** (real delivery or honest 501/limitation)
+- [ ] `/sitemap.xml` accessible
+- [ ] `/robots.txt` accessible
+- [ ] Metadata / social preview checked on production URL
+- [ ] No obvious console errors on primary flows
+- [ ] Analytics receiving data (if enabled)
+- [ ] Rollback path confirmed if issues found
+
+Capture issues in client repo notes; port reusable framework fixes back to AtlasFront separately.
+
+---
+
+*Client launch readiness checklist version: Sprint 026.*

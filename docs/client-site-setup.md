@@ -4,7 +4,7 @@ AtlasFront is a **reusable website framework/starter**—not a hosted CMS or pro
 
 There is **no CLI scaffold** in Core today. Follow this checklist manually.
 
-See also: [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
+See also: [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
 
 ## Purpose
 
@@ -16,6 +16,8 @@ AtlasFront provides:
 - TypeScript-first content architecture
 
 The **demo site** in this repo proves the framework works. For a real client, you replace demo copy, config, and assets while keeping reusable framework code intact.
+
+**Before creating a client fork**, complete [`client-intake-packet.md`](client-intake-packet.md) (identity, scope, contact/legal decisions, assets, deployment). **Before public launch**, run [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 ## Create a local copy (fork without Git history)
 

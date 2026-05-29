@@ -2,9 +2,9 @@
 
 Use before declaring AtlasFront ready for a **new client fork** or before tagging a **starter release**.
 
-Run the full [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) before a real client fork—this checklist covers technical/content readiness; the gate covers Phase 2 acceptance of limitations and fork rules. Controlled validation: [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md) (Sprint 024).
+Run the full [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) before a real client fork—this checklist covers **framework/starter** technical readiness. Complete [`client-intake-packet.md`](client-intake-packet.md) before fork work; use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) before public launch.
 
-Related: [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`qa-checklist.md`](qa-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
+Related: [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`qa-checklist.md`](qa-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md).
 
 ---
 
@@ -93,4 +93,4 @@ When adapting for a specific client, also complete:
 
 ---
 
-*Checklist version: Sprint 023.*
+*Checklist version: Sprint 026.*

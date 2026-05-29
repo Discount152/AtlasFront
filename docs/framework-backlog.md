@@ -24,6 +24,7 @@ Framework process docs—**not implementation work**.
 | Controlled client fork validation | done | Harbor & Pine scenario; build pass | — | Sprint 024 |
 | Route hero eyebrows → page content | done | Eyebrows in content modules | — | Sprint 025 |
 | Gallery page CTAs → content | done | `ctaPrimary` / `ctaSecondary` in gallery content | — | Sprint 025 |
+| Client intake packet + launch readiness checklist | done | Pre-fork intake + pre-launch gate docs | — | Sprint 026 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** below—not an assumed default.
 
@@ -139,4 +140,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 025.*
+*Framework backlog version: Sprint 026.*
