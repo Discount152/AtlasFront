@@ -4,13 +4,13 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 026 — complete.** Phase 2 product priorities locked — see [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md). Also shipped this phase: client intake packet + client launch readiness checklist.
+**Sprint 027 — complete.** Client fork procedure + local preview checklist — see [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md) and [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md).
 
-**Sprint 025 — shipped earlier:** Route hero eyebrows and gallery CTAs moved into `src/content/`.
+**Sprint 026 — shipped earlier:** Phase 2 product priorities — [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md).
 
-**Phase 2 focus:** Make AtlasFront repeatable for real client delivery — see [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md). **Recommended next:** Sprint 027 — client fork procedure hardening + local preview checklist.
+**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Recommended next:** Sprint 028 candidate — asset starter pack / favicon / OG guidance (see [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md)).
 
-**Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). Before a real client fork, complete [`docs/client-intake-packet.md`](docs/client-intake-packet.md); before public launch, [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
+**Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). **Fork:** [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md). **Local preview:** [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md). Before public launch: [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
 **Contact delivery:** Still 501 stub; no provider selected. See [`docs/contact-provider-contract.md`](docs/contact-provider-contract.md).
 
@@ -114,6 +114,8 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/module-maturity-checklist.md`](docs/module-maturity-checklist.md) | Reusable checklist for module audits |
 | [`docs/package-extraction-notes.md`](docs/package-extraction-notes.md) | Future package split notes (not implemented) |
 | [`docs/client-site-setup.md`](docs/client-site-setup.md) | Step-by-step manual setup checklist |
+| [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md) | **Canonical** safe manual client fork / copy procedure |
+| [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md) | Local draft preview gate (not public launch) |
 | [`docs/client-intake-packet.md`](docs/client-intake-packet.md) | Pre-fork client intake (identity, scope, assets, contact, legal) |
 | [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md) | Pre-launch gate (client site, not framework) |
 | [`docs/customization-map.md`](docs/customization-map.md) | What file to edit for each need |
@@ -178,7 +180,7 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **024**  | Controlled client fork validation (Harbor & Pine) |
 | **025**  | Route copy leakage cleanup (eyebrows + gallery CTAs) |
 | **026**  | Phase 2 product priorities + client intake + launch readiness packet |
-| **027**  | Client fork procedure hardening + local preview checklist (recommended) |
+| **027**  | Client fork procedure + local preview checklist |
 | **028+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff

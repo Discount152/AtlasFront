@@ -2,9 +2,9 @@
 
 AtlasFront is a **reusable website framework/starter**—not a hosted CMS or project generator. A new client site starts by **copying, forking, or cloning** this repo, then replacing starter/demo content and configuration.
 
-There is **no CLI scaffold** in Core today. Follow this checklist manually.
+There is **no CLI scaffold** in Core today. Follow the **canonical fork procedure** in [`client-fork-procedure.md`](client-fork-procedure.md), then use this doc for post-fork setup, env, and deploy steps.
 
-See also: [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
+See also: [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`core-boundary.md`](core-boundary.md), [`core-api.md`](core-api.md), [`feature-module-contract.md`](feature-module-contract.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`qa-checklist.md`](qa-checklist.md), [`template-readiness-audit.md`](template-readiness-audit.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md), [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`assets-and-media.md`](assets-and-media.md).
 
 ## Purpose
 
@@ -17,9 +17,11 @@ AtlasFront provides:
 
 The **demo site** in this repo proves the framework works. For a real client, you replace demo copy, config, and assets while keeping reusable framework code intact.
 
-**Before creating a client fork**, complete [`client-intake-packet.md`](client-intake-packet.md) (identity, scope, contact/legal decisions, assets, deployment). **Before public launch**, run [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+**Before creating a client fork**, complete [`client-intake-packet.md`](client-intake-packet.md) (identity, scope, contact/legal decisions, assets, deployment). **Create the copy** with [`client-fork-procedure.md`](client-fork-procedure.md). **Before local stakeholder review**, run [`local-preview-checklist.md`](local-preview-checklist.md). **Before public launch**, run [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 ## Create a local copy (fork without Git history)
+
+**Canonical procedure:** [`client-fork-procedure.md`](client-fork-procedure.md) (clone + remove origin, or robocopy). Summary below—see that doc for remote safety, baseline verification, and customization zones.
 
 For a new client repo, copy the project **outside** AtlasFront Core. Exclude build artifacts and Git metadata:
 
@@ -49,7 +51,7 @@ Validated in [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-
 12. **Replace assets** — add logos, favicons, and images under `public/` (see [`assets-and-media.md`](assets-and-media.md))
 13. **Review routes** — walk every route in [`qa-checklist.md`](qa-checklist.md); remove or hide pages the client does not need only after confirming nav/footer links
 14. **Verify** — `pnpm lint`, `pnpm typecheck`, `pnpm build`
-15. **Manual QA** — run the QA checklist (routes, contact stub behavior, responsive smoke, sitemap/robots)
+15. **Manual QA** — run [`local-preview-checklist.md`](local-preview-checklist.md) and [`qa-checklist.md`](qa-checklist.md) (routes, contact stub behavior, responsive smoke, sitemap/robots)
 16. **Deploy** — follow [`deployment-runbook.md`](deployment-runbook.md) and [`first-deploy-checklist.md`](first-deploy-checklist.md); set production `NEXT_PUBLIC_SITE_URL`
 
 ## Commands

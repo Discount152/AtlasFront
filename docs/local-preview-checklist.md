@@ -1,0 +1,234 @@
+# Local Preview Checklist
+
+Determines whether a customized **AtlasFront client copy** is ready to be opened locally and reviewed as a **draft**.
+
+Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md).
+
+Sprint 027 — local review gate (not public launch).
+
+---
+
+## Purpose
+
+This checklist answers: **Can we click through this client copy locally and review it as a coherent draft?**
+
+It makes clear:
+
+- **Local preview readiness ≠ public launch readiness**
+- A local draft may still have placeholder legal copy, missing real assets, and **no contact delivery**
+- **Public launch** uses [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
+
+Run this **in the client copy**, after customization and before stakeholder review or deploy prep.
+
+---
+
+## Before Starting Dev Server
+
+| Check | Status |
+| ----- | ------ |
+| Working in **client copy**, not AtlasFront main | |
+| `git remote -v` checked (no accidental AtlasFront origin) | |
+| `git status` reviewed | |
+| `.env.local` exists if needed (copy from `.env.example`) | |
+| `NEXT_PUBLIC_SITE_URL` set (e.g. `http://localhost:3000` for local) | |
+| `pnpm lint` passes | |
+| `pnpm typecheck` passes | |
+| `pnpm build` passes | |
+
+---
+
+## Port Check
+
+Before `pnpm dev`, inspect ports (Windows example):
+
+```powershell
+netstat -ano | findstr :3000
+netstat -ano | findstr :3001
+```
+
+| Rule | Detail |
+| ---- | ------ |
+| **Do not blindly kill PIDs** | Identify the process first (`Get-CimInstance Win32_Process -Filter "ProcessId=<PID>"`) |
+| **Reuse** | If the running server belongs to **this client copy**, reuse it |
+| **Alternate port** | If busy, start on another port (see below) |
+
+---
+
+## Starting Local Preview
+
+Default:
+
+```bash
+pnpm dev
+```
+
+Alternative port (Next.js):
+
+```bash
+pnpm dev -- -p 3001
+```
+
+Note the URL (e.g. `http://localhost:3000` or `http://localhost:3001`) for the preview report.
+
+---
+
+## Core Route Smoke Checklist
+
+Open each route; expect **HTTP 200** (or valid XML/text for sitemap/robots):
+
+| Route | OK | Notes |
+| ----- | -- | ----- |
+| `/` | | |
+| `/about` | | |
+| `/services` | | |
+| `/services/[known-service-slug]` | | Use slugs from client `services.content.ts` |
+| `/gallery` | | |
+| `/faq` | | |
+| `/contact` | | |
+| `/testimonials` | | |
+| `/team` | | |
+| `/privacy` | | |
+| `/terms` | | |
+| `/sitemap.xml` | | |
+| `/robots.txt` | | |
+
+Also test invalid service slug if easy (e.g. `/services/not-real`) — expect not-found UI.
+
+Click primary nav and footer links; confirm destinations match client scope.
+
+---
+
+## Contact API Smoke
+
+**Expected default behavior** (no provider implemented):
+
+```http
+POST /api/contact
+Content-Type: application/json
+
+{"name":"Test User","email":"test@example.com","message":"Preview smoke test"}
+```
+
+| Expected | Value |
+| -------- | ----- |
+| HTTP status | **501** |
+| Code | `CONTACT_DELIVERY_NOT_CONFIGURED` |
+
+PowerShell example:
+
+```powershell
+$body = '{"name":"Test","email":"test@example.com","message":"Smoke test"}'
+Invoke-WebRequest -Uri "http://localhost:3000/api/contact" -Method POST -Body $body -ContentType "application/json" -UseBasicParsing
+```
+
+(Adjust host/port to match your dev server.)
+
+If a **future provider sprint** has been implemented, update expectations and document in the client repo — do not assume delivery in the default AtlasFront stub.
+
+---
+
+## Content Review Checklist
+
+| Item | OK |
+| ---- | -- |
+| Site name correct (header, metadata, footer) | |
+| Location / service area correct where applicable | |
+| Homepage is client-specific — no obvious starter/demo copy | |
+| About page client-specific | |
+| Services listing client-specific | |
+| Service detail pages render for all active slugs | |
+| Gallery present or intentionally placeholder (labeled) | |
+| FAQ client-relevant | |
+| Contact page **honest** about delivery status (501 / not configured) | |
+| Team/testimonials real or **clearly** placeholder | |
+| Privacy/terms clearly placeholder if not final legal copy | |
+
+---
+
+## Visual Review Checklist
+
+| Item | OK |
+| ---- | -- |
+| Homepage first impression acceptable for draft review | |
+| Nav readable | |
+| Button contrast usable | |
+| Card/body text readable | |
+| Mobile layout spot-check (narrow viewport) | |
+| Spacing not obviously broken | |
+| Footer content correct | |
+| Missing images show acceptable placeholders (not broken layout) | |
+
+---
+
+## Boundary Review Checklist
+
+Run in client copy:
+
+```bash
+git status --short
+```
+
+Classify changed files:
+
+| Classification | Paths |
+| -------------- | ----- |
+| **Expected** | `src/content/`, `src/config/`, `public/`, `.env.local` (gitignored) |
+| **Sometimes acceptable** | `src/styles/` (client theme tokens) |
+| **Needs explanation** | `src/app/`, `src/components/`, `src/features/`, `src/lib/`, `package.json`, `pnpm-lock.yaml` |
+
+Document any file outside expected zones in the preview report. See [`client-fork-procedure.md`](client-fork-procedure.md) framework-change decision path.
+
+---
+
+## Draft Outcome
+
+| Outcome | Meaning |
+| ------- | ------- |
+| **Ready for local review** | Builds pass; core routes render; client copy is coherent; limitations documented |
+| **Ready with limitations** | Reviewable locally, but known gaps documented (assets, legal, 501 contact, placeholders) |
+| **Not ready** | Build fails, major routes fail, or client content incomplete for agreed scope |
+
+---
+
+## Local Preview Report Template
+
+Save in the **client copy** (not AtlasFront main) when useful:
+
+```markdown
+# Local Preview Report
+
+## Site / Client
+
+## Preview URL
+
+## Commands Run
+
+- pnpm lint:
+- pnpm typecheck:
+- pnpm build:
+- pnpm dev:
+
+## Routes Checked
+
+## Contact API Result
+
+## Known Limitations
+
+## Files Changed Outside Expected Zones
+
+## Outcome
+
+Ready for local review / Ready with limitations / Not ready
+```
+
+---
+
+## Link To Launch Checklist
+
+Local preview confirms a **draft** is reviewable in the browser.
+
+For **public launch**, use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+
+---
+
+*Local preview checklist version: Sprint 027.*
