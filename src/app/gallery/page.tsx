@@ -18,7 +18,7 @@ export default function GalleryPage() {
   return (
     <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="Visuals"
+        eyebrow={galleryPageContent.eyebrow}
         title={galleryPageContent.title}
         description={galleryPageContent.intro}
       />
@@ -26,11 +26,19 @@ export default function GalleryPage() {
       <GalleryGrid items={items} />
 
       <div className="flex flex-col flex-wrap gap-3 sm:flex-row">
-        <Button href="/contact" variant="primary" className="w-full sm:w-auto">
-          Discuss a shoot
+        <Button
+          href={galleryPageContent.ctaPrimary.href}
+          variant="primary"
+          className="w-full sm:w-auto"
+        >
+          {galleryPageContent.ctaPrimary.label}
         </Button>
-        <Button href="/services" variant="outline" className="w-full sm:w-auto">
-          View services
+        <Button
+          href={galleryPageContent.ctaSecondary.href}
+          variant="outline"
+          className="w-full sm:w-auto"
+        >
+          {galleryPageContent.ctaSecondary.label}
         </Button>
       </div>
     </Container>

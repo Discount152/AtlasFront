@@ -1,4 +1,5 @@
 export const termsContent = {
+  eyebrow: "Legal (demo)",
   title: "Terms of use (placeholder)",
   lastUpdated: "2026-05-11",
   disclaimer:

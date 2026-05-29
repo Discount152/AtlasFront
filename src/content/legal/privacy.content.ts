@@ -1,4 +1,5 @@
 export const privacyContent = {
+  eyebrow: "Legal (demo)",
   title: "Privacy policy (placeholder)",
   lastUpdated: "2026-05-11",
   disclaimer:

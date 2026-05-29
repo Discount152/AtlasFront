@@ -22,6 +22,8 @@ Framework process docs—**not implementation work**.
 | Feature content boundary audit | done | All modules audited; refactor ledger | — | Sprint 022 |
 | Phase 1 exit review + repeatability readiness gate | done | Foundation gate + fork checklist | — | Sprint 023 |
 | Controlled client fork validation | done | Harbor & Pine scenario; build pass | — | Sprint 024 |
+| Route hero eyebrows → page content | done | Eyebrows in content modules | — | Sprint 025 |
+| Gallery page CTAs → content | done | `ctaPrimary` / `ctaSecondary` in gallery content | — | Sprint 025 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** below—not an assumed default.
 
@@ -60,11 +62,8 @@ After Now items or when a **client launch** forces priority.
 | Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
 | Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
 | Favicon/OG asset baseline in starter | deferred | Deploy readiness | Asset supply | Client fork or launch sprint |
-| Controlled client fork validation sprint | done | Sprint 024 Harbor & Pine validation | — | Sprint 024 |
 | First **real** client fork (not dry run) | planned | Validate repeatability in prod | Client commitment + repeatability gate | Business decision; see [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
 | Versioning / changelog basics | planned | Multi-fork maintenance | Release process | 2+ active client forks |
-| Generic hero eyebrows → page content | deferred | Route strings remain (Sprint 024) | Low priority | Client fork complaint |
-| Gallery route CTA label → content | deferred | `Discuss a shoot` hardcoded in route | Low priority | Second client or reuse need |
 | Service detail rich body fields | deferred | Optional long copy per service | Type design | Content-heavy client |
 | Team photo fields on `TeamMember` | deferred | No asset pattern yet | Asset conventions | Client headshots supplied |
 
@@ -140,4 +139,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 024.*
+*Framework backlog version: Sprint 025.*

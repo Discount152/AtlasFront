@@ -1,6 +1,7 @@
 import type { Faq } from "@/features/faq/types/faq.types";
 
 export const faqPageContent = {
+  eyebrow: "Answers",
   title: "FAQ",
   intro:
     "Straight answers about how AtlasFront ships and what stays out of scope in early sprints.",

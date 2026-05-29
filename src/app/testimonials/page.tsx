@@ -19,7 +19,7 @@ export default function TestimonialsPage() {
   return (
     <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection
-        eyebrow="Proof"
+        eyebrow={testimonialsPageContent.eyebrow}
         title={testimonialsPageContent.title}
         description={testimonialsPageContent.intro}
       />

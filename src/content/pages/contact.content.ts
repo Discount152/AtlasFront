@@ -1,6 +1,7 @@
 import type { ContactPageModel } from "@/features/contact/types/contact.types";
 
 export const contactPageContent = {
+  eyebrow: "Contact",
   title: "Contact",
   intro:
     "Tell us about your project timeline, goals, and the experience you want visitors to feel on day one.",

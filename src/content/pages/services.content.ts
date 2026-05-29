@@ -3,6 +3,7 @@
  * `src/content/services/services.content.ts`—do not duplicate records here.
  */
 export const servicesPageContent = {
+  eyebrow: "Modules",
   title: "Services",
   intro:
     "Modular offerings you can mix for launch, then extend when the business is ready for more.",

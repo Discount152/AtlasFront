@@ -201,6 +201,10 @@ No build warnings beyond standard Next.js output.
 | 9 | No issue | Install → lint → typecheck → build path | — |
 | 10 | No issue | Robocopy + fresh install workflow | — |
 
+### Sprint 025 resolution
+
+Friction items **#1**, **#2**, and **#4** (route hero eyebrows and gallery CTA copy) were resolved in Sprint 025—values moved to `src/content/`; routes now consume content. Historical finding preserved above.
+
 ---
 
 ## Repeatability Assessment
@@ -233,8 +237,8 @@ No build warnings beyond standard Next.js output.
 
 ### Should fix soon
 
-- Move generic route hero eyebrows to page content modules (or document per-route edit list in customization map)—**only if a client complains**.
-- Move gallery page CTA label to content module—**low priority**.
+- ~~Move generic route hero eyebrows to page content modules~~ — **Done (Sprint 025)**
+- ~~Move gallery page CTA label to content module~~ — **Done (Sprint 025)**
 
 ### Later
 

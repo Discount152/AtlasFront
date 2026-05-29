@@ -3,6 +3,7 @@
  * `src/content/team/team.content.ts`.
  */
 export const teamPageContent = {
+  eyebrow: "People",
   title: "Team",
   description:
     "The people behind AtlasFront-style delivery: creative, engineering, and client success.",
