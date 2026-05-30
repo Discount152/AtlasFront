@@ -6,7 +6,7 @@ Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`lay
 
 Sprint 029 — **strategy only**; switching systems **not implemented**.
 
-**Preview routes (Sprint 030 / 035):** `/recipes/service-business` and `/recipes/studio-portfolio` render client homepage recipes for **local inspection**. Preview routes are **not** config-selected recipe switching, **not** client sites, and **not** linked in primary navigation by default.
+**Preview routes (Sprint 030 / 035 / 036):** `/recipes/service-business`, `/recipes/studio-portfolio`, and `/recipes/local-business` render client homepage recipes for **local inspection**. Preview routes are **not** config-selected recipe switching, **not** client sites, and **not** linked in primary navigation by default.
 
 ---
 
@@ -26,7 +26,7 @@ It makes clear:
 - AtlasFront does **not** yet have visual preset switching or a runtime theme switcher.
 - The goal is to avoid every client site looking **structurally and visually identical** while keeping the foundation shared.
 
-Sprint 029 implements **`serviceBusiness` as a manual recipe only** — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Sprint 035 adds **`studioPortfolio`** as a second manual recipe.
+Sprint 029 implements **`serviceBusiness` as a manual recipe only** — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Sprint 035 adds **`studioPortfolio`** as a second manual recipe. Sprint 036 adds **`localBusiness`** as a third manual recipe.
 
 ---
 
@@ -41,7 +41,7 @@ The **ordered layout** of a homepage or page type.
 | `frameworkReference` | AtlasFront reference site (current `/`) |
 | `serviceBusiness` | Local/service businesses — **implemented Sprint 029** |
 | `studioPortfolio` | Gallery-forward creative studios — **implemented Sprint 035** |
-| `localBusiness` | Location/hours/reviews emphasis |
+| `localBusiness` | Location/hours/reviews emphasis — **implemented Sprint 036** |
 | `productBrand` | Small product/catalog brands |
 | `landingPage` | Single-offer conversion |
 
@@ -64,7 +64,7 @@ Toggleable or omittable **bands** inside a recipe composition.
 | `hoursLocation` | Local trust block |
 | `contactCta` | Conversion band → `/contact` |
 
-**Today:** `serviceBusiness` and `studioPortfolio` each include a fixed section order. Slots are **content-driven** — omit keys in content modules; not config-toggleable yet.
+**Today:** `serviceBusiness`, `studioPortfolio`, and `localBusiness` each include a fixed section order. Slots are **content-driven** — omit keys in content modules; not config-toggleable yet.
 
 ### 3. Visual presets — aesthetic / token direction
 
@@ -119,7 +119,7 @@ This would live in `src/config/` **only after** recipes and presets are implemen
 
 | Reason | Detail |
 | ------ | ------ |
-| **Limited recipe count** | Two manual recipes exist (`serviceBusiness`, `studioPortfolio`); config/registry abstractions remain premature |
+| **Limited recipe count** | Three manual recipes exist (`serviceBusiness`, `studioPortfolio`, `localBusiness`); config/registry abstractions remain premature |
 | **Manual adoption works** | Client forks import component + content today |
 | **Friction should drive design** | Repeated fork edits reveal real slot/preset needs |
 | **Brittle abstraction risk** | Config switching before recipes exist creates maintenance debt |
@@ -132,7 +132,7 @@ This would live in `src/config/` **only after** recipes and presets are implemen
 | Stage | Name | Status |
 | ----- | ---- | ------ |
 | **A** | Manual recipes | **Current** — components + content; client fork swaps `page.tsx` |
-| **B** | Optional section props / content-driven slot omission | **Started** — Sprint 031 — `serviceBusiness`; Sprint 035 — `studioPortfolio` |
+| **B** | Optional section props / content-driven slot omission | **Started** — Sprint 031 — `serviceBusiness`; Sprint 035 — `studioPortfolio`; Sprint 036 — `localBusiness` |
 | **C** | Visual token presets | **C0 started** — Sprint 032 — [`visual-preset-strategy.md`](visual-preset-strategy.md); switching **not implemented** |
 | **D** | Config-selected recipe + preset | **Future** — `homepage.recipe` + `visualPreset` in config |
 | **E** | Generator / CLI | **Deferred** — scaffold after manual path is boring |
@@ -162,10 +162,13 @@ When implementing Stages B–D:
 | -------- | ------ |
 | Implement `serviceBusiness` manual recipe | **Yes** — Sprint 029 |
 | Implement `studioPortfolio` manual recipe | **Yes** — Sprint 035 |
+| Implement `localBusiness` manual recipe | **Yes** — Sprint 036 |
 | Recipe preview route (`/recipes/service-business`) | **Yes** — Sprint 030 |
 | Recipe preview route (`/recipes/studio-portfolio`) | **Yes** — Sprint 035 |
+| Recipe preview route (`/recipes/local-business`) | **Yes** — Sprint 036 |
 | Content-driven optional feature slots (`serviceBusiness`) | **Yes** — Sprint 031 — no global switcher |
 | Content-driven optional feature slots (`studioPortfolio`) | **Yes** — Sprint 035 — no global switcher |
+| Content-driven optional feature slots (`localBusiness`) | **Yes** — Sprint 036 — no global switcher |
 | Feature-slot config switching | **No** — Stage B partial only |
 | Visual preset switching | **No** — future Stage C; strategy Sprint 032 |
 | Config-selected recipe | **No** — future Stage D |
@@ -180,7 +183,7 @@ When implementing Stages B–D:
 
 Revisit this doc before:
 
-- Adding `localBusiness` recipe
+- Adding `productBrand` or `landingPage` recipe
 - Implementing visual token presets
 - Adding config-selected recipe or section toggles
 - Building generator/CLI
@@ -189,4 +192,4 @@ Revisit this doc before:
 
 ---
 
-*Recipe variant strategy version: Sprint 035.*
+*Recipe variant strategy version: Sprint 036.*
