@@ -158,6 +158,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Manual visual preset adoption — **done Sprint 033** — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md) (Stage C1)
 - Visual QA + token change safety gate — **done Sprint 034** — [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md)
 - **localBusiness homepage recipe** — **done Sprint 036** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
+- **productBrand homepage recipe** — **done Sprint 038** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - Named visual token preset files (Stage C2 — future)
 - Config-selected recipe + preset (Stage D — future)
 
