@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 038 — complete.** Product brand homepage recipe (`productBrand`) — preview at `/recipes/product-brand`. Not ecommerce — no cart or checkout.
+**Sprint 039 — complete.** Landing page homepage recipe (`landingPage`) — preview at `/recipes/landing-page`. Single-offer conversion rhythm — not marketing automation (no analytics, A/B testing, or funnel tooling).
+
+**Sprint 038 — shipped earlier:** Product brand homepage recipe (`productBrand`) — preview at `/recipes/product-brand`. Not ecommerce — no cart or checkout.
 
 **Sprint 037 — shipped earlier:** Asset starter pack + favicon/OG guidance — [`docs/asset-starter-pack.md`](docs/asset-starter-pack.md), [`docs/social-preview-and-favicon-guide.md`](docs/social-preview-and-favicon-guide.md). General conventions: [`docs/assets-and-media.md`](docs/assets-and-media.md).
 
@@ -18,7 +20,7 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 **Sprint 032 — shipped earlier:** Visual preset strategy — [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
-**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): landingPage homepage recipe, personalBrand homepage recipe, config-selected homepage recipe strategy (later); visual preset files/switching, gallery lightbox, image upload/media pipeline, automated OG, media CMS. **Done Sprint 038:** product brand homepage recipe (`productBrand`). **Done Sprint 037:** asset starter pack + favicon/OG guidance.
+**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): personalBrand homepage recipe, config-selected homepage recipe strategy (later); visual preset files/switching, gallery lightbox, image upload/media pipeline, automated OG, media CMS. **Done Sprint 039:** landing page homepage recipe (`landingPage`). **Done Sprint 038:** product brand homepage recipe (`productBrand`). **Done Sprint 037:** asset starter pack + favicon/OG guidance.
 
 **Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). **Fork:** [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md). **Local preview:** [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md). Before public launch: [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
@@ -78,6 +80,7 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 | `/recipes/studio-portfolio` | **Recipe preview** — studioPortfolio homepage (not in primary nav or sitemap) |
 | `/recipes/local-business` | **Recipe preview** — localBusiness homepage (not in primary nav or sitemap) |
 | `/recipes/product-brand` | **Recipe preview** — productBrand homepage (not in primary nav or sitemap; not ecommerce) |
+| `/recipes/landing-page` | **Recipe preview** — landingPage homepage (not in primary nav or sitemap; not marketing automation) |
 | `/about`           | About content + CTA                                                  |
 | `/services`        | Page copy + `getServices()` grid                                     |
 | `/services/[slug]` | Static params; invalid slug → `notFound()`                           |
@@ -217,7 +220,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **036**  | Local business homepage recipe (`localBusiness`) + preview route |
 | **037**  | Asset starter pack + favicon / OG guidance |
 | **038**  | Product brand homepage recipe (`productBrand`) + preview route |
-| **039+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **039**  | Landing page homepage recipe (`landingPage`) + preview route |
+| **040+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

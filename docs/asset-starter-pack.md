@@ -207,6 +207,16 @@ Usually benefits from:
 - Stronger product visuals than service-led recipes — run [`visual-qa-checklist.md`](visual-qa-checklist.md)
 - **Not ecommerce** — no product detail pages or cart assets in Core
 
+### landingPage
+
+Usually benefits from:
+
+- One strong hero or offer visual — campaign, launch, or lead-generation focus
+- Clear logo or text-brand decision for single-offer pages
+- OG image aligned with the offer message
+- Proof / brand assets only if used in `proofPreview` — placeholders OK in starter
+- **Not marketing automation** — no analytics, A/B testing, or funnel assets in Core
+
 ---
 
 ## Asset Intake Checklist
@@ -221,6 +231,7 @@ Copy into client fork notes:
 | Gallery images | Placeholders OK | Approved or accepted | Client | | |
 | Featured work (studioPortfolio) | Placeholders OK | Strongly recommended | Client | | |
 | Featured products (productBrand) | Placeholders OK | Strongly recommended | Client | | Not ecommerce — inquiry/contact only |
+| Hero / offer visual (landingPage) | Placeholders OK | Strongly recommended | Client | | Not marketing automation — single-offer focus |
 | Team headshots | Optional | If shown publicly | Client | | |
 | Service images | Optional | If used in design | Client | | |
 | Brand colors / fonts | Recommended | Required for brand fit | Client / Dev | | |
@@ -255,4 +266,4 @@ Copy into client fork notes:
 
 ---
 
-*Asset starter pack version: Sprint 038.*
+*Asset starter pack version: Sprint 039.*

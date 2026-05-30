@@ -141,6 +141,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Implement second client homepage recipe (`studioPortfolio`) — **done Sprint 035**
 - Implement third client homepage recipe (`localBusiness`) — **done Sprint 036**
 - Implement fourth client homepage recipe (`productBrand`) — **done Sprint 038**
+- Implement fifth client homepage recipe (`landingPage`) — **done Sprint 039**
 - Document modular recipe / feature-slot / visual-preset direction — **done Sprint 029** — [`recipe-variant-strategy.md`](recipe-variant-strategy.md)
 - Keep starter copy honest about 501 contact and placeholder legal
 
@@ -159,12 +160,13 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Visual QA + token change safety gate — **done Sprint 034** — [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md)
 - **localBusiness homepage recipe** — **done Sprint 036** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - **productBrand homepage recipe** — **done Sprint 038** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
+- **landingPage homepage recipe** — **done Sprint 039** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - Named visual token preset files (Stage C2 — future)
 - Config-selected recipe + preset (Stage D — future)
 
 **Do not:** Runtime visual switcher, theme marketplace, drag-and-drop builder, or CMS visual editor.
 
-**Completed:** Sprint 038 — `productBrand` recipe. Sprint 036 — `localBusiness` recipe. Sprint 035 — `studioPortfolio` recipe. Sprint 032 — visual preset strategy (C0). Sprint 031 — content-driven slots (B partial). Sprint 029 — variant strategy doc.
+**Completed:** Sprint 039 — `landingPage` recipe. Sprint 038 — `productBrand` recipe. Sprint 036 — `localBusiness` recipe. Sprint 035 — `studioPortfolio` recipe. Sprint 032 — visual preset strategy (C0). Sprint 031 — content-driven slots (B partial). Sprint 029 — variant strategy doc.
 
 ---
 
@@ -200,7 +202,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Studio portfolio homepage recipe** | 4 | Gallery-forward / portfolio-led creative businesses | Recipe component + content + preview route | Medium | **Done (Sprint 035)** |
 | **Local business homepage recipe** | 4 | Location/contact-forward local shops | Recipe component + content + preview route | Medium | **Done (Sprint 036)** |
 | **Product brand homepage recipe** | 4 | Product/catalog-forward — not ecommerce | Recipe component + content + preview route | Medium | **Done (Sprint 038)** |
-| **Landing page homepage recipe** | 4 | Single-offer conversion | Route composition + content | Medium | **Future candidate** |
+| **Landing page homepage recipe** | 4 | Single-offer conversion | Route composition + content | Medium | **Done (Sprint 039)** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs | Low | **Done (Sprint 037)** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
@@ -210,15 +212,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 039 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 040 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Landing page homepage recipe** | 4 | Single-offer conversion rhythm |
 | **Personal brand homepage recipe** | 4 | Solo practitioner emphasis |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
+| **Config-selected homepage recipe strategy** | 6 | Stage D — after repeated fork need |
 
-**Completed:** Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 
@@ -286,4 +288,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 038.*
+*Phase 2 product priorities version: Sprint 039.*

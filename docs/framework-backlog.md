@@ -33,6 +33,7 @@ Framework process docs—**not implementation work**.
 | Local business homepage recipe (`localBusiness`) | done | Third client layout recipe — location/contact-forward | — | Sprint 036 |
 | Asset starter pack + favicon / OG guidance | done | Client fork asset checklists — not media system | — | Sprint 037 |
 | Product brand homepage recipe (`productBrand`) | done | Fourth client layout recipe — product/category/brand-story; not ecommerce | — | Sprint 038 |
+| Landing page homepage recipe (`landingPage`) | done | Fifth client layout recipe — single-offer conversion; not marketing automation | — | Sprint 039 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
@@ -67,7 +68,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Local business homepage recipe | done | Location/hours/visit emphasis | — | Sprint 036 |
 | Asset starter pack + favicon / OG guidance | done | Phase 2 Lane 3 — [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | — | Sprint 037 |
 | Product brand homepage recipe | done | Product/catalog-forward — not ecommerce | — | Sprint 038 |
-| Landing page homepage recipe | planned | Single-offer conversion | Sprint decision checklist | Campaign or single-offer client |
+| Landing page homepage recipe | done | Single-offer conversion — not marketing automation | — | Sprint 039 |
 | Personal brand homepage recipe | planned | Solo practitioner emphasis | Sprint decision checklist | Overlaps existing recipes |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031 | Repeated fork need for config flags |
 | Static visual preset token files | planned | Stage C2 | Manual adoption patterns repeat | 2+ forks same aesthetic |
@@ -171,4 +172,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 038.*
+*Framework backlog version: Sprint 039.*
