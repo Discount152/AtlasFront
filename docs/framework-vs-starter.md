@@ -39,7 +39,7 @@ Proof-of-concept content and configuration for the sample business:
 | `public/` | Favicon, static images | Demo assets |
 | `src/app/*/page.tsx` | Route files | Compose framework + **starter** content (minimal logic; no hardcoded client copy) |
 
-The upstream **`/` homepage** is a **framework/reference composition** — it demonstrates AtlasFront modules and roadmap (`PlannedModulesSection`). It is **not** the default long-term client homepage. Future **client starter homepages** are layout recipes (e.g. `serviceBusiness`, `studioPortfolio`) — documented in [`homepage-template-strategy.md`](homepage-template-strategy.md); **not implemented yet**. Not every homepage section belongs on every client site.
+The upstream **`/` homepage** is a **framework/reference composition** — it demonstrates AtlasFront modules and roadmap (`PlannedModulesSection`). It is **not** the default long-term client homepage. **Client starter homepages** are layout recipes (`serviceBusiness`, `studioPortfolio`) — documented in [`homepage-template-strategy.md`](homepage-template-strategy.md) and [`client-homepage-recipes.md`](client-homepage-recipes.md). Not every homepage section belongs on every client site.
 
 Sprint 011 moved visible starter strings (about eyebrow, service detail body, testimonials disclaimer) into `src/content/`. See [`core-boundary.md`](core-boundary.md) and [`customization-map.md`](customization-map.md).
 

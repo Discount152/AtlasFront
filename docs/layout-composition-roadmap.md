@@ -71,12 +71,12 @@ Homepage compositions — ordered section + content bindings:
 
 - `frameworkReferenceHomepage` — **`/` in upstream main** (`src/app/page.tsx`)
 - `serviceBusinessHomepage` — **implemented Sprint 029** — `ServiceBusinessHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
-- `studioPortfolioHomepage` — future
+- `studioPortfolioHomepage` — **implemented Sprint 035** — `StudioPortfolioHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - `localBusinessHomepage` — future
 - `productBrandHomepage` — future
 - `landingPageHomepage` — future
 
-Recipes are **not** a template engine — client forks import component + content explicitly. **`serviceBusiness`** supports optional slots by omitting content keys (Sprint 031).
+Recipes are **not** a template engine — client forks import component + content explicitly. **`serviceBusiness`** and **`studioPortfolio`** support optional slots by omitting content keys (Sprint 031 / Sprint 035).
 
 ---
 
@@ -111,7 +111,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **2c** | Content-driven optional slots | **Done** — Sprint 031 — `serviceBusiness` optional sections via content |
 | **C0** | Visual preset strategy | **Done** — Sprint 032 |
 | **C1** | Manual preset adoption | **Done** — Sprint 033 — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) |
-| **3** | Two or three homepage recipes | **Future** — e.g. `studioPortfolio`, `localBusiness` |
+| **3** | Two or three homepage recipes | **Started** — Sprint 035 — `studioPortfolio` (second recipe); `localBusiness` future |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
 
@@ -124,8 +124,8 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | Recipe | Priority | Why | Implementation risk |
 | ------ | -------- | --- | ------------------- |
 | **frameworkReference** | N/A (exists) | AtlasFront reference site | — |
-| **serviceBusiness** | **Implemented** | Common first client type | Low–medium — compose existing sections |
-| **studioPortfolio** | High / medium | Artists, tattoo, salon, photo — gallery-forward | Medium — may need gallery preview section pattern |
+| **serviceBusiness** | **Implemented** | Common first client type — service-led | Low–medium — compose existing sections |
+| **studioPortfolio** | **Implemented** | Artists, tattoo, salon, photo — portfolio-led | Medium — featured work grid + optional images |
 | **localBusiness** | Medium | Location/hours/reviews emphasis | Medium |
 | **productBrand** | Later | Catalog-oriented clients | Medium–high |
 | **landingPage** | Later | Single-offer campaigns | Medium |
@@ -163,13 +163,11 @@ When implementing Stage 2+:
 
 ## Recommended Next Implementation Candidate
 
-**Studio portfolio homepage recipe** or **local business homepage recipe** (not automatic)
-
-**Why studioPortfolio:** Gallery-forward creative businesses (artists, tattoo, salon, photographer).
+**Local business homepage recipe** (not automatic)
 
 **Why localBusiness:** Location/hours/reviews emphasis for small shops.
 
-Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond `serviceBusiness`.
+Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond `serviceBusiness` or `studioPortfolio`.
 
 ---
 
@@ -185,4 +183,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 033.*
+*Layout composition roadmap version: Sprint 035.*

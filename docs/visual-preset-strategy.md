@@ -132,7 +132,7 @@ Today: Geist via layout. Future presets may document:
 | **warmLocal** | Approachable, community | Local shops, trades, family services | Warmer neutrals, softer primary |
 | **editorialPremium** | Typographic, restrained | Portfolio, luxury, design-forward | Muted palette, accent sparingly |
 | **minimalLuxury** | Sparse, premium | High-end service with few sections | Light surfaces, tight color count |
-| **studioCreative** | Expressive, gallery-forward | Artists, salons, studios, makers | Accent-forward; pairs with `studioPortfolio` recipe (future) |
+| **studioCreative** | Expressive, gallery-forward | Artists, salons, studios, makers | Accent-forward; pairs with `studioPortfolio` recipe |
 
 **Not implemented** — concept table only.
 
@@ -195,8 +195,8 @@ Combinations (conceptual):
 
 - `serviceBusiness` + `cleanProfessional`
 - `serviceBusiness` + `warmLocal`
-- `studioPortfolio` + `boldDark` (future recipe)
-- `studioPortfolio` + `editorialPremium` (future recipe)
+- `studioPortfolio` + `boldDark`
+- `studioPortfolio` + `editorialPremium`
 
 Recipes and presets compose — neither replaces the other.
 

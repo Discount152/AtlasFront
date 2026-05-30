@@ -195,7 +195,7 @@ Recommended sequence:
 2. **Navigation / footer** — `navigation.config.ts`, `footer.config.ts`
 3. **SEO / metadata defaults** — `seo.config.ts`, `.env.local` → `NEXT_PUBLIC_SITE_URL`
 4. **Homepage content** — `src/content/pages/home.content.ts`
-5. **Homepage composition** — if the client needs a client-facing homepage instead of the framework reference, use the **`serviceBusiness` recipe** in the client copy's `src/app/page.tsx` ([`client-homepage-recipes.md`](client-homepage-recipes.md)); customize `service-business-home.content.ts`. Preview the recipe in AtlasFront main at `/recipes/service-business` before adopting. Document whether further changes are one-off or a reusable recipe candidate.
+5. **Homepage composition** — if the client needs a client-facing homepage instead of the framework reference, choose **`serviceBusiness`** (service-led) or **`studioPortfolio`** (visual/portfolio-led) in the client copy's `src/app/page.tsx` ([`client-homepage-recipes.md`](client-homepage-recipes.md)); customize the matching content file (`service-business-home.content.ts` or `studio-portfolio-home.content.ts`). Preview recipes in AtlasFront main at `/recipes/service-business` or `/recipes/studio-portfolio` before adopting. Document whether further changes are one-off or a reusable recipe candidate.
 6. **Core pages** — about, services page framing, contact copy
 7. **Service records** — `src/content/services/services.content.ts` (slugs drive `/services/[slug]`)
 8. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/`
@@ -269,4 +269,4 @@ For **public launch**, continue to [`client-launch-readiness-checklist.md`](clie
 
 ---
 
-*Client fork procedure version: Sprint 033.*
+*Client fork procedure version: Sprint 035.*

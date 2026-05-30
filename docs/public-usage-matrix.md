@@ -48,7 +48,9 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `NextStepsSection` | Core sections | Stable Core | Yes | props | |
 | `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section — **not for default client homepage** |
 | `ServiceBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `service-business-home.content.ts` | Optional slots via content omission (Sprint 031); not stable package API |
+| `StudioPortfolioHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `studio-portfolio-home.content.ts` | Optional slots via content omission (Sprint 035); portfolio-led rhythm; not stable package API |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
+| `/recipes/studio-portfolio` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
 | Recipe optional feature slots | Client recipe | Evolving recipe capability | Yes, with content customization | omit content keys or empty arrays | Content-driven only; no global feature switcher |
 | Recipe feature-slot controls (config) | — | Future-Only | No, future-only | not implemented | Global toggles — Stage B+ — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
 | Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`visual-preset-strategy.md`](visual-preset-strategy.md) Stage C1–C3; no runtime switcher |
@@ -109,7 +111,7 @@ Do **not** treat these as current AtlasFront capabilities:
 - **Gallery pipeline** — lightbox, filters, upload, image processing
 - **AI automation** or maintenance contributors
 - Default client **favicon/OG** assets (client supplies in fork)
-- **Homepage layout recipes** — `serviceBusiness` manual recipe exists; config-selected templates future-only
+- **Homepage layout recipes** — `serviceBusiness` and `studioPortfolio` manual recipes exist; config-selected templates future-only
 - **Recipe feature-slot controls** and **visual preset switching** — future-only — [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`visual-preset-strategy.md`](visual-preset-strategy.md)
 
 See [`framework-backlog.md`](framework-backlog.md) and [`package-extraction-notes.md`](package-extraction-notes.md).
@@ -128,4 +130,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 033.*
+*Matrix version: Sprint 035.*
