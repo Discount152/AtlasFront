@@ -69,17 +69,17 @@ Content/config swaps **prove repeatability** (copy, services, branding) but do *
 
 AtlasFront should eventually support **multiple homepage recipes / layout variants** built from the same Core primitives and section patterns.
 
-Conceptual variant IDs ( **not implemented** ):
+Conceptual variant IDs:
 
-| ID | Intent |
-| -- | ------ |
-| `frameworkReference` | AtlasFront reference site (current) |
-| `serviceBusiness` | Local service companies |
-| `studioPortfolio` | Tattoo, salon, artist, creative studio |
-| `localBusiness` | Small shop with location/hours focus |
-| `personalBrand` | Individual practitioner brand |
-| `productBrand` | Small product/catalog brand |
-| `landingPage` | Single-offer conversion page |
+| ID | Intent | Status |
+| -- | ------ | ------ |
+| `frameworkReference` | AtlasFront reference site (current) | **Implemented** — `/` |
+| `serviceBusiness` | Local service companies | **Implemented Sprint 029** |
+| `studioPortfolio` | Tattoo, salon, artist, creative studio | **Implemented Sprint 035** |
+| `localBusiness` | Small shop with location/hours focus | Future |
+| `personalBrand` | Individual practitioner brand | Future |
+| `productBrand` | Small product/catalog brand | Future |
+| `landingPage` | Single-offer conversion page | Future |
 
 Variants reuse existing sections and feature modules where possible; they differ in **section order**, **which sections appear**, and **content emphasis** — not in forking Core primitives per client.
 
@@ -90,8 +90,8 @@ Variants reuse existing sections and feature modules where possible; they differ
 | Variant | Best for | Likely sections | Notes |
 | ------- | -------- | --------------- | ----- |
 | **frameworkReference** | AtlasFront itself | Product hero, principles, module roadmap, services preview, next steps | **Current upstream homepage** |
-| **serviceBusiness** | Local service companies | Service-focused hero, trust/value cards, services preview, process, testimonials, contact CTA | Strong first client recipe candidate |
-| **studioPortfolio** | Tattoo shops, artists, salons, photographers | Visual hero, gallery preview, services, artist/team intro, booking process, FAQ/contact CTA | Higher visual/portfolio emphasis |
+| **serviceBusiness** | Local service companies | Service-focused hero, trust/value cards, services preview, process, testimonials, contact CTA | **Implemented Sprint 029** — service-led rhythm |
+| **studioPortfolio** | Tattoo shops, artists, salons, photographers | Visual hero, featured work, specialties, studio intro, process, testimonials, contact CTA | **Implemented Sprint 035** — portfolio-led rhythm |
 | **localBusiness** | Small local shops | Location-forward hero, hours/contact, services/products, reviews, map/contact CTA | Location and trust forward |
 | **productBrand** | Small product/catalog brands | Product hero, featured categories, brand story, proof, shop/contact CTA | Catalog-oriented |
 | **landingPage** | Single-offer sites | Conversion hero, pain/solution, offer, proof, FAQ, strong CTA | Minimal nav footprint optional later |
@@ -149,9 +149,10 @@ Near-term sequence:
 1. **Document** reference vs client-starter boundary — **Sprint 028**
 2. **Define** homepage variant candidates — **Sprint 028**
 3. **Implement** first client homepage recipe (`serviceBusiness`) — **Sprint 029** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
-4. **Later** add more recipes or config registry only after repeated need
+4. **Implement** second client homepage recipe (`studioPortfolio`) — **Sprint 035** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
+5. **Later** add more recipes or config registry only after repeated need
 
-Client forks that need a different homepage **today** may use the **`serviceBusiness` recipe** in the client copy's `src/app/page.tsx` — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Document whether further changes are one-off or reusable recipe candidates ([`client-fork-procedure.md`](client-fork-procedure.md)).
+Client forks that need a different homepage **today** may use the **`serviceBusiness`** or **`studioPortfolio`** recipe in the client copy's `src/app/page.tsx` — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Document whether further changes are one-off or reusable recipe candidates ([`client-fork-procedure.md`](client-fork-procedure.md)).
 
 ---
 
@@ -174,9 +175,10 @@ Client forks that need a different homepage **today** may use the **`serviceBusi
 | Redesign reference homepage for polish | **No** — [`starter-freeze-policy.md`](starter-freeze-policy.md) |
 | Keep `PlannedModulesSection` reference-specific | **Yes** |
 | First client recipe (`serviceBusiness`) | **Implemented Sprint 029** — manual recipe; optional for client forks; `/` unchanged in main |
+| Second client recipe (`studioPortfolio`) | **Implemented Sprint 035** — manual recipe; portfolio-led; preview at `/recipes/studio-portfolio` |
 | Feature-slot switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage B |
-| Visual preset switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C |
-| Next implementation candidate | **studioPortfolio** or **localBusiness** (not automatic) |
+| Visual preset switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C; C2 preset files deferred |
+| Next implementation candidate | **localBusiness** (not automatic) |
 
 ---
 
@@ -192,4 +194,4 @@ Revisit this doc:
 
 ---
 
-*Homepage template strategy version: Sprint 029.*
+*Homepage template strategy version: Sprint 035.*

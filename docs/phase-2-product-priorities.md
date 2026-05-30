@@ -132,6 +132,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Clarify **starter-specific sections** (e.g. `PlannedModulesSection` on reference homepage)
 - Document homepage variant candidates and composition roadmap — **done Sprint 028**
 - Implement first client homepage recipe (`serviceBusiness`) — **done Sprint 029**
+- Implement second client homepage recipe (`studioPortfolio`) — **done Sprint 035**
 - Document modular recipe / feature-slot / visual-preset direction — **done Sprint 029** — [`recipe-variant-strategy.md`](recipe-variant-strategy.md)
 - Keep starter copy honest about 501 contact and placeholder legal
 
@@ -148,12 +149,13 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Maintain [`visual-preset-strategy.md`](visual-preset-strategy.md) — **done Sprint 032** (Stage C0)
 - Manual visual preset adoption — **done Sprint 033** — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md) (Stage C1)
 - Visual QA + token change safety gate — **done Sprint 034** — [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md)
+- **studioPortfolio homepage recipe** — **done Sprint 035** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - Named visual token preset files (Stage C2 — future)
 - Config-selected recipe + preset (Stage D — future)
 
 **Do not:** Runtime visual switcher, theme marketplace, drag-and-drop builder, or CMS visual editor.
 
-**Completed:** Sprint 032 — visual preset strategy (C0). Sprint 031 — content-driven slots (B partial). Sprint 029 — variant strategy doc.
+**Completed:** Sprint 035 — `studioPortfolio` recipe. Sprint 032 — visual preset strategy (C0). Sprint 031 — content-driven slots (B partial). Sprint 029 — variant strategy doc.
 
 ---
 
@@ -186,7 +188,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Visual preset strategy + token contract** | 6 | Aesthetic direction without switcher | Docs + concept metadata | Low | **Done (Sprint 032)** |
 | **Manual visual preset adoption + theme token audit** | 6 | Stage C1 client fork visual workflow | Docs | Low | **Done (Sprint 033)** |
 | **Visual QA checklist + token change safety gate** | 6 | Stage C1 contrast/readability safety before C2 | Docs | Low | **Done (Sprint 034)** |
-| **Studio portfolio homepage recipe** | 4 | Gallery-forward creative businesses | Route composition + content | Medium | **Future candidate** |
+| **Studio portfolio homepage recipe** | 4 | Gallery-forward / portfolio-led creative businesses | Recipe component + content + preview route | Medium | **Done (Sprint 035)** |
+| **Local business homepage recipe** | 4 | Location/hours emphasis | Route composition + content | Medium | **Future candidate** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
@@ -196,16 +199,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 030 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 036 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Studio portfolio homepage recipe** | 4 | Second layout recipe; gallery-forward |
-| **Local business homepage recipe** | 4 | Location/hours emphasis |
+| **Local business homepage recipe** | 4 | Third layout recipe; location/hours emphasis |
 | **Asset starter pack / favicon / OG guidance** | 3 | Docs-only |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Completed:** Sprint 033 — manual visual adoption + token audit. Sprint 032 — visual preset strategy. Sprint 031 — optional feature slots.
+**Completed:** Sprint 035 — studio portfolio homepage recipe. Sprint 034 — visual QA + token safety gate. Sprint 033 — manual visual adoption + token audit. Sprint 032 — visual preset strategy. Sprint 031 — optional feature slots.
 
 ---
 
@@ -269,4 +271,7 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 033.*
+*Phase 2 product priorities version: Sprint 035.*
+duct priorities version: Sprint 033.*
+s version: Sprint 033.*
+duct priorities version: Sprint 033.*

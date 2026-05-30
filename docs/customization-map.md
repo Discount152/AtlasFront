@@ -21,8 +21,10 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
 | Homepage copy (framework reference) | `src/content/pages/home.content.ts` |
 | **serviceBusiness recipe copy** | `src/content/pages/service-business-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| **studioPortfolio recipe copy** | `src/content/pages/studio-portfolio-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | **serviceBusiness recipe preview** (AtlasFront main only) | `/recipes/service-business` — inspection route; **not** for client production homepage |
-| Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to `ServiceBusinessHomepage` — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| **studioPortfolio recipe preview** (AtlasFront main only) | `/recipes/studio-portfolio` — inspection route; **not** for client production homepage |
+| Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to `ServiceBusinessHomepage` or `StudioPortfolioHomepage` — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
 | Services page framing + hero eyebrow + detail labels | `src/content/pages/services.content.ts` — `eyebrow`, `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Service line items + detail body | `src/content/services/services.content.ts` — `detailBody` per service |
@@ -57,7 +59,7 @@ Sprint 010 fork leaks are **fixed in Core**. Sprint 025 moved remaining page her
 
 Service detail pages (`/services/[slug]`) have no hero eyebrow today.
 
-**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition**. Client forks may replace it with the **`serviceBusiness` recipe** — import `ServiceBusinessHomepage` and customize `service-business-home.content.ts` ([`client-homepage-recipes.md`](client-homepage-recipes.md)). Do **not** replace `/` in AtlasFront main. `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
+**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition**. Client forks may replace it with the **`serviceBusiness`** recipe (service-led) or **`studioPortfolio`** recipe (visual/portfolio-led) — import the matching component and customize the corresponding content file ([`client-homepage-recipes.md`](client-homepage-recipes.md)). Do **not** replace `/` in AtlasFront main. `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
 
 ## Safe customization areas
 
