@@ -61,6 +61,8 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | Visual QA checklist | Docs | Guidance / safety | Yes, in client forks | [`visual-qa-checklist.md`](visual-qa-checklist.md) | Post token/visual change review; not runtime API |
 | Token change safety gate | Docs | Guidance / safety | Yes, in client forks | [`token-change-safety-gate.md`](token-change-safety-gate.md) | Before/after token edits; not runtime API |
 | Theme token audit | Docs | Documentation | Reference | [`theme-token-audit.md`](theme-token-audit.md) | Token surface snapshot |
+| Asset starter pack | Docs | Guidance / checklist | Yes, in client forks | [`asset-starter-pack.md`](asset-starter-pack.md) | Client asset intake; not runtime API |
+| Social preview and favicon guide | Docs | Guidance / checklist | Yes, in client forks | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | Favicon/OG readiness; not runtime API |
 | Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
 | `cn()` | Core lib | Stable Core | Yes | — | |
 | `buildPageMetadata()` | Core lib | Evolving Core | Use carefully | config + props | Uses `site.config`, `seo.config` |
@@ -111,8 +113,10 @@ Do **not** treat these as current AtlasFront capabilities:
 - **CMS**, admin/backoffice, auth, ecommerce, booking, dashboard
 - **Real contact provider delivery** (Resend, SendGrid, Postmark, SMTP, CRM)
 - **Gallery pipeline** — lightbox, filters, upload, image processing
+- **Image upload / media pipeline** and **media CMS** — not implemented
+- **Automated OG image generation** — static assets + metadata only; see [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
 - **AI automation** or maintenance contributors
-- Default client **favicon/OG** assets (client supplies in fork)
+- Default client **favicon/OG files** — client supplies in fork; see [`asset-starter-pack.md`](asset-starter-pack.md)
 - **Homepage layout recipes** — `serviceBusiness`, `studioPortfolio`, and `localBusiness` manual recipes exist; config-selected templates future-only
 - **Recipe feature-slot controls** and **visual preset switching** — future-only — [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`visual-preset-strategy.md`](visual-preset-strategy.md)
 
@@ -132,4 +136,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 036.*
+*Matrix version: Sprint 037.*

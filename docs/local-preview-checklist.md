@@ -2,7 +2,7 @@
 
 Determines whether a customized **AtlasFront client copy** is ready to be opened locally and reviewed as a **draft**.
 
-Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md).
+Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
 Sprint 027 — local review gate (not public launch).
 
@@ -143,7 +143,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | About page client-specific | |
 | Services listing client-specific | |
 | Service detail pages render for all active slugs | |
-| Gallery present or intentionally placeholder (labeled) | |
+| Gallery present or intentionally placeholder (labeled) | | See [`asset-starter-pack.md`](asset-starter-pack.md) |
 | FAQ client-relevant | |
 | Contact page **honest** about delivery status (501 / not configured) | |
 | Team/testimonials real or **clearly** placeholder | |
@@ -168,7 +168,20 @@ If a **future provider sprint** has been implemented, update expectations and do
 | Mobile layout spot-check (narrow viewport) | |
 | Spacing not obviously broken | |
 | Footer content correct | |
-| Missing images show acceptable placeholders (not broken layout) | |
+| Missing images show acceptable placeholders (not broken layout) | See [`asset-starter-pack.md`](asset-starter-pack.md) |
+
+---
+
+## Asset Review Checklist (local draft)
+
+| Item | OK | Notes |
+| ---- | -- | ----- |
+| Logo — real, text-only, or documented deferral | | [`asset-starter-pack.md`](asset-starter-pack.md) |
+| Favicon — installed or documented deferral | | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
+| OG / social image — deferred OK for local preview if documented | | |
+| Gallery / portfolio placeholders intentional | | |
+| Alt text added where images exist | | |
+| Default Next.js demo SVGs not mistaken for client assets | | |
 
 ---
 
@@ -243,4 +256,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 036.*
+*Local preview checklist version: Sprint 037.*

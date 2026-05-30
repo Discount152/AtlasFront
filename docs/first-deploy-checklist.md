@@ -4,7 +4,7 @@ Concise tick-list for the **first deployment** of an AtlasFront-based site.
 
 For full **client launch** gates (legal, contact, assets, sign-off), use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
-Related: [`deployment-runbook.md`](deployment-runbook.md), [`qa-checklist.md`](qa-checklist.md), [`assets-and-media.md`](assets-and-media.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+Related: [`deployment-runbook.md`](deployment-runbook.md), [`qa-checklist.md`](qa-checklist.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 ---
 
@@ -20,7 +20,7 @@ Related: [`deployment-runbook.md`](deployment-runbook.md), [`qa-checklist.md`](q
 - [ ] `.env.local` configured locally for dev (`NEXT_PUBLIC_SITE_URL=http://localhost:3000`)
 - [ ] **Production env vars** ready on host (`NEXT_PUBLIC_SITE_URL` = production origin)
 - [ ] **Legal placeholders** replaced (privacy + terms)—not demo copy
-- [ ] **Favicon / logo / gallery assets** checked ([`assets-and-media.md`](assets-and-media.md))
+- [ ] **Favicon / logo / gallery assets** checked — [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md)
 - [ ] **Contact form limitation** understood: 501 stub, no email ([`deployment-runbook.md`](deployment-runbook.md))
 
 ---

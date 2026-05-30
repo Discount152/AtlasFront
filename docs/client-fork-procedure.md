@@ -2,7 +2,7 @@
 
 Safe manual process for creating a **client-site copy** from AtlasFront.
 
-Related: [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md).
+Related: [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
 Sprint 027 — canonical manual fork procedure.
 
@@ -49,7 +49,7 @@ Complete **in AtlasFront main** before creating a client copy:
 | 7 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
 | 8 | Contact delivery expectations clarified (501 stub OK for preview, or provider sprint scheduled before launch) |
 | 9 | Legal copy responsibility clarified (client/legal replaces placeholders) |
-| 10 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred) |
+| 10 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)) |
 | 11 | Deployment target known or explicitly deferred |
 
 Also review [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) if this is the first real client fork.
@@ -150,7 +150,7 @@ Record the AtlasFront commit hash used as the copy source (`git rev-parse --shor
 | ---- | ------- |
 | `src/content/` | Client copy, page framing, service records, FAQ, legal placeholders |
 | `src/config/` | Site identity, navigation, footer, SEO, theme notes, feature flags |
-| `public/` | Logos, favicon, OG images, gallery files (see [`assets-and-media.md`](assets-and-media.md)) |
+| `public/` | Logos, favicon, OG images, gallery files — see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md) |
 | `.env.local` | `NEXT_PUBLIC_SITE_URL` and future secrets — **never commit** real secrets |
 
 See [`customization-map.md`](customization-map.md) for file-level mapping.
@@ -203,7 +203,7 @@ Recommended sequence:
 10. **Contact copy** — honest about 501 stub in `contact.content.ts`
 11. **Team / testimonials** — real or clearly labeled placeholders
 12. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
-13. **Assets** — favicon, logo, OG under `public/`
+13. **Assets** — collect, confirm ownership, place under `public/` — follow [`asset-starter-pack.md`](asset-starter-pack.md) and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md); deferrals documented
 14. **Brand tokens / aesthetic** — `src/styles/globals.css`; follow [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`token-change-safety-gate.md`](token-change-safety-gate.md); document preset direction
 15. **Visual QA** — [`visual-qa-checklist.md`](visual-qa-checklist.md) after token/visual changes
 16. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
@@ -256,7 +256,7 @@ Before calling the copy ready for **local review**:
 - [ ] Post-customization lint / typecheck / build pass
 - [ ] Client config updated (`src/config/`)
 - [ ] Client content updated (`src/content/`)
-- [ ] Assets added or explicitly deferred with documented placeholders
+- [ ] Assets added or explicitly deferred — [`asset-starter-pack.md`](asset-starter-pack.md) intake checklist complete
 - [ ] Contact 501 limitation documented on contact page
 - [ ] Token changes followed [`token-change-safety-gate.md`](token-change-safety-gate.md)
 - [ ] [`visual-qa-checklist.md`](visual-qa-checklist.md) completed when tokens/branding changed
@@ -269,4 +269,4 @@ For **public launch**, continue to [`client-launch-readiness-checklist.md`](clie
 
 ---
 
-*Client fork procedure version: Sprint 036.*
+*Client fork procedure version: Sprint 037.*

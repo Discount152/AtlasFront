@@ -2,7 +2,7 @@
 
 Short manual pass before tagging a release or handing off a client build.
 
-For first-time client setup, see [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), and [`customization-map.md`](customization-map.md). For **local draft preview** before deploy, see [`local-preview-checklist.md`](local-preview-checklist.md). Before declaring starter-ready, see [`starter-readiness-checklist.md`](starter-readiness-checklist.md) and [`template-readiness-audit.md`](template-readiness-audit.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md) and [`first-deploy-checklist.md`](first-deploy-checklist.md).
+For first-time client setup, see [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), and [`customization-map.md`](customization-map.md). For **local draft preview** before deploy, see [`local-preview-checklist.md`](local-preview-checklist.md). For **assets and social preview**, see [`asset-starter-pack.md`](asset-starter-pack.md) and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md). Before declaring starter-ready, see [`starter-readiness-checklist.md`](starter-readiness-checklist.md) and [`template-readiness-audit.md`](template-readiness-audit.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md) and [`first-deploy-checklist.md`](first-deploy-checklist.md).
 
 ## Commands
 
@@ -58,6 +58,13 @@ At roughly **375px**, **768px**, and **1280px** widths, spot-check:
 - `/privacy` — legal readability
 
 Watch for horizontal scroll, cramped nav, or full-width CTA overflow. See typography/responsive notes in `docs/design-system.md`.
+
+## Assets and social preview
+
+- Favicon visible or deferral documented — [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
+- Logo / gallery assets per [`asset-starter-pack.md`](asset-starter-pack.md); gallery placeholders labeled when `image` omitted
+- OG metadata spot-check (title, description; image if wired) or intentional deferral documented before public launch
+- No broken asset paths (404) on checklist routes
 
 ## SEO plumbing
 

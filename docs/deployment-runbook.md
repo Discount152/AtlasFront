@@ -2,7 +2,7 @@
 
 Practical guide for deploying an **AtlasFront-based client site** safely. Host-agnostic by default; platform notes where helpful.
 
-Related: [`first-deploy-checklist.md`](first-deploy-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`assets-and-media.md`](assets-and-media.md), [`qa-checklist.md`](qa-checklist.md).
+Related: [`first-deploy-checklist.md`](first-deploy-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`qa-checklist.md`](qa-checklist.md).
 
 ---
 
@@ -22,9 +22,9 @@ Before connecting production hosting:
 - [ ] Client **config** replaced in `src/config/` (especially `site.config.ts`, nav, footer, SEO)
 - [ ] **Legal placeholders** replaced with counsel-approved privacy/terms (not demo copy)
 - [ ] **`NEXT_PUBLIC_SITE_URL`** ready for production origin
-- [ ] **Public assets** replaced (logo, favicon, gallery images—see [`assets-and-media.md`](assets-and-media.md))
-- [ ] **Favicon** checked in browser tab
-- [ ] **Open Graph** image checked or intentionally deferred (document if deferred)
+- [ ] **Public assets** replaced (logo, favicon, gallery images — see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md))
+- [ ] **Favicon** checked in browser tab ([`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md))
+- [ ] **Open Graph** image checked or intentionally deferred (document if deferred — same guide)
 - [ ] **Contact form limitation** understood: **501 stub**, no email delivery yet
 - [ ] `pnpm lint`, `pnpm typecheck`, `pnpm build` pass locally
 - [ ] [`qa-checklist.md`](qa-checklist.md) and [`starter-readiness-checklist.md`](starter-readiness-checklist.md) complete
@@ -155,7 +155,7 @@ On **preview** and **production**:
 | Contact form | Valid submit → **not configured** message (501), not fake success |
 | `/sitemap.xml` | `<loc>` URLs use production origin |
 | `/robots.txt` | `Sitemap:` points to production `/sitemap.xml` |
-| Metadata | View page source or share debugger; canonical/OG URLs match production |
+| Metadata | View page source or share debugger; canonical/OG URLs match production — [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
 | Mobile | Resize or device mode; no horizontal scroll on core pages |
 | Console | No repeating errors on navigation |
 
@@ -181,7 +181,7 @@ Provider boundary and future adapter rules: [`contact-provider-contract.md`](con
 | Symptom | Likely cause | Fix |
 | ------- | ------------ | --- |
 | Sitemap shows `localhost` in production | `NEXT_PUBLIC_SITE_URL` not set on host | Set env var; redeploy |
-| OG URLs wrong on social previews | Same as above | Set production URL; redeploy; clear cache |
+| OG URLs wrong on social previews | `NEXT_PUBLIC_SITE_URL` not production | Set production URL; redeploy; clear cache — [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
 | Build fails on host | Node/pnpm mismatch | Align versions with local; check build logs |
 | `/api/contact` 501 on submit | Expected (stub) | Not a deploy bug—document for client |
 | 404 on all routes | Wrong output directory / preset | Use Next.js preset on host |
