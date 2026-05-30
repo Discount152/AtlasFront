@@ -54,7 +54,7 @@ See [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
 | Homepage hero image | Optional — recipes use text heroes by default |
 | About / team images | Team module when extended in client fork |
 | Service images / icons | Optional service cards |
-| Gallery / portfolio images | `gallery.content.ts`, `studioPortfolio` featured work, `productBrand` featured products |
+| Gallery / portfolio images | `gallery.content.ts`, `studioPortfolio` featured work, `productBrand` featured products, `personalBrand` featured work |
 | Testimonial photos | Optional — starter uses text slots only |
 
 ### Utility assets
@@ -109,6 +109,8 @@ Acceptable for **local / client draft review** when documented:
 | Gallery images | Semantic placeholders OK (`GalleryCard` without `image`) |
 | Portfolio / featured work | Placeholder slots OK (`studioPortfolio` recipe) |
 | Featured products | Placeholder slots OK (`productBrand` recipe) — optional `image` per item |
+| Featured work (personalBrand) | Placeholder slots OK — optional `image` per item |
+| Headshot / portrait (personalBrand) | Optional in hero or about — client supplies when design requires |
 | Team photos | Omitted — text-only team cards OK |
 | Testimonial photos | Not used in starter — text slots only |
 
@@ -217,6 +219,18 @@ Usually benefits from:
 - Proof / brand assets only if used in `proofPreview` — placeholders OK in starter
 - **Not marketing automation** — no analytics, A/B testing, or funnel assets in Core
 
+### personalBrand
+
+Usually benefits from:
+
+- Headshot or portrait — optional hero/about visual when design requires personality-forward branding
+- Logo / favicon / OG image for social sharing and link previews
+- Featured work visuals for `featured` slots — optional `image` per item; placeholder slots OK in starter
+- Proof / appearance assets only if used in `proofPreview` — placeholders OK in starter (e.g. "Client review — pending")
+- Stronger personal-brand visuals than service-led recipes when headshots or featured work are used — run [`visual-qa-checklist.md`](visual-qa-checklist.md)
+- **Not blog/newsletter/course/membership/booking** — no content publishing, list signup, LMS, membership portal, or scheduling assets in Core
+- **Do not use fake credentials, testimonials, follower counts, or guaranteed outcomes** — replace placeholders with client-approved proof only
+
 ---
 
 ## Asset Intake Checklist
@@ -232,6 +246,8 @@ Copy into client fork notes:
 | Featured work (studioPortfolio) | Placeholders OK | Strongly recommended | Client | | |
 | Featured products (productBrand) | Placeholders OK | Strongly recommended | Client | | Not ecommerce — inquiry/contact only |
 | Hero / offer visual (landingPage) | Placeholders OK | Strongly recommended | Client | | Not marketing automation — single-offer focus |
+| Headshot / portrait (personalBrand) | Optional | If shown publicly | Client | | Personality-led branding |
+| Featured work (personalBrand) | Placeholders OK | Strongly recommended | Client | | Not blog/newsletter/booking |
 | Team headshots | Optional | If shown publicly | Client | | |
 | Service images | Optional | If used in design | Client | | |
 | Brand colors / fonts | Recommended | Required for brand fit | Client / Dev | | |
@@ -266,4 +282,4 @@ Copy into client fork notes:
 
 ---
 
-*Asset starter pack version: Sprint 039.*
+*Asset starter pack version: Sprint 040.*

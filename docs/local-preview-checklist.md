@@ -84,6 +84,7 @@ Open each route; expect **HTTP 200** (or valid XML/text for sitemap/robots):
 | `/recipes/local-business` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | `/recipes/product-brand` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md); **not ecommerce** |
 | `/recipes/landing-page` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md); **not marketing automation** |
+| `/recipes/personal-brand` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md); **not blog/newsletter/booking** |
 | `/about` | | |
 | `/services` | | |
 | `/services/[known-service-slug]` | | Use slugs from client `services.content.ts` |
@@ -138,7 +139,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | ---- | -- |
 | Site name correct (header, metadata, footer) | |
 | Location / service area correct where applicable | |
-| Homepage recipe selection — reference homepage vs `serviceBusiness` vs `studioPortfolio` vs `localBusiness` vs `productBrand` vs `landingPage` recipe | | See [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| Homepage recipe selection — reference homepage vs `serviceBusiness` vs `studioPortfolio` vs `localBusiness` vs `productBrand` vs `landingPage` vs `personalBrand` recipe | | See [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | Homepage recipe omitted sections — intentional? | | Optional slots are content-driven; confirm missing bands are deliberate, not accidental |
 | Homepage is client-specific — no obvious starter/demo copy | |
 | Homepage layout — does it still look too much like the **reference** homepage (module roadmap, framework principles rhythm)? | If yes for draft: acceptable or backlog layout recipe? — see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
@@ -258,4 +259,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 039.*
+*Local preview checklist version: Sprint 040.*

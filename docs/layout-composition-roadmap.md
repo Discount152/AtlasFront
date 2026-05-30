@@ -75,9 +75,10 @@ Homepage compositions — ordered section + content bindings:
 - `localBusinessHomepage` — **implemented Sprint 036** — `LocalBusinessHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - `productBrandHomepage` — **implemented Sprint 038** — `ProductBrandHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - `landingPageHomepage` — **implemented Sprint 039** — `LandingPageHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
-- `personalBrandHomepage` — future
+- `personalBrandHomepage` — **implemented Sprint 040** — `PersonalBrandHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
+- (future seventh recipe) — deferred until repeated need
 
-Recipes are **not** a template engine — client forks import component + content explicitly. **`serviceBusiness`**, **`studioPortfolio`**, **`localBusiness`**, **`productBrand`**, and **`landingPage`** support optional slots by omitting content keys (Sprint 031 / Sprint 035 / Sprint 036 / Sprint 038 / Sprint 039).
+Recipes are **not** a template engine — client forks import component + content explicitly. **`serviceBusiness`**, **`studioPortfolio`**, **`localBusiness`**, **`productBrand`**, **`landingPage`**, and **`personalBrand`** support optional slots by omitting content keys (Sprint 031 / Sprint 035 / Sprint 036 / Sprint 038 / Sprint 039 / Sprint 040).
 
 ---
 
@@ -115,6 +116,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **3** | Two or three homepage recipes | **Done** — Sprint 036 — `serviceBusiness`, `studioPortfolio`, `localBusiness` (three manual recipes) |
 | **3b** | Fourth homepage recipe | **Done** — Sprint 038 — `productBrand` (product/category/brand-story; not ecommerce) |
 | **3c** | Fifth homepage recipe | **Done** — Sprint 039 — `landingPage` (single-offer conversion; not marketing automation) |
+| **3d** | Sixth homepage recipe | **Done** — Sprint 040 — `personalBrand` (individual/personality-led; not blog/newsletter/booking) — completes current recipe family |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
 
@@ -132,7 +134,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **localBusiness** | **Implemented** | Location/hours/reviews emphasis | Medium — quick info + visit process bands |
 | **productBrand** | **Implemented** | Makers, catalog brands, specialty goods — product-led | Medium — featured product grid + categories; **not ecommerce** |
 | **landingPage** | **Implemented** | Single-offer campaigns, launches, lead-generation | Medium — conversion rhythm; **not marketing automation** |
-| **personalBrand** | Later | Overlaps serviceBusiness | Low–medium |
+| **personalBrand** | **Implemented** | Consultants, coaches, creators, freelancers — personality-led | Medium — credibility/offers/story rhythm; **not blog/newsletter/booking** |
 
 ---
 
@@ -166,11 +168,11 @@ When implementing Stage 2+:
 
 ## Recommended Next Implementation Candidate
 
-**Personal brand homepage recipe** (not automatic)
+**Recipe comparison / adoption guide** or **config-selected homepage recipe strategy** (not automatic)
 
-**Why personalBrand:** Next distinct homepage rhythm after service-led, portfolio-led, location-forward, product/category/brand-story, and single-offer conversion patterns.
+**Why next:** Six manual homepage recipes now exist (`serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, `personalBrand`). Fork friction may shift from "missing recipe" to "choosing among recipes" or repeated manual `page.tsx` composition.
 
-Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond `serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, or `landingPage`.
+Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond the current six-recipe family.
 
 ---
 
@@ -186,4 +188,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 039.*
+*Layout composition roadmap version: Sprint 040.*

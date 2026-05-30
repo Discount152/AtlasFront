@@ -25,11 +25,13 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | **localBusiness recipe copy** | `src/content/pages/local-business-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | **productBrand recipe copy** | `src/content/pages/product-brand-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md); **not ecommerce** |
 | **landingPage recipe copy** | `src/content/pages/landing-page-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md); **not marketing automation** |
+| **personalBrand recipe copy** | `src/content/pages/personal-brand-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md); **not blog/newsletter/booking** |
 | **serviceBusiness recipe preview** (AtlasFront main only) | `/recipes/service-business` — inspection route; **not** for client production homepage |
 | **studioPortfolio recipe preview** (AtlasFront main only) | `/recipes/studio-portfolio` — inspection route; **not** for client production homepage |
 | **localBusiness recipe preview** (AtlasFront main only) | `/recipes/local-business` — inspection route; **not** for client production homepage |
 | **productBrand recipe preview** (AtlasFront main only) | `/recipes/product-brand` — inspection route; **not** for client production homepage; **not ecommerce** |
 | **landingPage recipe preview** (AtlasFront main only) | `/recipes/landing-page` — inspection route; **not** for client production homepage; **not marketing automation** |
+| **personalBrand recipe preview** (AtlasFront main only) | `/recipes/personal-brand` — inspection route; **not** for client production homepage; **not blog/newsletter/booking** |
 | Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to a homepage recipe component — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
 | Services page framing + hero eyebrow + detail labels | `src/content/pages/services.content.ts` — `eyebrow`, `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
@@ -65,7 +67,7 @@ Sprint 010 fork leaks are **fixed in Core**. Sprint 025 moved remaining page her
 
 Service detail pages (`/services/[slug]`) have no hero eyebrow today.
 
-**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition**. Client forks may replace it with **`serviceBusiness`** (service-led), **`studioPortfolio`** (portfolio-led), **`localBusiness`** (location/contact-forward), **`productBrand`** (product/category/brand-story; **not ecommerce**), or **`landingPage`** (single-offer conversion; **not marketing automation**) — import the matching component and customize the corresponding content file ([`client-homepage-recipes.md`](client-homepage-recipes.md)). Do **not** replace `/` in AtlasFront main. `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
+**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition**. Client forks may replace it with **`serviceBusiness`** (service-led), **`studioPortfolio`** (portfolio-led), **`localBusiness`** (location/contact-forward), **`productBrand`** (product/category/brand-story; **not ecommerce**), **`landingPage`** (single-offer conversion; **not marketing automation**), or **`personalBrand`** (individual/personality-led; **not blog/newsletter/booking**) — import the matching component and customize the corresponding content file ([`client-homepage-recipes.md`](client-homepage-recipes.md)). Do **not** replace `/` in AtlasFront main. `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
 
 ## Safe customization areas
 

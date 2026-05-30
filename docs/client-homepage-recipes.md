@@ -4,7 +4,7 @@ Reusable client-facing homepage compositions for AtlasFront client forks.
 
 Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
+Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
 
 ---
 
@@ -19,6 +19,7 @@ Client homepage recipes can be previewed locally in AtlasFront main:
 | **localBusiness** | `/recipes/local-business` | `src/app/recipes/local-business/page.tsx` |
 | **productBrand** | `/recipes/product-brand` | `src/app/recipes/product-brand/page.tsx` |
 | **landingPage** | `/recipes/landing-page` | `src/app/recipes/landing-page/page.tsx` |
+| **personalBrand** | `/recipes/personal-brand` | `src/app/recipes/personal-brand/page.tsx` |
 
 | Detail | Value |
 | ------ | ----- |
@@ -28,7 +29,7 @@ Client homepage recipes can be previewed locally in AtlasFront main:
 
 These routes are **not** client sites or production homepages. The upstream **`/` homepage remains the framework/reference homepage**.
 
-To view locally: `pnpm dev`, then open e.g. `http://localhost:3000/recipes/service-business`, `http://localhost:3000/recipes/studio-portfolio`, `http://localhost:3000/recipes/local-business`, `http://localhost:3000/recipes/product-brand`, or `http://localhost:3000/recipes/landing-page` (adjust port if needed).
+To view locally: `pnpm dev`, then open e.g. `http://localhost:3000/recipes/service-business`, `http://localhost:3000/recipes/studio-portfolio`, `http://localhost:3000/recipes/local-business`, `http://localhost:3000/recipes/product-brand`, `http://localhost:3000/recipes/landing-page`, or `http://localhost:3000/recipes/personal-brand` (adjust port if needed).
 
 Client forks use a recipe by importing the component and content into their own `src/app/page.tsx` — see [How to use in a client fork](#how-to-use-in-a-client-fork) below.
 
@@ -58,6 +59,7 @@ It makes clear:
 | **localBusiness** | Implemented (Sprint 036) | Location/contact-forward local shops — hours, visit, trust | `/recipes/local-business` preview + component import for client forks | Preview route Sprint 036; optional slots via content omission |
 | **productBrand** | Implemented (Sprint 038) | Product/catalog-forward brands — featured products, categories, brand story | `/recipes/product-brand` preview + component import for client forks | Preview route Sprint 038; optional slots via content omission; **not ecommerce** — no cart/checkout |
 | **landingPage** | Implemented (Sprint 039) | Single-offer conversion — campaigns, launches, lead-generation | `/recipes/landing-page` preview + component import for client forks | Preview route Sprint 039; optional slots via content omission; **not marketing automation** — no analytics, A/B testing, or funnel tooling |
+| **personalBrand** | Implemented (Sprint 040) | Individual/personality-led — consultants, coaches, creators, freelancers | `/recipes/personal-brand` preview + component import for client forks | Preview route Sprint 040; optional slots via content omission; **not blog/newsletter/course/membership/booking** — no provider delivery or social automation |
 
 ---
 
@@ -536,21 +538,122 @@ export default function HomePage() {
 
 ---
 
-## Recipe comparison (serviceBusiness vs studioPortfolio vs localBusiness vs productBrand vs landingPage)
+## personalBrand Recipe
 
-| Aspect | **serviceBusiness** | **studioPortfolio** | **localBusiness** | **productBrand** | **landingPage** |
-| ------ | ------------------- | ------------------- | ----------------- | ---------------- | --------------- |
-| **Lead emphasis** | Service-led — trust, services, process | Portfolio-led — featured work, studio identity | Location/contact-forward — hours, visit, local trust | Product/category/brand-story — featured products, categories, narrative | Single-offer conversion — one clear offer, one primary next step |
-| **Best for** | Trades, consultants, local professional services | Artists, salons, photographers, design studios | Retail shops, cafés, walk-in salons, neighborhood businesses | Makers, catalog brands, specialty goods, inquiry-first product brands | Campaigns, launches, lead-generation, single-offer promotions |
-| **Distinct sections** | `valueProps`, `servicesPreview` | `featuredWork`, `specialties`, `studioIntro` | `quickInfo`, `offerings`, `trustPoints`, `visitProcess`, `locationCta` | `featuredProducts`, `categories`, `brandStory`, `benefits`, `proofPreview`, `buyingCta` | `problem`, `solution`, `benefits`, `proofPreview`, `faqPreview`, `cta` |
-| **Shared sections** | `hero`, `process`, `testimonialsPreview`, `cta` | `hero`, `process`, `testimonialsPreview`, `cta` | `hero`, `reviewsPreview` | `hero` | `hero` |
-| **Preview route** | `/recipes/service-business` | `/recipes/studio-portfolio` | `/recipes/local-business` | `/recipes/product-brand` | `/recipes/landing-page` |
-| **Content file** | `service-business-home.content.ts` | `studio-portfolio-home.content.ts` | `local-business-home.content.ts` | `product-brand-home.content.ts` | `landing-page-home.content.ts` |
-| **Component** | `ServiceBusinessHomepage` | `StudioPortfolioHomepage` | `LocalBusinessHomepage` | `ProductBrandHomepage` | `LandingPageHomepage` |
-| **Ecommerce** | No | No | No | **No** — inquiry/contact only; no cart/checkout | **No** — inquiry/contact only; no cart/checkout |
-| **Marketing automation** | No | No | No | No | **No** — no analytics, A/B testing, or funnel tooling |
+### Purpose
 
-Choose **serviceBusiness** when the client homepage should lead with services and trust/value props. Choose **studioPortfolio** when the client homepage should lead with portfolio work and studio personality. Choose **localBusiness** when the client homepage should lead with location, hours, and visit/contact logistics. Choose **productBrand** when the client homepage should lead with products, categories, and brand story — without online checkout in Core. Choose **landingPage** when the client homepage should lead with a single offer and conversion path — without marketing automation in Core.
+A client-facing homepage rhythm for **individual/personality-led professionals**: consultants, coaches, creators, freelancers, speakers, and similar independent practitioners who need to introduce who they are, what they help people do, and why visitors should start a conversation.
+
+Generic starter copy — **not** tied to one client brand. Leads with personal identity, credibility, and offers rather than a service catalog, portfolio grid, location band, product grid, or single-offer conversion funnel.
+
+**This is not blog, newsletter, course, membership, booking, or social automation.** No content publishing, list signup, LMS, membership portal, scheduling, or follower/social metrics in Core. CTAs route to `/contact` honestly — form delivery must be configured before public launch.
+
+**Do not use fake credentials, testimonials, follower counts, or guaranteed outcomes.** Replace placeholder slots with client-approved proof only.
+
+### Intended clients
+
+- Consultants, coaches, creators, freelancers, speakers, independent professionals, solo practitioners, personality-led service providers
+
+### Sections (in order)
+
+1. Personal/personality hero (optional primary/secondary CTAs in band below hero)
+2. Credibility / trust markers (content-driven cards — generic "Credibility slot" placeholders)
+3. Offers / what I do (content-driven cards — generic "Offer slot" placeholders)
+4. Story / about band (personal or founder narrative)
+5. Featured work and appearances (optional images per item; placeholder slots when `image` omitted)
+6. Proof preview (quote/review placeholder slots — e.g. "Client review — pending")
+7. Closing CTA (`MarketingCtaSection` → `/contact` or inquiry paths — **not** booking or newsletter signup)
+
+### Optional feature slots
+
+The `personalBrand` recipe supports **content-driven optional sections**. Only **`hero` is required**.
+
+| Slot | Content key | Omission behavior |
+| ---- | ----------- | ----------------- |
+| Credibility | `credibility` | Omit key or use empty `items` — section not rendered |
+| Offers | `offers` | Omit key or use empty `items` — section not rendered |
+| Story | `story` | Omit key or omit `title`/`body` — section not rendered |
+| Featured work | `featured` | Omit key or use empty `items` — section not rendered |
+| Proof preview | `proofPreview` | Omit key or use empty `items` — section not rendered |
+| Closing CTA | `cta` | Omit key or omit required CTA fields — band not rendered |
+
+**This is not a runtime feature switcher.** Client forks omit sections by editing `personal-brand-home.content.ts` (or passing a slimmer content object) — no config flags or global registry.
+
+Example — hero + offers + CTA only:
+
+```typescript
+export const personalBrandHomeContent = {
+  hero: { /* ... */ },
+  offers: { /* ... */ },
+  cta: { /* ... */ },
+} satisfies PersonalBrandHomeContent;
+```
+
+The upstream preview route keeps **full** generic content so all sections remain visible at `/recipes/personal-brand`.
+
+### Files
+
+| File | Role |
+| ---- | ---- |
+| `src/components/recipes/homepage/personal-brand-homepage.tsx` | Recipe component |
+| `src/components/recipes/homepage/personal-brand-homepage.types.ts` | Content/props types |
+| `src/content/pages/personal-brand-home.content.ts` | Generic starter copy |
+| `src/app/recipes/personal-brand/page.tsx` | Framework/reference preview route (Sprint 040) |
+
+### How to use in a client fork
+
+1. Copy or keep the recipe files in the client repo (they ship in AtlasFront main).
+2. Customize `src/content/pages/personal-brand-home.content.ts` with client copy, real credibility markers, offers, story, featured work, and approved proof quotes.
+3. Replace `src/app/page.tsx` in the **client copy** (not AtlasFront main) to render the recipe:
+
+```tsx
+import { PersonalBrandHomepage } from "@/components/recipes/homepage/personal-brand-homepage";
+import { personalBrandHomeContent } from "@/content/pages/personal-brand-home.content";
+
+export default function HomePage() {
+  return <PersonalBrandHomepage content={personalBrandHomeContent} />;
+}
+```
+
+4. Run [`local-preview-checklist.md`](local-preview-checklist.md) — confirm the site no longer reads like the framework reference homepage unless intentional.
+5. Document whether further layout changes are one-off or candidates for a new recipe ([`homepage-template-strategy.md`](homepage-template-strategy.md)).
+
+**Upstream AtlasFront main:** keep `/` as the framework reference homepage. Do not replace it in main unless product direction explicitly changes.
+
+### Limitations
+
+- Preview route is for **inspection only** — not a substitute for client fork homepage adoption
+- **Not blog/newsletter/course/membership/booking** — no content publishing, list signup, LMS, membership portal, or scheduling in Core
+- **Not social automation** — no follower counts, social metrics, or guaranteed outcomes in starter copy
+- No recipe registry or `homepageTemplate` config key yet
+- No config-selected template switching
+- No feature-slot toggles via config yet — **content-driven omission only**
+- No visual preset switching yet — client styling via `globals.css` only
+- No generator/CLI scaffold
+- No CMS integration
+- No automatic route swapping in upstream main
+- Featured work images are **optional** — placeholder slots render when `image` is omitted
+- Proof slots use **placeholder copy** — replace with client-approved reviews before launch; do not invent credentials or testimonials
+- Contact delivery still **501 stub** — CTA links to `/contact` honestly
+- Recipe API is **evolving** — not a stable published package export
+
+---
+
+## Recipe comparison (serviceBusiness vs studioPortfolio vs localBusiness vs productBrand vs landingPage vs personalBrand)
+
+| Aspect | **serviceBusiness** | **studioPortfolio** | **localBusiness** | **productBrand** | **landingPage** | **personalBrand** |
+| ------ | ------------------- | ------------------- | ----------------- | ---------------- | --------------- | ------------------- |
+| **Lead emphasis** | Service-led — trust, services, process | Portfolio-led — featured work, studio identity | Location/contact-forward — hours, visit, local trust | Product/category/brand-story — featured products, categories, narrative | Single-offer conversion — one clear offer, one primary next step | Individual/personality-led — who you are, credibility, offers, story |
+| **Best for** | Trades, consultants, local professional services | Artists, salons, photographers, design studios | Retail shops, cafés, walk-in salons, neighborhood businesses | Makers, catalog brands, specialty goods, inquiry-first product brands | Campaigns, launches, lead-generation, single-offer promotions | Consultants, coaches, creators, freelancers, solo practitioners |
+| **Distinct sections** | `valueProps`, `servicesPreview` | `featuredWork`, `specialties`, `studioIntro` | `quickInfo`, `offerings`, `trustPoints`, `visitProcess`, `locationCta` | `featuredProducts`, `categories`, `brandStory`, `benefits`, `proofPreview`, `buyingCta` | `problem`, `solution`, `benefits`, `proofPreview`, `faqPreview`, `cta` | `credibility`, `offers`, `story`, `featured`, `proofPreview`, `cta` |
+| **Shared sections** | `hero`, `process`, `testimonialsPreview`, `cta` | `hero`, `process`, `testimonialsPreview`, `cta` | `hero`, `reviewsPreview` | `hero` | `hero` | `hero` |
+| **Preview route** | `/recipes/service-business` | `/recipes/studio-portfolio` | `/recipes/local-business` | `/recipes/product-brand` | `/recipes/landing-page` | `/recipes/personal-brand` |
+| **Content file** | `service-business-home.content.ts` | `studio-portfolio-home.content.ts` | `local-business-home.content.ts` | `product-brand-home.content.ts` | `landing-page-home.content.ts` | `personal-brand-home.content.ts` |
+| **Component** | `ServiceBusinessHomepage` | `StudioPortfolioHomepage` | `LocalBusinessHomepage` | `ProductBrandHomepage` | `LandingPageHomepage` | `PersonalBrandHomepage` |
+| **Ecommerce** | No | No | No | **No** — inquiry/contact only; no cart/checkout | **No** — inquiry/contact only; no cart/checkout | **No** — inquiry/contact only; no cart/checkout |
+| **Marketing automation** | No | No | No | No | **No** — no analytics, A/B testing, or funnel tooling | **No** — no blog/newsletter/course/membership/booking/social automation |
+
+Choose **serviceBusiness** when the client homepage should lead with services and trust/value props. Choose **studioPortfolio** when the client homepage should lead with portfolio work and studio personality. Choose **localBusiness** when the client homepage should lead with location, hours, and visit/contact logistics. Choose **productBrand** when the client homepage should lead with products, categories, and brand story — without online checkout in Core. Choose **landingPage** when the client homepage should lead with a single offer and conversion path — without marketing automation in Core. Choose **personalBrand** when the client homepage should lead with an individual's identity, credibility, and personality — without blog, newsletter, course, membership, booking, or social automation in Core.
 
 ---
 
@@ -558,10 +661,11 @@ Choose **serviceBusiness** when the client homepage should lead with services an
 
 | Recipe | Notes |
 | ------ | ----- |
-| **personalBrand** | Individual practitioner brand |
+| **Recipe comparison / adoption guide** | Help forks choose among six homepage recipes |
 | **Visual presets** | Token/aesthetic bundles — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md); C2 preset files deferred |
 | **Feature-slot controls** | Optional section toggles within recipes |
 | **Config-selected recipe switch** | `homepage.recipe` in config — Stage D |
+| **Motion / interactive sections** | Optional animation or interactive bands — not automatic |
 
 Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client need appears.
 
@@ -571,11 +675,11 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a
 
 Revisit when:
 
-- A client fork needs a sixth recipe pattern
+- A client fork needs a seventh recipe pattern
 - Repeated manual `page.tsx` edits suggest config-selected recipes (Stage 4)
 - Public usage matrix or Core boundaries change
 - Generator/CLI or package extraction is planned
 
 ---
 
-*Client homepage recipes version: Sprint 039.*
+*Client homepage recipes version: Sprint 040.*
