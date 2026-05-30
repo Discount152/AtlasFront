@@ -30,6 +30,7 @@ Framework process docs—**not implementation work**.
 | Homepage template strategy + layout composition roadmap | done | Reference vs client homepage boundary | — | Sprint 028 |
 | Client starter homepage recipe (`serviceBusiness`) | done | First client layout recipe | — | Sprint 029 |
 | Studio portfolio homepage recipe (`studioPortfolio`) | done | Second client layout recipe — portfolio-led | — | Sprint 035 |
+| Local business homepage recipe (`localBusiness`) | done | Third client layout recipe — location/contact-forward | — | Sprint 036 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
@@ -61,7 +62,10 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Manual visual preset adoption + theme token audit | done | Stage C1 — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | — | Sprint 033 |
 | Visual QA checklist + token change safety gate | done | Stage C1 safety layer — [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md) | — | Sprint 034 |
 | Studio portfolio homepage recipe | done | Gallery-forward / portfolio-led clients | — | Sprint 035 |
-| Local business homepage recipe | planned | Location/hours emphasis | Sprint decision checklist | Small shop fork need |
+| Local business homepage recipe | done | Location/hours/visit emphasis | — | Sprint 036 |
+| Product brand homepage recipe | planned | Product/catalog emphasis | Sprint decision checklist | Catalog-oriented client fork |
+| Landing page homepage recipe | planned | Single-offer conversion | Sprint decision checklist | Campaign or single-offer client |
+| Personal brand homepage recipe | planned | Solo practitioner emphasis | Sprint decision checklist | Overlaps existing recipes |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031 | Repeated fork need for config flags |
 | Static visual preset token files | planned | Stage C2 | Manual adoption patterns repeat | 2+ forks same aesthetic |
 | Config-selected visual preset | planned | Stage C3 | Static preset files | Repeated manual application |
@@ -161,4 +165,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 035.*
+*Framework backlog version: Sprint 036.*

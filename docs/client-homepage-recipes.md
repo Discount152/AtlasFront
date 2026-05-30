@@ -4,7 +4,7 @@ Reusable client-facing homepage compositions for AtlasFront client forks.
 
 Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
+Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
 
 ---
 
@@ -16,6 +16,7 @@ Client homepage recipes can be previewed locally in AtlasFront main:
 | ------ | --- | ---------- |
 | **serviceBusiness** | `/recipes/service-business` | `src/app/recipes/service-business/page.tsx` |
 | **studioPortfolio** | `/recipes/studio-portfolio` | `src/app/recipes/studio-portfolio/page.tsx` |
+| **localBusiness** | `/recipes/local-business` | `src/app/recipes/local-business/page.tsx` |
 
 | Detail | Value |
 | ------ | ----- |
@@ -25,7 +26,7 @@ Client homepage recipes can be previewed locally in AtlasFront main:
 
 These routes are **not** client sites or production homepages. The upstream **`/` homepage remains the framework/reference homepage**.
 
-To view locally: `pnpm dev`, then open e.g. `http://localhost:3000/recipes/service-business` or `http://localhost:3000/recipes/studio-portfolio` (adjust port if needed).
+To view locally: `pnpm dev`, then open e.g. `http://localhost:3000/recipes/service-business`, `http://localhost:3000/recipes/studio-portfolio`, or `http://localhost:3000/recipes/local-business` (adjust port if needed).
 
 Client forks use a recipe by importing the component and content into their own `src/app/page.tsx` — see [How to use in a client fork](#how-to-use-in-a-client-fork) below.
 
@@ -52,6 +53,7 @@ It makes clear:
 | **frameworkReference** | Existing | AtlasFront reference site | `/` — `src/app/page.tsx` + `home.content.ts` | Module roadmap; not default client homepage |
 | **serviceBusiness** | Implemented (Sprint 029) | Local/service businesses — service-led rhythm | `/recipes/service-business` preview + component import for client forks | Preview route Sprint 030; optional slots Sprint 031 |
 | **studioPortfolio** | Implemented (Sprint 035) | Visual/portfolio-led studios — gallery-forward rhythm | `/recipes/studio-portfolio` preview + component import for client forks | Preview route Sprint 035; optional slots via content omission |
+| **localBusiness** | Implemented (Sprint 036) | Location/contact-forward local shops — hours, visit, trust | `/recipes/local-business` preview + component import for client forks | Preview route Sprint 036; optional slots via content omission |
 
 ---
 
@@ -240,19 +242,112 @@ export default function HomePage() {
 
 ---
 
-## serviceBusiness vs studioPortfolio
+## localBusiness Recipe
 
-| Aspect | **serviceBusiness** | **studioPortfolio** |
-| ------ | ------------------- | ------------------- |
-| **Lead emphasis** | Service-led — trust, services, process | Visual/portfolio-led — featured work, studio identity |
-| **Best for** | Trades, consultants, local professional services | Artists, salons, photographers, design studios |
-| **Distinct sections** | `valueProps`, `servicesPreview` | `featuredWork`, `specialties`, `studioIntro` |
-| **Shared sections** | `hero`, `process`, `testimonialsPreview`, `cta` | Same |
-| **Preview route** | `/recipes/service-business` | `/recipes/studio-portfolio` |
-| **Content file** | `service-business-home.content.ts` | `studio-portfolio-home.content.ts` |
-| **Component** | `ServiceBusinessHomepage` | `StudioPortfolioHomepage` |
+### Purpose
 
-Choose **serviceBusiness** when the client homepage should lead with services and trust/value props. Choose **studioPortfolio** when the client homepage should lead with portfolio work and studio personality.
+A client-facing homepage rhythm for **location/contact-forward local businesses**: retail shops, cafés, salons with a storefront, repair shops, and similar businesses where visit logistics and trust matter as much as services.
+
+Generic starter copy — **not** tied to one client brand. Leads with location, hours, and visit context rather than a service catalog or portfolio grid.
+
+### Intended clients
+
+- Retail shops, cafés, bakeries, salons with walk-in traffic, repair shops, local studios with a physical location, neighborhood service businesses
+
+### Sections (in order)
+
+1. Location-forward hero (optional primary/secondary CTAs)
+2. Quick info band (hours, address, contact shortcuts)
+3. Offerings / services preview (content-driven cards)
+4. Trust points (local proof, credentials, community signals)
+5. Visit process (how to book, walk in, or inquire)
+6. Reviews preview (placeholder slots)
+7. Location CTA (`MarketingCtaSection` → `/contact` or map/directions emphasis)
+
+### Optional feature slots
+
+The `localBusiness` recipe supports **content-driven optional sections**. Only **`hero` is required**.
+
+| Slot | Content key | Omission behavior |
+| ---- | ----------- | ----------------- |
+| Quick info | `quickInfo` | Omit key or omit required fields — section not rendered |
+| Offerings | `offerings` | Omit key or use empty `items` — section not rendered |
+| Trust points | `trustPoints` | Omit key or use empty `items` — section not rendered |
+| Visit process | `visitProcess` | Omit key or use empty `steps` — section not rendered |
+| Reviews preview | `reviewsPreview` | Omit key or use empty `items` — section not rendered |
+| Location CTA | `locationCta` | Omit key or omit required CTA fields — band not rendered |
+
+**This is not a runtime feature switcher.** Client forks omit sections by editing `local-business-home.content.ts` (or passing a slimmer content object) — no config flags or global registry.
+
+Example — hero + quick info + location CTA only:
+
+```typescript
+export const localBusinessHomeContent = {
+  hero: { /* ... */ },
+  quickInfo: { /* ... */ },
+  locationCta: { /* ... */ },
+} satisfies LocalBusinessHomeContent;
+```
+
+The upstream preview route keeps **full** generic content so all sections remain visible at `/recipes/local-business`.
+
+### Files
+
+| File | Role |
+| ---- | ---- |
+| `src/components/recipes/homepage/local-business-homepage.tsx` | Recipe component |
+| `src/components/recipes/homepage/local-business-homepage.types.ts` | Content/props types |
+| `src/content/pages/local-business-home.content.ts` | Generic starter copy |
+| `src/app/recipes/local-business/page.tsx` | Framework/reference preview route (Sprint 036) |
+
+### How to use in a client fork
+
+1. Copy or keep the recipe files in the client repo (they ship in AtlasFront main).
+2. Customize `src/content/pages/local-business-home.content.ts` with client copy, hours, offerings, and real reviews.
+3. Replace `src/app/page.tsx` in the **client copy** (not AtlasFront main) to render the recipe:
+
+```tsx
+import { LocalBusinessHomepage } from "@/components/recipes/homepage/local-business-homepage";
+import { localBusinessHomeContent } from "@/content/pages/local-business-home.content";
+
+export default function HomePage() {
+  return <LocalBusinessHomepage content={localBusinessHomeContent} />;
+}
+```
+
+4. Run [`local-preview-checklist.md`](local-preview-checklist.md) — confirm the site no longer reads like the framework reference homepage unless intentional.
+5. Document whether further layout changes are one-off or candidates for a new recipe ([`homepage-template-strategy.md`](homepage-template-strategy.md)).
+
+**Upstream AtlasFront main:** keep `/` as the framework reference homepage. Do not replace it in main unless product direction explicitly changes.
+
+### Limitations
+
+- Preview route is for **inspection only** — not a substitute for client fork homepage adoption
+- No recipe registry or `homepageTemplate` config key yet
+- No config-selected template switching
+- No feature-slot toggles via config yet — **content-driven omission only**
+- No visual preset switching yet — client styling via `globals.css` only
+- No generator/CLI scaffold
+- No CMS integration
+- No automatic route swapping in upstream main
+- Contact delivery still **501 stub** — CTA links to `/contact` honestly
+- Recipe API is **evolving** — not a stable published package export
+
+---
+
+## Recipe comparison (serviceBusiness vs studioPortfolio vs localBusiness)
+
+| Aspect | **serviceBusiness** | **studioPortfolio** | **localBusiness** |
+| ------ | ------------------- | ------------------- | ----------------- |
+| **Lead emphasis** | Service-led — trust, services, process | Portfolio-led — featured work, studio identity | Location/contact-forward — hours, visit, local trust |
+| **Best for** | Trades, consultants, local professional services | Artists, salons, photographers, design studios | Retail shops, cafés, walk-in salons, neighborhood businesses |
+| **Distinct sections** | `valueProps`, `servicesPreview` | `featuredWork`, `specialties`, `studioIntro` | `quickInfo`, `offerings`, `trustPoints`, `visitProcess`, `locationCta` |
+| **Shared sections** | `hero`, `process`, `testimonialsPreview`, `cta` | `hero`, `process`, `testimonialsPreview`, `cta` | `hero`, `reviewsPreview` |
+| **Preview route** | `/recipes/service-business` | `/recipes/studio-portfolio` | `/recipes/local-business` |
+| **Content file** | `service-business-home.content.ts` | `studio-portfolio-home.content.ts` | `local-business-home.content.ts` |
+| **Component** | `ServiceBusinessHomepage` | `StudioPortfolioHomepage` | `LocalBusinessHomepage` |
+
+Choose **serviceBusiness** when the client homepage should lead with services and trust/value props. Choose **studioPortfolio** when the client homepage should lead with portfolio work and studio personality. Choose **localBusiness** when the client homepage should lead with location, hours, and visit/contact logistics.
 
 ---
 
@@ -260,9 +355,9 @@ Choose **serviceBusiness** when the client homepage should lead with services an
 
 | Recipe | Notes |
 | ------ | ----- |
-| **localBusiness** | Location/hours/reviews emphasis |
 | **productBrand** | Product/catalog emphasis |
 | **landingPage** | Single-offer conversion |
+| **personalBrand** | Individual practitioner brand |
 | **Visual presets** | Token/aesthetic bundles — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md); C2 preset files deferred |
 | **Feature-slot controls** | Optional section toggles within recipes |
 | **Config-selected recipe switch** | `homepage.recipe` in config — Stage D |
@@ -275,11 +370,11 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a
 
 Revisit when:
 
-- A client fork needs a third recipe pattern
+- A client fork needs a fourth recipe pattern
 - Repeated manual `page.tsx` edits suggest config-selected recipes (Stage 4)
 - Public usage matrix or Core boundaries change
 - Generator/CLI or package extraction is planned
 
 ---
 
-*Client homepage recipes version: Sprint 035.*
+*Client homepage recipes version: Sprint 036.*

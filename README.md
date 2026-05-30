@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 035 — complete.** Studio portfolio homepage recipe (`studioPortfolio`) — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md). Preview at `/recipes/studio-portfolio`.
+**Sprint 036 — complete.** Local business homepage recipe (`localBusiness`) — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md). Preview at `/recipes/local-business`.
+
+**Sprint 035 — shipped earlier:** Studio portfolio homepage recipe (`studioPortfolio`) — preview at `/recipes/studio-portfolio`.
 
 **Sprint 034 — shipped earlier:** Visual QA + token change safety gate — [`docs/visual-qa-checklist.md`](docs/visual-qa-checklist.md), [`docs/token-change-safety-gate.md`](docs/token-change-safety-gate.md).
 
@@ -12,7 +14,7 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 **Sprint 032 — shipped earlier:** Visual preset strategy — [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
-**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): local business homepage recipe, config-selected homepage recipe strategy (later). **Done Sprint 035:** studio portfolio homepage recipe (`studioPortfolio`).
+**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): productBrand homepage recipe, landingPage homepage recipe, personalBrand homepage recipe, config-selected homepage recipe strategy (later). **Done Sprint 036:** local business homepage recipe (`localBusiness`).
 
 **Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). **Fork:** [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md). **Local preview:** [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md). Before public launch: [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
@@ -70,6 +72,7 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 | `/`                | Framework/reference homepage |
 | `/recipes/service-business` | **Recipe preview** — serviceBusiness homepage (not in primary nav or sitemap) |
 | `/recipes/studio-portfolio` | **Recipe preview** — studioPortfolio homepage (not in primary nav or sitemap) |
+| `/recipes/local-business` | **Recipe preview** — localBusiness homepage (not in primary nav or sitemap) |
 | `/about`           | About content + CTA                                                  |
 | `/services`        | Page copy + `getServices()` grid                                     |
 | `/services/[slug]` | Static params; invalid slug → `notFound()`                           |
@@ -204,7 +207,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **033**  | Manual visual preset adoption + theme token audit |
 | **034**  | Visual QA checklist + token change safety gate |
 | **035**  | Studio portfolio homepage recipe (`studioPortfolio`) + preview route |
-| **036+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **036**  | Local business homepage recipe (`localBusiness`) + preview route |
+| **037+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 
