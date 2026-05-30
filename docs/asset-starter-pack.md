@@ -54,7 +54,7 @@ See [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
 | Homepage hero image | Optional — recipes use text heroes by default |
 | About / team images | Team module when extended in client fork |
 | Service images / icons | Optional service cards |
-| Gallery / portfolio images | `gallery.content.ts`, `studioPortfolio` featured work |
+| Gallery / portfolio images | `gallery.content.ts`, `studioPortfolio` featured work, `productBrand` featured products |
 | Testimonial photos | Optional — starter uses text slots only |
 
 ### Utility assets
@@ -108,6 +108,7 @@ Acceptable for **local / client draft review** when documented:
 | OG image | Deferred — metadata title/description should still be client-correct |
 | Gallery images | Semantic placeholders OK (`GalleryCard` without `image`) |
 | Portfolio / featured work | Placeholder slots OK (`studioPortfolio` recipe) |
+| Featured products | Placeholder slots OK (`productBrand` recipe) — optional `image` per item |
 | Team photos | Omitted — text-only team cards OK |
 | Testimonial photos | Not used in starter — text slots only |
 
@@ -195,6 +196,17 @@ Usually needs:
 - Team / service images — optional
 - Map or location graphics — only if client provides and licenses
 
+### productBrand
+
+Usually benefits from:
+
+- Product and category photography for featured product slots
+- Logo / favicon / OG image for social sharing
+- Product group or lifestyle imagery when extending content
+- Proof / partner imagery if used in `proofPreview`
+- Stronger product visuals than service-led recipes — run [`visual-qa-checklist.md`](visual-qa-checklist.md)
+- **Not ecommerce** — no product detail pages or cart assets in Core
+
 ---
 
 ## Asset Intake Checklist
@@ -208,6 +220,7 @@ Copy into client fork notes:
 | OG default image | Deferrable | Required or documented omit | Developer | | |
 | Gallery images | Placeholders OK | Approved or accepted | Client | | |
 | Featured work (studioPortfolio) | Placeholders OK | Strongly recommended | Client | | |
+| Featured products (productBrand) | Placeholders OK | Strongly recommended | Client | | Not ecommerce — inquiry/contact only |
 | Team headshots | Optional | If shown publicly | Client | | |
 | Service images | Optional | If used in design | Client | | |
 | Brand colors / fonts | Recommended | Required for brand fit | Client / Dev | | |
@@ -242,4 +255,4 @@ Copy into client fork notes:
 
 ---
 
-*Asset starter pack version: Sprint 037.*
+*Asset starter pack version: Sprint 038.*
