@@ -52,11 +52,13 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `LocalBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `local-business-home.content.ts` | Optional slots via content omission (Sprint 036); location/contact-forward rhythm; not stable package API |
 | `ProductBrandHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `product-brand-home.content.ts` | Optional slots via content omission (Sprint 038); product/category/brand-story rhythm; **not ecommerce**; not stable package API |
 | `LandingPageHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `landing-page-home.content.ts` | Optional slots via content omission (Sprint 039); single-offer conversion rhythm; **not marketing automation**; not stable package API |
+| `PersonalBrandHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `personal-brand-home.content.ts` | Optional slots via content omission (Sprint 040); individual/personality-led rhythm; **not blog/newsletter/booking**; not stable package API |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
 | `/recipes/studio-portfolio` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
 | `/recipes/local-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
 | `/recipes/product-brand` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not ecommerce |
 | `/recipes/landing-page` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not marketing automation |
+| `/recipes/personal-brand` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not blog/newsletter/booking |
 | Recipe optional feature slots | Client recipe | Evolving recipe capability | Yes, with content customization | omit content keys or empty arrays | Content-driven only; no global feature switcher |
 | Recipe feature-slot controls (config) | — | Future-Only | No, future-only | not implemented | Global toggles — Stage B+ — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
 | Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`visual-preset-strategy.md`](visual-preset-strategy.md) Stage C1–C3; no runtime switcher |
@@ -121,7 +123,7 @@ Do **not** treat these as current AtlasFront capabilities:
 - **Automated OG image generation** — static assets + metadata only; see [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
 - **AI automation** or maintenance agents
 - Default client **favicon/OG files** — client supplies in fork; see [`asset-starter-pack.md`](asset-starter-pack.md)
-- **Homepage layout recipes** — `serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, and `landingPage` manual recipes exist; config-selected templates future-only
+- **Homepage layout recipes** — `serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, and `personalBrand` manual recipes exist; config-selected templates future-only
 - **Recipe feature-slot controls** and **visual preset switching** — future-only — [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`visual-preset-strategy.md`](visual-preset-strategy.md)
 
 See [`framework-backlog.md`](framework-backlog.md) and [`package-extraction-notes.md`](package-extraction-notes.md).
@@ -140,4 +142,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 039.*
+*Matrix version: Sprint 040.*

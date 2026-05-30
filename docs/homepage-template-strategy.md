@@ -79,7 +79,7 @@ Conceptual variant IDs:
 | `localBusiness` | Small shop with location/hours focus | **Implemented Sprint 036** |
 | `productBrand` | Small product/catalog brand | **Implemented Sprint 038** |
 | `landingPage` | Single-offer conversion page | **Implemented Sprint 039** |
-| `personalBrand` | Individual practitioner brand | Future |
+| `personalBrand` | Individual practitioner brand | **Implemented Sprint 040** |
 
 Variants reuse existing sections and feature modules where possible; they differ in **section order**, **which sections appear**, and **content emphasis** — not in forking Core primitives per client.
 
@@ -95,7 +95,7 @@ Variants reuse existing sections and feature modules where possible; they differ
 | **localBusiness** | Small local shops | Location-forward hero, hours/contact, offerings, trust points, visit process, reviews, location CTA | **Implemented Sprint 036** — location/contact-forward rhythm |
 | **productBrand** | Small product/catalog brands | Product hero, featured products, categories, brand story, benefits, proof, inquiry CTA | **Implemented Sprint 038** — product/category/brand-story rhythm; **not ecommerce** |
 | **landingPage** | Single-offer sites | Conversion hero, problem/solution, benefits, proof, FAQ preview, strong CTA | **Implemented Sprint 039** — single-offer conversion rhythm; **not marketing automation** |
-| **personalBrand** | Solo practitioner | Personal hero, credentials/story, services, testimonials, contact | Overlaps serviceBusiness/studioPortfolio |
+| **personalBrand** | Solo practitioner | Personal hero, credentials/story, offers, featured work, proof, contact | **Implemented Sprint 040** — individual/personality-led rhythm; **not blog/newsletter/booking** |
 
 ---
 
@@ -153,9 +153,10 @@ Near-term sequence:
 5. **Implement** third client homepage recipe (`localBusiness`) — **Sprint 036** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 6. **Implement** fourth client homepage recipe (`productBrand`) — **Sprint 038** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 7. **Implement** fifth client homepage recipe (`landingPage`) — **Sprint 039** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
-8. **Later** add more recipes or config registry only after repeated need
+8. **Implement** sixth client homepage recipe (`personalBrand`) — **Sprint 040** — see [`client-homepage-recipes.md`](client-homepage-recipes.md) — completes current homepage recipe family
+9. **Later** add more recipes or config registry only after repeated need
 
-Client forks that need a different homepage **today** may use the **`serviceBusiness`**, **`studioPortfolio`**, **`localBusiness`**, **`productBrand`**, or **`landingPage`** recipe in the client copy's `src/app/page.tsx` — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Document whether further changes are one-off or reusable recipe candidates ([`client-fork-procedure.md`](client-fork-procedure.md)).
+Client forks that need a different homepage **today** may use the **`serviceBusiness`**, **`studioPortfolio`**, **`localBusiness`**, **`productBrand`**, **`landingPage`**, or **`personalBrand`** recipe in the client copy's `src/app/page.tsx` — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Document whether further changes are one-off or reusable recipe candidates ([`client-fork-procedure.md`](client-fork-procedure.md)).
 
 ---
 
@@ -182,9 +183,10 @@ Client forks that need a different homepage **today** may use the **`serviceBusi
 | Third client recipe (`localBusiness`) | **Implemented Sprint 036** — manual recipe; location/contact-forward; preview at `/recipes/local-business` |
 | Fourth client recipe (`productBrand`) | **Implemented Sprint 038** — manual recipe; product/category/brand-story; preview at `/recipes/product-brand`; **not ecommerce** |
 | Fifth client recipe (`landingPage`) | **Implemented Sprint 039** — manual recipe; single-offer conversion; preview at `/recipes/landing-page`; **not marketing automation** |
+| Sixth client recipe (`personalBrand`) | **Implemented Sprint 040** — manual recipe; individual/personality-led; preview at `/recipes/personal-brand`; **not blog/newsletter/booking** |
 | Feature-slot switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage B |
 | Visual preset switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C; C2 preset files deferred |
-| Next implementation candidate | **personalBrand** (not automatic) |
+| Next implementation candidate | **Recipe comparison/adoption guide** or **config-selected recipe strategy** (not automatic) |
 
 ---
 
@@ -200,4 +202,4 @@ Revisit this doc:
 
 ---
 
-*Homepage template strategy version: Sprint 039.*
+*Homepage template strategy version: Sprint 040.*

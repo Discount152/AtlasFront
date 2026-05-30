@@ -34,6 +34,7 @@ Framework process docs—**not implementation work**.
 | Asset starter pack + favicon / OG guidance | done | Client fork asset checklists — not media system | — | Sprint 037 |
 | Product brand homepage recipe (`productBrand`) | done | Fourth client layout recipe — product/category/brand-story; not ecommerce | — | Sprint 038 |
 | Landing page homepage recipe (`landingPage`) | done | Fifth client layout recipe — single-offer conversion; not marketing automation | — | Sprint 039 |
+| Personal brand homepage recipe (`personalBrand`) | done | Sixth client layout recipe — individual/personality-led; not blog/newsletter/booking | — | Sprint 040 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
@@ -69,8 +70,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Asset starter pack + favicon / OG guidance | done | Phase 2 Lane 3 — [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | — | Sprint 037 |
 | Product brand homepage recipe | done | Product/catalog-forward — not ecommerce | — | Sprint 038 |
 | Landing page homepage recipe | done | Single-offer conversion — not marketing automation | — | Sprint 039 |
-| Personal brand homepage recipe | planned | Solo practitioner emphasis | Sprint decision checklist | Overlaps existing recipes |
-| Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031 | Repeated fork need for config flags |
+| Personal brand homepage recipe | done | Individual/personality-led — not blog/newsletter/booking | — | Sprint 040 |
+| Recipe comparison / adoption guide | planned | Help forks choose among six homepage recipes | Sprint decision checklist | Repeated fork confusion choosing recipes |
+| Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031–040 | Repeated fork need for config flags |
 | Static visual preset token files | planned | Stage C2 | Manual adoption patterns repeat | 2+ forks same aesthetic |
 | Config-selected visual preset | planned | Stage C3 | Static preset files | Repeated manual application |
 | Contrast/accessibility review pass | planned | Before C2 preset files | Manual adoption in use | Preset file sprint |
@@ -79,6 +81,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Gallery lightbox / filters | planned | Gallery module maturity | Image pattern stable | Client portfolio need |
 | Automated OG image generation | planned | Social preview automation | Not automatic | Design/marketing workflow |
 | Media CMS | planned | Non-dev asset editing | CMS adapters | 3+ clients or CMS requirement |
+| Motion / interactive homepage sections | planned | Optional animation or interactive bands | Not automatic | Client design need beyond static recipes |
 
 ---
 
@@ -172,4 +175,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 039.*
+*Framework backlog version: Sprint 040.*
