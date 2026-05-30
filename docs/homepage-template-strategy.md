@@ -77,8 +77,8 @@ Conceptual variant IDs:
 | `serviceBusiness` | Local service companies | **Implemented Sprint 029** |
 | `studioPortfolio` | Tattoo, salon, artist, creative studio | **Implemented Sprint 035** |
 | `localBusiness` | Small shop with location/hours focus | **Implemented Sprint 036** |
+| `productBrand` | Small product/catalog brand | **Implemented Sprint 038** |
 | `personalBrand` | Individual practitioner brand | Future |
-| `productBrand` | Small product/catalog brand | Future |
 | `landingPage` | Single-offer conversion page | Future |
 
 Variants reuse existing sections and feature modules where possible; they differ in **section order**, **which sections appear**, and **content emphasis** — not in forking Core primitives per client.
@@ -93,7 +93,7 @@ Variants reuse existing sections and feature modules where possible; they differ
 | **serviceBusiness** | Local service companies | Service-focused hero, trust/value cards, services preview, process, testimonials, contact CTA | **Implemented Sprint 029** — service-led rhythm |
 | **studioPortfolio** | Tattoo shops, artists, salons, photographers | Visual hero, featured work, specialties, studio intro, process, testimonials, contact CTA | **Implemented Sprint 035** — portfolio-led rhythm |
 | **localBusiness** | Small local shops | Location-forward hero, hours/contact, offerings, trust points, visit process, reviews, location CTA | **Implemented Sprint 036** — location/contact-forward rhythm |
-| **productBrand** | Small product/catalog brands | Product hero, featured categories, brand story, proof, shop/contact CTA | Catalog-oriented |
+| **productBrand** | Small product/catalog brands | Product hero, featured products, categories, brand story, benefits, proof, inquiry CTA | **Implemented Sprint 038** — product/category/brand-story rhythm; **not ecommerce** |
 | **landingPage** | Single-offer sites | Conversion hero, pain/solution, offer, proof, FAQ, strong CTA | Minimal nav footprint optional later |
 | **personalBrand** | Solo practitioner | Personal hero, credentials/story, services, testimonials, contact | Overlaps serviceBusiness/studioPortfolio |
 
@@ -151,9 +151,10 @@ Near-term sequence:
 3. **Implement** first client homepage recipe (`serviceBusiness`) — **Sprint 029** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 4. **Implement** second client homepage recipe (`studioPortfolio`) — **Sprint 035** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 5. **Implement** third client homepage recipe (`localBusiness`) — **Sprint 036** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
-6. **Later** add more recipes or config registry only after repeated need
+6. **Implement** fourth client homepage recipe (`productBrand`) — **Sprint 038** — see [`client-homepage-recipes.md`](client-homepage-recipes.md)
+7. **Later** add more recipes or config registry only after repeated need
 
-Client forks that need a different homepage **today** may use the **`serviceBusiness`**, **`studioPortfolio`**, or **`localBusiness`** recipe in the client copy's `src/app/page.tsx` — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Document whether further changes are one-off or reusable recipe candidates ([`client-fork-procedure.md`](client-fork-procedure.md)).
+Client forks that need a different homepage **today** may use the **`serviceBusiness`**, **`studioPortfolio`**, **`localBusiness`**, or **`productBrand`** recipe in the client copy's `src/app/page.tsx` — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Document whether further changes are one-off or reusable recipe candidates ([`client-fork-procedure.md`](client-fork-procedure.md)).
 
 ---
 
@@ -178,9 +179,10 @@ Client forks that need a different homepage **today** may use the **`serviceBusi
 | First client recipe (`serviceBusiness`) | **Implemented Sprint 029** — manual recipe; optional for client forks; `/` unchanged in main |
 | Second client recipe (`studioPortfolio`) | **Implemented Sprint 035** — manual recipe; portfolio-led; preview at `/recipes/studio-portfolio` |
 | Third client recipe (`localBusiness`) | **Implemented Sprint 036** — manual recipe; location/contact-forward; preview at `/recipes/local-business` |
+| Fourth client recipe (`productBrand`) | **Implemented Sprint 038** — manual recipe; product/category/brand-story; preview at `/recipes/product-brand`; **not ecommerce** |
 | Feature-slot switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage B |
 | Visual preset switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C; C2 preset files deferred |
-| Next implementation candidate | **productBrand** or **landingPage** (not automatic) |
+| Next implementation candidate | **landingPage** or **personalBrand** (not automatic) |
 
 ---
 
@@ -196,4 +198,4 @@ Revisit this doc:
 
 ---
 
-*Homepage template strategy version: Sprint 036.*
+*Homepage template strategy version: Sprint 038.*

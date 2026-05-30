@@ -73,10 +73,10 @@ Homepage compositions — ordered section + content bindings:
 - `serviceBusinessHomepage` — **implemented Sprint 029** — `ServiceBusinessHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - `studioPortfolioHomepage` — **implemented Sprint 035** — `StudioPortfolioHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - `localBusinessHomepage` — **implemented Sprint 036** — `LocalBusinessHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
-- `productBrandHomepage` — future
+- `productBrandHomepage` — **implemented Sprint 038** — `ProductBrandHomepage` component; see [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - `landingPageHomepage` — future
 
-Recipes are **not** a template engine — client forks import component + content explicitly. **`serviceBusiness`**, **`studioPortfolio`**, and **`localBusiness`** support optional slots by omitting content keys (Sprint 031 / Sprint 035 / Sprint 036).
+Recipes are **not** a template engine — client forks import component + content explicitly. **`serviceBusiness`**, **`studioPortfolio`**, **`localBusiness`**, and **`productBrand`** support optional slots by omitting content keys (Sprint 031 / Sprint 035 / Sprint 036 / Sprint 038).
 
 ---
 
@@ -112,6 +112,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **C0** | Visual preset strategy | **Done** — Sprint 032 |
 | **C1** | Manual preset adoption | **Done** — Sprint 033 — [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) |
 | **3** | Two or three homepage recipes | **Done** — Sprint 036 — `serviceBusiness`, `studioPortfolio`, `localBusiness` (three manual recipes) |
+| **3b** | Fourth homepage recipe | **Done** — Sprint 038 — `productBrand` (product/category/brand-story; not ecommerce) |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
 
@@ -127,7 +128,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **serviceBusiness** | **Implemented** | Common first client type — service-led | Low–medium — compose existing sections |
 | **studioPortfolio** | **Implemented** | Artists, tattoo, salon, photo — portfolio-led | Medium — featured work grid + optional images |
 | **localBusiness** | **Implemented** | Location/hours/reviews emphasis | Medium — quick info + visit process bands |
-| **productBrand** | Later | Catalog-oriented clients | Medium–high |
+| **productBrand** | **Implemented** | Makers, catalog brands, specialty goods — product-led | Medium — featured product grid + categories; **not ecommerce** |
 | **landingPage** | Later | Single-offer campaigns | Medium |
 | **personalBrand** | Later | Overlaps serviceBusiness | Low–medium |
 
@@ -163,11 +164,11 @@ When implementing Stage 2+:
 
 ## Recommended Next Implementation Candidate
 
-**Product brand homepage recipe** or **landing page recipe** (not automatic)
+**Landing page homepage recipe** or **personal brand homepage recipe** (not automatic)
 
-**Why productBrand / landingPage:** Next distinct homepage rhythms after service-led, portfolio-led, and location-forward patterns.
+**Why landingPage / personalBrand:** Next distinct homepage rhythms after service-led, portfolio-led, location-forward, and product/category/brand-story patterns.
 
-Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond `serviceBusiness`, `studioPortfolio`, or `localBusiness`.
+Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond `serviceBusiness`, `studioPortfolio`, `localBusiness`, or `productBrand`.
 
 ---
 
@@ -183,4 +184,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 036.*
+*Layout composition roadmap version: Sprint 038.*

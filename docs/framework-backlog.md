@@ -32,6 +32,7 @@ Framework process docs—**not implementation work**.
 | Studio portfolio homepage recipe (`studioPortfolio`) | done | Second client layout recipe — portfolio-led | — | Sprint 035 |
 | Local business homepage recipe (`localBusiness`) | done | Third client layout recipe — location/contact-forward | — | Sprint 036 |
 | Asset starter pack + favicon / OG guidance | done | Client fork asset checklists — not media system | — | Sprint 037 |
+| Product brand homepage recipe (`productBrand`) | done | Fourth client layout recipe — product/category/brand-story; not ecommerce | — | Sprint 038 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
@@ -65,7 +66,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Studio portfolio homepage recipe | done | Gallery-forward / portfolio-led clients | — | Sprint 035 |
 | Local business homepage recipe | done | Location/hours/visit emphasis | — | Sprint 036 |
 | Asset starter pack + favicon / OG guidance | done | Phase 2 Lane 3 — [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | — | Sprint 037 |
-| Product brand homepage recipe | planned | Product/catalog emphasis | Sprint decision checklist | Catalog-oriented client fork |
+| Product brand homepage recipe | done | Product/catalog-forward — not ecommerce | — | Sprint 038 |
 | Landing page homepage recipe | planned | Single-offer conversion | Sprint decision checklist | Campaign or single-offer client |
 | Personal brand homepage recipe | planned | Solo practitioner emphasis | Sprint decision checklist | Overlaps existing recipes |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031 | Repeated fork need for config flags |
@@ -170,4 +171,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 037.*
+*Framework backlog version: Sprint 038.*
