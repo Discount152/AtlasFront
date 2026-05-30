@@ -39,7 +39,7 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | Contact page copy | `src/content/pages/contact.content.ts` — `eyebrow`, form labels, notes |
 | Privacy placeholder | `src/content/legal/privacy.content.ts` — `eyebrow` |
 | Terms placeholder | `src/content/legal/terms.content.ts` — `eyebrow` |
-| Favicon, logos, OG images, static files | `public/` (see [`assets-and-media.md`](assets-and-media.md)) |
+| Favicon, logos, OG images, static files | `public/` — see [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
 
 ## Route copy (Sprint 011 / 025 — content-driven)
 
@@ -69,7 +69,7 @@ These are **expected** to change per client (see [`client-fork-procedure.md`](cl
 
 - `src/content/` — all authored copy and structured records
 - `src/config/` — site identity, navigation, SEO, feature toggles
-- `public/` — static assets
+- `public/` — static assets (`public/logos/`, `public/images/gallery/`, `public/images/og/`, favicon — see [`asset-starter-pack.md`](asset-starter-pack.md))
 - `.env.local` — public URL and future secrets (never commit real secrets)
 
 ## Careful customization areas

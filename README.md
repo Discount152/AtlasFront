@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 036 — complete.** Local business homepage recipe (`localBusiness`) — see [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md). Preview at `/recipes/local-business`.
+**Sprint 037 — complete.** Asset starter pack + favicon/OG guidance — [`docs/asset-starter-pack.md`](docs/asset-starter-pack.md), [`docs/social-preview-and-favicon-guide.md`](docs/social-preview-and-favicon-guide.md). General conventions: [`docs/assets-and-media.md`](docs/assets-and-media.md).
+
+**Sprint 036 — shipped earlier:** Local business homepage recipe (`localBusiness`) — preview at `/recipes/local-business`.
 
 **Sprint 035 — shipped earlier:** Studio portfolio homepage recipe (`studioPortfolio`) — preview at `/recipes/studio-portfolio`.
 
@@ -14,7 +16,7 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 **Sprint 032 — shipped earlier:** Visual preset strategy — [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
-**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): productBrand homepage recipe, landingPage homepage recipe, personalBrand homepage recipe, config-selected homepage recipe strategy (later). **Done Sprint 036:** local business homepage recipe (`localBusiness`).
+**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): productBrand homepage recipe, landingPage homepage recipe, personalBrand homepage recipe, config-selected homepage recipe strategy (later); image upload/media pipeline, gallery lightbox, automated OG, media CMS. **Done Sprint 037:** asset starter pack + favicon/OG guidance. **Done Sprint 036:** local business homepage recipe (`localBusiness`).
 
 **Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). **Fork:** [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md). **Local preview:** [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md). Before public launch: [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
@@ -147,7 +149,9 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/dry-runs/controlled-client-fork-validation.md`](docs/dry-runs/controlled-client-fork-validation.md) | Sprint 024 controlled repeatability validation |
 | [`docs/deployment-runbook.md`](docs/deployment-runbook.md) | Deploy env, hosting, post-deploy QA |
 | [`docs/first-deploy-checklist.md`](docs/first-deploy-checklist.md) | First production deploy tick-list |
-| [`docs/assets-and-media.md`](docs/assets-and-media.md) | Gallery, favicon, OG asset conventions |
+| [`docs/assets-and-media.md`](docs/assets-and-media.md) | Gallery, favicon, OG asset conventions (general) |
+| [`docs/asset-starter-pack.md`](docs/asset-starter-pack.md) | Client fork asset intake and readiness checklist |
+| [`docs/social-preview-and-favicon-guide.md`](docs/social-preview-and-favicon-guide.md) | Favicon and Open Graph / social preview guide |
 | [`docs/phase-1-exit-review.md`](docs/phase-1-exit-review.md) | Phase 1 foundation completion assessment |
 | [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md) | Pre–client-fork readiness gate (Phase 2) |
 | [`docs/phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) | Phase 2 priority lanes and next-sprint guidance |
@@ -208,7 +212,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **034**  | Visual QA checklist + token change safety gate |
 | **035**  | Studio portfolio homepage recipe (`studioPortfolio`) + preview route |
 | **036**  | Local business homepage recipe (`localBusiness`) + preview route |
-| **037+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **037**  | Asset starter pack + favicon / OG guidance |
+| **038+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

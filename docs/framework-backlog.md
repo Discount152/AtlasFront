@@ -31,6 +31,7 @@ Framework process docs—**not implementation work**.
 | Client starter homepage recipe (`serviceBusiness`) | done | First client layout recipe | — | Sprint 029 |
 | Studio portfolio homepage recipe (`studioPortfolio`) | done | Second client layout recipe — portfolio-led | — | Sprint 035 |
 | Local business homepage recipe (`localBusiness`) | done | Third client layout recipe — location/contact-forward | — | Sprint 036 |
+| Asset starter pack + favicon / OG guidance | done | Client fork asset checklists — not media system | — | Sprint 037 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
@@ -63,6 +64,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Visual QA checklist + token change safety gate | done | Stage C1 safety layer — [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md) | — | Sprint 034 |
 | Studio portfolio homepage recipe | done | Gallery-forward / portfolio-led clients | — | Sprint 035 |
 | Local business homepage recipe | done | Location/hours/visit emphasis | — | Sprint 036 |
+| Asset starter pack + favicon / OG guidance | done | Phase 2 Lane 3 — [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | — | Sprint 037 |
 | Product brand homepage recipe | planned | Product/catalog emphasis | Sprint decision checklist | Catalog-oriented client fork |
 | Landing page homepage recipe | planned | Single-offer conversion | Sprint decision checklist | Campaign or single-offer client |
 | Personal brand homepage recipe | planned | Solo practitioner emphasis | Sprint decision checklist | Overlaps existing recipes |
@@ -71,7 +73,10 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Config-selected visual preset | planned | Stage C3 | Static preset files | Repeated manual application |
 | Contrast/accessibility review pass | planned | Before C2 preset files | Manual adoption in use | Preset file sprint |
 | Config-selected homepage recipe strategy | planned | Stage D — repeatability | Template registry design | 2+ forks with similar composition edits |
-| Asset starter pack / favicon / OG guidance | planned | Phase 2 Lane 3 | Sprint decision checklist | Client fork or launch prep |
+| Image upload / media pipeline | planned | Client asset workflow | Not automatic | Repeated fork need |
+| Gallery lightbox / filters | planned | Gallery module maturity | Image pattern stable | Client portfolio need |
+| Automated OG image generation | planned | Social preview automation | Not automatic | Design/marketing workflow |
+| Media CMS | planned | Non-dev asset editing | CMS adapters | 3+ clients or CMS requirement |
 
 ---
 
@@ -87,7 +92,7 @@ After Now items or when a **client launch** forces priority.
 | FAQ / testimonials / team reusable components | deferred | Route-owned UI at Level 3 | Reuse need | Second route or embed |
 | Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
 | Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
-| Favicon/OG asset baseline in starter | deferred | Deploy readiness | Asset supply | Client fork or launch sprint |
+| Favicon/OG asset baseline in starter | deferred | Guidance docs exist Sprint 037 | Client supplies files | Client fork launch |
 | First **real** client fork (not dry run) | planned | Validate repeatability in prod | Client commitment + repeatability gate | Business decision; see [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
 | Versioning / changelog basics | planned | Multi-fork maintenance | Release process | 2+ active client forks |
 | Service detail rich body fields | deferred | Optional long copy per service | Type design | Content-heavy client |
@@ -143,7 +148,7 @@ These remain **accurate** until a Now/Next item closes them:
 - Contact: **501** stub — no email delivery
 - Gallery: **placeholder when `image` omitted** — `<Image>` when `image.src` set; no lightbox/filters/upload
 - Legal: **placeholder** — not counsel-approved
-- Assets: no default client **favicon/OG**
+- Assets: no default client **favicon/OG files** in main — see [`asset-starter-pack.md`](asset-starter-pack.md)
 - Packages: **none** — single repo
 - `PlannedModulesSection`: **reference-specific** by design
 
@@ -165,4 +170,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 036.*
+*Framework backlog version: Sprint 037.*

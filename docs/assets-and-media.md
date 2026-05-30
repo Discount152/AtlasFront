@@ -2,7 +2,9 @@
 
 Conventions for **static assets** in AtlasFront-based client sites.
 
-Related: [`customization-map.md`](customization-map.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md).
+Related: [`customization-map.md`](customization-map.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
+
+**Scope:** This doc covers **general media conventions**. For client fork **intake checklists** and **favicon/OG readiness**, see [`asset-starter-pack.md`](asset-starter-pack.md) and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
 ---
 
@@ -138,4 +140,4 @@ Asset URLs in metadata and sitemap depend on **`NEXT_PUBLIC_SITE_URL`**. After r
 
 ---
 
-*Guide version: Sprint 016.*
+*Guide version: Sprint 037.*

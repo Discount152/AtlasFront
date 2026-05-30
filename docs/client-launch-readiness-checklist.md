@@ -2,7 +2,7 @@
 
 Determines whether a **customized AtlasFront client site** is ready for **public launch**—distinct from framework or starter readiness.
 
-Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
 Sprint 026 — launch gate documentation only.
 
@@ -58,11 +58,13 @@ Status values: **Ready** | **Not ready** | **Accepted limitation** | **N/A**
 
 ### Branding / Assets
 
+Follow [`asset-starter-pack.md`](asset-starter-pack.md) (collection and placement) and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) (favicon and social preview). Path conventions: [`assets-and-media.md`](assets-and-media.md).
+
 | Requirement | Status | Owner | Notes |
 | ----------- | ------ | ----- | ----- |
-| Logo installed | | Developer | `public/logos/` |
-| Favicon installed | | Developer | |
-| OG default image installed or metadata wired | | Developer | |
+| Logo installed | | Developer | `public/logos/` — see [`asset-starter-pack.md`](asset-starter-pack.md) |
+| Favicon installed | | Developer | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
+| OG default image installed or metadata wired | | Developer | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
 | Gallery images installed **or** omission intentionally accepted | | Client / Developer | |
 | Alt text reviewed for meaningful images | | Client / Developer | |
 | Image rights / licensing confirmed | | Client | |
@@ -201,4 +203,4 @@ Capture issues in client repo notes; port reusable framework fixes back to Atlas
 
 ---
 
-*Client launch readiness checklist version: Sprint 026.*
+*Client launch readiness checklist version: Sprint 037.*

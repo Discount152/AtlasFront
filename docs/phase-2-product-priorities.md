@@ -110,14 +110,20 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 **Purpose:** Improve client readiness around favicon, OG image, logo, and gallery placeholders.
 
-**Possible work:**
+**Completed Sprint 037:**
 
-- Clarify asset slots in [`assets-and-media.md`](assets-and-media.md)
-- Safe default **placeholder asset guidance** (SVG/lightweight, client-supplied before launch)
-- Asset replacement checklist tied to launch readiness
-- Document gallery `image` field wiring without adding heavy media to Core
+- [`asset-starter-pack.md`](asset-starter-pack.md) — client fork asset intake, local vs launch requirements, recipe notes
+- [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) — favicon and OG/social preview checklist
+- Extended [`assets-and-media.md`](assets-and-media.md) — general conventions (not replaced)
 
-**Do not:** Add copyrighted or heavy generic media to the starter repo.
+**Future candidates (not automatic):**
+
+- Image upload / media pipeline
+- Gallery lightbox / filters
+- Automated OG generation
+- Media CMS
+
+**Do not:** Add copyrighted or heavy generic media to AtlasFront main.
 
 ---
 
@@ -193,7 +199,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Local business homepage recipe** | 4 | Location/contact-forward local shops | Recipe component + content + preview route | Medium | **Done (Sprint 036)** |
 | **Product brand homepage recipe** | 4 | Product/catalog emphasis | Route composition + content | Medium | **Future candidate** |
 | **Landing page homepage recipe** | 4 | Single-offer conversion | Route composition + content | Medium | **Future candidate** |
-| **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs + optional lightweight placeholder conventions | Low | **Later candidate** |
+| **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs | Low | **Done (Sprint 037)** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
 | Public usage matrix maintenance pass | 5 | Keep reuse rules accurate after any Core touch | Docs audit | Low | After Core changes |
@@ -202,16 +208,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 037 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 038 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
 | **Product brand homepage recipe** | 4 | Fourth layout recipe; product/catalog emphasis |
 | **Landing page homepage recipe** | 4 | Single-offer conversion rhythm |
-| **Asset starter pack / favicon / OG guidance** | 3 | Docs-only |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Completed:** Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe. Sprint 034 — visual QA + token safety gate. Sprint 033 — manual visual adoption + token audit. Sprint 032 — visual preset strategy. Sprint 031 — optional feature slots.
+**Completed:** Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe. Sprint 034 — visual QA + token safety gate. Sprint 033 — manual visual adoption + token audit. Sprint 032 — visual preset strategy. Sprint 031 — optional feature slots.
 
 ---
 
@@ -229,6 +234,10 @@ Do **not** start these without explicit sprint green-light and trigger from back
 | AI automation | Phase 4 |
 | Starter visual redesign | [`starter-freeze-policy.md`](starter-freeze-policy.md) |
 | Fake client content in upstream starter | Client forks only |
+| Image upload / media pipeline | Not automatic — see backlog **Now** |
+| Gallery lightbox / filters | Not automatic — module maturity |
+| Automated OG image generation | Not automatic — static assets + metadata only today |
+| Media CMS | Not automatic — CMS adapters Phase 2+ |
 
 ---
 
@@ -275,7 +284,7 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 036.*
+*Phase 2 product priorities version: Sprint 037.*
 duct priorities version: Sprint 033.*
 s version: Sprint 033.*
 duct priorities version: Sprint 033.*
