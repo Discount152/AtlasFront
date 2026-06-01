@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 042 — complete.** Recipe content contract audit + validation strategy — [`docs/recipe-content-contract-audit.md`](docs/recipe-content-contract-audit.md), [`docs/recipe-validation-strategy.md`](docs/recipe-validation-strategy.md). Manual validation via TypeScript, preview routes, and local QA; no runtime validation helpers yet.
+**Sprint 043 — complete.** Recipe preview index at `/recipes` — browse all six homepage recipe previews from one framework/reference route. Not config-selected recipe switching; not a registry.
+
+**Sprint 042 — shipped earlier:** Recipe content contract audit + validation strategy — [`docs/recipe-content-contract-audit.md`](docs/recipe-content-contract-audit.md), [`docs/recipe-validation-strategy.md`](docs/recipe-validation-strategy.md). Manual validation via TypeScript, preview routes, and local QA; no runtime validation helpers yet.
 
 **Sprint 041 — shipped earlier:** Homepage recipe adoption guide — [`docs/homepage-recipe-adoption-guide.md`](docs/homepage-recipe-adoption-guide.md). Six-recipe family complete; manual recipe selection and adoption documented.
 
@@ -26,7 +28,7 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 **Sprint 032 — shipped earlier:** Visual preset strategy — [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
-**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Homepage recipe family complete (six recipes).** **Manual adoption:** [`docs/homepage-recipe-adoption-guide.md`](docs/homepage-recipe-adoption-guide.md). **Content contract + validation:** [`docs/recipe-content-contract-audit.md`](docs/recipe-content-contract-audit.md), [`docs/recipe-validation-strategy.md`](docs/recipe-validation-strategy.md). **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): config-selected homepage recipe strategy, recipe preview index, validation helpers, visual preset files/switching, gallery lightbox, image upload/media pipeline, automated OG, media CMS, motion/interactive sections. **Done Sprint 042:** recipe content contract audit + validation strategy. **Done Sprint 041:** homepage recipe adoption guide. **Done Sprint 040:** personal brand homepage recipe (`personalBrand`). **Done Sprint 039:** landing page homepage recipe (`landingPage`). **Done Sprint 038:** product brand homepage recipe (`productBrand`). **Done Sprint 037:** asset starter pack + favicon/OG guidance.
+**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Homepage recipe family complete (six recipes).** **Recipe preview index:** `/recipes`. **Manual adoption:** [`docs/homepage-recipe-adoption-guide.md`](docs/homepage-recipe-adoption-guide.md). **Content contract + validation:** [`docs/recipe-content-contract-audit.md`](docs/recipe-content-contract-audit.md), [`docs/recipe-validation-strategy.md`](docs/recipe-validation-strategy.md). **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): config-selected homepage recipe strategy, validation helpers, visual preset files/switching, gallery lightbox, image upload/media pipeline, automated OG, media CMS, motion/interactive sections. **Done Sprint 043:** recipe preview index. **Done Sprint 042:** recipe content contract audit + validation strategy. **Done Sprint 041:** homepage recipe adoption guide. **Done Sprint 040:** personal brand homepage recipe (`personalBrand`). **Done Sprint 039:** landing page homepage recipe (`landingPage`). **Done Sprint 038:** product brand homepage recipe (`productBrand`). **Done Sprint 037:** asset starter pack + favicon/OG guidance.
 
 **Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). **Fork:** [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md). **Local preview:** [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md). Before public launch: [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
@@ -82,6 +84,7 @@ Set `NEXT_PUBLIC_SITE_URL` to your deployed origin in production so metadata, Op
 | Path               | Notes                                                                |
 | ------------------ | -------------------------------------------------------------------- |
 | `/`                | Framework/reference homepage |
+| `/recipes`         | **Recipe preview index** — browse all six homepage recipes (not in primary nav or sitemap) |
 | `/recipes/service-business` | **Recipe preview** — serviceBusiness homepage (not in primary nav or sitemap) |
 | `/recipes/studio-portfolio` | **Recipe preview** — studioPortfolio homepage (not in primary nav or sitemap) |
 | `/recipes/local-business` | **Recipe preview** — localBusiness homepage (not in primary nav or sitemap) |

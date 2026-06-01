@@ -79,6 +79,7 @@ Open each route; expect **HTTP 200** (or valid XML/text for sitemap/robots):
 | Route | OK | Notes |
 | ----- | -- | ----- |
 | `/` | | |
+| `/recipes` | | **Optional** — recipe preview index; browse all six homepage recipes — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | `/recipes/service-business` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | `/recipes/studio-portfolio` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | `/recipes/local-business` | | **Optional** — AtlasFront reference recipe preview only; not required for client forks — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
