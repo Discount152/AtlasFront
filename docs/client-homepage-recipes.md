@@ -4,11 +4,13 @@ Reusable client-facing homepage compositions for AtlasFront client forks.
 
 Related: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 042 — content contract audit + validation strategy; Sprint 041 — adoption guide; Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
+Sprint 043 — recipe preview index at `/recipes`; Sprint 042 — content contract audit + validation strategy; Sprint 041 — adoption guide; Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
 
 ---
 
 ## Preview Routes
+
+**Recipe preview index:** `/recipes` — browse all six homepage recipes, compare rhythms, and open individual preview routes. Framework/reference only; excluded from sitemap and primary nav.
 
 Client homepage recipes can be previewed locally in AtlasFront main:
 
@@ -23,13 +25,14 @@ Client homepage recipes can be previewed locally in AtlasFront main:
 
 | Detail | Value |
 | ------ | ----- |
+| Index route | `/recipes` — `src/app/recipes/page.tsx` + `src/content/pages/recipes-index.content.ts` |
 | Purpose | Framework/reference inspection only |
 | Sitemap | **Excluded** — not in `STATIC_PATHS` in `src/app/sitemap.ts` |
 | Primary nav | **Not linked** — direct URL access only |
 
 These routes are **not** client sites or production homepages. The upstream **`/` homepage remains the framework/reference homepage**.
 
-To view locally: `pnpm dev`, then open e.g. `http://localhost:3000/recipes/service-business`, `http://localhost:3000/recipes/studio-portfolio`, `http://localhost:3000/recipes/local-business`, `http://localhost:3000/recipes/product-brand`, `http://localhost:3000/recipes/landing-page`, or `http://localhost:3000/recipes/personal-brand` (adjust port if needed).
+To view locally: `pnpm dev`, then open `http://localhost:3000/recipes` for the index, or e.g. `http://localhost:3000/recipes/service-business`, `http://localhost:3000/recipes/studio-portfolio`, `http://localhost:3000/recipes/local-business`, `http://localhost:3000/recipes/product-brand`, `http://localhost:3000/recipes/landing-page`, or `http://localhost:3000/recipes/personal-brand` (adjust port if needed).
 
 Client forks use a recipe by importing the component and content into their own `src/app/page.tsx` — see [How to use in a client fork](#how-to-use-in-a-client-fork) below. For **which recipe to choose** and the **manual adoption workflow**, use [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md).
 

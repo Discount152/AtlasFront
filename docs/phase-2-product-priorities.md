@@ -215,6 +215,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Homepage recipe adoption guide** | 4 / 6 | Help forks choose and adopt among six homepage recipes | Docs | Low | **Done (Sprint 041)** |
 | **Recipe content contract audit** | 4 / 6 | Per-recipe content shape reference for forks | Docs | Low | **Done (Sprint 042)** |
 | **Recipe/content validation strategy** | 4 / 6 | Manual validation gates — TypeScript, preview, local QA | Docs | Low | **Done (Sprint 042)** |
+| **Recipe preview index** | 4 / 6 | Browse/compare all six recipe previews from one route | Route + content | Low | **Done (Sprint 043)** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs | Low | **Done (Sprint 037)** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
@@ -224,15 +225,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 043 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 044 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Config-selected homepage recipe strategy** | 6 | Stage D — still deferred until repeated fork evidence; manual adoption today: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md); content contract + validation strategy are prerequisites |
-| **Recipe preview index** | 4 / 6 | Single doc or route index for all recipe previews |
+| **Config-selected homepage recipe strategy** | 6 | Stage D — still deferred until repeated fork evidence; manual adoption today: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md); preview index at `/recipes` |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
+| **Runtime recipe/content validation helpers** | 4 / 6 | Automated mismatch detection — deferred until repeated fork errors |
 
-**Completed:** Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 043 — recipe preview index at `/recipes`. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 
@@ -300,4 +301,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 042.*
+*Phase 2 product priorities version: Sprint 043.*

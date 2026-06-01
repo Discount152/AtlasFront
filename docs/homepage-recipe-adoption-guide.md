@@ -4,7 +4,13 @@ Help developers **choose** and **manually adopt** the right homepage recipe in a
 
 Related: [`client-homepage-recipes.md`](client-homepage-recipes.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`customization-map.md`](customization-map.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
 
-Sprint 042 — validation strategy cross-links; Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
+Sprint 043 — recipe preview index; Sprint 042 — validation strategy cross-links; Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
+
+---
+
+## Browse Before You Choose
+
+Start at **`/recipes`** in AtlasFront main — the recipe preview index lists all six homepage recipes with short descriptions, comparison summary, and links to each preview route. Then return here for selection criteria and manual adoption steps.
 
 ---
 

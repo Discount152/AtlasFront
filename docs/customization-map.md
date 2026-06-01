@@ -32,6 +32,7 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | **productBrand recipe preview** (AtlasFront main only) | `/recipes/product-brand` — inspection route; **not** for client production homepage; **not ecommerce** |
 | **landingPage recipe preview** (AtlasFront main only) | `/recipes/landing-page` — inspection route; **not** for client production homepage; **not marketing automation** |
 | **personalBrand recipe preview** (AtlasFront main only) | `/recipes/personal-brand` — inspection route; **not** for client production homepage; **not blog/newsletter/booking** |
+| **Recipe preview index** (AtlasFront main only) | `/recipes` — browse/compare all six recipe previews; **not** the client-fork homepage |
 | Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to a homepage recipe component — see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
 | Services page framing + hero eyebrow + detail labels | `src/content/pages/services.content.ts` — `eyebrow`, `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
