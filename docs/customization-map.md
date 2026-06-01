@@ -2,7 +2,7 @@
 
 Quick reference: **what to edit** when standing up a new client site from AtlasFront.
 
-For the full manual workflow, see [`client-fork-procedure.md`](client-fork-procedure.md) and [`client-site-setup.md`](client-site-setup.md). For local draft review, see [`local-preview-checklist.md`](local-preview-checklist.md). For homepage/layout strategy, see [`homepage-template-strategy.md`](homepage-template-strategy.md). For Core vs starter boundaries, see [`core-boundary.md`](core-boundary.md) and [`framework-vs-starter.md`](framework-vs-starter.md). For framework change rules, see [`module-governance.md`](module-governance.md) and [`implementation-rules.md`](implementation-rules.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
+For the full manual workflow, see [`client-fork-procedure.md`](client-fork-procedure.md) and [`client-site-setup.md`](client-site-setup.md). For local draft review, see [`local-preview-checklist.md`](local-preview-checklist.md). For homepage/layout strategy, see [`homepage-template-strategy.md`](homepage-template-strategy.md). For **recipe selection and adoption**, see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md). For Core vs starter boundaries, see [`core-boundary.md`](core-boundary.md) and [`framework-vs-starter.md`](framework-vs-starter.md). For framework change rules, see [`module-governance.md`](module-governance.md) and [`implementation-rules.md`](implementation-rules.md). For readiness assessment, see [`template-readiness-audit.md`](template-readiness-audit.md) and [`dry-runs/first-client-site-dry-run.md`](dry-runs/first-client-site-dry-run.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md).
 
 ## Edit this for a new client
 
@@ -20,7 +20,7 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | SEO defaults | `src/config/seo.config.ts` |
 | Feature flags (roadmap copy toggles) | `src/config/features.config.ts` |
 | Homepage copy (framework reference) | `src/content/pages/home.content.ts` |
-| **serviceBusiness recipe copy** | `src/content/pages/service-business-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| **serviceBusiness recipe copy** | `src/content/pages/service-business-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) |
 | **studioPortfolio recipe copy** | `src/content/pages/studio-portfolio-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | **localBusiness recipe copy** | `src/content/pages/local-business-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | **productBrand recipe copy** | `src/content/pages/product-brand-home.content.ts` — omit optional keys to hide sections — see [`client-homepage-recipes.md`](client-homepage-recipes.md); **not ecommerce** |
@@ -32,7 +32,7 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | **productBrand recipe preview** (AtlasFront main only) | `/recipes/product-brand` — inspection route; **not** for client production homepage; **not ecommerce** |
 | **landingPage recipe preview** (AtlasFront main only) | `/recipes/landing-page` — inspection route; **not** for client production homepage; **not marketing automation** |
 | **personalBrand recipe preview** (AtlasFront main only) | `/recipes/personal-brand` — inspection route; **not** for client production homepage; **not blog/newsletter/booking** |
-| Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to a homepage recipe component — see [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| Homepage section composition (order, which sections appear) | `src/app/page.tsx` — **reference homepage today**; client forks may swap to a homepage recipe component — see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | About page copy + hero eyebrow | `src/content/pages/about.content.ts` — `eyebrow`, `title`, `intro`, … |
 | Services page framing + hero eyebrow + detail labels | `src/content/pages/services.content.ts` — `eyebrow`, `detailSectionTitle`, `detailPrimaryCtaLabel`, `detailSecondaryCtaLabel` |
 | Service line items + detail body | `src/content/services/services.content.ts` — `detailBody` per service |
@@ -67,7 +67,7 @@ Sprint 010 fork leaks are **fixed in Core**. Sprint 025 moved remaining page her
 
 Service detail pages (`/services/[slug]`) have no hero eyebrow today.
 
-**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition**. Client forks may replace it with **`serviceBusiness`** (service-led), **`studioPortfolio`** (portfolio-led), **`localBusiness`** (location/contact-forward), **`productBrand`** (product/category/brand-story; **not ecommerce**), **`landingPage`** (single-offer conversion; **not marketing automation**), or **`personalBrand`** (individual/personality-led; **not blog/newsletter/booking**) — import the matching component and customize the corresponding content file ([`client-homepage-recipes.md`](client-homepage-recipes.md)). Do **not** replace `/` in AtlasFront main. `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
+**Homepage composition note:** The upstream homepage in `src/app/page.tsx` is a **framework/reference composition**. Client forks may replace it with a homepage recipe — see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) for selection and manual adoption steps, and [`client-homepage-recipes.md`](client-homepage-recipes.md) for per-recipe sections. Do **not** replace `/` in AtlasFront main. `PlannedModulesSection` remains reference-specific — see [`core-boundary.md`](core-boundary.md).
 
 ## Safe customization areas
 

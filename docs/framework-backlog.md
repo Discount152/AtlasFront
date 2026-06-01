@@ -35,6 +35,7 @@ Framework process docs—**not implementation work**.
 | Product brand homepage recipe (`productBrand`) | done | Fourth client layout recipe — product/category/brand-story; not ecommerce | — | Sprint 038 |
 | Landing page homepage recipe (`landingPage`) | done | Fifth client layout recipe — single-offer conversion; not marketing automation | — | Sprint 039 |
 | Personal brand homepage recipe (`personalBrand`) | done | Sixth client layout recipe — individual/personality-led; not blog/newsletter/booking | — | Sprint 040 |
+| Homepage recipe adoption guide | done | Selection matrix + manual adoption workflow | — | Sprint 041 |
 
 **Before any implementation sprint:** run [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and pick a candidate from **Now** or **Next** below—not an assumed default. See [`phase-2-product-priorities.md`](phase-2-product-priorities.md) for Phase 2 lanes.
 
@@ -71,7 +72,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Product brand homepage recipe | done | Product/catalog-forward — not ecommerce | — | Sprint 038 |
 | Landing page homepage recipe | done | Single-offer conversion — not marketing automation | — | Sprint 039 |
 | Personal brand homepage recipe | done | Individual/personality-led — not blog/newsletter/booking | — | Sprint 040 |
-| Recipe comparison / adoption guide | planned | Help forks choose among six homepage recipes | Sprint decision checklist | Repeated fork confusion choosing recipes |
+| Homepage recipe adoption guide | done | Selection matrix + manual adoption workflow | — | Sprint 041 |
+| Recipe/content validation | planned | Catch recipe/content mismatches in forks | Adoption guide in use | Repeated fork errors |
+| Recipe preview index | planned | Single doc or route index for all previews | Six recipes + adoption guide | Fork onboarding friction |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031–040 | Repeated fork need for config flags |
 | Static visual preset token files | planned | Stage C2 | Manual adoption patterns repeat | 2+ forks same aesthetic |
 | Config-selected visual preset | planned | Stage C3 | Static preset files | Repeated manual application |
@@ -175,4 +178,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 040.*
+*Framework backlog version: Sprint 041.*

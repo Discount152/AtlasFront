@@ -143,6 +143,7 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - Implement fourth client homepage recipe (`productBrand`) — **done Sprint 038**
 - Implement fifth client homepage recipe (`landingPage`) — **done Sprint 039**
 - Implement sixth client homepage recipe (`personalBrand`) — **done Sprint 040** — completes current homepage recipe family
+- Homepage recipe adoption guide — **done Sprint 041** — [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
 - Document modular recipe / feature-slot / visual-preset direction — **done Sprint 029** — [`recipe-variant-strategy.md`](recipe-variant-strategy.md)
 - Keep starter copy honest about 501 contact and placeholder legal
 
@@ -163,12 +164,13 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 - **productBrand homepage recipe** — **done Sprint 038** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - **landingPage homepage recipe** — **done Sprint 039** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
 - **personalBrand homepage recipe** — **done Sprint 040** — [`client-homepage-recipes.md`](client-homepage-recipes.md)
+- **Homepage recipe adoption guide** — **done Sprint 041** — [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) — manual selection + adoption; config-selected switching remains future-only
 - Named visual token preset files (Stage C2 — future)
 - Config-selected recipe + preset (Stage D — future)
 
 **Do not:** Runtime visual switcher, theme marketplace, drag-and-drop builder, or CMS visual editor.
 
-**Completed:** Sprint 040 — `personalBrand` recipe completes six-recipe homepage family. Sprint 039 — `landingPage` recipe. Sprint 038 — `productBrand` recipe. Sprint 036 — `localBusiness` recipe. Sprint 035 — `studioPortfolio` recipe. Sprint 032 — visual preset strategy (C0). Sprint 031 — content-driven slots (B partial). Sprint 029 — variant strategy doc.
+**Completed:** Sprint 041 — homepage recipe adoption guide. Sprint 040 — `personalBrand` recipe completes six-recipe homepage family. Sprint 039 — `landingPage` recipe. Sprint 038 — `productBrand` recipe. Sprint 036 — `localBusiness` recipe. Sprint 035 — `studioPortfolio` recipe. Sprint 032 — visual preset strategy (C0). Sprint 031 — content-driven slots (B partial). Sprint 029 — variant strategy doc.
 
 ---
 
@@ -206,6 +208,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Product brand homepage recipe** | 4 | Product/catalog-forward — not ecommerce | Recipe component + content + preview route | Medium | **Done (Sprint 038)** |
 | **Landing page homepage recipe** | 4 | Single-offer conversion | Recipe component + content + preview route | Medium | **Done (Sprint 039)** |
 | **Personal brand homepage recipe** | 4 | Individual/personality-led — not blog/newsletter/booking | Recipe component + content + preview route | Medium | **Done (Sprint 040)** |
+| **Homepage recipe adoption guide** | 4 / 6 | Help forks choose and adopt among six homepage recipes | Docs | Low | **Done (Sprint 041)** |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs | Low | **Done (Sprint 037)** |
 | Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
@@ -215,15 +218,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 041 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 042 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Recipe comparison / adoption guide** | 4 / 6 | Help forks choose among six homepage recipes |
-| **Config-selected homepage recipe strategy** | 6 | Stage D — after repeated fork need |
+| **Config-selected homepage recipe strategy** | 6 | Stage D — after repeated fork need; manual adoption today: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) |
+| **Recipe/content validation** | 4 / 6 | Catch recipe/content mismatches in forks |
 | **Contact provider selection criteria** | 2 | When first client requires email at launch |
 
-**Completed:** Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 
@@ -291,4 +294,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 040.*
+*Phase 2 product priorities version: Sprint 041.*

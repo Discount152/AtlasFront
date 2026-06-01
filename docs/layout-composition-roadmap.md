@@ -117,6 +117,7 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **3b** | Fourth homepage recipe | **Done** — Sprint 038 — `productBrand` (product/category/brand-story; not ecommerce) |
 | **3c** | Fifth homepage recipe | **Done** — Sprint 039 — `landingPage` (single-offer conversion; not marketing automation) |
 | **3d** | Sixth homepage recipe | **Done** — Sprint 040 — `personalBrand` (individual/personality-led; not blog/newsletter/booking) — completes current recipe family |
+| **3e** | Recipe adoption guide | **Done** — Sprint 041 — [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) — manual selection and fork adoption |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
 
@@ -168,9 +169,9 @@ When implementing Stage 2+:
 
 ## Recommended Next Implementation Candidate
 
-**Recipe comparison / adoption guide** or **config-selected homepage recipe strategy** (not automatic)
+**Next (not automatic):** **config-selected homepage recipe strategy**, **recipe/content validation**, or **contact provider selection criteria** — see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) for manual adoption today.
 
-**Why next:** Six manual homepage recipes now exist (`serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, `personalBrand`). Fork friction may shift from "missing recipe" to "choosing among recipes" or repeated manual `page.tsx` composition.
+**Why next:** Six manual homepage recipes and a manual adoption guide now exist. Fork friction may shift from "choosing among recipes" to repeated manual `page.tsx` composition, content validation gaps, or launch-time contact delivery decisions.
 
 Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond the current six-recipe family.
 
@@ -188,4 +189,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 040.*
+*Layout composition roadmap version: Sprint 041.*

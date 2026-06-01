@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 040 — complete.** Personal brand homepage recipe (`personalBrand`) — preview at `/recipes/personal-brand`. Individual/personality-led rhythm — not blog, newsletter, course, membership, booking, or social automation.
+**Sprint 041 — complete.** Homepage recipe adoption guide — [`docs/homepage-recipe-adoption-guide.md`](docs/homepage-recipe-adoption-guide.md). Six-recipe family complete; manual recipe selection and adoption documented.
+
+**Sprint 040 — shipped earlier:** Personal brand homepage recipe (`personalBrand`) — preview at `/recipes/personal-brand`. Individual/personality-led rhythm — not blog, newsletter, course, membership, booking, or social automation.
 
 **Sprint 039 — shipped earlier:** Landing page homepage recipe (`landingPage`) — preview at `/recipes/landing-page`. Single-offer conversion rhythm — not marketing automation (no analytics, A/B testing, or funnel tooling).
 
@@ -22,7 +24,7 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 **Sprint 032 — shipped earlier:** Visual preset strategy — [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md).
 
-**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Homepage recipe family complete (six recipes).** **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): recipe comparison/adoption guide, config-selected homepage recipe strategy, visual preset files/switching, gallery lightbox, image upload/media pipeline, automated OG, media CMS, motion/interactive sections. **Done Sprint 040:** personal brand homepage recipe (`personalBrand`). **Done Sprint 039:** landing page homepage recipe (`landingPage`). **Done Sprint 038:** product brand homepage recipe (`productBrand`). **Done Sprint 037:** asset starter pack + favicon/OG guidance.
+**Phase 2 focus:** Make AtlasFront repeatable — fork → customize → local preview. **Homepage recipe family complete (six recipes).** **Manual adoption:** [`docs/homepage-recipe-adoption-guide.md`](docs/homepage-recipe-adoption-guide.md). **Future candidates** (not automatic — see [`docs/framework-backlog.md`](docs/framework-backlog.md)): config-selected homepage recipe strategy, recipe/content validation, recipe preview index, visual preset files/switching, gallery lightbox, image upload/media pipeline, automated OG, media CMS, motion/interactive sections. **Done Sprint 041:** homepage recipe adoption guide. **Done Sprint 040:** personal brand homepage recipe (`personalBrand`). **Done Sprint 039:** landing page homepage recipe (`landingPage`). **Done Sprint 038:** product brand homepage recipe (`productBrand`). **Done Sprint 037:** asset starter pack + favicon/OG guidance.
 
 **Repeatability:** **Green** — see [`docs/repeatability-readiness-gate.md`](docs/repeatability-readiness-gate.md). **Fork:** [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md). **Local preview:** [`docs/local-preview-checklist.md`](docs/local-preview-checklist.md). Before public launch: [`docs/client-launch-readiness-checklist.md`](docs/client-launch-readiness-checklist.md).
 
@@ -124,6 +126,7 @@ AtlasFront is a **manual starter**—fork or clone this repo, then replace demo 
 | [`docs/homepage-template-strategy.md`](docs/homepage-template-strategy.md) | Reference vs client homepage boundary; variant concepts |
 | [`docs/layout-composition-roadmap.md`](docs/layout-composition-roadmap.md) | Composition layers and homepage recipe roadmap |
 | [`docs/client-homepage-recipes.md`](docs/client-homepage-recipes.md) | Reusable client homepage recipes (`serviceBusiness`, etc.) |
+| [`docs/homepage-recipe-adoption-guide.md`](docs/homepage-recipe-adoption-guide.md) | **Choose and adopt** a homepage recipe in client forks |
 | [`docs/recipe-variant-strategy.md`](docs/recipe-variant-strategy.md) | Future recipe, feature-slot, and visual preset direction |
 | [`docs/visual-preset-strategy.md`](docs/visual-preset-strategy.md) | Visual preset token contract and adoption stages |
 | [`docs/manual-visual-preset-adoption.md`](docs/manual-visual-preset-adoption.md) | Stage C1 — manual client fork visual workflow |
@@ -225,7 +228,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 | **038**  | Product brand homepage recipe (`productBrand`) + preview route |
 | **039**  | Landing page homepage recipe (`landingPage`) + preview route |
 | **040**  | Personal brand homepage recipe (`personalBrand`) + preview route — completes six-recipe homepage family |
-| **041+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
+| **041**  | Homepage recipe adoption guide — selection matrix + manual adoption workflow |
+| **042+** | Select via sprint decision checklist + [`phase-2-product-priorities.md`](docs/phase-2-product-priorities.md) |
 
 ## Contributing / handoff
 

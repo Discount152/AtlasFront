@@ -2,7 +2,7 @@
 
 Future direction for **modular homepage recipes**, **optional feature slots**, and **visual aesthetic presets**.
 
-Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`customization-map.md`](customization-map.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`customization-map.md`](customization-map.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 029 — **strategy only**; switching systems **not implemented**.
 
@@ -26,7 +26,7 @@ It makes clear:
 - AtlasFront does **not** yet have visual preset switching or a runtime theme switcher.
 - The goal is to avoid every client site looking **structurally and visually identical** while keeping the foundation shared.
 
-Sprint 029 implements **`serviceBusiness` as a manual recipe only** — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Sprint 035 adds **`studioPortfolio`** as a second manual recipe. Sprint 036 adds **`localBusiness`** as a third manual recipe. Sprint 038 adds **`productBrand`** as a fourth manual recipe — product/category/brand-story; **not ecommerce**. Sprint 039 adds **`landingPage`** as a fifth manual recipe — single-offer conversion; **not marketing automation**. Sprint 040 adds **`personalBrand`** as a sixth manual recipe — individual/personality-led; **not blog/newsletter/booking**.
+Sprint 029 implements **`serviceBusiness` as a manual recipe only** — see [`client-homepage-recipes.md`](client-homepage-recipes.md). Sprint 035 adds **`studioPortfolio`** as a second manual recipe. Sprint 036 adds **`localBusiness`** as a third manual recipe. Sprint 038 adds **`productBrand`** as a fourth manual recipe — product/category/brand-story; **not ecommerce**. Sprint 039 adds **`landingPage`** as a fifth manual recipe — single-offer conversion; **not marketing automation**. Sprint 040 adds **`personalBrand`** as a sixth manual recipe — individual/personality-led; **not blog/newsletter/booking**. Sprint 041 adds **[`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)** — manual selection and adoption workflow; **precursor to Stage D**, not config-selected switching.
 
 ---
 
@@ -132,10 +132,10 @@ This would live in `src/config/` **only after** recipes and presets are implemen
 
 | Stage | Name | Status |
 | ----- | ---- | ------ |
-| **A** | Manual recipes | **Current** — components + content; client fork swaps `page.tsx` |
+| **A** | Manual recipes | **Current** — components + content; client fork swaps `page.tsx`; see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) |
 | **B** | Optional section props / content-driven slot omission | **Started** — Sprint 031 — `serviceBusiness`; Sprint 035 — `studioPortfolio`; Sprint 036 — `localBusiness`; Sprint 038 — `productBrand`; Sprint 039 — `landingPage`; Sprint 040 — `personalBrand` |
 | **C** | Visual token presets | **C0 started** — Sprint 032 — [`visual-preset-strategy.md`](visual-preset-strategy.md); switching **not implemented** |
-| **D** | Config-selected recipe + preset | **Future** — `homepage.recipe` + `visualPreset` in config |
+| **D** | Config-selected recipe + preset | **Future** — `homepage.recipe` + `visualPreset` in config; manual adoption guide is the Stage D precursor |
 | **E** | Generator / CLI | **Deferred** — scaffold after manual path is boring |
 
 Stages **B–D** require evidence from client forks. Stage **E** remains deferred per [`package-extraction-notes.md`](package-extraction-notes.md).
@@ -179,6 +179,7 @@ When implementing Stages B–D:
 | Content-driven optional feature slots (`productBrand`) | **Yes** — Sprint 038 — no global switcher |
 | Content-driven optional feature slots (`landingPage`) | **Yes** — Sprint 039 — no global switcher |
 | Content-driven optional feature slots (`personalBrand`) | **Yes** — Sprint 040 — no global switcher |
+| Homepage recipe adoption guide | **Yes** — Sprint 041 — [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) — manual Stage D precursor |
 | Feature-slot config switching | **No** — Stage B partial only |
 | Visual preset switching | **No** — future Stage C; strategy Sprint 032 |
 | Config-selected recipe | **No** — future Stage D |
@@ -202,4 +203,4 @@ Revisit this doc before:
 
 ---
 
-*Recipe variant strategy version: Sprint 040.*
+*Recipe variant strategy version: Sprint 041.*
