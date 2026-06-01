@@ -2,7 +2,7 @@
 
 Tracks how AtlasFront evolves from **one reference homepage composition** toward **multiple reusable layout recipes**.
 
-Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`feature-module-contract.md`](feature-module-contract.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md).
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`feature-module-contract.md`](feature-module-contract.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md).
 
 Sprint 028 — roadmap only; **no recipes implemented**.
 
@@ -118,6 +118,8 @@ Based on `src/app/page.tsx` and [`public-usage-matrix.md`](public-usage-matrix.m
 | **3c** | Fifth homepage recipe | **Done** — Sprint 039 — `landingPage` (single-offer conversion; not marketing automation) |
 | **3d** | Sixth homepage recipe | **Done** — Sprint 040 — `personalBrand` (individual/personality-led; not blog/newsletter/booking) — completes current recipe family |
 | **3e** | Recipe adoption guide | **Done** — Sprint 041 — [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) — manual selection and fork adoption |
+| **3f** | Recipe content contract audit | **Done** — Sprint 042 — [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md) — per-recipe content shape audit |
+| **3g** | Recipe/content validation strategy | **Done** — Sprint 042 — [`recipe-validation-strategy.md`](recipe-validation-strategy.md) — manual TypeScript/preview/local QA gates; no runtime helpers yet |
 | **4** | Config-selectable recipes | **Future** — only after repeated manual recipe pain |
 | **5** | Generator / CLI integration | **Deferred** |
 
@@ -169,9 +171,9 @@ When implementing Stage 2+:
 
 ## Recommended Next Implementation Candidate
 
-**Next (not automatic):** **config-selected homepage recipe strategy**, **recipe/content validation**, or **contact provider selection criteria** — see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) for manual adoption today.
+**Next (not automatic):** **config-selected homepage recipe strategy**, **recipe preview index**, or **contact provider selection criteria** — see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) for manual adoption today; [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md) and [`recipe-validation-strategy.md`](recipe-validation-strategy.md) for content contract and manual validation gates.
 
-**Why next:** Six manual homepage recipes and a manual adoption guide now exist. Fork friction may shift from "choosing among recipes" to repeated manual `page.tsx` composition, content validation gaps, or launch-time contact delivery decisions.
+**Why next:** Six manual homepage recipes, a manual adoption guide, and a documented content contract + validation strategy now exist. Fork friction may shift from "choosing among recipes" to repeated manual `page.tsx` composition, config-selected switching need, or launch-time contact delivery decisions.
 
 Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond the current six-recipe family.
 
@@ -189,4 +191,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 041.*
+*Layout composition roadmap version: Sprint 042.*

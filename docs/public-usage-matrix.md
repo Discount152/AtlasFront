@@ -68,6 +68,8 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | Token change safety gate | Docs | Guidance / safety | Yes, in client forks | [`token-change-safety-gate.md`](token-change-safety-gate.md) | Before/after token edits; not runtime API |
 | Theme token audit | Docs | Documentation | Reference | [`theme-token-audit.md`](theme-token-audit.md) | Token surface snapshot |
 | Homepage recipe adoption guide | Docs | Workflow guidance | Yes, in client forks | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Manual recipe selection/adoption; not runtime API |
+| Recipe content contract audit | Docs | Guidance / contract | Yes, in client forks | [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md) | Per-recipe content shape reference; not runtime API |
+| Recipe/content validation strategy | Docs | Guidance / strategy | Yes, in client forks | [`recipe-validation-strategy.md`](recipe-validation-strategy.md) | Manual TypeScript/preview/local QA gates; not runtime API |
 | Asset starter pack | Docs | Guidance / checklist | Yes, in client forks | [`asset-starter-pack.md`](asset-starter-pack.md) | Client asset intake; not runtime API |
 | Social preview and favicon guide | Docs | Guidance / checklist | Yes, in client forks | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | Favicon/OG readiness; not runtime API |
 | Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
@@ -143,4 +145,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 041.*
+*Matrix version: Sprint 042.*
