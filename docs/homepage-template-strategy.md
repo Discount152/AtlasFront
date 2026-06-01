@@ -186,7 +186,7 @@ Client forks that need a different homepage **today** may use the **`serviceBusi
 | Sixth client recipe (`personalBrand`) | **Implemented Sprint 040** — manual recipe; individual/personality-led; preview at `/recipes/personal-brand`; **not blog/newsletter/booking** |
 | Feature-slot switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage B |
 | Visual preset switching | **No** — future; see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) Stage C; C2 preset files deferred |
-| Next implementation candidate | **Recipe comparison/adoption guide** or **config-selected recipe strategy** (not automatic) |
+| Next implementation candidate | **Config-selected recipe strategy** or **recipe/content validation** (not automatic) — manual adoption: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) |
 
 ---
 
@@ -202,4 +202,4 @@ Revisit this doc:
 
 ---
 
-*Homepage template strategy version: Sprint 040.*
+*Homepage template strategy version: Sprint 041.*

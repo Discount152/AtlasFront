@@ -67,6 +67,7 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | Visual QA checklist | Docs | Guidance / safety | Yes, in client forks | [`visual-qa-checklist.md`](visual-qa-checklist.md) | Post token/visual change review; not runtime API |
 | Token change safety gate | Docs | Guidance / safety | Yes, in client forks | [`token-change-safety-gate.md`](token-change-safety-gate.md) | Before/after token edits; not runtime API |
 | Theme token audit | Docs | Documentation | Reference | [`theme-token-audit.md`](theme-token-audit.md) | Token surface snapshot |
+| Homepage recipe adoption guide | Docs | Workflow guidance | Yes, in client forks | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Manual recipe selection/adoption; not runtime API |
 | Asset starter pack | Docs | Guidance / checklist | Yes, in client forks | [`asset-starter-pack.md`](asset-starter-pack.md) | Client asset intake; not runtime API |
 | Social preview and favicon guide | Docs | Guidance / checklist | Yes, in client forks | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | Favicon/OG readiness; not runtime API |
 | Config-selected homepage recipe | — | Future-Only | No, future-only | not implemented | `homepage.recipe` config — Stage D |
@@ -142,4 +143,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 040.*
+*Matrix version: Sprint 041.*

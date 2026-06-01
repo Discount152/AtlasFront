@@ -2,9 +2,9 @@
 
 Reusable client-facing homepage compositions for AtlasFront client forks.
 
-Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
+Related: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
+Sprint 041 — adoption guide; Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
 
 ---
 
@@ -31,7 +31,7 @@ These routes are **not** client sites or production homepages. The upstream **`/
 
 To view locally: `pnpm dev`, then open e.g. `http://localhost:3000/recipes/service-business`, `http://localhost:3000/recipes/studio-portfolio`, `http://localhost:3000/recipes/local-business`, `http://localhost:3000/recipes/product-brand`, `http://localhost:3000/recipes/landing-page`, or `http://localhost:3000/recipes/personal-brand` (adjust port if needed).
 
-Client forks use a recipe by importing the component and content into their own `src/app/page.tsx` — see [How to use in a client fork](#how-to-use-in-a-client-fork) below.
+Client forks use a recipe by importing the component and content into their own `src/app/page.tsx` — see [How to use in a client fork](#how-to-use-in-a-client-fork) below. For **which recipe to choose** and the **manual adoption workflow**, use [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md).
 
 ---
 
@@ -661,7 +661,6 @@ Choose **serviceBusiness** when the client homepage should lead with services an
 
 | Recipe | Notes |
 | ------ | ----- |
-| **Recipe comparison / adoption guide** | Help forks choose among six homepage recipes |
 | **Visual presets** | Token/aesthetic bundles — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md); C2 preset files deferred |
 | **Feature-slot controls** | Optional section toggles within recipes |
 | **Config-selected recipe switch** | `homepage.recipe` in config — Stage D |
@@ -682,4 +681,4 @@ Revisit when:
 
 ---
 
-*Client homepage recipes version: Sprint 040.*
+*Client homepage recipes version: Sprint 041.*

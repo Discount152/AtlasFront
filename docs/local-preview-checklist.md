@@ -2,7 +2,7 @@
 
 Determines whether a customized **AtlasFront client copy** is ready to be opened locally and reviewed as a **draft**.
 
-Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
+Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
 Sprint 027 — local review gate (not public launch).
 
@@ -139,7 +139,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | ---- | -- |
 | Site name correct (header, metadata, footer) | |
 | Location / service area correct where applicable | |
-| Homepage recipe selection — reference homepage vs `serviceBusiness` vs `studioPortfolio` vs `localBusiness` vs `productBrand` vs `landingPage` vs `personalBrand` recipe | | See [`client-homepage-recipes.md`](client-homepage-recipes.md) |
+| Homepage recipe selection — reference homepage vs client recipe | | See [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) and [`client-homepage-recipes.md`](client-homepage-recipes.md) |
 | Homepage recipe omitted sections — intentional? | | Optional slots are content-driven; confirm missing bands are deliberate, not accidental |
 | Homepage is client-specific — no obvious starter/demo copy | |
 | Homepage layout — does it still look too much like the **reference** homepage (module roadmap, framework principles rhythm)? | If yes for draft: acceptable or backlog layout recipe? — see [`homepage-template-strategy.md`](homepage-template-strategy.md) |
@@ -259,4 +259,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 040.*
+*Local preview checklist version: Sprint 041.*

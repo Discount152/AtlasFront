@@ -195,7 +195,7 @@ Recommended sequence:
 2. **Navigation / footer** — `navigation.config.ts`, `footer.config.ts`
 3. **SEO / metadata defaults** — `seo.config.ts`, `.env.local` → `NEXT_PUBLIC_SITE_URL`
 4. **Homepage content** — `src/content/pages/home.content.ts`
-5. **Homepage composition** — if the client needs a client-facing homepage instead of the framework reference, choose **`serviceBusiness`** (service-led), **`studioPortfolio`** (visual/portfolio-led), **`localBusiness`** (location/contact-forward), **`productBrand`** (product/category/brand-story — not ecommerce), **`landingPage`** (single-offer conversion — not marketing automation), or **`personalBrand`** (individual/personality-led — not blog/newsletter/booking) in the client copy's `src/app/page.tsx` ([`client-homepage-recipes.md`](client-homepage-recipes.md)); customize the matching content file. Preview recipes in AtlasFront main at `/recipes/service-business`, `/recipes/studio-portfolio`, `/recipes/local-business`, `/recipes/product-brand`, `/recipes/landing-page`, or `/recipes/personal-brand` before adopting. Document whether further changes are one-off or a reusable recipe candidate.
+5. **Homepage composition** — if the client needs a client-facing homepage instead of the framework reference, use [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) for **selection and manual adoption** among **`serviceBusiness`** (service-led), **`studioPortfolio`** (visual/portfolio-led), **`localBusiness`** (location/contact-forward), **`productBrand`** (product/category/brand-story — not ecommerce), **`landingPage`** (single-offer conversion — not marketing automation), or **`personalBrand`** (individual/personality-led — not blog/newsletter/booking) in the client copy's `src/app/page.tsx` ([`client-homepage-recipes.md`](client-homepage-recipes.md)); customize the matching content file. Preview recipes in AtlasFront main at `/recipes/service-business`, `/recipes/studio-portfolio`, `/recipes/local-business`, `/recipes/product-brand`, `/recipes/landing-page`, or `/recipes/personal-brand` before adopting. Document whether further changes are one-off or a reusable recipe candidate.
 6. **Core pages** — about, services page framing, contact copy
 7. **Service records** — `src/content/services/services.content.ts` (slugs drive `/services/[slug]`)
 8. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/`
@@ -269,4 +269,4 @@ For **public launch**, continue to [`client-launch-readiness-checklist.md`](clie
 
 ---
 
-*Client fork procedure version: Sprint 040.*
+*Client fork procedure version: Sprint 041.*
