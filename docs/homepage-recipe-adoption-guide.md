@@ -2,9 +2,9 @@
 
 Help developers **choose** and **manually adopt** the right homepage recipe in an AtlasFront client fork.
 
-Related: [`client-homepage-recipes.md`](client-homepage-recipes.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`customization-map.md`](customization-map.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
+Related: [`client-homepage-recipes.md`](client-homepage-recipes.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`customization-map.md`](customization-map.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
 
-Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
+Sprint 042 — validation strategy cross-links; Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
 
 ---
 
@@ -130,15 +130,19 @@ pnpm typecheck
 pnpm build
 ```
 
-### 10. Run local preview
+### 10. Validate recipe content
+
+Confirm the matching `*-home.content.ts` satisfies the recipe content contract — see [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md). Run manual validation gates: **`pnpm typecheck`** (TypeScript contract), preview route inspection in AtlasFront main, and local QA per [`recipe-validation-strategy.md`](recipe-validation-strategy.md). No runtime validation helpers exist yet.
+
+### 11. Run local preview
 
 Complete [`local-preview-checklist.md`](local-preview-checklist.md). Confirm the client homepage is intentionally recipe-based, not accidentally still reference/demo copy.
 
-### 11. Run visual QA
+### 12. Run visual QA
 
 After token or visual changes, run [`visual-qa-checklist.md`](visual-qa-checklist.md) and [`token-change-safety-gate.md`](token-change-safety-gate.md).
 
-### 12. Record adoption
+### 13. Record adoption
 
 Fill in the [Homepage Recipe Adoption Report](#homepage-recipe-adoption-report-template) in client fork notes or handoff doc.
 
@@ -154,6 +158,8 @@ Copy into client fork notes:
 | Preview route checked in AtlasFront main | | |
 | Client `src/app/page.tsx` intentionally uses recipe (not reference homepage) | | |
 | Matching `*-home.content.ts` customized | | |
+| Recipe content contract validated ([`recipe-content-contract-audit.md`](recipe-content-contract-audit.md)) | | |
+| Manual validation gates passed — TypeScript, preview, local QA ([`recipe-validation-strategy.md`](recipe-validation-strategy.md)) | | |
 | Generic placeholders removed or explicitly documented as pending | | |
 | Optional slots intentionally omitted or filled | | |
 | Assets reviewed ([`asset-starter-pack.md`](asset-starter-pack.md)) | | |
@@ -182,13 +188,13 @@ Manual adoption is the correct default today. Consider **backlog candidates** (f
 | Pain point | Possible future response |
 | ---------- | ------------------------ |
 | Repeated manual route swaps across many forks | Config-selected recipe switching (Stage D) |
-| Repeated recipe/content mismatch errors | Recipe/content validation tooling |
+| Repeated recipe/content mismatch errors | Runtime validation helpers (strategy documented Sprint 042 — [`recipe-validation-strategy.md`](recipe-validation-strategy.md)) |
 | Repeated confusion about which recipe to use | Recipe preview index or generator hints |
 | Repeated need to toggle sections through config | Optional feature-slot config (Stage B+) |
 | Repeated need to combine recipes | New composed recipe or documented hybrid pattern |
 | Repeated need to select recipe + visual preset together | Config-selected recipe + preset (Stage D) |
 
-These may justify future **config-selected recipe switching**, a **recipe registry**, **recipe/content validation**, or **generator/CLI** work — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) and [`framework-backlog.md`](framework-backlog.md). **None of that is implemented in Sprint 041.**
+These may justify future **config-selected recipe switching**, a **recipe registry**, **runtime validation helpers**, or **generator/CLI** work — see [`recipe-variant-strategy.md`](recipe-variant-strategy.md) and [`framework-backlog.md`](framework-backlog.md). **Recipe/content validation strategy is documented Sprint 042** — manual gates only; runtime helpers not implemented.
 
 ---
 
@@ -284,4 +290,4 @@ For recipe API details and per-recipe sections, continue to use [`client-homepag
 
 ---
 
-*Homepage recipe adoption guide version: Sprint 041.*
+*Homepage recipe adoption guide version: Sprint 042.*

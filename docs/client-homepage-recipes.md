@@ -2,9 +2,9 @@
 
 Reusable client-facing homepage compositions for AtlasFront client forks.
 
-Related: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
+Related: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 041 — adoption guide; Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
+Sprint 042 — content contract audit + validation strategy; Sprint 041 — adoption guide; Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
 
 ---
 
@@ -46,6 +46,7 @@ It makes clear:
 - The upstream **`/` homepage remains the framework/reference homepage** — not replaced by client recipes.
 - Client forks may **swap** `src/app/page.tsx` to use a recipe when appropriate.
 - Future **feature-slot** and **visual preset** direction is documented in [`recipe-variant-strategy.md`](recipe-variant-strategy.md) — **not implemented yet**.
+- Recipe **content contracts** and **validation gates** are documented in [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md) and [`recipe-validation-strategy.md`](recipe-validation-strategy.md) — manual TypeScript, preview, and local QA today; no runtime validation helpers yet.
 
 ---
 
@@ -681,4 +682,4 @@ Revisit when:
 
 ---
 
-*Client homepage recipes version: Sprint 041.*
+*Client homepage recipes version: Sprint 042.*
