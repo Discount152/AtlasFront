@@ -2,6 +2,8 @@
 
 Recenters **AtlasFront** default work after the HI Seas Lures feasibility proof (Sprints 048–053, frozen Sprint 053).
 
+**Current status (Sprint 058):** HI Seas client copy is **frozen** — not active rebuild. Road Repave Audit **execution** is **gated** (Sprint 055). For live navigation and next-work selection, use [`start-here.md`](start-here.md) and [`core-backlog-review.md`](core-backlog-review.md) — this doc retains Sprint 054 evaluation context.
+
 Related: [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md), [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md), [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md).
 
 Sprint 054 — docs/roadmap only.
@@ -131,18 +133,14 @@ Safe **AtlasFront main** candidates (select via [`sprint-decision-checklist.md`]
 
 ## Recommended Next Direction
 
-**Sprint 055 complete** — see [`road-repave-decision-gate.md`](road-repave-decision-gate.md). **Next (056+):**
+**Historical (Sprint 054).** For current next-work guidance after Sprints 055–058:
 
-**Alternatives (equal merit):**
+- [`start-here.md`](start-here.md) — task routing and gated work
+- [`core-backlog-review.md`](core-backlog-review.md) — Sprint 057 backlog review
+- [`documentation-pruning-report.md`](documentation-pruning-report.md) — Sprint 058 source-of-truth map
+- [`framework-backlog.md`](framework-backlog.md) — backlog status
 
-- Framework docs consolidation sprint (workflow index, kickoff overlap)
-- New real client intake when a business is ready (not HI Seas default)
-- Pick next item from Core [`framework-backlog.md`](framework-backlog.md) (e.g. contact workflow docs-only pass)
-
-**Not recommended as default:**
-
-- HI Seas product detail / cart / Stripe / builder / admin
-- Road Repave Audit **execution** without authorization above
+**Still not default:** HI Seas full rebuild; Road Repave **execution** without authorization ([`road-repave-decision-gate.md`](road-repave-decision-gate.md)).
 
 ---
 

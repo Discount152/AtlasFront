@@ -33,6 +33,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`implementation-rules.md`](implementation-rules.md) | Implementation boundaries |
 | [`framework-backlog.md`](framework-backlog.md) | Backlog status |
 | [`core-backlog-review.md`](core-backlog-review.md) | Backlog review + next sprint recommendation |
+| [`documentation-pruning-report.md`](documentation-pruning-report.md) | Source-of-truth map; Sprint 058 pruning record |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
@@ -170,9 +171,10 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 
 When adding a **durable** workflow or reference doc under `docs/`:
 
-1. Add a row to the appropriate section in this map.
-2. Link from [`start-here.md`](start-here.md) if it is a common entry path.
-3. Update [`framework-backlog.md`](framework-backlog.md) if it changes backlog status.
+1. Check [`documentation-pruning-report.md`](documentation-pruning-report.md) — update an existing source-of-truth doc instead of duplicating guidance when possible.
+2. Add a row to the appropriate section in this map.
+3. Link from [`start-here.md`](start-here.md) if it is a common entry path.
+4. Update [`framework-backlog.md`](framework-backlog.md) if it changes backlog status.
 
 Ephemeral sprint reports in client forks do not require map updates unless promoted to AtlasFront evidence docs under `docs/client-kickoffs/`.
 

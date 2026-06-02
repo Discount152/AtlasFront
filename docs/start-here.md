@@ -2,7 +2,7 @@
 
 **First document** to read when opening AtlasFront — for developers and contributors.
 
-Full map: [`documentation-map.md`](documentation-map.md). Repo overview: [`../README.md`](../README.md).
+Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth ownership: [`documentation-pruning-report.md`](documentation-pruning-report.md). Repo overview: [`../README.md`](../README.md).
 
 ---
 
@@ -139,4 +139,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 056 — documentation entry point. Behavior unchanged in Core.*
+*Sprint 058 — entry point updated with pruning source-of-truth map. Behavior unchanged in Core.*

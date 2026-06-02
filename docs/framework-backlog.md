@@ -2,7 +2,7 @@
 
 Structured backlog for **AtlasFront framework/library** work. **Not implemented here**—tracking only.
 
-Related: [`core-backlog-review.md`](core-backlog-review.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
+Related: [`documentation-pruning-report.md`](documentation-pruning-report.md), [`core-backlog-review.md`](core-backlog-review.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 **Status key:** `done` | `active` | `planned` | `deferred` | `blocked`
 
@@ -71,9 +71,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Road Repave Audit decision gate | done | Go/no-go: **keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Audit execution deferred | Sprint 055 |
 | Docs start-here + documentation map | done | Entry points — [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | — | Sprint 056 |
 | Core backlog review | done | Next-work selection — [`core-backlog-review.md`](core-backlog-review.md) | — | Sprint 057 |
-| Framework docs pruning pass | planned | **Recommended Sprint 058** — dedup after map + backlog review | — | Sprint 058 candidate |
+| Framework docs pruning pass | done | Source-of-truth map — [`documentation-pruning-report.md`](documentation-pruning-report.md) | — | Sprint 058 |
+| Manual workflow polish | planned | **Recommended Sprint 059** — recipe/visual/contact checklist refinement | — | Sprint 059 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
-| Manual workflow refinements | planned | Recipe/visual/contact doc polish from fork learnings | — | Backlog |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
 | First full real client (new intake) | planned | Launch-ready client when business ready | Not HI Seas by default | Business decision |
@@ -207,4 +207,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 057. Next recommended: Sprint 058 — Framework Docs Pruning Pass — see [`core-backlog-review.md`](core-backlog-review.md).*
+*Framework backlog version: Sprint 058. Next recommended: Sprint 059 — Manual Workflow Polish — see [`documentation-pruning-report.md`](documentation-pruning-report.md).*
