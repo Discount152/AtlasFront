@@ -2,6 +2,8 @@
 
 Defines AtlasFront’s next product-building priorities after Phase 1 foundation work and repeatability validation.
 
+**Doc entry points:** [`start-here.md`](start-here.md) · [`documentation-map.md`](documentation-map.md)
+
 Related: [`project-direction.md`](project-direction.md), [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md).
 
 Sprint 026 — product direction reset after informal repeatability validation.
@@ -244,7 +246,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **HI Seas full V1 rebuild** | deferred | Frozen — explicit reauthorization only |
 | **Contact provider implementation** | 2 | HI Seas V1 uses **outcome 2** (alternate path); provider sprint optional |
 
-**Completed:** Sprint 055 — Road Repave decision gate (keep gated). Sprint 054 — post-HI Seas recenter. Sprint 053 — HI Seas freeze. Sprint 052 (HI Seas) — static catalog + `/shop`. Sprint 051 (HI Seas) — content/config/asset baseline. Sprint 050 — HI Seas fork bootstrap. Sprint 049 — HI Seas V1 scope reconciliation. Sprint 048 — HI Seas Lures real client intake. Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 056 — start-here + documentation map. Sprint 055 — Road Repave decision gate (keep gated). Sprint 054 — post-HI Seas recenter. Sprint 053 — HI Seas freeze. Sprint 052 (HI Seas) — static catalog + `/shop`. Sprint 051 (HI Seas) — content/config/asset baseline. Sprint 050 — HI Seas fork bootstrap. Sprint 049 — HI Seas V1 scope reconciliation. Sprint 048 — HI Seas Lures real client intake. Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 

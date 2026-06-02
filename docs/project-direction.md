@@ -1,5 +1,7 @@
 # AtlasFront Project Direction
 
+**Navigation:** [`start-here.md`](start-here.md) · [`documentation-map.md`](documentation-map.md)
+
 ## Purpose
 
 AtlasFront is currently being built as a clean, modular, reusable website framework/library for modern business websites.

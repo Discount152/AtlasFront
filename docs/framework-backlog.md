@@ -70,8 +70,13 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Post-HI Seas roadmap recenter | done | Lessons + default framework path — [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Repave not executed | Sprint 054 |
 | HI Seas full V1 rebuild (cart/Stripe/builder/admin) | deferred | Historical plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Explicit reauthorization only | Gated |
 | Road Repave Audit decision gate | done | Go/no-go: **keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Audit execution deferred | Sprint 055 |
+| Docs start-here + documentation map | done | Entry points — [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | — | Sprint 056 |
+| Core backlog review | planned | Reconcile backlog vs roadmap after doc map | — | Backlog |
+| Framework docs pruning pass | planned | Optional dedup after map | — | Backlog |
+| Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
+| Manual workflow refinements | planned | Recipe/visual/contact doc polish from fork learnings | — | Backlog |
+| Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | planned | Foundation hardening — `phase-2-road-repave-audit.md` | Per decision gate triggers or explicit user auth | Not now |
-| Framework docs consolidation | planned | Reduce workflow duplicate guidance | Optional | Backlog |
 | First full real client (new intake) | planned | Launch-ready client when business ready | Not HI Seas by default | Business decision |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |

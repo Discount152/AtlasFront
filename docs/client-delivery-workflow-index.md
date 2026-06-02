@@ -2,6 +2,8 @@
 
 **Ordered map** through AtlasFront’s client-delivery documentation — start here when you are building a **real client site**, not browsing framework internals.
 
+**Also see:** [`start-here.md`](start-here.md) (global entry) · [`documentation-map.md`](documentation-map.md)
+
 Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`project-direction.md`](project-direction.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`framework-backlog.md`](framework-backlog.md).
 
 Sprint 046 — navigation index only; does not replace detailed checklists.
