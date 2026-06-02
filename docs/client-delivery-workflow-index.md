@@ -30,8 +30,10 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`project-direction.md`](project-direction.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
-| **Outcome** | Decide whether this project should use AtlasFront; capture intake; document kickoff decision summary; resolve **stop conditions** before fork |
+| **Docs** | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (**run first** for real clients), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`project-direction.md`](project-direction.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
+| **Outcome** | Pass readiness gate (Ready / Ready With Known Limitations); decide project fit; capture intake; resolve **stop conditions** before fork |
+
+**After first real client fork:** schedule [`road-repave-audit-plan.md`](road-repave-audit-plan.md) before Stage D automation.
 
 ---
 
@@ -116,7 +118,8 @@ Make clear:
 Minimum doc chain for a first real client fork:
 
 ```txt
-real-client-kickoff-packet.md
+first-real-client-readiness-gate.md
+  → real-client-kickoff-packet.md
   → client-fork-procedure.md
   → homepage-recipe-adoption-guide.md
   → customization-map.md
@@ -126,6 +129,7 @@ real-client-kickoff-packet.md
   → visual-qa-checklist.md (if tokens/visuals changed)
   → client-launch-readiness-checklist.md
   → deployment-runbook.md
+  → (after first real fork) road-repave-audit-plan.md → future phase-2-road-repave-audit.md
 ```
 
 ---
@@ -237,4 +241,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 046.*
+*Client delivery workflow index version: Sprint 047.*

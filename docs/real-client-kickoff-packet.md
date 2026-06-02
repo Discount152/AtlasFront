@@ -2,13 +2,15 @@
 
 Use **before** starting a **real** AtlasFront client fork — when a business has committed to a site and you are about to copy AtlasFront into a client-specific workspace.
 
-Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`asset-starter-pack.md`](asset-starter-pack.md).
+Related: [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`asset-starter-pack.md`](asset-starter-pack.md).
 
 Sprint 046 — **workflow guidance only**; not a fake-client dry run, not a generator, not contact implementation.
 
 ---
 
 ## Purpose
+
+**Prerequisite for real clients:** Pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (AtlasFront workflow ready — not per-client content).
 
 This packet answers: **“Should we take this project, and what do we need before forking AtlasFront?”**
 

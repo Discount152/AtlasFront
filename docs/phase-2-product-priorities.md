@@ -85,9 +85,11 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 **Also in place:** fork procedure, local preview, launch readiness, intake packet, recipe adoption dry run.
 
-**Next (not automatic):** **First real client fork** — use kickoff + index; capture evidence for backlog.
+**Next (not automatic):** **First real client fork** — pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md); use kickoff + index; capture evidence.
 
-**Do not:** Create generator/CLI until repeated fork friction is documented.
+**Then:** [**Road Repave Audit**](road-repave-audit-plan.md) — after first real fork, **before** config-selected switching, validation helpers, generator, package extraction.
+
+**Do not:** Run repave audit or build generator/CLI before first real client evidence.
 
 ---
 
@@ -223,6 +225,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | Contact delivery launch decision gate | 2 | When stub vs alternate path vs implementation | Docs | Low | **Done (Sprint 045)** — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
 | Real client kickoff packet | 1 / 6 | Pre-fork intake and stop conditions | Docs | Low | **Done (Sprint 046)** — [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) |
 | Client delivery workflow index | 1 / 6 | Ordered map through Phase 2 client docs | Docs | Low | **Done (Sprint 046)** — [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) |
+| First real client readiness gate | 1 / 6 | Gate before first real fork | Docs | Low | **Done (Sprint 047)** — [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **Ready With Known Limitations** |
+| Road Repave Audit plan | 1 / 6 | Placement after first real fork | Docs | Low | **Done (Sprint 047)** — [`road-repave-audit-plan.md`](road-repave-audit-plan.md) — execution deferred |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
 | Public usage matrix maintenance pass | 5 | Keep reuse rules accurate after any Core touch | Docs audit | Low | After Core changes |
 
@@ -230,16 +234,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 047 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 048 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **First real client fork** | 1 / 6 | Use [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md); capture evidence |
-| **Contact provider implementation** | 2 | Only when launch gate outcome 3 + real client need |
-| **Post-launch maintenance checklist** | 6 | After first real fork ships |
-| **Config-selected homepage recipe strategy** | 6 | Still deferred |
+| **First real client fork** | 1 / 6 | Requires actual client; readiness gate **Ready With Known Limitations** |
+| **Road Repave Audit execution** | 1 / 6 | Only after first real client fork report |
+| **Contact provider implementation** | 2 | Launch gate outcome 3 + real client need |
 
-**Completed:** Sprint 046 — real client kickoff packet + workflow index. Sprint 045 — contact selection criteria + launch gate. Sprint 044 — recipe adoption dry run. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 047 — first real client readiness gate + Road Repave Audit placement. Sprint 046 — kickoff + workflow index. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 
@@ -307,4 +310,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 046.*
+*Phase 2 product priorities version: Sprint 047.*
