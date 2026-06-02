@@ -81,7 +81,8 @@ This includes:
 | First real client fork bootstrap | HI Seas sibling copy + productBrand at `/` | **Ready (fork)** | [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md) | Sprint 050 |
 | HI Seas content/config/asset baseline | Client identity + honest V1 copy | **Ready (client baseline)** | [`client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](client-kickoffs/hi-seas-lures-content-config-asset-baseline.md) | Sprint 051 |
 | HI Seas static catalog /shop | Client-owned catalog preview | **Ready (shop preview)** | [`client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](client-kickoffs/hi-seas-lures-catalog-static-storefront.md) | Sprint 052 |
-| HI Seas feasibility freeze | Real fork proof; rebuild paused before creep | **Ready (frozen proof)** | [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | Sprint 053 — not active rebuild |
+| HI Seas feasibility freeze | Real fork proof; rebuild paused before creep | **Ready (frozen proof)** | [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | Sprint 053 |
+| Post-HI Seas lessons + roadmap recenter | Framework default restored; repave gated | **Ready (recenter)** | [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Sprint 054 |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

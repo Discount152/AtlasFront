@@ -66,8 +66,13 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | First **real** client fork (not dry run) | done | HI Seas bootstrap — [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md) | — | Sprint 050 |
 | HI Seas content/config/asset baseline | done | Client copy Sprint 051 — [`client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](client-kickoffs/hi-seas-lures-content-config-asset-baseline.md) | — | Sprint 051 |
 | HI Seas static catalog + /shop | done | Client copy Sprint 052 — [`client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](client-kickoffs/hi-seas-lures-catalog-static-storefront.md) | Frozen Sprint 053 | Sprint 052 |
-| HI Seas feasibility freeze | done | Fork paused as proof — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | Full rebuild gated — explicit reauthorization only | Sprint 053 |
-| HI Seas full V1 rebuild (cart/Stripe/builder/admin) | deferred | Historical plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | **Not automatic** after freeze | Gated |
+| HI Seas feasibility freeze | done | Fork paused as proof — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | — | Sprint 053 |
+| Post-HI Seas roadmap recenter | done | Lessons + default framework path — [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Repave not executed | Sprint 054 |
+| HI Seas full V1 rebuild (cart/Stripe/builder/admin) | deferred | Historical plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Explicit reauthorization only | Gated |
+| Road Repave Audit execution | planned | Foundation hardening — `phase-2-road-repave-audit.md` | **Gated** — see Sprint 054 decision; user auth or 2nd fork friction | Not triggered by HI Seas alone |
+| Road Repave Audit decision gate | planned | Go/no-go memo without running audit | After Sprint 054 recenter | Sprint 055 candidate |
+| Framework docs consolidation | planned | Reduce workflow duplicate guidance | Optional | Backlog |
+| First full real client (new intake) | planned | Launch-ready client when business ready | Not HI Seas by default | Business decision |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
