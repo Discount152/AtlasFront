@@ -1,0 +1,192 @@
+# Documentation Map
+
+Grouped index of AtlasFront documentation. **Start with** [`start-here.md`](start-here.md).
+
+Sprint 056 — navigation map; update when adding durable workflow docs.
+
+---
+
+## Purpose
+
+AtlasFront has many focused docs. This map groups them by purpose and labels **active workflow**, **evidence/history**, and **future/gated** so contributors do not treat frozen or historical docs as automatic next steps.
+
+---
+
+## 1. Start / Direction
+
+| Doc | Role |
+| --- | ---- |
+| [`start-here.md`](start-here.md) | **Primary entry** — task routing |
+| [`../README.md`](../README.md) | Repo status, install, commands |
+| [`project-direction.md`](project-direction.md) | Strategic direction |
+| [`framework-roadmap.md`](framework-roadmap.md) | Phases and tracks |
+| [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Lane priorities |
+| [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) | Post-HI Seas default path |
+
+---
+
+## 2. Governance / Sprint Control
+
+| Doc | Role |
+| --- | ---- |
+| [`sprint-decision-checklist.md`](sprint-decision-checklist.md) | Before every sprint |
+| [`implementation-rules.md`](implementation-rules.md) | Implementation boundaries |
+| [`framework-backlog.md`](framework-backlog.md) | Backlog status |
+| [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
+| [`module-governance.md`](module-governance.md) | Module promotion rules |
+
+---
+
+## 3. Core / API / Architecture
+
+| Doc | Role |
+| --- | ---- |
+| [`core-boundary.md`](core-boundary.md) | Core vs feature vs starter |
+| [`core-api.md`](core-api.md) | Core API overview |
+| [`core-api-stability-review.md`](core-api-stability-review.md) | Stability review |
+| [`public-usage-matrix.md`](public-usage-matrix.md) | Reuse guidance |
+| [`package-extraction-notes.md`](package-extraction-notes.md) | Future extraction |
+| [`architecture.md`](architecture.md) | Architecture overview |
+| [`development-standards.md`](development-standards.md) | Dev standards |
+| [`framework-vs-starter.md`](framework-vs-starter.md) | Product vs reference |
+| [`content-architecture.md`](content-architecture.md) | Content layout |
+| [`design-system.md`](design-system.md) | Design system |
+
+---
+
+## 4. Homepage Recipes / Layout
+
+| Doc | Role |
+| --- | ---- |
+| [`client-homepage-recipes.md`](client-homepage-recipes.md) | Recipe catalog |
+| [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Manual adoption |
+| [`homepage-template-strategy.md`](homepage-template-strategy.md) | Template strategy |
+| [`layout-composition-roadmap.md`](layout-composition-roadmap.md) | Layout roadmap |
+| [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md) | Content contracts |
+| [`recipe-validation-strategy.md`](recipe-validation-strategy.md) | Validation approach |
+| [`recipe-variant-strategy.md`](recipe-variant-strategy.md) | Variants / slots |
+
+Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
+
+---
+
+## 5. Client Delivery Workflow
+
+| Doc | Role |
+| --- | ---- |
+| [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Pre-fork gate |
+| [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | Kickoff |
+| [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Ordered workflow |
+| [`client-fork-procedure.md`](client-fork-procedure.md) | Create client copy |
+| [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
+| [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
+| [`customization-map.md`](customization-map.md) | What to edit |
+| [`local-preview-checklist.md`](local-preview-checklist.md) | Local preview |
+| [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) | Launch |
+| [`first-deploy-checklist.md`](first-deploy-checklist.md) | Deploy |
+| [`deployment-runbook.md`](deployment-runbook.md) | Deployment |
+| [`qa-checklist.md`](qa-checklist.md) | QA |
+
+---
+
+## 6. Assets / Visual / Theme
+
+| Doc | Role |
+| --- | ---- |
+| [`asset-starter-pack.md`](asset-starter-pack.md) | Asset baseline |
+| [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | OG / favicon |
+| [`assets-and-media.md`](assets-and-media.md) | Media conventions |
+| [`visual-preset-strategy.md`](visual-preset-strategy.md) | Preset strategy (C0) |
+| [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | Manual presets (C1) |
+| [`visual-qa-checklist.md`](visual-qa-checklist.md) | Visual QA |
+| [`token-change-safety-gate.md`](token-change-safety-gate.md) | Token safety |
+| [`theme-token-audit.md`](theme-token-audit.md) | Token audit |
+
+---
+
+## 7. Contact Delivery
+
+| Doc | Role |
+| --- | ---- |
+| [`contact-provider-contract.md`](contact-provider-contract.md) | API contract |
+| [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | Provider choice |
+| [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | When to implement |
+
+---
+
+## 8. Feature Modules
+
+| Doc | Role |
+| --- | ---- |
+| [`feature-module-contract.md`](feature-module-contract.md) | Module contract |
+| [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) | Maturity audit |
+| [`module-maturity-checklist.md`](module-maturity-checklist.md) | Checklist |
+| [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) | Content boundaries |
+| [`module-roadmap.md`](module-roadmap.md) | Module roadmap |
+
+---
+
+## 9. Repeatability / Evidence / Dry Runs
+
+| Location | Role |
+| -------- | ---- |
+| [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Repeatability gate |
+| [`dry-runs/`](dry-runs/) | Controlled validations (scratch / fictional) |
+| [`client-kickoffs/`](client-kickoffs/) | **Real client evidence** (HI Seas chain) |
+
+**HI Seas evidence** (frozen — not active work):
+
+- `hi-seas-lures-kickoff.md` through `hi-seas-lures-feasibility-freeze.md`
+- Sibling implementation: `../hi-seas-lures-atlasfront` (outside this repo)
+
+---
+
+## 10. Road Repave / Future Gates
+
+| Doc | Role |
+| --- | ---- |
+| [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit plan (future execution) |
+| [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | **Keep gated** (Sprint 055) |
+| [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) | Recenter after HI Seas |
+
+**Not present until audit runs:** `phase-2-road-repave-audit.md`
+
+---
+
+## Active vs Evidence vs Future-Only
+
+| Label | Meaning | Examples |
+| ----- | ------- | -------- |
+| **Active workflow** | Use for ongoing AtlasFront/client work | `start-here`, `client-fork-procedure`, `homepage-recipe-adoption-guide`, `sprint-decision-checklist` |
+| **Evidence / history** | Record of what happened; not an execution queue | `client-kickoffs/*`, `dry-runs/*`, `hi-seas-lures-v1-scope-plan` (frozen historical plan) |
+| **Future / gated** | Do not implement without authorization | `road-repave-audit-plan` execution, Stage D items, HI Seas full rebuild, provider SDKs |
+
+**contributor rule:** If a doc says **frozen**, **deferred**, **planned**, or **keep gated** — do not treat it as the next implementation sprint.
+
+---
+
+## Maintenance Rule
+
+When adding a **durable** workflow or reference doc under `docs/`:
+
+1. Add a row to the appropriate section in this map.
+2. Link from [`start-here.md`](start-here.md) if it is a common entry path.
+3. Update [`framework-backlog.md`](framework-backlog.md) if it changes backlog status.
+
+Ephemeral sprint reports in client forks do not require map updates unless promoted to AtlasFront evidence docs under `docs/client-kickoffs/`.
+
+---
+
+## Other Useful Docs
+
+| Doc | Role |
+| --- | ---- |
+| [`engineering-workflow.md`](engineering-workflow.md) | engineering/contributor workflow |
+| [`business-workflow.md`](business-workflow.md) | Business context |
+| [`phase-1-exit-review.md`](phase-1-exit-review.md) | Phase 1 exit |
+| [`starter-readiness-checklist.md`](starter-readiness-checklist.md) | Starter readiness |
+| [`template-readiness-audit.md`](template-readiness-audit.md) | Template audit |
+
+---
+
+*Sprint 056 — documentation map.*

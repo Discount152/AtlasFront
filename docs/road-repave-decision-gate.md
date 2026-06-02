@@ -2,7 +2,7 @@
 
 Formal **go/no-go** for the [Road Repave Audit](road-repave-audit-plan.md) — **not** the audit itself.
 
-Related: [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`framework-backlog.md`](framework-backlog.md).
+Related: [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md), [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`framework-backlog.md`](framework-backlog.md).
 
 Sprint 055 — decision only. **No source changes.** **No** `docs/phase-2-road-repave-audit.md` in this sprint.
 

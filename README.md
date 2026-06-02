@@ -2,9 +2,20 @@
 
 AtlasFront is a reusable **Next.js framework/library** for premium service-business websites—not a demo site product. It layers opinionated architecture, semantic theming, and TypeScript-first content so client projects start fast without becoming one-off chaos.
 
+## Start here (docs)
+
+**Preferred entry points** for humans and contributors:
+
+- **[`docs/start-here.md`](docs/start-here.md)** — what AtlasFront is, current status, task routing, gated work
+- **[`docs/documentation-map.md`](docs/documentation-map.md)** — full doc index by category (active vs evidence vs gated)
+
+HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave Audit is **gated** — latest decision: [`docs/road-repave-decision-gate.md`](docs/road-repave-decision-gate.md).
+
 ## Current status
 
-**Sprint 055 — complete.** Road Repave Audit **decision gate** — [`docs/road-repave-decision-gate.md`](docs/road-repave-decision-gate.md). **Decision: keep gated — do not run audit now.** Plan: [`docs/road-repave-audit-plan.md`](docs/road-repave-audit-plan.md). Audit execution remains deferred until triggers or explicit authorization.
+**Sprint 056 — complete.** Documentation entry points — [`docs/start-here.md`](docs/start-here.md), [`docs/documentation-map.md`](docs/documentation-map.md).
+
+**Sprint 055 — shipped earlier:** Road Repave decision gate — **keep gated** — [`docs/road-repave-decision-gate.md`](docs/road-repave-decision-gate.md).
 
 **Sprint 054 — shipped earlier:** Post-HI Seas recenter — [`docs/post-hi-seas-roadmap-recenter.md`](docs/post-hi-seas-roadmap-recenter.md).
 

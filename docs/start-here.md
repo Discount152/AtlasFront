@@ -1,0 +1,141 @@
+# Start Here
+
+**First document** to read when opening AtlasFront — for developers and contributors.
+
+Full map: [`documentation-map.md`](documentation-map.md). Repo overview: [`../README.md`](../README.md).
+
+---
+
+## Purpose
+
+| Fact | Detail |
+| ---- | ------ |
+| **Product** | **AtlasFront** — reusable Next.js framework/library |
+| **Not the product** | The starter/reference site at `/` (framework demo vehicle) |
+| **Default workspace** | `Frameworks/AtlasFront` (this repo) |
+| **HI Seas Lures** | **Frozen** feasibility proof in sibling `hi-seas-lures-atlasfront` — **not** active rebuild |
+| **Road Repave Audit** | **Gated** — do not run now — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) |
+| **Stage D automation** | Deferred (config switching, runtime validation, presets, extraction, CLI) |
+
+---
+
+## Current Project Status
+
+- **Phase 2:** Make AtlasFront repeatable for real client delivery
+- **Six homepage recipes** complete with preview index at `/recipes`
+- **Manual recipe adoption** documented — no config-selected switching yet
+- **Real client workflow** docs in place (kickoff, fork, preview, launch)
+- **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
+- **Road Repave:** Sprint 055 decision — **keep gated**
+- **Contact:** 501 stub; provider not selected
+- **Build health:** `pnpm lint`, `typecheck`, `build` expected to pass on `main`
+
+---
+
+## Start Here By Task
+
+### I am reviewing project direction
+
+- [`project-direction.md`](project-direction.md)
+- [`framework-roadmap.md`](framework-roadmap.md)
+- [`phase-2-product-priorities.md`](phase-2-product-priorities.md)
+- [`framework-backlog.md`](framework-backlog.md)
+- [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) — default work after HI Seas freeze
+
+### I am planning the next sprint
+
+- [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
+- [`implementation-rules.md`](implementation-rules.md)
+- [`framework-backlog.md`](framework-backlog.md)
+- [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — before Stage D work
+
+### I am starting a client project
+
+1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md)
+2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)
+3. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)
+4. [`client-fork-procedure.md`](client-fork-procedure.md)
+5. [`local-preview-checklist.md`](local-preview-checklist.md) → [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
+
+**Do not** default to HI Seas unless explicitly reauthorized.
+
+### I am choosing a homepage recipe
+
+- Browse **`/recipes`** in this repo (framework reference only)
+- [`client-homepage-recipes.md`](client-homepage-recipes.md)
+- [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
+- [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md)
+- [`recipe-validation-strategy.md`](recipe-validation-strategy.md)
+
+Adopt in **client fork** — do not replace AtlasFront main `/`.
+
+### I am handling visual direction
+
+- [`visual-preset-strategy.md`](visual-preset-strategy.md)
+- [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md)
+- [`visual-qa-checklist.md`](visual-qa-checklist.md)
+- [`token-change-safety-gate.md`](token-change-safety-gate.md)
+- [`theme-token-audit.md`](theme-token-audit.md)
+
+### I am handling assets
+
+- [`asset-starter-pack.md`](asset-starter-pack.md)
+- [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
+- [`assets-and-media.md`](assets-and-media.md)
+
+### I am handling contact delivery
+
+- [`contact-provider-contract.md`](contact-provider-contract.md)
+- [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md)
+- [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md)
+
+AtlasFront main: **501 stub** until provider sprint in client fork when required.
+
+### I am reviewing HI Seas
+
+- [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) — **read first**
+- [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md)
+- [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md)
+
+**Do not continue HI Seas implementation** unless the user explicitly reauthorizes full rebuild. Client code lives in `hi-seas-lures-atlasfront`, not this repo.
+
+### I am considering Road Repave
+
+- [`road-repave-audit-plan.md`](road-repave-audit-plan.md) — what the audit is
+- [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **current decision: keep gated**
+
+The audit is **not** active. Do not create `phase-2-road-repave-audit.md` or run repave without authorization.
+
+---
+
+## Current Gated Work
+
+Do not start without explicit sprint authorization and gate checks:
+
+| Item | Gate doc |
+| ---- | -------- |
+| Road Repave Audit **execution** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) |
+| Config-selected recipe switching | Repave + repeated fork friction |
+| Runtime validation helpers | Repave + validation strategy |
+| Static visual preset token files | Repave + manual preset evidence |
+| Contact provider implementation | Launch gate + provider choice |
+| Package extraction | Repave + 2–3 forks |
+| Generator / CLI | Repave + documented pain |
+| CMS / admin / auth / ecommerce in Core | Module governance |
+| Motion / interactive sections | Repeated client need |
+| **HI Seas full rebuild** | [`hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) |
+
+---
+
+## Before Starting Any Sprint
+
+- [ ] Read [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
+- [ ] Confirm workspace is **AtlasFront main** (unless user names a client fork + authorization)
+- [ ] Classify work: framework / Core / client fork / evidence-only / future-only
+- [ ] If Stage D: check [`road-repave-decision-gate.md`](road-repave-decision-gate.md)
+- [ ] Do not treat frozen HI Seas as the active target
+- [ ] Run `pnpm lint`, `pnpm typecheck`, `pnpm build` when code changes occur
+
+---
+
+*Sprint 056 — documentation entry point. Behavior unchanged in Core.*

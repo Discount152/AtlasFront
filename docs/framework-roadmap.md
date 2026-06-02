@@ -2,6 +2,8 @@
 
 Roadmap for **AtlasFront as a reusable framework/library**—not for starter website polish.
 
+**Navigation:** [`start-here.md`](start-here.md) · [`documentation-map.md`](documentation-map.md)
+
 Related: [`project-direction.md`](project-direction.md), [`phase-1-exit-review.md`](phase-1-exit-review.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 ---

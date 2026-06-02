@@ -84,6 +84,7 @@ This includes:
 | HI Seas feasibility freeze | Real fork proof; rebuild paused before creep | **Ready (frozen proof)** | [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | Sprint 053 |
 | Post-HI Seas lessons + roadmap recenter | Framework default restored; repave gated | **Ready (recenter)** | [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Sprint 054 |
 | Road Repave Audit decision gate | Formal go/no-go; audit not run | **Ready (gated)** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Sprint 055 — **keep gated** |
+| Documentation start-here + map | Doc navigation for contributors/developers | **Ready** | [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | Sprint 056 |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |
