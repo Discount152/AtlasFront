@@ -2,7 +2,9 @@
 
 Defines AtlasFront’s **contact submission boundary** and future **provider adapter** shape. **No provider is implemented** in the starter/reference repo.
 
-Related: [`feature-module-contract.md`](feature-module-contract.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-site-setup.md`](client-site-setup.md).
+Related: [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-site-setup.md`](client-site-setup.md).
+
+Sprint 045 — selection criteria + launch gate docs added; this file remains the **provider-neutral API/adapter contract**.
 
 ---
 
@@ -189,18 +191,13 @@ All error bodies include `ok: false`, `code`, `message`.
 
 ## Provider candidates (high level)
 
-**No provider selected yet** (Sprint 020 decision).
+**No provider selected yet.**
 
-| Provider | Strength | Tradeoff | Lock-in risk |
-| -------- | -------- | -------- | ------------ |
-| **Resend** | Simple HTTP API, good DX for Next.js | Vendor-specific API | Medium |
-| **Postmark** | Transactional email focus, deliverability | Vendor-specific API | Medium |
-| **SendGrid** | Broad features, scale | Heavier surface area | Medium |
-| **SMTP / Nodemailer** | Generic, self-hosted friendly | Ops burden, deliverability | Lower API lock-in, infra coupling |
+Full comparison and decision criteria: [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md). Launch timing: [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
 
 Selection should happen when:
 
-- A **real client launch** requires working contact, or
+- A **real client launch** requires working contact (launch gate outcome 3), or
 - Product explicitly schedules a provider implementation sprint after [`sprint-decision-checklist.md`](sprint-decision-checklist.md) green-light.
 
 ---
@@ -265,4 +262,4 @@ Revisit this document:
 
 ---
 
-*Contract version: Sprint 020. Provider: not selected. Delivery: not implemented.*
+*Contract version: Sprint 045. Provider: not selected. Delivery: not implemented.*

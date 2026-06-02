@@ -54,7 +54,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Gallery image pattern (`src` + `<Image>`) | done | Level 2 components + type | — | Sprint 016 |
 | Gallery feature component (`GalleryGrid` / `GalleryCard`) | done | Route uses feature UI | — | Sprint 016 |
 | Contact provider adapter decision | done | Contract documented; provider not selected | Real delivery sprint | Client launch or explicit provider sprint |
-| Contact provider implementation | deferred | Contract only (Sprint 020) | Provider selection + checklist | First client requires email |
+| Contact provider selection criteria | done | How to choose provider — [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | — | Sprint 045 |
+| Contact delivery launch decision gate | done | When stub vs implementation required — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | — | Sprint 045 |
+| Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
 | Header/footer prop-injection refactor | done | Components no longer import `@/config/` | — | Sprint 018 |
@@ -183,4 +185,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 044.*
+*Framework backlog version: Sprint 045.*

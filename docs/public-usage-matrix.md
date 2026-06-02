@@ -104,6 +104,8 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `Testimonial` type | testimonials | Feature-Owned | Yes, feature-owned | types | |
 | `TeamMember` type | team | Feature-Owned | Yes, feature-owned | types | |
 | `ContactPageModel` type | contact | Feature-Owned | Yes, feature-owned | types | Explicit; content `satisfies` — see [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) |
+| Contact provider selection criteria | Docs | Guidance / decision | Yes, in client forks | [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | How to choose provider; not runtime API |
+| Contact delivery launch decision gate | Docs | Guidance / decision | Yes, in client forks | [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | When stub vs alternate path vs implementation required |
 | Real contact delivery | — | Future-Only | No, future-only | not implemented | See [`contact-provider-contract.md`](contact-provider-contract.md) |
 | CMS / admin / auth | — | Future-Only | No, future-only | not implemented | |
 | Ecommerce / booking / dashboard | — | Future-Only | No, future-only | not implemented | |
