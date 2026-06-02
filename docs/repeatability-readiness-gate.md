@@ -2,7 +2,7 @@
 
 Checklist gate for using AtlasFront as the basis for a **client site** or **repeatable delivery workflow**.
 
-Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`phase-1-exit-review.md`](phase-1-exit-review.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`phase-1-exit-review.md`](phase-1-exit-review.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`customization-map.md`](customization-map.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 Sprint 046 — real-client kickoff packet + workflow index — [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). Sprint 024 — gate validated via controlled fork dry run — [`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md).
 
@@ -75,6 +75,8 @@ This includes:
 | Client site setup docs exist | Step-by-step manual path | **Ready** | [`client-site-setup.md`](client-site-setup.md) | No CLI |
 | Real client kickoff packet exists | Pre-fork intake + stop conditions | **Ready** | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | Sprint 046 |
 | Client delivery workflow index exists | Ordered client-delivery doc map | **Ready** | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Sprint 046 |
+| First real client readiness gate exists | Pre-fork gate for real projects | **Ready** | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Sprint 047 — Ready With Known Limitations |
+| Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |
 | Deployment runbook exists | Env, hosting, post-deploy | **Ready** | [`deployment-runbook.md`](deployment-runbook.md) | — |

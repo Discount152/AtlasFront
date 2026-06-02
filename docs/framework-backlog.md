@@ -58,7 +58,10 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Contact delivery launch decision gate | done | When stub vs implementation required — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | — | Sprint 045 |
 | Real client kickoff packet | done | Pre-fork intake + decisions — [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | — | Sprint 046 |
 | Client delivery workflow index | done | Ordered client-delivery doc map — [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | — | Sprint 046 |
-| First **real** client fork (not dry run) | planned | Validate workflow in production | Kickoff + index Sprint 046 | Business decision |
+| First real client readiness gate | done | Gate before first real fork — [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | — | Sprint 047 |
+| Road Repave Audit plan | done | Placement + triggers — [`road-repave-audit-plan.md`](road-repave-audit-plan.md); **audit not executed** | First real client fork evidence | Sprint 047 |
+| Road Repave Audit execution | planned | Foundation hardening pass — output `phase-2-road-repave-audit.md` | After first real client fork | Repave plan Sprint 047 |
+| First **real** client fork (not dry run) | planned | Validate workflow in production; capture friction | Readiness gate Sprint 047; kickoff + index Sprint 046 | **Actual client** — business decision |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
@@ -84,12 +87,12 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Recipe/content validation strategy | done | Manual validation gates — no runtime helpers yet | — | Sprint 042 |
 | Recipe preview index | done | Browse all previews at `/recipes` | — | Sprint 043 |
 | Recipe adoption dry run | done | Manual serviceBusiness adoption validated — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md) | — | Sprint 044 |
-| Runtime recipe/content validation helpers | planned | Automated mismatch detection in forks | Validation strategy documented Sprint 042 | Repeated fork errors despite manual gates |
+| Runtime recipe/content validation helpers | planned | Automated mismatch detection in forks | Road Repave Audit; validation strategy Sprint 042 | Repeated fork errors despite manual gates |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031–040 | Repeated fork need for config flags |
 | Static visual preset token files | planned | Stage C2 | Manual adoption patterns repeat | 2+ forks same aesthetic |
 | Config-selected visual preset | planned | Stage C3 | Static preset files | Repeated manual application |
 | Contrast/accessibility review pass | planned | Before C2 preset files | Manual adoption in use | Preset file sprint |
-| Config-selected homepage recipe strategy | planned | Stage D — repeatability | Template registry design | 2+ forks with similar composition edits |
+| Config-selected homepage recipe strategy | planned | Stage D — repeatability | Road Repave Audit + 2+ forks with similar composition edits | After repave audit; repeated friction |
 | Image upload / media pipeline | planned | Client asset workflow | Not automatic | Repeated fork need |
 | Gallery lightbox / filters | planned | Gallery module maturity | Image pattern stable | Client portfolio need |
 | Automated OG image generation | planned | Social preview automation | Not automatic | Design/marketing workflow |
@@ -111,7 +114,7 @@ After Now items or when a **client launch** forces priority.
 | Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
 | Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
 | Favicon/OG asset baseline in starter | deferred | Guidance docs exist Sprint 037 | Client supplies files | Client fork launch |
-| First **real** client fork (not dry run) | planned | Validate repeatability in prod | Client commitment + repeatability gate | Business decision; see [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
+| First **real** client fork (not dry run) | planned | Validate repeatability in prod | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md); then Road Repave Audit | **Actual client** — business decision |
 | Versioning / changelog basics | planned | Multi-fork maintenance | Release process | 2+ active client forks |
 | Service detail rich body fields | deferred | Optional long copy per service | Type design | Content-heavy client |
 | Team photo fields on `TeamMember` | deferred | No asset pattern yet | Asset conventions | Client headshots supplied |
@@ -188,4 +191,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 046.*
+*Framework backlog version: Sprint 047.*

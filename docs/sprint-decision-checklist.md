@@ -2,7 +2,7 @@
 
 Use **before writing or starting** a future AtlasFront engineering sprint prompt.
 
-Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
 ---
 
@@ -31,6 +31,7 @@ Answer before green-lighting:
 6. **Does this add dependencies?** (If yes, justify in sprint packet.)
 7. **Does this introduce provider lock-in?** (If yes, is provider chosen?)
 8. **Does this move us toward or away from the roadmap?** (See [`framework-roadmap.md`](framework-roadmap.md), [`project-direction.md`](project-direction.md).)
+9. **Does this sprint run before or after the planned [Road Repave Audit](road-repave-audit-plan.md)?** Config-selected recipe switching, runtime validation helpers, static visual preset files, package extraction, generator/CLI, and CMS/admin work should generally run **after** the repave audit (which follows the **first real client fork**), unless the sprint is docs-only placement or the audit is explicitly skipped with written rationale.
 
 ---
 

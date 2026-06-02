@@ -141,11 +141,14 @@ Sprint 015 audit complete — see [`feature-module-maturity-audit.md`](feature-m
 
 ### Track C — Repeatability
 
-- Manual client fork process ([`client-site-setup.md`](client-site-setup.md))
+- Manual client fork process ([`client-site-setup.md`](client-site-setup.md), [`client-fork-procedure.md`](client-fork-procedure.md))
+- Real client workflow — kickoff + index (Sprint 046); readiness gate (Sprint 047)
 - Setup + deploy checklists (009)
-- Dry-run validation (008, 010)
+- Dry-run validation (008, 010, 044 recipe adoption)
 - **Starter freeze policy** (Sprint 014)
-- Future generator criteria (document only)
+- **First real client fork** — next execution (gated: actual client + [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md))
+- **Road Repave Audit** — **future** Phase 2 foundation hardening — **after** first real client fork, **before** Stage D automation — see [`road-repave-audit-plan.md`](road-repave-audit-plan.md) — **not complete, not active**
+- Future generator criteria (document only — **after** repave audit)
 
 ### Track D — Launch readiness (client-facing, not framework-only)
 
@@ -155,11 +158,15 @@ Sprint 015 audit complete — see [`feature-module-maturity-audit.md`](feature-m
 - Legal replacement workflow
 - Production deployment checklist ([`first-deploy-checklist.md`](first-deploy-checklist.md))
 
-### Track E — Future growth
+### Track E — Future growth (after Road Repave Audit)
 
+- Config-selected homepage recipe switching (Stage D)
+- Runtime recipe/content validation helpers
+- Static visual preset token files
+- Package extraction / monorepo
+- Generator / CLI
 - CMS adapters
 - Admin / backoffice, auth, booking, ecommerce, analytics
-- Package extraction / monorepo
 - Maintenance systems
 - AI-assisted workflows (Phase 4)
 
@@ -213,4 +220,4 @@ Provider **implementation** (Resend, SendGrid, SMTP, etc.) remains deferred unti
 
 ---
 
-*Framework roadmap version: Sprint 026.*
+*Framework roadmap version: Sprint 047.*
