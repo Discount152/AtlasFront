@@ -2,7 +2,7 @@
 
 Decide whether a **client fork** can launch with the current **501 contact stub**, an **alternate contact path**, or must schedule **real provider implementation** first.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-fork-procedure.md`](client-fork-procedure.md).
+Related: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-fork-procedure.md`](client-fork-procedure.md).
 
 Sprint 045 — **decision gate only**; no `/api/contact` or `ContactForm` changes.
 
@@ -28,6 +28,15 @@ AtlasFront ships a contact form and API route that **validate** submissions but 
 
 **Stop** public launch on Outcome **3** until provider work completes in the client fork. **Do not** implement provider delivery in AtlasFront main by default.
 
+### Source of truth
+
+| Need | Doc |
+| ---- | --- |
+| API / 501 / adapter boundary | [`contact-provider-contract.md`](contact-provider-contract.md) |
+| **This gate** — Outcomes 1 / 2 / 3 | This file |
+| Provider choice (Outcome 3 only) | [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) |
+| Sprint 063 alignment evidence | [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
+
 ---
 
 ## Decision Outcomes
@@ -49,7 +58,12 @@ Pick **one** primary outcome and document it in the client fork report.
 - [`local-preview-checklist.md`](local-preview-checklist.md) contact stub check passes
 - Launch checklist records **Yellow** limitation if public site still shows the form
 
-**Not acceptable for:** Public launch where marketing promises “message us via the form and we’ll reply.”
+**Not acceptable for:**
+
+- Public launch where marketing promises “message us via the form and we’ll reply.”
+- Any live site where visitors reasonably expect the built-in form to deliver to an inbox.
+
+Outcome **1** is **not** “acceptable for every public launch” — use Outcome **2** (alternate path) or **3** (provider) when the form is visible on a production site without honest limitation copy.
 
 ---
 
@@ -171,4 +185,4 @@ Valid `POST /api/contact` with `name`, `email`, `message` → **501** `CONTACT_D
 
 ---
 
-*Contact delivery launch decision gate version: Sprint 045.*
+*Contact delivery launch decision gate version: Sprint 063 (launch boundary polish).*

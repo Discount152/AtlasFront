@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 062 — complete.** Feature module maturity sync — [`docs/feature-module-maturity-sync-report.md`](docs/feature-module-maturity-sync-report.md). **Next recommended:** Sprint 063 — Contact Module Launch Boundary Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 063 — complete.** Contact launch boundary polish — [`docs/contact-launch-boundary-polish-report.md`](docs/contact-launch-boundary-polish-report.md). **Next recommended:** Sprint 064 — Gallery Optional Image / Asset Workflow Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 062 — shipped earlier:** Feature module maturity sync — [`docs/feature-module-maturity-sync-report.md`](docs/feature-module-maturity-sync-report.md).
 
 **Sprint 061 — local cleanup (no commit):** Removed uncommitted HI Seas `/examples` artifacts; tree restored to `72d2435`.
 

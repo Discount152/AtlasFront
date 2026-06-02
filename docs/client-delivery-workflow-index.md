@@ -104,8 +104,8 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
-| **Outcome** | Documented outcome: **stub honest** / **alternate contact path** / **real provider implementation** (latter blocks launch until implementation sprint) |
+| **Docs** | [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (Outcomes 1/2/3), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md); selection criteria **only if Outcome 3** |
+| **Outcome** | Documented outcome: **1 stub honest** / **2 alternate contact path** / **3 real provider** (blocks public launch until implementation sprint in **client fork**) |
 
 **Not automatic:** provider implementation in AtlasFront main.
 

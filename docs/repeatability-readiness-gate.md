@@ -89,7 +89,8 @@ This includes:
 | Documentation pruning pass | Source-of-truth map; stale workflow language corrected | **Ready** | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Sprint 058 |
 | Manual workflow polish | Stop/continue cues; client stage order | **Ready** | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 |
 | Core API / public usage matrix sync | Core API + matrix aligned to HEAD source | **Ready** | [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) | Sprint 060 |
-| Feature module maturity sync | Six modules; levels 2–3 confirmed at HEAD | **Ready** | [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) | Sprint 062 — recommends Sprint 063 contact polish |
+| Feature module maturity sync | Six modules; levels 2–3 confirmed at HEAD | **Ready** | [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) | Sprint 062 |
+| Contact launch boundary polish | Outcomes 1/2/3 aligned; 501 stub documented | **Ready** | [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) | Sprint 063 — recommends Sprint 064 gallery polish |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

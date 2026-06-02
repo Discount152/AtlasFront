@@ -166,7 +166,7 @@ Core (ui/, lib/)
 
 **API:** Posts to Core route `src/app/api/contact/route.ts` (501 stub).
 
-**Provider boundary (Sprint 020):** Contact is the reference feature module for a future **provider adapter** seam—UI and form stay provider-agnostic; delivery belongs behind `/api/contact` + swappable adapter. See [`contact-provider-contract.md`](contact-provider-contract.md).
+**Provider boundary (Sprint 020):** Contact is the reference feature module for a future **provider adapter** seam—UI and form stay provider-agnostic; delivery belongs behind `/api/contact` + swappable adapter. Launch outcomes: [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md). Sprint 063 evidence: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md). API contract: [`contact-provider-contract.md`](contact-provider-contract.md).
 
 **Future:** Provider adapter in API route or feature service layer—form contract stays props-driven.
 

@@ -67,7 +67,7 @@ Complete **in AtlasFront main** before creating a client copy:
 | 7 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) passed (**Ready** or **Ready With Known Limitations**) |
 | 8 | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) completed; stop conditions cleared |
 | 9 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
-| 10 | Contact delivery expectations clarified — complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview; provider **not** required until Outcome 3 at launch) |
+| 10 | Contact delivery expectations clarified — record Outcome **1 / 2 / 3** via [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview; provider **not** required until Outcome 3 at launch) — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
 | 11 | Legal copy responsibility clarified (client/legal replaces placeholders) |
 | 12 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)) |
 | 13 | Deployment target known or explicitly deferred |
@@ -258,7 +258,7 @@ Is the change reusable for future AtlasFront client projects?
 | New prop on shared section component | Framework change |
 | Copy edit in `src/content/` | Client customization |
 | New route in `src/app/` | Framework or scope change — justify |
-| Provider SDK in client copy only | **Avoid** — use contact provider sprint in main |
+| Provider SDK in client copy only | **Client fork** — contact delivery implementation sprint per [`contact-provider-contract.md`](contact-provider-contract.md); do not add to AtlasFront main unless governed port |
 | Theme tokens in `globals.css` | Client customization (client copy) |
 
 Use [`module-governance.md`](module-governance.md) and [`sprint-decision-checklist.md`](sprint-decision-checklist.md) before porting client hacks back to AtlasFront main.

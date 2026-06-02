@@ -73,7 +73,15 @@ Follow [`asset-starter-pack.md`](asset-starter-pack.md) (collection and placemen
 
 ### Contact
 
-Complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) first (stub / alternate path / real provider). If provider required, use [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) before implementation.
+Complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) first (stub / alternate path / real provider). Evidence: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md). If provider required, use [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) before implementation.
+
+**Contact delivery outcome (pick one)** — separate from Green/Yellow/Red launch color above:
+
+| Outcome | Launch with built-in form? | Provider implementation sprint? |
+| ------- | -------------------------- | ------------------------------- |
+| **1 — Stub / honest limitation** | Yes, only if copy/UI honest about 501 | **No** |
+| **2 — Alternate contact path** | Optional; mailto/tel/social/external is primary | **No** |
+| **3 — Provider required** | **No** until implemented in client fork | **Yes** — blocks public launch |
 
 | Requirement | Status | Owner | Notes |
 | ----------- | ------ | ----- | ----- |

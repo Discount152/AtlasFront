@@ -112,9 +112,10 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 
 | Doc | Role |
 | --- | ---- |
-| [`contact-provider-contract.md`](contact-provider-contract.md) | API contract |
-| [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | Provider choice |
-| [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | When to implement |
+| [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) | Sprint 063 evidence — outcomes aligned across workflow |
+| [`contact-provider-contract.md`](contact-provider-contract.md) | API contract — provider-neutral boundary |
+| [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | When stub / alternate path / implementation required |
+| [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | Provider choice — **Outcome 3 only** |
 
 ---
 

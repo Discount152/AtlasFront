@@ -170,7 +170,7 @@ The contact form **does not send email**.
 - UI shows an honest “not configured” message
 - **No provider environment variables are required** — real delivery is not implemented
 
-Provider boundary: [`contact-provider-contract.md`](contact-provider-contract.md). **When to implement:** [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md). **How to choose a provider:** [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md).
+Provider boundary: [`contact-provider-contract.md`](contact-provider-contract.md). **When to implement:** [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (Outcomes 1/2/3). **How to choose a provider (Outcome 3 only):** [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md). Evidence: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md).
 
 **Provider env vars** are required **only after** contact delivery is implemented in a client fork — document them in that project’s runbook and `.env.example` during the implementation sprint, not in AtlasFront main today.
 

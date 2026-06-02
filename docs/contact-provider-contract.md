@@ -2,7 +2,7 @@
 
 Defines AtlasFront’s **contact submission boundary** and future **provider adapter** shape. **No provider is implemented** in the starter/reference repo.
 
-Related: [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-site-setup.md`](client-site-setup.md).
+Related: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-site-setup.md`](client-site-setup.md).
 
 Sprint 045 — selection criteria + launch gate docs added; this file remains the **provider-neutral API/adapter contract**.
 
@@ -30,6 +30,15 @@ HTTP 501
 ```
 
 This document defines the **future provider boundary** so implementation sprints do not blur UI, feature, route, adapter, and client secrets.
+
+### Which doc answers what
+
+| Doc | Role |
+| --- | ---- |
+| **This file** (`contact-provider-contract.md`) | **Provider-neutral boundary** — API validation, 501 stub, adapter shape, ownership |
+| [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | **How to choose** a provider — only after launch gate **Outcome 3** |
+| [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | **When** stub / alternate path / implementation is required at launch |
+| [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) | Sprint 063 evidence — source inspected, outcomes aligned across workflow docs |
 
 ---
 
@@ -262,4 +271,4 @@ Revisit this document:
 
 ---
 
-*Contract version: Sprint 045. Provider: not selected. Delivery: not implemented.*
+*Contract version: Sprint 063 (boundary polish). Provider: not selected. Delivery: not implemented.*
