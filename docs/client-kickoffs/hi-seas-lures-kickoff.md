@@ -4,7 +4,7 @@ Kickoff and intake record for a **real** AtlasFront client candidate — **not**
 
 Related: [`../real-client-kickoff-packet.md`](../real-client-kickoff-packet.md), [`../client-delivery-workflow-index.md`](../client-delivery-workflow-index.md), [`../first-real-client-readiness-gate.md`](../first-real-client-readiness-gate.md), [`../homepage-recipe-adoption-guide.md`](../homepage-recipe-adoption-guide.md), [`../contact-delivery-launch-decision-gate.md`](../contact-delivery-launch-decision-gate.md).
 
-Sprint 048 — intake completed. Sprint 049 — V1 scope reconciled. Sprint 050 — **client fork created** (sibling `hi-seas-lures-atlasfront`). **No ecommerce/checkout/admin in AtlasFront main.**
+Sprint 048 — intake. Sprint 049 — V1 scope plan. Sprints 050–052 — client fork proof. **Sprint 053 — fork frozen** (feasibility only; full rebuild paused). **No ecommerce in AtlasFront main.**
 
 ---
 
@@ -24,7 +24,7 @@ User confirmed V1 direction (supersedes “blocked until scope split” for **pl
 
 Full build plan, lanes, risks, and Sprint 050–061+ sequence: **[`hi-seas-lures-v1-scope-plan.md`](hi-seas-lures-v1-scope-plan.md)**.
 
-**Next authorized step:** Sprint 050 — client fork bootstrap + `productBrand` only (no Stripe/cart/admin/builder in that sprint).
+**Status (053):** Fork frozen — see [`hi-seas-lures-feasibility-freeze.md`](hi-seas-lures-feasibility-freeze.md). Full rebuild requires explicit reauthorization.
 
 ---
 
@@ -221,7 +221,7 @@ These do **not** block kickoff documentation but **do** block treating HI Seas a
 
 | Intake result (048) | Ready with missing assets/content |
 | Scope (049) | **Full V1 product build** — see [`hi-seas-lures-v1-scope-plan.md`](hi-seas-lures-v1-scope-plan.md) |
-| Fork (050) | **Done** — see [`hi-seas-lures-fork-bootstrap.md`](hi-seas-lures-fork-bootstrap.md) |
+| Fork (050–052) | **Done** — frozen Sprint 053 — [`hi-seas-lures-feasibility-freeze.md`](hi-seas-lures-feasibility-freeze.md) |
 | ------------- | -------------------------------------------------------------------------------------------------------- |
 
 ### Recommended scope split (from intake)

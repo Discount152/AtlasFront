@@ -39,10 +39,12 @@ Cart, checkout, Stripe, webhooks, product detail routes, builder, admin, contact
 
 ---
 
-## Next Client Sprint
+## Feasibility Freeze (Sprint 053)
 
-**053 — Product detail route plan + catalog listing UX** (no Stripe until cart foundation).
+Static **`/shop` remains proof** of client-owned catalog capability — **not** a commitment to continue the full HI Seas rebuild. See [`hi-seas-lures-feasibility-freeze.md`](hi-seas-lures-feasibility-freeze.md).
+
+No automatic next step toward product detail, cart, or Stripe.
 
 ---
 
-*Sprint 052 — AtlasFront main `src/` unchanged.*
+*Sprint 052 — AtlasFront main `src/` unchanged. Frozen Sprint 053.*
