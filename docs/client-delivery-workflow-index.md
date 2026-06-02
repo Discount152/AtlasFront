@@ -109,7 +109,7 @@ Make clear:
 | **Docs** | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) |
 | **Outcome** | Fork identity captured; implementation sprint lanes marked (needed now / later / not needed / blocked / future); content, assets, visual differentiation, recipe composition, modules, contact outcome, backoffice/CMS/ecommerce requests classified; launch blockers vs preview limitations; v1 non-goals; per-sprint report-back expectations documented |
 
-**During implementation sprints:** log post-approval changes per [`client-change-request-workflow.md`](client-change-request-workflow.md).
+**During implementation sprints:** log post-approval changes per [`client-change-request-workflow.md`](client-change-request-workflow.md); after each sprint fill [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) in the client fork.
 
 **Not in this stage:** provider implementation, fake client work, or AtlasFront main edits.
 
@@ -278,6 +278,8 @@ Future automation is justified **only after repeated friction** across **2+ real
 - [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md)
 - [`client-change-request-workflow.md`](client-change-request-workflow.md)
 - [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md)
+- [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md)
+- [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md)
 - [`client-intake-packet.md`](client-intake-packet.md)
 - [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md)
 - [`sprint-decision-checklist.md`](sprint-decision-checklist.md)

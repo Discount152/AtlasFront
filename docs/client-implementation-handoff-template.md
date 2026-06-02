@@ -2,7 +2,7 @@
 
 Use **after** [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) sign-off — when a validated client fork is ready for **client-specific implementation sprints** (not AtlasFront main, not a fake client).
 
-Related: [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 Sprint 068 — **template only**; no implementation in this doc.
 
@@ -230,22 +230,23 @@ Record agreed exclusions (future-scoped, not impossible forever):
 
 ## 13. Verification / Report-Back (per implementation sprint)
 
-Each client implementation sprint should report:
+After **each** client implementation sprint, fill [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) in the client fork (`docs/sprint-reports/SPRINT-###.md`).
+
+**Minimum checklist** (full detail in template):
 
 | Item | Included? |
 | ---- | --------- |
-| Starting commit | |
+| Sprint context + starting/ending commit | |
 | Summary of changes | |
-| Files/zones touched (`content`, `config`, `public`, etc.) | |
-| Content / asset / contact status update | |
-| Routes manually checked | |
+| Files changed + client vs framework candidate | |
+| Routes / route smoke | |
+| Content / asset / contact status | |
+| Change requests ([`client-change-request-workflow.md`](client-change-request-workflow.md)) | |
+| Preview limitations vs launch blockers | |
+| No-clone / visual differentiation | |
 | `pnpm lint` / `typecheck` / `build` | |
-| Route smoke (if applicable) | |
-| New launch blockers | |
-| New preview limitations | |
-| Framework backlog candidates (reusable friction) | |
-| **Change requests** (new / accepted / deferred / rejected / revision needed) | [`client-change-request-workflow.md`](client-change-request-workflow.md) |
-| **Next recommended sprint** (one) | |
+| Scope control + commit/push | |
+| **One** recommended next step | |
 
 Use [`sprint-decision-checklist.md`](sprint-decision-checklist.md) before porting patterns to AtlasFront main.
 

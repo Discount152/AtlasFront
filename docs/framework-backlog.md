@@ -85,7 +85,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client proposal scope summary polish | done | Client-facing v1 scope — [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | — | Sprint 070 |
 | Client approval and sign-off workflow polish | done | Post-scope approval — [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) | — | Sprint 071 |
 | Client change request workflow polish | done | Post-approval change log/routing — [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md), [`client-change-request-workflow.md`](client-change-request-workflow.md) | — | Sprint 072 |
-| Client implementation sprint report template polish | planned | **Recommended Sprint 073** — per-sprint report after handoff | — | Sprint 073 candidate |
+| Client implementation sprint report template polish | done | Per-sprint fork report — [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) | — | Sprint 073 |
+| Client preview feedback workflow polish | planned | **Recommended Sprint 074** — preview feedback → change requests / QA | — | Sprint 074 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -220,4 +221,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 072. Next recommended: Sprint 073 — Client Implementation Sprint Report Template Polish — see [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md).*
+*Framework backlog version: Sprint 073. Next recommended: Sprint 074 — Client Preview Feedback Workflow Polish — see [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md).*
