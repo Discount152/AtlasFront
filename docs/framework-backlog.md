@@ -63,7 +63,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Road Repave Audit execution | planned | Foundation hardening pass — output `phase-2-road-repave-audit.md` | After first real client fork | Repave plan Sprint 047 |
 | First real client intake (HI Seas Lures) | done | Kickoff recorded — [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | — | Sprint 048 |
 | HI Seas Lures V1 scope plan | done | Full V1 build plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Ecommerce/admin/builder in **client fork only**, phased after fork | Sprint 049 |
-| First **real** client fork (not dry run) | planned | Sprint 050: create client copy + `productBrand` bootstrap | HI Seas V1 scope plan Sprint 049; explicit authorization | No Stripe/cart/admin/builder in fork sprint |
+| First **real** client fork (not dry run) | done | HI Seas bootstrap — [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md); copy at `hi-seas-lures-atlasfront` | Ecommerce/admin/builder phased in client copy | Sprint 050 |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
