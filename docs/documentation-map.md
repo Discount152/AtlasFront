@@ -32,6 +32,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`sprint-decision-checklist.md`](sprint-decision-checklist.md) | Before every sprint |
 | [`implementation-rules.md`](implementation-rules.md) | Implementation boundaries |
 | [`framework-backlog.md`](framework-backlog.md) | Backlog status |
+| [`core-backlog-review.md`](core-backlog-review.md) | Backlog review + next sprint recommendation |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

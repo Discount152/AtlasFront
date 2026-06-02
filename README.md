@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 056 — complete.** Documentation entry points — [`docs/start-here.md`](docs/start-here.md), [`docs/documentation-map.md`](docs/documentation-map.md).
+**Sprint 057 — complete.** Core backlog review — [`docs/core-backlog-review.md`](docs/core-backlog-review.md). **Next recommended:** Sprint 058 — Framework Docs Pruning Pass. Backlog: [`docs/framework-backlog.md`](docs/framework-backlog.md).
+
+**Sprint 056 — shipped earlier:** Documentation entry points — [`docs/start-here.md`](docs/start-here.md), [`docs/documentation-map.md`](docs/documentation-map.md).
 
 **Sprint 055 — shipped earlier:** Road Repave decision gate — **keep gated** — [`docs/road-repave-decision-gate.md`](docs/road-repave-decision-gate.md).
 

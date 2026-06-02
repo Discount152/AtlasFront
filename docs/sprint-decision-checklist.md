@@ -2,7 +2,7 @@
 
 Use **before writing or starting** a future AtlasFront engineering sprint prompt.
 
-**Unsure where to start?** Read [`start-here.md`](start-here.md) and [`documentation-map.md`](documentation-map.md) first.
+**Unsure where to start?** Read [`start-here.md`](start-here.md) and [`documentation-map.md`](documentation-map.md) first. **Choosing next work?** See [`core-backlog-review.md`](core-backlog-review.md).
 
 Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
