@@ -61,8 +61,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | First real client readiness gate | done | Gate before first real fork — [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | — | Sprint 047 |
 | Road Repave Audit plan | done | Placement + triggers — [`road-repave-audit-plan.md`](road-repave-audit-plan.md); **audit not executed** | First real client fork evidence | Sprint 047 |
 | Road Repave Audit execution | planned | Foundation hardening pass — output `phase-2-road-repave-audit.md` | After first real client fork | Repave plan Sprint 047 |
-| First real client intake (HI Seas Lures) | done | Kickoff recorded — [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | Scope split before fork | Sprint 048 |
-| First **real** client fork (not dry run) | planned | Create client copy after V1 scope confirmed | HI Seas kickoff Sprint 048; explicit authorization | Bronson scope decision |
+| First real client intake (HI Seas Lures) | done | Kickoff recorded — [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | — | Sprint 048 |
+| HI Seas Lures V1 scope plan | done | Full V1 build plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Ecommerce/admin/builder in **client fork only**, phased after fork | Sprint 049 |
+| First **real** client fork (not dry run) | planned | Sprint 050: create client copy + `productBrand` bootstrap | HI Seas V1 scope plan Sprint 049; explicit authorization | No Stripe/cart/admin/builder in fork sprint |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |

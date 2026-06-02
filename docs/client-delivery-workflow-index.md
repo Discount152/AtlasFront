@@ -33,6 +33,8 @@ Make clear:
 | **Docs** | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (**run first** for real clients), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`project-direction.md`](project-direction.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
 | **Outcome** | Pass readiness gate (Ready / Ready With Known Limitations); decide project fit; capture intake; resolve **stop conditions** before fork |
 
+**Large client builds (ecommerce, admin, builder, payments):** add a **V1 scope reconciliation** doc before fork — example: [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) (Sprint 049). Separates AtlasFront Core from client-fork implementation lanes.
+
 **After first real client fork:** schedule [`road-repave-audit-plan.md`](road-repave-audit-plan.md) before Stage D automation.
 
 ---

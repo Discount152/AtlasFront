@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 048 — complete.** First real client intake — HI Seas Lures kickoff recorded at [`docs/client-kickoffs/hi-seas-lures-kickoff.md`](docs/client-kickoffs/hi-seas-lures-kickoff.md). **Fork not created** — scope split (V1 productBrand vs full ecommerce) required before fork.
+**Sprint 049 — complete.** HI Seas Lures V1 scope reconciled — full client product build plan at [`docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md`](docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md). **Fork not created** — Sprint 050 candidate: client fork + `productBrand` bootstrap only; ecommerce/admin/builder phased in fork after bootstrap.
+
+**Sprint 048 — shipped earlier:** First real client intake — [`docs/client-kickoffs/hi-seas-lures-kickoff.md`](docs/client-kickoffs/hi-seas-lures-kickoff.md).
 
 **Sprint 047 — shipped earlier:** First real client readiness gate + Road Repave Audit placement — [`docs/first-real-client-readiness-gate.md`](docs/first-real-client-readiness-gate.md), [`docs/road-repave-audit-plan.md`](docs/road-repave-audit-plan.md). **Outcome:** Ready with known limitations; repave audit is a **future** milestone (not active).
 

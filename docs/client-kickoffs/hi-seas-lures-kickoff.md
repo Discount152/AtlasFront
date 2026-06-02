@@ -4,7 +4,27 @@ Kickoff and intake record for a **real** AtlasFront client candidate — **not**
 
 Related: [`../real-client-kickoff-packet.md`](../real-client-kickoff-packet.md), [`../client-delivery-workflow-index.md`](../client-delivery-workflow-index.md), [`../first-real-client-readiness-gate.md`](../first-real-client-readiness-gate.md), [`../homepage-recipe-adoption-guide.md`](../homepage-recipe-adoption-guide.md), [`../contact-delivery-launch-decision-gate.md`](../contact-delivery-launch-decision-gate.md).
 
-Sprint 048 — intake completed from supplied client details. **No client fork created.** **No ecommerce/checkout/admin implemented in AtlasFront main.**
+Sprint 048 — intake completed. Sprint 049 — V1 scope reconciled. **No client fork created.** **No ecommerce/checkout/admin in AtlasFront main.**
+
+---
+
+## V1 Scope Clarification — Sprint 049
+
+User confirmed V1 direction (supersedes “blocked until scope split” for **planning**; fork still phased):
+
+| Item | Confirmed value |
+| ---- | --------------- |
+| Contact delivery | **Outcome 2** — alternate contact path (not primary AtlasFront 501 form) |
+| Primary market | **Both** U.S. and EU/NL |
+| Builder | **In V1** |
+| Stripe / checkout | **In V1** |
+| Backoffice / admin | **In V1** |
+
+**Scope is now a full HI Seas client product build**, not a simple `productBrand` marketing/catalog fork only.
+
+Full build plan, lanes, risks, and Sprint 050–061+ sequence: **[`hi-seas-lures-v1-scope-plan.md`](hi-seas-lures-v1-scope-plan.md)**.
+
+**Next authorized step:** Sprint 050 — client fork bootstrap + `productBrand` only (no Stripe/cart/admin/builder in that sprint).
 
 ---
 
@@ -199,7 +219,9 @@ These do **not** block kickoff documentation but **do** block treating HI Seas a
 
 ## Recommended Next Action
 
-| Intake result | **Ready with missing assets/content** for fork; **Blocked — scope unclear** until V1 split is chosen |
+| Intake result (048) | Ready with missing assets/content |
+| Scope (049) | **Full V1 product build** — see [`hi-seas-lures-v1-scope-plan.md`](hi-seas-lures-v1-scope-plan.md) |
+| Fork (050) | **Ready for bootstrap only** when explicitly authorized |
 | ------------- | -------------------------------------------------------------------------------------------------------- |
 
 ### Recommended scope split (from intake)
@@ -250,4 +272,4 @@ When fork proceeds, record per [`../client-delivery-workflow-index.md`](../clien
 
 ---
 
-*HI Seas Lures kickoff version: Sprint 048. Fork: not created.*
+*HI Seas Lures kickoff version: Sprint 048 (intake), Sprint 049 (V1 scope link). Fork: not created.*
