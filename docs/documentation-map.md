@@ -98,6 +98,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | Doc | Role |
 | --- | ---- |
 | [`asset-starter-pack.md`](asset-starter-pack.md) | Asset baseline |
+| [`gallery-asset-workflow.md`](gallery-asset-workflow.md) | Gallery optional images — client workflow |
+| [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md) | Sprint 064 evidence |
 | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | OG / favicon |
 | [`assets-and-media.md`](assets-and-media.md) | Media conventions |
 | [`visual-preset-strategy.md`](visual-preset-strategy.md) | Preset strategy (C0) |

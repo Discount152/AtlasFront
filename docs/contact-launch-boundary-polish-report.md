@@ -167,4 +167,4 @@ Use **one** primary outcome per client fork; document in kickoff summary and lau
 
 ---
 
-*Sprint 063 — contact launch boundary polish complete. Next recommended: Sprint 064 — Gallery Optional Image / Asset Workflow Polish.*
+*Sprint 063 — contact launch boundary polish complete. Sprint 064 — gallery asset workflow polish complete — [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md). Next recommended: Sprint 065 — Asset / Visual Launch QA Alignment.*

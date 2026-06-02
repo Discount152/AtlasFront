@@ -102,7 +102,7 @@ Ask which starter routes the client needs in **v1**:
 | `/` (homepage) | Usually yes | Recipe vs framework reference |
 | `/about` | | |
 | `/services` + `/services/[slug]` | | Service records in content |
-| `/gallery` | | Images or intentional placeholders |
+| `/gallery` | | Record readiness: no / partial / launch-ready — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
 | `/faq` | | |
 | `/contact` | | Form + contact decision gate |
 | `/testimonials` | | Permission to publish quotes |
