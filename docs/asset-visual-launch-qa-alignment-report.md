@@ -110,4 +110,4 @@ Unchanged — runtime preset switching, static preset token files, config recipe
 
 ---
 
-*Sprint 065 complete. Next recommended: Sprint 066 — Real Client Intake Packet Readiness Polish.*
+*Sprint 065 complete. Sprint 066 intake polish complete — [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md). Next recommended: Sprint 067 — Client Fork Dry-Run Checklist Polish.*

@@ -23,7 +23,7 @@ This checklist covers **client-specific** launch gates:
 
 **Framework readiness** (AtlasFront repeatability) is covered by [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) and [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
-Complete [`client-intake-packet.md`](client-intake-packet.md) **before** the fork; use **this checklist** before pointing production DNS at the site.
+Complete [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) (+ [`client-intake-packet.md`](client-intake-packet.md)) **before** the fork; use **this checklist** before pointing production DNS at the site.
 
 **Local preview ≠ public launch.** A client copy may pass [`local-preview-checklist.md`](local-preview-checklist.md) (draft reviewable in browser) while still failing this launch gate (legal, assets, contact delivery, production URL). **Visual assets:** use [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — Public Launch Candidate State vs Local Client Preview State.
 

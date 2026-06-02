@@ -2,9 +2,9 @@
 
 Use **before** starting a **real** AtlasFront client fork — when a business has committed to a site and you are about to copy AtlasFront into a client-specific workspace.
 
-Related: [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`asset-starter-pack.md`](asset-starter-pack.md).
+Related: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-intake-packet.md`](client-intake-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md).
 
-Sprint 046 — **workflow guidance only**; not a fake-client dry run, not a generator, not contact implementation.
+Sprint 046 — kickoff packet; Sprint 066 — intake readiness polish (contact/visual/gallery/recipe wired). **Not** a fake client, not a generator, not contact implementation.
 
 ---
 
@@ -21,6 +21,35 @@ Make clear:
 - **AtlasFront main** stays the reusable product — client work happens in a **separate client copy**.
 - This packet does **not** replace [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) — it runs **before** fork work; launch checklist runs **before** public go-live.
 - For field-level intake tables, also use [`client-intake-packet.md`](client-intake-packet.md).
+
+### Reader path (real client)
+
+1. [`start-here.md`](start-here.md) / [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — workflow context
+2. **This packet** — complete intake + kickoff summary
+3. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (only after start gate)
+4. Recipe → contact → assets → preview → QA → launch → deploy (see [Handoff](#handoff-to-client-fork-procedure))
+
+---
+
+## Client Fork Start Gate
+
+**Do not create or customize a client fork** until all rows are **known** or **explicitly deferred** with owner + date:
+
+| # | Must be known |
+| - | ------------- |
+| 1 | Business / public brand name |
+| 2 | Decision maker (copy, design, launch approval) |
+| 3 | Primary **site goal** (lead gen, portfolio, local info, product story, campaign, personal brand) |
+| 4 | **Homepage recipe** choice + rationale (`serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, `personalBrand`) |
+| 5 | **Routes/modules** in v1 (including gallery yes/no) |
+| 6 | **Content ownership** (client vs developer; what is placeholder) |
+| 7 | **Visual readiness** state per [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) |
+| 8 | **Gallery readiness** (no / partial / launch-ready) if `/gallery` in scope — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
+| 9 | **Contact outcome** **1**, **2**, or **3** — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
+| 10 | **Preview goal** (internal draft) vs **launch target** (public go-live date or deferred) |
+| 11 | **Explicit non-goals** for v1 agreed (see below) |
+
+Also pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (AtlasFront workflow ready — not per-client content).
 
 ---
 
@@ -50,11 +79,15 @@ If multiple items are **unknown**, treat as **stop conditions** (see below) or d
 | Question | Notes |
 | -------- | ----- |
 | Business name (public) | Header, metadata, footer |
+| Legal / entity name (if shown) | Contact page, footer |
+| Industry / category | Recipe and copy tone |
 | Owner / decision maker | Approvals, sign-off |
+| Primary contact (project) | Day-to-day vs decision maker |
+| Preferred visitor contact method | Ties to contact Outcome 2 |
 | Location / service area | Local vs remote, service radius |
-| Contact methods | Phone, email, social — what visitors should use |
-| Social links | Which platforms are in scope |
-| Existing site URL | Migration, redirects, brand reference |
+| Phone, email, social | What appears on site |
+| Existing site / social URLs | Migration, redirects, brand reference |
+| Target launch domain (if known) | `NEXT_PUBLIC_SITE_URL` planning |
 
 **Maps to:** `src/config/site.config.ts`, about/contact content.
 
@@ -93,6 +126,21 @@ AtlasFront ships **six** manual homepage recipes. Preview in AtlasFront main at 
 
 ---
 
+### Feature modules (AtlasFront main)
+
+Six modules only — **no** catalog/ecommerce in Core: `services`, `gallery`, `faq`, `testimonials`, `team`, `contact`. Maturity: [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md).
+
+| Module | Include in v1? | Notes |
+| ------ | -------------- | ----- |
+| Services | | `/services` + detail slugs |
+| Gallery | | Optional images — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
+| FAQ | | |
+| Testimonials | | Quote permission |
+| Team | | Text-only OK in starter |
+| Contact | | Outcome 1/2/3 required |
+
+---
+
 ### Pages / Routes
 
 Ask which starter routes the client needs in **v1**:
@@ -115,36 +163,43 @@ Disable or de-emphasize nav items the client does not need via config.
 
 ---
 
-### Content
+### Content ownership
 
-| Content | Who provides? | Ready for draft? | Ready for launch? |
-| ------- | ------------- | ---------------- | ----------------- |
-| Homepage copy | | | |
-| Service descriptions | | | |
+| Content | Who provides? | Preview (OK temporary?) | Launch-blocking if missing? |
+| ------- | ------------- | ------------------------- | --------------------------- |
+| Homepage / recipe copy | | Starter copy replace before launch | Usually yes |
+| Service descriptions | | | If `/services` is primary proof |
 | About copy | | | |
 | FAQ | | | |
-| Testimonials / reviews | | | Permission documented? |
+| Testimonials | | Permission required | If published quotes used |
 | Team bios | | | |
-| Legal (privacy/terms) | Client/legal | Placeholder OK for draft | Counsel-approved for launch |
+| Legal (privacy/terms) | Client/legal | Placeholder OK for preview | Often launch-blocking |
 
-**Rule:** Authored copy lives in `src/content/` and `src/config/` — not hardcoded in components. See [`customization-map.md`](customization-map.md).
+**Rules:**
+
+- Authored copy in `src/content/` and `src/config/` — not in components ([`customization-map.md`](customization-map.md)).
+- Document **preview limitations** in fork notes (what is still starter/reference text).
+- Do not imply real portfolio/products/testimonials exist when content is placeholder.
 
 ---
 
-### Assets
+### Asset readiness
 
-Collect or document deferrals:
+Connect to [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md). Record **overall visual state**: Draft (N/A for real client) → **Local Client Preview** → **Public Launch Candidate**.
 
-| Asset | Status | Reference |
-| ----- | ------ | --------- |
-| Logo | | [`asset-starter-pack.md`](asset-starter-pack.md) |
-| Favicon / app icon | | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
-| OG / social preview image | | Same |
-| Gallery images | | [`assets-and-media.md`](assets-and-media.md) |
-| Service / product images | | |
-| Team / headshots | | |
-| Proof / review assets | | |
-| **Image ownership / license** confirmed | | Client responsibility |
+| Asset | Available now | Pending | Not needed | Launch-blocking? | Limitation accepted (Yellow)? |
+| ----- | ------------- | ------- | ---------- | ---------------- | ----------------------------- |
+| Logo (or text-only brand) | | | | | |
+| Favicon / app icon | | | | | |
+| OG / social preview | | | | | |
+| Gallery images | | | | If gallery is primary proof | |
+| Other section imagery | | | | Recipe-dependent | |
+| Brand colors / tokens | | | | If contrast fails QA | |
+| Typography / fonts | | | | | |
+
+**References:** [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`assets-and-media.md`](assets-and-media.md).
+
+**Image ownership / license:** Client confirms rights — required before launch for every meaningful photo.
 
 ---
 
@@ -200,6 +255,41 @@ Record primary outcome in kickoff summary: **1** stub honest / **2** alternate p
 
 ---
 
+## Launch boundaries
+
+| Gate | What is enough |
+| ---- | -------------- |
+| **Local preview** | [`local-preview-checklist.md`](local-preview-checklist.md) — documented gaps OK; honest contact 501; gallery placeholders OK if labeled |
+| **Public launch** | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) — Green or **Yellow** with written acceptance |
+| **Red / do not launch** | Missing decision maker, misleading contact form, unlicensed images, illegal scope in v1 without re-scope |
+
+**Yellow examples:** gallery placeholders short-term, OG deferred, contact Outcome 1/2 with honest copy.
+
+**Contact reminder:** Outcome **1** is not acceptable for public launch that promises working form email. Outcome **3** blocks launch until provider sprint in **client fork**.
+
+---
+
+## Explicit non-goals (v1)
+
+Record what is **out of scope** for the initial client fork unless explicitly added to scope and budget:
+
+| Common non-goal | Default |
+| --------------- | ------- |
+| Ecommerce / cart / checkout / Stripe | Out of scope — client fork only if re-scoped |
+| CMS / admin / backoffice | Future-only |
+| Booking / scheduling system | Future-only |
+| Accounts / login / portal | Future-only |
+| Blog / newsletter | Future-only in Core |
+| Contact provider implementation | Only if Outcome **3** + separate sprint |
+| Gallery lightbox / filters / upload | Future-only |
+| Config-selected recipe switching | Future-only — manual adoption only |
+| Package extraction / generator / CLI | Future-only |
+| AtlasFront Core refactors | Backlog only via governed sprint |
+
+Mark **future scoped** — not “impossible forever.”
+
+---
+
 ## Kickoff Decision Summary
 
 Copy into the client fork report or project notes:
@@ -209,16 +299,26 @@ Copy into the client fork report or project notes:
 
 - **Client / business:**
 - **Decision maker:**
-- **Selected recipe:**
-- **Visual direction:**
+- **Site goal / primary CTA:**
+- **Selected recipe:** (serviceBusiness | studioPortfolio | localBusiness | productBrand | landingPage | personalBrand)
+- **Recipe rationale:**
 - **Required routes:**
-- **Contact outcome:** (stub honest / alternate path / provider implementation required)
-- **Asset status:** (ready / partial / deferred — list gaps)
-- **Legal status:** (placeholder / approved / N/A)
-- **Deployment target:**
-- **Launch date / milestone:**
+- **Excluded routes / modules:**
+- **Feature modules in v1:** (services, gallery, faq, testimonials, team, contact)
+- **Content ownership notes:** (client vs dev; placeholder areas)
+- **Visual readiness state:** (local preview | public launch candidate)
+- **Gallery readiness:** (no | partial | launch-ready) — if /gallery in scope
+- **Asset gaps:** (logo, favicon, OG, gallery, other)
+- **Contact outcome:** (1 stub honest | 2 alternate path | 3 provider required)
+- **Contact notes:** (primary channel if Outcome 2)
+- **Legal status:** (placeholder | approved | N/A)
+- **Preview goal / launch date:**
+- **Deployment target / domain:**
+- **Explicit non-goals (v1):**
 - **Known launch blockers:**
-- **Framework backlog candidates:** (friction to feed AtlasFront main)
+- **Preview limitations documented:**
+- **Framework backlog candidates:**
+- **Recommended next sprint after fork:** (e.g. content pass, assets, contact provider — not automatic)
 ```
 
 ---
@@ -247,15 +347,16 @@ Validation dry runs may proceed with fictional scenarios; **real client kickoff*
 
 After kickoff summary is drafted, follow docs **in this order**:
 
-1. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy, pre-fork checks
-2. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) — preview, choose, wire `page.tsx`
+1. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (start gate complete)
+2. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) + [`client-homepage-recipes.md`](client-homepage-recipes.md) — manual recipe adoption
 3. [`customization-map.md`](customization-map.md) — content, config, assets
-4. [`asset-starter-pack.md`](asset-starter-pack.md) + [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
-5. [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md)
-6. [`local-preview-checklist.md`](local-preview-checklist.md) + [`qa-checklist.md`](qa-checklist.md)
-7. [`visual-qa-checklist.md`](visual-qa-checklist.md) — after visual/token edits
-8. [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) — before public launch
-9. [`deployment-runbook.md`](deployment-runbook.md) — deploy
+4. [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — logo, favicon, OG, tokens
+5. [`gallery-asset-workflow.md`](gallery-asset-workflow.md) — if gallery in scope
+6. [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) — confirm Outcome 1/2/3 in fork notes
+7. [`local-preview-checklist.md`](local-preview-checklist.md) + [`qa-checklist.md`](qa-checklist.md)
+8. [`token-change-safety-gate.md`](token-change-safety-gate.md) + [`visual-qa-checklist.md`](visual-qa-checklist.md) — if tokens/visuals changed
+9. [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) — before public launch
+10. [`first-deploy-checklist.md`](first-deploy-checklist.md) + [`deployment-runbook.md`](deployment-runbook.md) — deploy
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
@@ -263,4 +364,4 @@ After kickoff summary is drafted, follow docs **in this order**:
 
 ---
 
-*Real client kickoff packet version: Sprint 048.*
+*Real client kickoff packet version: Sprint 066 (intake readiness polish). Evidence: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md).*

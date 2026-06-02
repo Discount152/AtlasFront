@@ -2,7 +2,9 @@
 
 Minimum project intake needed **before starting a real AtlasFront client fork**.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`deployment-runbook.md`](deployment-runbook.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+**Primary intake doc (Sprint 066):** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — start gate, contact/visual/gallery, non-goals, handoff summary. This packet adds field-level tables; use both.
+
+Related: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`deployment-runbook.md`](deployment-runbook.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 Sprint 026 — process documentation only; **no client fork performed**.
 

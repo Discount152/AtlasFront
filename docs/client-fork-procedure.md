@@ -10,7 +10,7 @@ Sprint 046 — workflow index + kickoff packet — [`client-delivery-workflow-in
 
 ## Start here (real client projects)
 
-1. **[`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)** — intake, recipe/contact/asset decisions, stop conditions (before fork).
+1. **[`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)** — complete intake + **Client Fork Start Gate** (before fork). Evidence: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md).
 2. **[`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)** — ordered map of all client-delivery docs.
 3. **This document** — create and customize the client copy.
 
@@ -65,7 +65,7 @@ Complete **in AtlasFront main** before creating a client copy:
 | 5 | `pnpm typecheck` passes |
 | 6 | `pnpm build` passes |
 | 7 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) passed (**Ready** or **Ready With Known Limitations**) |
-| 8 | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) completed; stop conditions cleared |
+| 8 | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) completed — **Client Fork Start Gate** + kickoff summary; stop conditions cleared |
 | 9 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
 | 10 | Contact delivery expectations clarified — record Outcome **1 / 2 / 3** via [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview; provider **not** required until Outcome 3 at launch) — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
 | 11 | Legal copy responsibility clarified (client/legal replaces placeholders) |

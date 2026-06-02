@@ -2,7 +2,7 @@
 
 Concise tick-list for the **first deployment** of an AtlasFront-based site.
 
-For full **client launch** gates (legal, contact, assets, sign-off), use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md). **Visual assets:** [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md). For **contact delivery** at launch, complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (Outcomes 1 stub / 2 alternate / 3 provider) — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md). Provider is **not** required for every launch.
+**Prerequisite:** Real-client intake complete — [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md). For full **client launch** gates (legal, contact, assets, sign-off), use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md). **Visual assets:** [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md). For **contact delivery** at launch, complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (Outcomes 1 stub / 2 alternate / 3 provider) — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md). Provider is **not** required for every launch.
 
 Related: [`deployment-runbook.md`](deployment-runbook.md), [`qa-checklist.md`](qa-checklist.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 

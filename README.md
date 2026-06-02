@@ -13,9 +13,11 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 065 — complete.** Asset / visual launch QA alignment — [`docs/asset-visual-launch-qa-alignment-report.md`](docs/asset-visual-launch-qa-alignment-report.md), hub [`docs/visual-launch-readiness-workflow.md`](docs/visual-launch-readiness-workflow.md). **Next recommended:** Sprint 066 — Real Client Intake Packet Readiness Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 066 — complete.** Real client intake readiness — [`docs/real-client-intake-packet-readiness-polish-report.md`](docs/real-client-intake-packet-readiness-polish-report.md), primary packet [`docs/real-client-kickoff-packet.md`](docs/real-client-kickoff-packet.md). **Next recommended:** Sprint 067 — Client Fork Dry-Run Checklist Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
 
-**Sprint 064 — shipped earlier:** Gallery optional image workflow — [`docs/gallery-optional-image-asset-polish-report.md`](docs/gallery-optional-image-asset-polish-report.md).
+**Sprint 065 — shipped earlier:** Visual launch QA hub — [`docs/visual-launch-readiness-workflow.md`](docs/visual-launch-readiness-workflow.md).
+
+**Sprint 064 — shipped earlier:** Gallery asset workflow — [`docs/gallery-optional-image-asset-polish-report.md`](docs/gallery-optional-image-asset-polish-report.md).
 
 **Sprint 063 — shipped earlier:** Contact launch boundary polish — [`docs/contact-launch-boundary-polish-report.md`](docs/contact-launch-boundary-polish-report.md).
 
