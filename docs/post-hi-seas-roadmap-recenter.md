@@ -64,7 +64,7 @@ Run **Road Repave Audit execution** when **any** of:
 3. Team is about to green-light **config-selected recipe switching**, **runtime validation helpers**, **package extraction**, or **generator/CLI** — audit gate per [`road-repave-audit-plan.md`](road-repave-audit-plan.md), **or**
 4. Severe **doc contradictions** return despite recenter
 
-**Optional interim:** Sprint **055 — Road Repave decision gate** (docs-only checklist + go/no-go — still **not** running the audit).
+**Completed:** Sprint **055 — Road Repave decision gate** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated; do not run audit now**.
 
 Output target when audit runs: `docs/phase-2-road-repave-audit.md` (per repave plan).
 
@@ -131,9 +131,7 @@ Safe **AtlasFront main** candidates (select via [`sprint-decision-checklist.md`]
 
 ## Recommended Next Direction
 
-**Primary recommendation — Sprint 055 candidate:**
-
-**Road Repave Audit decision gate** (docs-only) — produce a short go/no-go memo against [`road-repave-audit-plan.md`](road-repave-audit-plan.md) triggers using HI Seas + dry-run evidence. **Does not execute** the audit.
+**Sprint 055 complete** — see [`road-repave-decision-gate.md`](road-repave-decision-gate.md). **Next (056+):**
 
 **Alternatives (equal merit):**
 

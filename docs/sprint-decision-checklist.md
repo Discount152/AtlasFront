@@ -35,6 +35,8 @@ Answer before green-lighting:
 
 10. **Is this client-specific work explicitly authorized — or are we continuing a frozen feasibility proof?** HI Seas is **frozen** ([`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md)). Default workspace is **AtlasFront main** ([`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md)). If the sprint touches `hi-seas-lures-atlasfront` without reauthorization, **stop**.
 
+11. **Does this sprint bypass the [Road Repave decision gate](road-repave-decision-gate.md)?** Stage D work (config switching, runtime validation, presets, extraction, CLI) should run **after** repave **unless** the gate is reopened or user authorizes override. Sprint 055 decision: **audit keep gated**.
+
 ---
 
 ## Green-light criteria
@@ -62,6 +64,7 @@ A sprint is **green-lit** if:
 - Touches many modules without one clear reason
 - Implements production capability without honest limitations in docs
 - Continues **HI Seas** (or other frozen proof) without explicit reauthorization
+- Implements **Stage D** automation without checking [`road-repave-decision-gate.md`](road-repave-decision-gate.md) (currently **keep gated**)
 
 ---
 

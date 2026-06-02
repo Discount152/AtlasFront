@@ -2,7 +2,7 @@
 
 **Future** Phase 2 foundation-hardening pass — **not scheduled for execution in Sprint 047**.
 
-Related: [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md).
+Related: [`road-repave-decision-gate.md`](road-repave-decision-gate.md) (**Sprint 055 go/no-go — keep gated**), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`framework-roadmap.md`](framework-roadmap.md), [`framework-backlog.md`](framework-backlog.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md).
 
 ---
 
@@ -12,7 +12,7 @@ The **Road Repave Audit** is a controlled **foundation hardening and consolidati
 
 Make clear:
 
-- **Not being executed now** (Sprint 047 places it on the roadmap only).
+- **Not being executed now** — Sprint 055 decision gate: [**keep gated**](road-repave-decision-gate.md) unless triggers or user authorization change.
 - Runs **after** the **first real client fork** (or equivalent real workflow execution with captured evidence).
 - Runs **before** major automation/platform steps (see placement below).
 - Output is documentation + prioritized cleanup recommendations — not default implementation of config switching, validation runtime, generator, or contact delivery.
