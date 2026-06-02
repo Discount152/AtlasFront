@@ -234,15 +234,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 048 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 049 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **First real client fork** | 1 / 6 | Requires actual client; readiness gate **Ready With Known Limitations** |
-| **Road Repave Audit execution** | 1 / 6 | Only after first real client fork report |
-| **Contact provider implementation** | 2 | Launch gate outcome 3 + real client need |
+| **HI Seas Lures client fork (V1 productBrand)** | 1 / 6 | After Bronson confirms V1-only scope — [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) |
+| **Road Repave Audit execution** | 1 / 6 | After first real client fork report |
+| **Contact provider implementation** | 2 | HI Seas likely outcome 2 or 3 at public launch |
 
-**Completed:** Sprint 047 — first real client readiness gate + Road Repave Audit placement. Sprint 046 — kickoff + workflow index. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 048 — HI Seas Lures real client intake (fork deferred). Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 
@@ -310,4 +310,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 047.*
+*Phase 2 product priorities version: Sprint 048.*
