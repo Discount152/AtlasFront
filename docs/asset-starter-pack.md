@@ -2,7 +2,7 @@
 
 What assets a **client fork** should collect, where to place them, and how to verify readiness — without a media CMS or upload pipeline.
 
-Related: [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`customization-map.md`](customization-map.md), [`client-homepage-recipes.md`](client-homepage-recipes.md).
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`customization-map.md`](customization-map.md), [`client-homepage-recipes.md`](client-homepage-recipes.md).
 
 Sprint 037 — **guidance only**; not a media system.
 

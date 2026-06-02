@@ -4,7 +4,17 @@ Safe manual process for creating a **client-site copy** from AtlasFront.
 
 Related: [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
-Sprint 044 — recipe adoption dry run validated clone workflow — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md). Sprint 027 — canonical manual fork procedure.
+Sprint 046 — workflow index + kickoff packet — [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md). Sprint 044 — recipe adoption dry run — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md). Sprint 027 — canonical manual fork procedure.
+
+---
+
+## Start here (real client projects)
+
+1. **[`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)** — intake, recipe/contact/asset decisions, stop conditions (before fork).
+2. **[`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)** — ordered map of all client-delivery docs.
+3. **This document** — create and customize the client copy.
+
+For field-level intake tables, also use [`client-intake-packet.md`](client-intake-packet.md).
 
 ---
 

@@ -2,7 +2,7 @@
 
 Decide whether a **client fork** can launch with the current **501 contact stub**, an **alternate contact path**, or must schedule **real provider implementation** first.
 
-Related: [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-fork-procedure.md`](client-fork-procedure.md).
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-fork-procedure.md`](client-fork-procedure.md).
 
 Sprint 045 — **decision gate only**; no `/api/contact` or `ContactForm` changes.
 

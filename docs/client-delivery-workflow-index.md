@@ -1,0 +1,240 @@
+# Client Delivery Workflow Index
+
+**Ordered map** through AtlasFront’s client-delivery documentation — start here when you are building a **real client site**, not browsing framework internals.
+
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`project-direction.md`](project-direction.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`framework-backlog.md`](framework-backlog.md).
+
+Sprint 046 — navigation index only; does not replace detailed checklists.
+
+---
+
+## Purpose
+
+AtlasFront Phase 2 spread workflow guidance across many focused docs. This index answers:
+
+- **What do I do first** for a real client project?
+- **Which doc comes next?**
+- **What outcome** should each stage produce?
+
+Make clear:
+
+- This is the **navigation page** for client delivery — not a substitute for [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) or [`client-fork-procedure.md`](client-fork-procedure.md).
+- Keep this index updated when new workflow docs ship.
+- **AtlasFront main** (`/`) remains framework/reference — client forks customize their own copy.
+
+---
+
+## Workflow Stages
+
+### Stage 0 — Project Fit / Kickoff
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`project-direction.md`](project-direction.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) |
+| **Outcome** | Decide whether this project should use AtlasFront; capture intake; document kickoff decision summary; resolve **stop conditions** before fork |
+
+---
+
+### Stage 1 — Fork / Copy Setup
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`client-fork-procedure.md`](client-fork-procedure.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md) |
+| **Outcome** | Safe client copy (sibling folder or repo); `origin` handled per procedure; pre-fork lint/typecheck/build on AtlasFront main |
+
+---
+
+### Stage 2 — Homepage Recipe Selection
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), preview index `/recipes` in AtlasFront main |
+| **Outcome** | One recipe chosen; `src/app/page.tsx` wired in **client copy**; content contract understood; manual validation gates applied |
+
+**Evidence:** [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md) — manual adoption validated.
+
+---
+
+### Stage 3 — Content / Config Customization
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`customization-map.md`](customization-map.md), [`client-site-setup.md`](client-site-setup.md) |
+| **Outcome** | Client identity in `site.config`, nav/footer, SEO, page content modules; no starter/demo copy visible; framework changes separated from client-only edits |
+
+---
+
+### Stage 4 — Assets / Visual Direction
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`theme-token-audit.md`](theme-token-audit.md) |
+| **Outcome** | Logo, favicon, OG, gallery (or honest placeholders); semantic token direction applied; visual QA completed |
+
+---
+
+### Stage 5 — Contact Decision
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
+| **Outcome** | Documented outcome: **stub honest** / **alternate contact path** / **real provider implementation** (latter blocks launch until implementation sprint) |
+
+**Not automatic:** provider implementation in AtlasFront main.
+
+---
+
+### Stage 6 — Local Preview / QA
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`local-preview-checklist.md`](local-preview-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md) |
+| **Outcome** | Site reviewable locally; route smoke pass; contact API expectations documented (501 OK if honest); blockers listed for client review |
+
+---
+
+### Stage 7 — Launch Readiness
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`deployment-runbook.md`](deployment-runbook.md) |
+| **Outcome** | Launch blockers resolved or **explicitly accepted in writing**; production URL and env documented; deploy executed |
+
+---
+
+### Stage 8 — Post-Launch / Maintenance
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`deployment-runbook.md`](deployment-runbook.md) (ops), [`framework-backlog.md`](framework-backlog.md) (friction → product), versioning/changelog — **future candidate** |
+| **Outcome** | Client handoff; capture friction for AtlasFront backlog; post-launch maintenance checklist — **not yet a dedicated doc** |
+
+---
+
+## Quick Path
+
+Minimum doc chain for a first real client fork:
+
+```txt
+real-client-kickoff-packet.md
+  → client-fork-procedure.md
+  → homepage-recipe-adoption-guide.md
+  → customization-map.md
+  → asset-starter-pack.md (+ social-preview-and-favicon-guide.md)
+  → contact-delivery-launch-decision-gate.md
+  → local-preview-checklist.md
+  → visual-qa-checklist.md (if tokens/visuals changed)
+  → client-launch-readiness-checklist.md
+  → deployment-runbook.md
+```
+
+---
+
+## Evidence Capture
+
+Every **real client fork** should record (in client repo notes or a short report):
+
+| Field | Why |
+| ----- | --- |
+| **Selected recipe** | Reuse pattern for similar clients |
+| **Files changed** (categories) | Boundary audit — client vs framework |
+| **Content gaps** | What client still owes |
+| **Asset gaps** | Deferred items and launch risk |
+| **Contact decision** | Stub / alternate / provider + status |
+| **Visual QA result** | Pass or documented limitations |
+| **Launch blockers** | Yellow/red items from launch checklist |
+| **Framework friction** | What was confusing or missing in docs |
+| **Backlog candidates** | Proposals for AtlasFront main — not automatic sprints |
+
+Feed friction into [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+
+---
+
+## Automation Triggers
+
+Future automation is justified **only after repeated friction** across **2+ real client forks**, not after one project.
+
+| Repeated friction | Possible future work (not automatic) |
+| ----------------- | ------------------------------------ |
+| Same recipe adoption mistakes | Config-selected recipe switching; recipe/content validation helpers |
+| Same asset path confusion | Generator/CLI scaffolding; richer asset starter automation |
+| Same contact setup questions | Contact provider adapter template; env scaffolding in implementation sprint |
+| Same visual token edits | Static visual preset token files |
+| Same deploy/env mistakes | Generator/CLI or hosted template improvements |
+
+**Do not implement** these in AtlasFront main until evidence is documented in client fork reports.
+
+---
+
+## What Remains Manual Today
+
+| Area | Manual process |
+| ---- | -------------- |
+| Project fit / kickoff | Kickoff packet + intake |
+| Fork creation | Clone/robocopy per fork procedure |
+| Recipe selection | `/recipes` preview + adoption guide |
+| Recipe adoption | Single `page.tsx` import swap |
+| Content customization | Edit `src/content/` + config |
+| Visual tokens | `globals.css` + manual preset adoption |
+| Asset placement | `public/` per asset docs |
+| Contact provider | Selection criteria + launch gate; implementation sprint when needed |
+| Launch approval | Client/decision maker sign-off |
+| Deployment | Manual runbook |
+
+---
+
+## Related Docs (Grouped)
+
+### Kickoff & fit
+
+- [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)
+- [`client-intake-packet.md`](client-intake-packet.md)
+- [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md)
+- [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
+
+### Fork & customize
+
+- [`client-fork-procedure.md`](client-fork-procedure.md)
+- [`customization-map.md`](customization-map.md)
+- [`client-site-setup.md`](client-site-setup.md)
+- [`public-usage-matrix.md`](public-usage-matrix.md)
+
+### Homepage recipes
+
+- [`client-homepage-recipes.md`](client-homepage-recipes.md)
+- [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
+- [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md)
+- [`recipe-validation-strategy.md`](recipe-validation-strategy.md)
+- [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md)
+
+### Assets & visual
+
+- [`asset-starter-pack.md`](asset-starter-pack.md)
+- [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
+- [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md)
+- [`visual-qa-checklist.md`](visual-qa-checklist.md)
+- [`token-change-safety-gate.md`](token-change-safety-gate.md)
+
+### Contact
+
+- [`contact-provider-contract.md`](contact-provider-contract.md)
+- [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md)
+- [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md)
+
+### Preview, launch, deploy
+
+- [`local-preview-checklist.md`](local-preview-checklist.md)
+- [`qa-checklist.md`](qa-checklist.md)
+- [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
+- [`first-deploy-checklist.md`](first-deploy-checklist.md)
+- [`deployment-runbook.md`](deployment-runbook.md)
+
+### Product direction
+
+- [`phase-2-product-priorities.md`](phase-2-product-priorities.md)
+- [`framework-backlog.md`](framework-backlog.md)
+- [`implementation-rules.md`](implementation-rules.md)
+
+---
+
+*Client delivery workflow index version: Sprint 046.*

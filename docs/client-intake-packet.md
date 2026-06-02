@@ -2,7 +2,7 @@
 
 Minimum project intake needed **before starting a real AtlasFront client fork**.
 
-Related: [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`deployment-runbook.md`](deployment-runbook.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`deployment-runbook.md`](deployment-runbook.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 Sprint 026 — process documentation only; **no client fork performed**.
 
@@ -30,6 +30,8 @@ Use with [`client-launch-readiness-checklist.md`](client-launch-readiness-checkl
 ---
 
 ## How to use this packet
+
+**Start with:** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) for project-fit questions and kickoff summary; use **this packet** for detailed field tables.
 
 1. Complete intake **before** creating the client fork (or in parallel with early discovery).
 2. Mark each section **Ready**, **Missing**, **Client decision needed**, **Developer decision needed**, or **Deferred**.
