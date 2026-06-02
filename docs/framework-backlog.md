@@ -84,7 +84,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client style direction intake polish | done | Plain-language style questionnaire — [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md), [`client-style-direction-intake.md`](client-style-direction-intake.md) | — | Sprint 069 |
 | Client proposal scope summary polish | done | Client-facing v1 scope — [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | — | Sprint 070 |
 | Client approval and sign-off workflow polish | done | Post-scope approval — [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) | — | Sprint 071 |
-| Client change request workflow polish | planned | **Recommended Sprint 072** — post-approval changes during implementation | — | Sprint 072 candidate |
+| Client change request workflow polish | done | Post-approval change log/routing — [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md), [`client-change-request-workflow.md`](client-change-request-workflow.md) | — | Sprint 072 |
+| Client implementation sprint report template polish | planned | **Recommended Sprint 073** — per-sprint report after handoff | — | Sprint 073 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -219,4 +220,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 071. Next recommended: Sprint 072 — Client Change Request Workflow Polish — see [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md).*
+*Framework backlog version: Sprint 072. Next recommended: Sprint 073 — Client Implementation Sprint Report Template Polish — see [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md).*

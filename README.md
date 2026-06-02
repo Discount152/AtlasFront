@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 071 — complete.** Client approval and sign-off workflow — [`docs/client-approval-signoff-workflow.md`](docs/client-approval-signoff-workflow.md), report [`docs/client-approval-signoff-workflow-polish-report.md`](docs/client-approval-signoff-workflow-polish-report.md). **Next recommended:** Sprint 072 — Client Change Request Workflow Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 072 — complete.** Client change request workflow — [`docs/client-change-request-workflow.md`](docs/client-change-request-workflow.md), report [`docs/client-change-request-workflow-polish-report.md`](docs/client-change-request-workflow-polish-report.md). **Next recommended:** Sprint 073 — Client Implementation Sprint Report Template Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 071 — shipped earlier:** Client approval and sign-off — [`docs/client-approval-signoff-workflow.md`](docs/client-approval-signoff-workflow.md).
 
 **Sprint 070 — shipped earlier:** Client proposal scope summary — [`docs/client-proposal-scope-summary-template.md`](docs/client-proposal-scope-summary-template.md).
 

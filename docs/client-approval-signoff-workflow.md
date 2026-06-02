@@ -246,13 +246,15 @@ Related at launch: [`client-launch-readiness-checklist.md`](client-launch-readin
 
 ## 12. Change Request Log
 
-Lightweight log — **no pricing**, **no automation**.
+Lightweight summary table in the client fork — **no pricing**, **no automation**.
 
 | # | Requested change | By | Date | Classification | Scope impact | Decision | Next action | Proposal § |
 | - | ---------------- | -- | ---- | -------------- | ------------ | -------- | ----------- | ---------- |
 | 1 | | | | | | | | |
 
-Append rows during implementation; route per §6–§8.
+**During implementation:** use full routing in [`client-change-request-workflow.md`](client-change-request-workflow.md) (statuses, small vs scope, proposal revision, defer/reject).
+
+At approval time only: route per §6–§8 in this doc.
 
 ---
 
