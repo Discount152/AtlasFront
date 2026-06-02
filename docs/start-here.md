@@ -45,6 +45,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Repo overview: [`../RE
 ### I am planning the next sprint
 
 - [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
+- [`core-backlog-review.md`](core-backlog-review.md) — latest backlog review + recommended next sprint
 - [`implementation-rules.md`](implementation-rules.md)
 - [`framework-backlog.md`](framework-backlog.md)
 - [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — before Stage D work
