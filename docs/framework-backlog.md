@@ -69,8 +69,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | HI Seas feasibility freeze | done | Fork paused as proof — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | — | Sprint 053 |
 | Post-HI Seas roadmap recenter | done | Lessons + default framework path — [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Repave not executed | Sprint 054 |
 | HI Seas full V1 rebuild (cart/Stripe/builder/admin) | deferred | Historical plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Explicit reauthorization only | Gated |
-| Road Repave Audit execution | planned | Foundation hardening — `phase-2-road-repave-audit.md` | **Gated** — see Sprint 054 decision; user auth or 2nd fork friction | Not triggered by HI Seas alone |
-| Road Repave Audit decision gate | planned | Go/no-go memo without running audit | After Sprint 054 recenter | Sprint 055 candidate |
+| Road Repave Audit decision gate | done | Go/no-go: **keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Audit execution deferred | Sprint 055 |
+| Road Repave Audit execution | planned | Foundation hardening — `phase-2-road-repave-audit.md` | Per decision gate triggers or explicit user auth | Not now |
 | Framework docs consolidation | planned | Reduce workflow duplicate guidance | Optional | Backlog |
 | First full real client (new intake) | planned | Launch-ready client when business ready | Not HI Seas by default | Business decision |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
