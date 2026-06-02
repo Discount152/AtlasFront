@@ -33,6 +33,7 @@ Make clear:
 | 1 | Readiness gate | **Not Ready** | **Ready** or **Ready With Known Limitations** |
 | 2 | Kickoff packet | Stop conditions hit | Summary drafted |
 | 3 | Fork procedure + dry-run checklist | Gate/kickoff incomplete | Client copy validated per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
+| 3b | Implementation handoff | Dry-run sign-off missing | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) completed in fork |
 | 4 | Recipe adoption | Recipe not chosen | `page.tsx` wired in **client copy** |
 | 5 | Content / config | — | Per [`customization-map.md`](customization-map.md) |
 | 6 | Assets / visual | — | [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md); visual QA if tokens changed |
@@ -68,6 +69,17 @@ Make clear:
 | ---- | ------ |
 | **Docs** | [`client-fork-procedure.md`](client-fork-procedure.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`customization-map.md`](customization-map.md), [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md) |
 | **Outcome** | Safe client copy; `origin` handled; post-copy `pnpm install/lint/typecheck/build`; customization order, route smoke, sign-off template completed |
+
+---
+
+### Stage 1b — Implementation Handoff (after dry-run sign-off)
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) |
+| **Outcome** | Fork identity captured; implementation sprint lanes marked (needed now / later / not needed / blocked / future); content, assets, visual differentiation, recipe composition, modules, contact outcome, backoffice/CMS/ecommerce requests classified; launch blockers vs preview limitations; v1 non-goals; per-sprint report-back expectations documented |
+
+**Not in this stage:** provider implementation, fake client work, or AtlasFront main edits.
 
 ---
 
@@ -148,6 +160,7 @@ first-real-client-readiness-gate.md
   → real-client-intake-packet-readiness-polish-report.md (Sprint 066 evidence)
   → client-fork-procedure.md
   → client-fork-dry-run-checklist.md
+  → client-implementation-handoff-template.md
   → homepage-recipe-adoption-guide.md
   → customization-map.md
   → visual-launch-readiness-workflow.md
@@ -231,6 +244,8 @@ Future automation is justified **only after repeated friction** across **2+ real
 - [`client-fork-procedure.md`](client-fork-procedure.md)
 - [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md)
 - [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md)
+- [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md)
+- [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md)
 - [`customization-map.md`](customization-map.md)
 - [`client-site-setup.md`](client-site-setup.md)
 - [`public-usage-matrix.md`](public-usage-matrix.md)

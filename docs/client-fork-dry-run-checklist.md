@@ -2,7 +2,7 @@
 
 Post-intake checklist for **creating and validating a real client fork** immediately after [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **without** performing this sprint in AtlasFront main and **without** a fake client.
 
-Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 Sprint 067 — **documentation only**; not a generator, not an automated dry-run, not HI Seas work.
 
@@ -19,6 +19,7 @@ After intake and **Client Fork Start Gate** pass, this checklist makes fork setu
 | Before fork | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) |
 | Copy/create fork | [`client-fork-procedure.md`](client-fork-procedure.md) |
 | **This checklist** | Post-copy → customization → preview → sign-off |
+| After sign-off | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
 | Public launch | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) |
 
 ---
@@ -275,11 +276,12 @@ Copy into client repo `docs/` or project notes when dry-run phase is complete:
 
 When dry-run sign-off is complete and blockers are known:
 
-1. Continue client-specific implementation in the **fork only**
-2. Do **not** auto-start contact provider, ecommerce, or Road Repave
-3. Feed reusable friction to [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
-4. Before public launch: [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) → [`first-deploy-checklist.md`](first-deploy-checklist.md)
+1. Complete [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) (identity, sprint lanes, content/asset/visual plans, no-clone check, contact outcome, v1 non-goals, report-back rules)
+2. Plan **one** client-specific implementation sprint lane at a time in the **fork only**
+3. Do **not** auto-start contact provider, ecommerce, or Road Repave
+4. Feed reusable friction to [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
+5. Before public launch: [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) → [`first-deploy-checklist.md`](first-deploy-checklist.md)
 
 ---
 
-*Client fork dry-run checklist version: Sprint 067.*
+*Client fork dry-run checklist version: Sprint 068 (handoff pointer).*

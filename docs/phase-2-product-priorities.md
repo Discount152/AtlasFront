@@ -236,11 +236,12 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 068 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Dry-run polish: [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md).
+**Sprint 069 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Implementation handoff: [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Client implementation handoff template polish** | 1 | **Recommended Sprint 068** — after dry-run sign-off; no fake fork |
+| **Client implementation handoff template polish** | 1 | **Done (Sprint 068)** — [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
+| **Client style direction intake polish** | 1 | **Recommended Sprint 069** — client-facing design questions → recipe/visual/no-clone |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -315,4 +316,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 067. See [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md) for Sprint 068 recommendation.*
+*Phase 2 product priorities version: Sprint 068. See [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) for Sprint 069 recommendation.*

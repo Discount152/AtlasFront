@@ -98,4 +98,4 @@ Road Repave execution; HI Seas rebuild; fake client build; contact provider (unl
 
 ---
 
-*Sprint 066 complete. Sprint 067 — [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md). Next recommended: Sprint 068 — Client Implementation Handoff Template Polish.*
+*Sprint 066 complete. Sprint 067 — dry-run checklist. Sprint 068 — [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md). Next recommended: Sprint 069 — Client Style Direction Intake Polish.*

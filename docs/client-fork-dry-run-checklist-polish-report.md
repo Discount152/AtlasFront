@@ -82,12 +82,8 @@ Automated route smoke; generator/CLI; contact provider (unless Outcome 3); confi
 
 ### AtlasFront Sprint 068 — Client Implementation Handoff Template Polish
 
-**Path B** — dry-run checklist is complete; no repair sprint.
-
-**Purpose:** Docs-only — polish the template used **after** dry-run sign-off when starting focused client implementation (content sprints, asset passes, contact provider sprint, deploy prep) — without creating a fake fork.
-
-**Do not recommend automatically:** Road Repave, HI Seas rebuild, fake client build, contact provider in main, gallery lightbox, package extraction.
+**Shipped (Sprint 068).** See [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md).
 
 ---
 
-*Sprint 067 complete. Next recommended: Sprint 068 — Client Implementation Handoff Template Polish.*
+*Sprint 067 complete. Sprint 068 shipped implementation handoff template. Next recommended: Sprint 069 — Client Style Direction Intake Polish.*
