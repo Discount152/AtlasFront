@@ -349,6 +349,7 @@ After kickoff summary is drafted, follow docs **in this order**:
 
 1. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (start gate complete)
 1b. [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) — post-copy verify, customization order, route smoke, sign-off
+1c. [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) — after dry-run sign-off; plan client-specific implementation sprints (no AtlasFront main work)
 2. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) + [`client-homepage-recipes.md`](client-homepage-recipes.md) — manual recipe adoption
 3. [`customization-map.md`](customization-map.md) — content, config, assets
 4. [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — logo, favicon, OG, tokens
