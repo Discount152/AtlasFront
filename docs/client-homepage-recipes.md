@@ -2,7 +2,7 @@
 
 Reusable client-facing homepage compositions for AtlasFront client forks.
 
-Related: [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
+Related: [`client-style-direction-intake.md`](client-style-direction-intake.md) (plain-language goals → recipe hint), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`customization-map.md`](customization-map.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
 Sprint 043 — recipe preview index at `/recipes`; Sprint 042 — content contract audit + validation strategy; Sprint 041 — adoption guide; Sprint 040 — `personalBrand` recipe; Sprint 039 — `landingPage` recipe; Sprint 038 — `productBrand` recipe; Sprint 036 — `localBusiness` recipe; Sprint 035 — `studioPortfolio` recipe; Sprint 031 — optional feature slots; **not a full template engine**.
 

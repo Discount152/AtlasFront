@@ -97,10 +97,8 @@ Road Repave execution; HI Seas rebuild; fake client build; contact provider in m
 
 ## Recommended Sprint 069
 
-**Path B (default):** `AtlasFront Sprint 069 — Client Style Direction Intake Polish`
-
-Make client-facing style/design questions usable for non-technical clients and map answers to visual direction, recipe/section choices, and no-clone guidance. Docs-only; no fake fork.
+**Shipped (Sprint 069).** See [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md).
 
 ---
 
-*Sprint 068 complete.*
+*Sprint 068 complete. Next recommended: Sprint 070 — Client Proposal Scope Summary Polish.*

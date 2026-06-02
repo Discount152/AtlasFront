@@ -81,7 +81,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Real client intake packet readiness polish | done | Kickoff start gate + handoff — [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) | — | Sprint 066 |
 | Client fork dry-run checklist polish | done | Post-intake checklist — [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) | — | Sprint 067 |
 | Client implementation handoff template polish | done | Post dry-run implementation planning — [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | — | Sprint 068 |
-| Client style direction intake polish | planned | **Recommended Sprint 069** — client-facing style questions → visual direction / no-clone | — | Sprint 069 candidate |
+| Client style direction intake polish | done | Plain-language style questionnaire — [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md), [`client-style-direction-intake.md`](client-style-direction-intake.md) | — | Sprint 069 |
+| Client proposal scope summary polish | planned | **Recommended Sprint 070** — intake + style → client-friendly proposal template | — | Sprint 070 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -216,4 +217,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 068. Next recommended: Sprint 069 — Client Style Direction Intake Polish — see [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md).*
+*Framework backlog version: Sprint 069. Next recommended: Sprint 070 — Client Proposal Scope Summary Polish — see [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md).*

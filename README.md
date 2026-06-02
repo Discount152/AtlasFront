@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 068 — complete.** Client implementation handoff template — [`docs/client-implementation-handoff-template.md`](docs/client-implementation-handoff-template.md), report [`docs/client-implementation-handoff-template-polish-report.md`](docs/client-implementation-handoff-template-polish-report.md). **Next recommended:** Sprint 069 — Client Style Direction Intake Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 069 — complete.** Client style direction intake — [`docs/client-style-direction-intake.md`](docs/client-style-direction-intake.md), report [`docs/client-style-direction-intake-polish-report.md`](docs/client-style-direction-intake-polish-report.md). **Next recommended:** Sprint 070 — Client Proposal Scope Summary Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 068 — shipped earlier:** Client implementation handoff template — [`docs/client-implementation-handoff-template.md`](docs/client-implementation-handoff-template.md).
 
 **Sprint 067 — shipped earlier:** Client fork dry-run checklist — [`docs/client-fork-dry-run-checklist.md`](docs/client-fork-dry-run-checklist.md).
 
