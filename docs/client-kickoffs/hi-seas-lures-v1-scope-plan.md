@@ -4,7 +4,22 @@ Reconciles **HI Seas Lures V1** scope before creating a client fork. **Planning 
 
 Related: [`hi-seas-lures-kickoff.md`](hi-seas-lures-kickoff.md), [`../client-delivery-workflow-index.md`](../client-delivery-workflow-index.md), [`../client-fork-procedure.md`](../client-fork-procedure.md), [`../contact-delivery-launch-decision-gate.md`](../contact-delivery-launch-decision-gate.md), [`../road-repave-audit-plan.md`](../road-repave-audit-plan.md).
 
-Sprint 049 — user-confirmed V1 decisions recorded. **AtlasFront main** remains the framework product. **HI Seas** work lives in a **client fork** (future) plus phased implementation sprints.
+Sprint 049 — user-confirmed V1 decisions recorded. **AtlasFront main** remains the framework product.
+
+---
+
+## Scope Correction — Feasibility Freeze (Sprint 053)
+
+The **full V1 rebuild sequence below is paused**. HI Seas fork work through Sprint 052 is **frozen as feasibility evidence** in `hi-seas-lures-atlasfront`.
+
+| Item | Status |
+| ---- | ------ |
+| **Full ecommerce / admin / builder rebuild** | **Paused** — not automatic next work |
+| **Fork folder** | Retained — not deleted |
+| **`/shop`** | Retained as **static proof** only |
+| **Resume** | Only with **explicit reauthorization** from Bronson |
+
+See [`hi-seas-lures-feasibility-freeze.md`](hi-seas-lures-feasibility-freeze.md). Sprint sequence in this doc is **historical planning**, not an active queue.
 
 ---
 
@@ -249,4 +264,4 @@ Sprint 050 scope (when user authorizes):
 
 ---
 
-*HI Seas Lures V1 scope plan version: Sprint 049. Fork: not created.*
+*HI Seas Lures V1 scope plan version: Sprint 049. Fork created Sprints 050–052; **frozen Sprint 053**.*

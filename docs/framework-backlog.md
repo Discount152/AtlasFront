@@ -65,7 +65,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | HI Seas Lures V1 scope plan | done | Full V1 build plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Ecommerce/admin/builder in **client fork only**, phased after fork | Sprint 049 |
 | First **real** client fork (not dry run) | done | HI Seas bootstrap — [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md) | — | Sprint 050 |
 | HI Seas content/config/asset baseline | done | Client copy Sprint 051 — [`client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](client-kickoffs/hi-seas-lures-content-config-asset-baseline.md) | — | Sprint 051 |
-| HI Seas static catalog + /shop | done | Client copy Sprint 052 — [`client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](client-kickoffs/hi-seas-lures-catalog-static-storefront.md) | Product detail 053; no Stripe yet | Sprint 052 |
+| HI Seas static catalog + /shop | done | Client copy Sprint 052 — [`client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](client-kickoffs/hi-seas-lures-catalog-static-storefront.md) | Frozen Sprint 053 | Sprint 052 |
+| HI Seas feasibility freeze | done | Fork paused as proof — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | Full rebuild gated — explicit reauthorization only | Sprint 053 |
+| HI Seas full V1 rebuild (cart/Stripe/builder/admin) | deferred | Historical plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | **Not automatic** after freeze | Gated |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
