@@ -19,7 +19,7 @@ This is the right structure for Phase 1–2:
 
 **Do not extract packages in current sprints.**
 
-**Prerequisites before extraction (Sprint 019):** Maintain accurate [`core-api-stability-review.md`](core-api-stability-review.md) and [`public-usage-matrix.md`](public-usage-matrix.md). Package boundaries should follow **Stable Core** and **Feature-Owned** classifications—not starter-specific or config-coupled layout without an injection story.
+**Prerequisites before extraction (Sprint 019):** Maintain accurate [`core-api-stability-review.md`](core-api-stability-review.md) and [`public-usage-matrix.md`](public-usage-matrix.md). Sprint 060 sync: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md). Package boundaries should follow **Stable Core** and **Feature-Owned** classifications—not starter-specific, **recipe-owned**, or config-coupled layout without an injection story. **Recipe components and HI Seas client patterns are not extraction candidates for Core packages.**
 
 ---
 

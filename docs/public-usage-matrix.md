@@ -2,7 +2,7 @@
 
 Practical guide: what AtlasFront developers can **safely reuse**, **customize**, or **must not treat as shipped** in client projects today.
 
-Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-api.md`](core-api.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`feature-module-contract.md`](feature-module-contract.md).
+Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`core-api.md`](core-api.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`feature-module-contract.md`](feature-module-contract.md).
 
 ---
 
@@ -47,6 +47,7 @@ Related: [`core-api-stability-review.md`](core-api-stability-review.md), [`core-
 | `PrinciplesSection` | Core sections | Stable Core | Yes | props | |
 | `NextStepsSection` | Core sections | Stable Core | Yes | props | |
 | `PlannedModulesSection` | Core sections | Starter/Reference-Specific | Starter/reference only | props + route wiring | Roadmap demo section — **not for default client homepage** |
+| Starter marketing routes (`/`, `/about`, `/services`, …) | App routes | Starter/Reference routes | Starter/reference only | content + config | Nine static sitemap paths + `/services/[slug]`; not recipe previews |
 | `ServiceBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `service-business-home.content.ts` | Optional slots via content omission (Sprint 031); not stable package API |
 | `StudioPortfolioHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `studio-portfolio-home.content.ts` | Optional slots via content omission (Sprint 035); portfolio-led rhythm; not stable package API |
 | `LocalBusinessHomepage` | Client recipe | Evolving client recipe | Yes, with content customization | props + `local-business-home.content.ts` | Optional slots via content omission (Sprint 036); location/contact-forward rhythm; not stable package API |
@@ -129,7 +130,7 @@ Do **not** treat these as current AtlasFront capabilities:
 - **Automated OG image generation** — static assets + metadata only; see [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
 - **AI automation** or maintenance contributors
 - Default client **favicon/OG files** — client supplies in fork; see [`asset-starter-pack.md`](asset-starter-pack.md)
-- **Homepage layout recipes** — `serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, and `personalBrand` manual recipes exist; config-selected templates future-only
+- **Config-selected homepage recipe switching** — manual six-recipe family exists (see matrix rows); global config switcher future-only (Stage D)
 - **Recipe feature-slot controls** and **visual preset switching** — future-only — [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`visual-preset-strategy.md`](visual-preset-strategy.md)
 
 See [`framework-backlog.md`](framework-backlog.md) and [`package-extraction-notes.md`](package-extraction-notes.md).
@@ -148,4 +149,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 042.*
+*Matrix version: Sprint 060. Sync: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md). Committed route baseline: 27 (excludes uncommitted local example routes).*
