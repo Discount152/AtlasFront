@@ -85,7 +85,8 @@ This includes:
 | Post-HI Seas lessons + roadmap recenter | Framework default restored; repave gated | **Ready (recenter)** | [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Sprint 054 |
 | Road Repave Audit decision gate | Formal go/no-go; audit not run | **Ready (gated)** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Sprint 055 — **keep gated** |
 | Documentation start-here + map | Doc navigation for agents/developers | **Ready** | [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | Sprint 056 |
-| Core backlog review | Next-work selection after HI Seas freeze + repave gate | **Ready** | [`core-backlog-review.md`](core-backlog-review.md) | Sprint 057 — recommends Sprint 058 pruning |
+| Core backlog review | Next-work selection after HI Seas freeze + repave gate | **Ready** | [`core-backlog-review.md`](core-backlog-review.md) | Sprint 057 |
+| Documentation pruning pass | Source-of-truth map; stale workflow language corrected | **Ready** | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Sprint 058 — recommends Sprint 059 manual polish |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |
@@ -177,6 +178,8 @@ Sprint 023 was **Yellow — Green-leaning** (strong foundation, fork unproven). 
 ---
 
 ## Recommended Next Action
+
+**Current sprint selection:** [`start-here.md`](start-here.md), [`core-backlog-review.md`](core-backlog-review.md), [`documentation-pruning-report.md`](documentation-pruning-report.md).
 
 When repeatability is **Green**, follow this sequence for a real client engagement:
 

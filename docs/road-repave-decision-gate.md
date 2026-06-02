@@ -6,6 +6,8 @@ Related: [`start-here.md`](start-here.md), [`documentation-map.md`](documentatio
 
 Sprint 055 — decision only. **No source changes.** **No** `docs/phase-2-road-repave-audit.md` in this sprint.
 
+**Current decision (Sprint 058 — unchanged):** **Keep gated — do not run the Road Repave Audit now.** HI Seas remains frozen feasibility evidence only.
+
 ---
 
 ## Purpose
@@ -141,16 +143,14 @@ Reopen this decision gate when **any** of:
 
 ## Recommended Next Direction (Audit Remains Gated)
 
-Pick via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **not** HI Seas rebuild by default:
+**Sprint 055 decision stands.** For live next-work selection (not repave execution):
 
-| Priority | Candidate | Rationale |
-| -------- | --------- | --------- |
-| **1** | **Framework docs consolidation** | Large workflow surface; reduce duplicate kickoff/fork guidance |
-| **2** | **Second real client intake** | Strengthen repave triggers when business ready |
-| **3** | **Core backlog review** | Lane 1–4 items that improve reuse without Stage D |
-| **4** | **Asset / visual / contact workflow refinement** | Docs-only passes; no provider SDK until gate |
+- [`start-here.md`](start-here.md)
+- [`core-backlog-review.md`](core-backlog-review.md)
+- [`documentation-pruning-report.md`](documentation-pruning-report.md)
+- [`framework-backlog.md`](framework-backlog.md)
 
-**Do not recommend:** HI Seas product detail / cart / Stripe / builder / admin unless explicitly reauthorized.
+**Do not recommend by default:** Road Repave **execution**; HI Seas full rebuild; Stage D automation; contact provider SDK in main.
 
 ---
 

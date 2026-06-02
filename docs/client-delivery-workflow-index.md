@@ -8,6 +8,8 @@ Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`pro
 
 Sprint 046 — navigation index only; does not replace detailed checklists.
 
+**Current status (Sprint 058):** HI Seas feasibility fork is **frozen** (evidence only). Road Repave Audit **execution** is **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md). For live next-work guidance: [`start-here.md`](start-here.md), [`core-backlog-review.md`](core-backlog-review.md).
+
 ---
 
 ## Purpose
@@ -39,7 +41,7 @@ Make clear:
 
 **Scope creep / feasibility-only:** if the goal is **framework proof** not full product rebuild, **freeze** the fork when proof is sufficient — see [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) and lessons [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md). Do not let phased V1 tables become an automatic agent queue.
 
-**After first real client fork:** schedule [`road-repave-audit-plan.md`](road-repave-audit-plan.md) before Stage D automation.
+**After first real client fork:** partial evidence exists (HI Seas 050–053). **Road Repave Audit execution remains gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — do **not** schedule repave automatically. Placement when authorized: [`road-repave-audit-plan.md`](road-repave-audit-plan.md).
 
 ---
 

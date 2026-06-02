@@ -6,6 +6,8 @@ Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`cli
 
 Sprint 044 — adoption dry run validated workflow — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md); Sprint 043 — recipe preview index; Sprint 042 — validation strategy cross-links; Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
 
+**Source of truth:** Per-recipe content shapes → [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md). Validation gates → [`recipe-validation-strategy.md`](recipe-validation-strategy.md). This guide summarizes adoption steps; do not treat duplicated checklist rows as a second contract spec.
+
 ---
 
 ## Browse Before You Choose
@@ -140,7 +142,7 @@ pnpm build
 
 ### 10. Validate recipe content
 
-Confirm the matching `*-home.content.ts` satisfies the recipe content contract — see [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md). Run manual validation gates: **`pnpm typecheck`** (TypeScript contract), preview route inspection in AtlasFront main, and local QA per [`recipe-validation-strategy.md`](recipe-validation-strategy.md). No runtime validation helpers exist yet.
+Run manual validation per [`recipe-validation-strategy.md`](recipe-validation-strategy.md). Confirm content shapes against [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md). No runtime validation helpers exist yet (Stage D — gated).
 
 ### 11. Run local preview
 

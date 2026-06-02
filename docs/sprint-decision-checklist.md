@@ -4,7 +4,17 @@ Use **before writing or starting** a future AtlasFront Cursor sprint prompt.
 
 **Unsure where to start?** Read [`start-here.md`](start-here.md) and [`documentation-map.md`](documentation-map.md) first. **Choosing next work?** See [`core-backlog-review.md`](core-backlog-review.md).
 
-Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+
+---
+
+## Source-of-truth rule (before new docs)
+
+Before creating a **new** doc under `docs/`:
+
+1. Check [`documentation-map.md`](documentation-map.md) and [`documentation-pruning-report.md`](documentation-pruning-report.md) for an existing source-of-truth doc on the topic.
+2. Prefer **updating** the source-of-truth doc + linking from indexes over duplicating long guidance.
+3. Add durable workflow docs to the map; keep kickoff/dry-run evidence intact.
 
 ---
 
