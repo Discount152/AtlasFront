@@ -4,7 +4,7 @@ Kickoff and intake record for a **real** AtlasFront client candidate — **not**
 
 Related: [`../real-client-kickoff-packet.md`](../real-client-kickoff-packet.md), [`../client-delivery-workflow-index.md`](../client-delivery-workflow-index.md), [`../first-real-client-readiness-gate.md`](../first-real-client-readiness-gate.md), [`../homepage-recipe-adoption-guide.md`](../homepage-recipe-adoption-guide.md), [`../contact-delivery-launch-decision-gate.md`](../contact-delivery-launch-decision-gate.md).
 
-Sprint 048 — intake completed. Sprint 049 — V1 scope reconciled. **No client fork created.** **No ecommerce/checkout/admin in AtlasFront main.**
+Sprint 048 — intake completed. Sprint 049 — V1 scope reconciled. Sprint 050 — **client fork created** (sibling `hi-seas-lures-atlasfront`). **No ecommerce/checkout/admin in AtlasFront main.**
 
 ---
 
@@ -221,7 +221,7 @@ These do **not** block kickoff documentation but **do** block treating HI Seas a
 
 | Intake result (048) | Ready with missing assets/content |
 | Scope (049) | **Full V1 product build** — see [`hi-seas-lures-v1-scope-plan.md`](hi-seas-lures-v1-scope-plan.md) |
-| Fork (050) | **Ready for bootstrap only** when explicitly authorized |
+| Fork (050) | **Done** — see [`hi-seas-lures-fork-bootstrap.md`](hi-seas-lures-fork-bootstrap.md) |
 | ------------- | -------------------------------------------------------------------------------------------------------- |
 
 ### Recommended scope split (from intake)

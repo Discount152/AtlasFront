@@ -77,7 +77,8 @@ This includes:
 | Client delivery workflow index exists | Ordered client-delivery doc map | **Ready** | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Sprint 046 |
 | First real client readiness gate exists | Pre-fork gate for real projects | **Ready** | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Sprint 047 — Ready With Known Limitations |
 | First real client intake recorded | HI Seas Lures kickoff | **Ready (intake)** | [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | Sprint 048 |
-| HI Seas V1 scope reconciliation | Full V1 build plan before fork | **Ready (plan)** | [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Sprint 049 — fork bootstrap safe in 050; full V1 phased |
+| HI Seas V1 scope reconciliation | Full V1 build plan before fork | **Ready (plan)** | [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Sprint 049 |
+| First real client fork bootstrap | HI Seas sibling copy + productBrand at `/` | **Ready (fork)** | [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md) | Sprint 050 — remote removed; ecommerce deferred |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

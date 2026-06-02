@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 049 — complete.** HI Seas Lures V1 scope reconciled — full client product build plan at [`docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md`](docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md). **Fork not created** — Sprint 050 candidate: client fork + `productBrand` bootstrap only; ecommerce/admin/builder phased in fork after bootstrap.
+**Sprint 050 — complete.** First real client fork bootstrap — HI Seas Lures sibling copy at `../hi-seas-lures-atlasfront` (local path). Evidence: [`docs/client-kickoffs/hi-seas-lures-fork-bootstrap.md`](docs/client-kickoffs/hi-seas-lures-fork-bootstrap.md). **`productBrand` at `/` in client copy only** — AtlasFront main `/` unchanged. No ecommerce/Stripe/admin/builder in bootstrap.
+
+**Sprint 049 — shipped earlier:** HI Seas V1 scope plan — [`docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md`](docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md).
 
 **Sprint 048 — shipped earlier:** First real client intake — [`docs/client-kickoffs/hi-seas-lures-kickoff.md`](docs/client-kickoffs/hi-seas-lures-kickoff.md).
 
