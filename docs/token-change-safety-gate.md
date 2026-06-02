@@ -2,7 +2,7 @@
 
 What to verify **before and after** changing visual tokens in an AtlasFront client fork—or before future preset work.
 
-Related: [`visual-qa-checklist.md`](visual-qa-checklist.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`implementation-rules.md`](implementation-rules.md).
+Related: [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`theme-token-audit.md`](theme-token-audit.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`implementation-rules.md`](implementation-rules.md).
 
 Sprint 034 — **safety gate only**; not static preset files or runtime switching.
 

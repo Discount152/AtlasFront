@@ -2,7 +2,7 @@
 
 What assets a **client fork** should collect, where to place them, and how to verify readiness — without a media CMS or upload pipeline.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`customization-map.md`](customization-map.md), [`client-homepage-recipes.md`](client-homepage-recipes.md).
+Related: [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`customization-map.md`](customization-map.md), [`client-homepage-recipes.md`](client-homepage-recipes.md).
 
 Sprint 037 — **guidance only**; not a media system.
 
@@ -20,6 +20,8 @@ It makes clear:
 - **Not automated image generation** — static files + content wiring only.
 
 Use with [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) for favicon and Open Graph specifics.
+
+**Readiness states:** **Draft/starter** → **Local client preview** → **Public launch candidate** — see [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md). Sprint 065: [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md).
 
 ### Quick intake checklist
 

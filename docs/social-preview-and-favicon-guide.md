@@ -2,7 +2,7 @@
 
 How AtlasFront **client forks** should handle favicon, icons, and Open Graph / social preview metadata.
 
-Related: [`asset-starter-pack.md`](asset-starter-pack.md), [`assets-and-media.md`](assets-and-media.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`local-preview-checklist.md`](local-preview-checklist.md).
+Related: [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`assets-and-media.md`](assets-and-media.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`local-preview-checklist.md`](local-preview-checklist.md).
 
 Sprint 037 — **guidance only**; not automated OG generation.
 
@@ -14,8 +14,8 @@ Explains how client forks should plan, place, and verify **favicon** and **socia
 
 It makes clear:
 
-- **Local preview** can proceed with placeholders if documented.
-- **Public launch** should not ignore favicon and social preview without a decision.
+- **Local preview** can proceed with placeholders if documented ([`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — Local Client Preview State).
+- **Public launch** should not ship accidental starter icons/OG — require final assets or **Yellow** written acceptance ([`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)).
 - This doc does **not** implement image generation, OG automation, or new dependencies.
 
 ---

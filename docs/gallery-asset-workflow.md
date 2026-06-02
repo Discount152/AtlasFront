@@ -2,7 +2,7 @@
 
 How **client forks** prepare, add, and verify gallery images for the AtlasFront **gallery** feature module (Level 2).
 
-Related: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`feature-module-contract.md`](feature-module-contract.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+Related: [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`feature-module-contract.md`](feature-module-contract.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 Sprint 064 — **workflow only**; no lightbox, upload, CMS, or source changes in AtlasFront main.
 

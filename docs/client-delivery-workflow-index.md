@@ -35,7 +35,7 @@ Make clear:
 | 3 | Fork procedure | Gate/kickoff incomplete | Client copy created |
 | 4 | Recipe adoption | Recipe not chosen | `page.tsx` wired in **client copy** |
 | 5 | Content / config | — | Per [`customization-map.md`](customization-map.md) |
-| 6 | Assets / visual | — | [`asset-starter-pack.md`](asset-starter-pack.md); visual QA if tokens changed |
+| 6 | Assets / visual | — | [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md); visual QA if tokens changed |
 | 7 | Contact decision | Outcome 3 without provider | Outcome documented ([`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md)) |
 | 8 | Local preview | Build fails / wrong repo | [`local-preview-checklist.md`](local-preview-checklist.md) pass |
 | 9 | Launch readiness | **Red** launch gate | Green/Yellow with written limits |
@@ -95,8 +95,8 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`theme-token-audit.md`](theme-token-audit.md) |
-| **Outcome** | Logo, favicon, OG, gallery (or honest placeholders); semantic token direction applied; visual QA completed |
+| **Docs** | [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) (hub), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`visual-qa-checklist.md`](visual-qa-checklist.md) |
+| **Outcome** | Asset state documented (draft / preview / launch); logo, favicon, OG, gallery per hub; token gate + visual QA if tokens changed |
 
 ---
 
@@ -148,7 +148,8 @@ first-real-client-readiness-gate.md
   → client-fork-procedure.md
   → homepage-recipe-adoption-guide.md
   → customization-map.md
-  → asset-starter-pack.md (+ social-preview-and-favicon-guide.md)
+  → visual-launch-readiness-workflow.md
+  → asset-starter-pack.md (+ social-preview-and-favicon-guide.md + gallery-asset-workflow.md)
   → contact-delivery-launch-decision-gate.md
   → local-preview-checklist.md
   → visual-qa-checklist.md (if tokens/visuals changed)
@@ -240,7 +241,10 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ### Assets & visual
 
+- [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md)
+- [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md)
 - [`asset-starter-pack.md`](asset-starter-pack.md)
+- [`gallery-asset-workflow.md`](gallery-asset-workflow.md)
 - [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)
 - [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md)
 - [`visual-qa-checklist.md`](visual-qa-checklist.md)

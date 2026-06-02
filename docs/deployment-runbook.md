@@ -25,6 +25,7 @@ Before connecting production hosting:
 - [ ] **Public assets** replaced (logo, favicon, gallery images — see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`assets-and-media.md`](assets-and-media.md))
 - [ ] **Favicon** checked in browser tab ([`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md))
 - [ ] **Open Graph** image checked or intentionally deferred (document if deferred — same guide)
+- [ ] **Visual assets** reviewed per [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) (favicon, OG, gallery, logo)
 - [ ] **Contact form limitation** understood: **501 stub**, no email delivery yet
 - [ ] `pnpm lint`, `pnpm typecheck`, `pnpm build` pass locally
 - [ ] [`qa-checklist.md`](qa-checklist.md) and [`starter-readiness-checklist.md`](starter-readiness-checklist.md) complete

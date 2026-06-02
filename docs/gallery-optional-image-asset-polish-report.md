@@ -121,4 +121,4 @@ Sprint 063 polished contact launch boundaries. Sprint 064 makes gallery **option
 
 ---
 
-*Sprint 064 — gallery optional image / asset workflow polish complete. Next recommended: Sprint 065 — Asset / Visual Launch QA Alignment.*
+*Sprint 064 — gallery optional image / asset workflow polish complete. Sprint 065 — visual launch hub: [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md). Next recommended: Sprint 066 — Real Client Intake Packet Readiness Polish.*
