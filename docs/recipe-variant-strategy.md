@@ -2,9 +2,9 @@
 
 Future direction for **modular homepage recipes**, **optional feature slots**, and **visual aesthetic presets**.
 
-Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`customization-map.md`](customization-map.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md), [`visual-preset-strategy.md`](visual-preset-strategy.md), [`customization-map.md`](customization-map.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
-Sprint 029 — **strategy only**; switching systems **not implemented**.
+Sprint 044 — manual adoption dry run confirms **content-driven optional slots** and **manual `page.tsx` recipe wiring** remain sufficient; config-selected switching still deferred. Sprint 029 — **strategy only**; switching systems **not implemented**.
 
 **Preview routes (Sprint 030 / 035 / 036 / 038 / 039 / 040):** `/recipes/service-business`, `/recipes/studio-portfolio`, `/recipes/local-business`, `/recipes/product-brand`, `/recipes/landing-page`, and `/recipes/personal-brand` render client homepage recipes for **local inspection**. Preview routes are **not** config-selected recipe switching, **not** client sites, and **not** linked in primary navigation by default.
 
