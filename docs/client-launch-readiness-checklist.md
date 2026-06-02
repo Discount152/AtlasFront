@@ -2,7 +2,7 @@
 
 Determines whether a **customized AtlasFront client site** is ready for **public launch**—distinct from framework or starter readiness.
 
-Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+Related: [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
 Sprint 026 — launch gate documentation only.
 
@@ -71,11 +71,13 @@ Follow [`asset-starter-pack.md`](asset-starter-pack.md) (collection and placemen
 
 ### Contact
 
+Complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) first (stub / alternate path / real provider). If provider required, use [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) before implementation.
+
 | Requirement | Status | Owner | Notes |
 | ----------- | ------ | ----- | ----- |
-| Contact delivery decision documented | | Client | See intake packet |
-| If form required at launch: provider implemented and tested end-to-end | | Developer | Separate sprint |
-| If form not required: limitation accepted in writing | | Client | 501 stub OK for preview only |
+| Contact delivery launch gate outcome documented | | Client / Developer | [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
+| If form required at launch: provider selected + implemented and tested end-to-end | | Developer | Separate sprint — [`contact-provider-contract.md`](contact-provider-contract.md) |
+| If form not required: limitation accepted in writing | | Client | 501 stub OK when honest; alternate contact path OK |
 | Recipient inbox confirmed (when delivery exists) | | Client | |
 | Spam / rate-limit needs decided | | Client / Developer | Post-provider |
 | User-facing success/error messaging verified | | Developer | No fake success on 501 |

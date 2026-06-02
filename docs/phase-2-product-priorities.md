@@ -95,14 +95,15 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 **Purpose:** Prepare for real contact delivery without rushing provider lock-in.
 
-**Possible work:**
+**Done (Sprint 045):**
 
-- Use existing [`contact-provider-contract.md`](contact-provider-contract.md)
-- Define **provider selection criteria** (when Resend vs SMTP vs CRM webhook is justified)
-- Decide **when a provider sprint** is green-lit ([`sprint-decision-checklist.md`](sprint-decision-checklist.md))
-- Document required env vars **only after** provider selection—no fake secrets in starter
+- [`contact-provider-contract.md`](contact-provider-contract.md) — provider-neutral boundary (Sprint 020)
+- [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) — how to choose a provider
+- [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) — when stub / alternate path / implementation is required
 
-**Do not:** Implement provider SDKs or delivery until a real client launch requires it.
+**Next (not automatic):** **Contact provider implementation** in a client fork after launch gate outcome 3 and provider selection.
+
+**Do not:** Implement provider SDKs or delivery in AtlasFront main until a real client launch requires it.
 
 ---
 
@@ -218,7 +219,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Recipe preview index** | 4 / 6 | Browse/compare all six recipe previews from one route | Route + content | Low | **Done (Sprint 043)** |
 | **Recipe adoption dry run** | 4 / 6 | Validate manual adoption workflow in scratch copy | Docs | Low | **Done (Sprint 044)** — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md) |
 | **Asset starter pack / favicon / OG guidance** | 3 | Launch blockers often missing assets | Docs | Low | **Done (Sprint 037)** |
-| Contact provider selection criteria | 2 | Avoid premature SDK work; clarify launch gate | Design doc extension | Low | When first client needs email |
+| Contact provider selection criteria | 2 | How to choose provider when launch needs email | Docs | Low | **Done (Sprint 045)** — [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) |
+| Contact delivery launch decision gate | 2 | When stub vs alternate path vs implementation | Docs | Low | **Done (Sprint 045)** — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
 | Starter freeze enforcement check | 4 | Prevent demo drift | Audit doc pass | Low | Ongoing |
 | Public usage matrix maintenance pass | 5 | Keep reuse rules accurate after any Core touch | Docs audit | Low | After Core changes |
 
@@ -226,15 +228,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 045 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
+**Sprint 046 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Config-selected homepage recipe strategy** | 6 | Stage D — still deferred; dry run evidence: manual adoption works — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md) |
-| **Contact provider selection criteria** | 2 | When first client requires email at launch |
-| **Runtime recipe/content validation helpers** | 4 / 6 | Deferred — dry run passed without runtime helpers |
+| **Contact provider implementation** | 2 | After real client selects provider per Sprint 045 docs |
+| **Config-selected homepage recipe strategy** | 6 | Still deferred — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md) |
+| **Runtime recipe/content validation helpers** | 4 / 6 | Deferred until repeated fork errors |
 
-**Completed:** Sprint 044 — recipe adoption dry run. Sprint 043 — recipe preview index at `/recipes`. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 045 — contact provider selection criteria + launch decision gate. Sprint 044 — recipe adoption dry run. Sprint 043 — recipe preview index at `/recipes`. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 
@@ -302,4 +304,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 044.*
+*Phase 2 product priorities version: Sprint 045.*

@@ -47,7 +47,7 @@ Complete **in AtlasFront main** before creating a client copy:
 | 5 | `pnpm typecheck` passes |
 | 6 | `pnpm build` passes |
 | 7 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
-| 8 | Contact delivery expectations clarified (501 stub OK for preview, or provider sprint scheduled before launch) |
+| 8 | Contact delivery expectations clarified — complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview, alternate path, or provider sprint before launch) |
 | 9 | Legal copy responsibility clarified (client/legal replaces placeholders) |
 | 10 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)) |
 | 11 | Deployment target known or explicitly deferred |
@@ -200,14 +200,15 @@ Recommended sequence:
 7. **Service records** — `src/content/services/services.content.ts` (slugs drive `/services/[slug]`)
 8. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/`
 9. **FAQ** — `src/content/faqs/faqs.content.ts`
-10. **Contact copy** — honest about 501 stub in `contact.content.ts`
-11. **Team / testimonials** — real or clearly labeled placeholders
-12. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
-13. **Assets** — collect, confirm ownership, place under `public/` — follow [`asset-starter-pack.md`](asset-starter-pack.md) and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md); deferrals documented
-14. **Brand tokens / aesthetic** — `src/styles/globals.css`; follow [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`token-change-safety-gate.md`](token-change-safety-gate.md); document preset direction
-15. **Visual QA** — [`visual-qa-checklist.md`](visual-qa-checklist.md) after token/visual changes
-16. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
-17. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
+10. **Contact decision** — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md); if real delivery needed, [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) before implementation
+11. **Contact copy** — honest about 501 stub or configured delivery in `contact.content.ts`
+12. **Team / testimonials** — real or clearly labeled placeholders
+13. **Legal placeholders** — privacy/terms (not counsel-approved until launch)
+14. **Assets** — collect, confirm ownership, place under `public/` — follow [`asset-starter-pack.md`](asset-starter-pack.md) and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md); deferrals documented
+15. **Brand tokens / aesthetic** — `src/styles/globals.css`; follow [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`token-change-safety-gate.md`](token-change-safety-gate.md); document preset direction
+16. **Visual QA** — [`visual-qa-checklist.md`](visual-qa-checklist.md) after token/visual changes
+17. **Local preview** — [`local-preview-checklist.md`](local-preview-checklist.md)
+18. **QA** — [`qa-checklist.md`](qa-checklist.md) before handoff or deploy
 
 ---
 

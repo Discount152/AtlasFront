@@ -2,7 +2,7 @@
 
 Determines whether a customized **AtlasFront client copy** is ready to be opened locally and reviewed as a **draft**.
 
-Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
+Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
 Sprint 027 — local review gate (not public launch).
 
@@ -131,6 +131,8 @@ Invoke-WebRequest -Uri "http://localhost:3000/api/contact" -Method POST -Body $b
 (Adjust host/port to match your dev server.)
 
 If a **future provider sprint** has been implemented, update expectations and document in the client repo — do not assume delivery in the default AtlasFront stub.
+
+**Local preview can pass with the 501 stub** when the contact page and `ContactForm` are honest and launch uses [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) outcomes 1 or 2. Public launch with working form delivery requires a separate implementation sprint.
 
 ---
 

@@ -2,7 +2,7 @@
 
 Concise tick-list for the **first deployment** of an AtlasFront-based site.
 
-For full **client launch** gates (legal, contact, assets, sign-off), use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+For full **client launch** gates (legal, contact, assets, sign-off), use [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md). For **contact delivery** at launch, complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) before treating the form as production-ready.
 
 Related: [`deployment-runbook.md`](deployment-runbook.md), [`qa-checklist.md`](qa-checklist.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 

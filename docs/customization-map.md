@@ -43,7 +43,7 @@ For the full manual workflow, see [`client-fork-procedure.md`](client-fork-proce
 | Testimonial records | `src/content/testimonials/testimonials.content.ts` |
 | Team page intro | `src/content/pages/team.content.ts` — `eyebrow` |
 | Team member records | `src/content/team/team.content.ts` |
-| Contact page copy | `src/content/pages/contact.content.ts` — `eyebrow`, form labels, notes |
+| Contact page copy | `src/content/pages/contact.content.ts` — `eyebrow`, form labels, notes; launch decision: [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md); provider choice: [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) |
 | Privacy placeholder | `src/content/legal/privacy.content.ts` — `eyebrow` |
 | Terms placeholder | `src/content/legal/terms.content.ts` — `eyebrow` |
 | Favicon, logos, OG images, static files | `public/` — see [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
@@ -110,7 +110,7 @@ Client branding and copy should **not** require edits to these files.
 | Capability | Status |
 | ---------- | ------ |
 | Contact form UI | Shipped — uses `Label`, `Input`, `Textarea`, `FormMessage` |
-| `POST /api/contact` | Shipped — **501 stub**, no email delivery |
+| `POST /api/contact` | Shipped — **501 stub**, no email delivery — contract: [`contact-provider-contract.md`](contact-provider-contract.md); launch gate: [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
 | `/sitemap.xml` | Shipped — `src/app/sitemap.ts` |
 | `/robots.txt` | Shipped — `src/app/robots.ts` |
 | Real email / CRM | **Not shipped** — future sprint |
