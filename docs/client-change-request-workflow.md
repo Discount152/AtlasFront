@@ -313,7 +313,7 @@ Each client implementation sprint report must include:
 | Impact on launch blockers | |
 | Impact on preview limitations | |
 
-Extends [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) §13.
+Fill in [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12 (and handoff §13 summary).
 
 ---
 

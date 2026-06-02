@@ -67,10 +67,8 @@ Blank templates and rules only; `CLIENT-CHANGE-REQUESTS.md` is filled in client 
 
 ## Recommended Sprint 073
 
-**Path B (default):** `AtlasFront Sprint 073 — Client Implementation Sprint Report Template Polish`
-
-Standardize per-sprint report after handoff (work done, files, content/assets/contact, change requests, QA, blockers, next sprint). Docs-only.
+**Shipped (Sprint 073).** See [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md).
 
 ---
 
-*Sprint 072 complete.*
+*Sprint 072 complete. Next recommended: Sprint 074 — Client Preview Feedback Workflow Polish.*

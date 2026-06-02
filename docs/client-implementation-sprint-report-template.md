@@ -1,0 +1,418 @@
+# Client Implementation Sprint Report Template
+
+Fill **after each client-specific implementation sprint** in the **client fork** — so the next sprint (human, ChatGPT, or Cursor) can continue without guessing.
+
+Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+
+Sprint 073 — **blank template only**; no fake sprint report, no automated reporting.
+
+---
+
+## 1. Purpose And Audience
+
+**Primary audience:** Developer + AI agents continuing work in the client fork.
+
+**Optional:** Derive a short client-facing summary from sections 5, 13–15 (no legal/pricing language).
+
+**This report captures:**
+
+- What changed and what was verified  
+- What remains blocked or preview-only  
+- Change requests received or resolved  
+- What the client still owes  
+- **Exactly one** recommended next step  
+
+**Not:** A contract, invoice, or guarantee of launch date.
+
+---
+
+## 2. Report Placement
+
+| Location | Content |
+| -------- | ------- |
+| **AtlasFront `docs/`** | This blank template + workflow docs |
+| **Client fork** `docs/sprint-reports/SPRINT-###.md` | Filled reports per sprint |
+| **Private PM** | Optional copy |
+
+**Do not** commit real client sprint details into AtlasFront main.
+
+---
+
+## 3. Sprint Context
+
+| Field | Value |
+| ----- | ----- |
+| Client / business | |
+| Client fork path / repo | |
+| Sprint title / lane | (e.g. content pass, assets, gallery) |
+| Sprint label | SPRINT-001 |
+| Starting commit | |
+| Ending commit | |
+| Branch | |
+| Primary recipe | |
+| Modules in scope | services, gallery, faq, testimonials, team, contact |
+| Approved scope ref | `CLIENT-SCOPE-APPROVAL.md` date/version |
+| Handoff ref | `CLIENT-IMPLEMENTATION-HANDOFF.md` |
+
+---
+
+## 4. Preflight
+
+| Check | Value |
+| ----- | ----- |
+| Working tree clean before sprint | Yes / No |
+| Pull status | |
+| Docs reviewed for this lane | |
+| Source areas touched (planned) | `content` / `config` / `public` / `app` / other |
+| Baseline `lint` / `typecheck` / `build` | Pass / Fail / Not run |
+| Known blockers before start | |
+| Stayed inside approved scope | Yes / No — notes |
+
+---
+
+## 5. Summary Of Changes
+
+Plain-language summary (bullets):
+
+- **Content:**
+- **Recipe / homepage:**
+- **Pages / routes:**
+- **Modules:**
+- **Assets / visual:**
+- **Contact:**
+- **QA / preview:**
+- **Client fork docs** (approval, change log, handoff updates):
+
+---
+
+## 6. Files Changed
+
+| Path | Change type | Why | Client-only? | Framework candidate? | Preview impact | Launch impact |
+| ---- | ----------- | --- | ------------ | -------------------- | -------------- | ------------- |
+| | add / edit / delete | | Yes / No | Yes / No | | |
+
+**Zones:** `src/content/`, `src/config/`, `src/app/`, `public/`, `docs/` (fork only).
+
+---
+
+## 7. Pages / Routes Affected
+
+| Route | Change | In v1 scope? | Route smoke | Notes |
+| ----- | ------ | ------------ | ----------- | ----- |
+| `/` | | | Pass / Fail / N/A | |
+| `/about` | | | | |
+| `/services` | | | | |
+| `/services/[slug]` | | | | |
+| `/gallery` | | | | |
+| `/faq` | | | | |
+| `/testimonials` | | | | |
+| `/team` | | | | |
+| `/contact` | | | | |
+| `/privacy` | | | | |
+| `/terms` | | | | |
+| Invalid (404) | | | Expect 404 | |
+
+Manual smoke only — no automated tooling.
+
+---
+
+## 8. Recipe / Section / Module Impact
+
+| Item | Impact |
+| ---- | ------ |
+| Primary recipe | |
+| Borrowed sections/patterns | |
+| Sections changed | |
+| Modules changed | |
+| Modules added/removed from v1 | |
+| Custom behavior (client fork only) | |
+| Possible AtlasFront backlog candidate | |
+
+Log candidates via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — do not patch AtlasFront main from fork silently.
+
+---
+
+## 9. Content Status
+
+| Area | Status | Notes |
+| ---- | ------ | ----- |
+| Homepage | Complete / Partial / Temporary / Missing / Client needed / Launch-blocking / N/A | |
+| About | | |
+| Services list | | |
+| Service details | | |
+| Gallery copy | | |
+| FAQ | | |
+| Testimonials | | |
+| Team | | |
+| Contact | | |
+| Metadata / SEO | | |
+| Privacy / terms | | |
+
+**Temporary** = OK for preview if labeled; not OK for silent launch.
+
+---
+
+## 10. Asset / Visual Status
+
+| Asset | Status | Readiness | Notes |
+| ----- | ------ | --------- | ----- |
+| Logo | | Draft / Preview / Launch | |
+| Favicon | | | |
+| OG / social | | | |
+| Gallery images | | | |
+| Other imagery | | | |
+| Brand colors / tokens | | | |
+| Typography | | | |
+| Visual QA run | Yes / No | [`visual-qa-checklist.md`](visual-qa-checklist.md) | |
+
+**No-clone:** Improved / Same / Worse — what still looks like starter?
+
+States: **Local Client Preview** | **Public Launch Candidate** — [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md).
+
+---
+
+## 11. Contact Outcome Status
+
+| Field | Value |
+| ----- | ----- |
+| Current outcome | 1 / 2 / 3 |
+| Changed this sprint? | Yes / No |
+| Behavior tested | |
+| Public launch impact | |
+| Provider sprint needed? | Yes / No |
+
+Reference: [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
+
+---
+
+## 12. Change Request Status
+
+Per [`client-change-request-workflow.md`](client-change-request-workflow.md):
+
+| CR ID | Summary | Classification | Status this sprint |
+| ----- | ------- | -------------- | ------------------ |
+| | | | New / Accepted / Deferred / Rejected / Resolved / Revision needed |
+
+**Counts:** New __ | Accepted __ | Deferred __ | Rejected __ | Resolved __ | Needs proposal revision __
+
+---
+
+## 13. Preview Limitations / Launch Blockers
+
+| Type | Description | Owner | Client input? | Blocks further impl? |
+| ---- | ----------- | ----- | ------------- | -------------------- |
+| Preview limitation | | | | No |
+| Launch blocker | | | | Yes |
+| Accepted limitation | | | | |
+| Resolved this sprint | | | | |
+| New blocker | | | | |
+
+**Preview limitation** ≠ **launch blocker** unless documented at go-live.
+
+---
+
+## 14. Client Responsibilities Pending
+
+- [ ] Copy: _______________________________________________
+- [ ] Images / gallery: _______________________________________________
+- [ ] Logo / brand assets: _______________________________________________
+- [ ] Contact method approval: _______________________________________________
+- [ ] Change request decisions: _______________________________________________
+- [ ] Legal / privacy review: _______________________________________________
+- [ ] Launch approval (when ready): _______________________________________________
+- [ ] Domain / DNS (when deploy): _______________________________________________
+
+---
+
+## 15. Developer / Build Responsibilities Pending
+
+- [ ] Replace starter/reference copy: _______________________________________________
+- [ ] Wire remaining assets: _______________________________________________
+- [ ] Section/page adjustments: _______________________________________________
+- [ ] Metadata: _______________________________________________
+- [ ] Route / build fix: _______________________________________________
+- [ ] QA / preview refresh: _______________________________________________
+- [ ] Launch readiness pass: _______________________________________________
+- [ ] Document blockers in next report: _______________________________________________
+
+---
+
+## 16. Verification Results
+
+```bash
+git status
+pnpm lint
+pnpm typecheck
+pnpm build
+```
+
+| Check | Result |
+| ----- | ------ |
+| git status | |
+| lint | Pass / Fail |
+| typecheck | Pass / Fail |
+| build | Pass / Fail (route count: ) |
+
+**Route smoke:** Pass / Partial / Fail / Deferred — list routes checked in §7.
+
+**Guardrails (fork):** Removed-test search — no matches; HI Seas artifacts in `src/` — none.
+
+---
+
+## 17. Visual Differentiation / No-Clone Check
+
+| Question | Answer |
+| -------- | ------ |
+| What changed visually this sprint? | |
+| More client-specific brand? | Yes / Partial / No |
+| Copy/assets/section order more specific? | |
+| Still too close to starter? | Yes / No — fix before launch: |
+| Rule | Same framework quality. Different client visual identity. |
+
+---
+
+## 18. Scope Control
+
+Confirm for this sprint:
+
+- [ ] Work stayed inside approved v1 scope  
+- [ ] No silent CMS/store/admin/booking/provider in Core  
+- [ ] No unlogged change requests  
+- [ ] No AtlasFront main edits for client work  
+- [ ] No real client private data committed to AtlasFront main  
+- [ ] Future-only items not implemented without authorization  
+
+---
+
+## 19. Commit / Push Status
+
+| Field | Value |
+| ----- | ----- |
+| Commit created | Yes / No |
+| Commit hash | |
+| Commit message | |
+| Pushed | Yes / No |
+| Reason if not committed | |
+| Working tree after sprint | Clean / Dirty |
+
+---
+
+## 20. Recommended Next Step
+
+**Recommend exactly one:**
+
+```txt
+(e.g. continue content lane | assets sprint | contact provider sprint | QA/preview | launch readiness | revise proposal | update handoff | return to style intake | defer future-phase X | stop — blockers)
+```
+
+**Do not recommend automatically as next sprint:**
+
+- Road Repave, HI Seas rebuild, fake client build  
+- Contact provider in AtlasFront main (unless Outcome 3 scoped in fork)  
+- Config recipe switcher, generator, package extraction  
+- CMS/admin/ecommerce modules, visual builder  
+- Starter visual polish in main without governance  
+
+Use [`sprint-decision-checklist.md`](sprint-decision-checklist.md) before Core work.
+
+---
+
+## 21. Stop Conditions
+
+**Stop before next sprint** if:
+
+| Condition | Action |
+| --------- | ------ |
+| Unresolved scope change | [`client-change-request-workflow.md`](client-change-request-workflow.md) |
+| Unlogged change request | Log first |
+| Contact → Outcome 3 without plan | Contact gate |
+| CMS/store/booking without authorization | Re-scope |
+| High no-clone risk near launch | Visual + asset plan |
+| Launch blocker unresolved | Launch checklist |
+| lint/typecheck/build fail | Fix |
+| Client input required, none scheduled | Block |
+| Next work belongs in Core | Governed sprint |
+| Pricing/legal outside docs | Separate business process |
+
+---
+
+## Fillable Report (Copy Per Sprint)
+
+Save as `docs/sprint-reports/SPRINT-001.md` in the **client fork** (increment number).
+
+Use sections 3–20 above. Title format:
+
+```markdown
+# Client Implementation Sprint Report — [Sprint Title]
+
+## 1. Sprint Context
+(paste §3)
+
+## 2. Preflight
+(paste §4)
+
+## 3. Summary Of Changes
+(paste §5)
+
+## 4. Files Changed
+(paste §6)
+
+## 5. Pages / Routes Affected
+(paste §7)
+
+## 6. Recipe / Section / Module Impact
+(paste §8)
+
+## 7. Content Status
+(paste §9)
+
+## 8. Asset / Visual Status
+(paste §10)
+
+## 9. Contact Outcome Status
+(paste §11)
+
+## 10. Change Request Status
+(paste §12)
+
+## 11. Preview Limitations / Launch Blockers
+(paste §13)
+
+## 12. Client Responsibilities Pending
+(paste §14)
+
+## 13. Developer Responsibilities Pending
+(paste §15)
+
+## 14. Verification Results
+(paste §16)
+
+## 15. Visual Differentiation / No-Clone
+(paste §17)
+
+## 16. Scope Control
+(paste §18)
+
+## 17. Commit / Push Status
+(paste §19)
+
+## 18. Recommended Next Step
+(paste §20)
+
+## 19. Stop Conditions (if any triggered)
+(paste §21 notes)
+```
+
+---
+
+## Workflow Placement
+
+```txt
+handoff → implementation sprint(s) → this report → next sprint decision
+```
+
+**Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+
+---
+
+*Client implementation sprint report template version: Sprint 073.*

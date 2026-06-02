@@ -62,7 +62,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 
 | Doc | Role |
 | --- | ---- |
-| [`client-homepage-recipes.md`](client-homepage-recipes.md) | Recipe catalog |
+| [`recipes-list.md`](recipes-list.md) | **Full recipe list** — routes, files, sections |
+| [`client-homepage-recipes.md`](client-homepage-recipes.md) | Recipe catalog (detailed) |
 | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Manual adoption |
 | [`homepage-template-strategy.md`](homepage-template-strategy.md) | Template strategy |
 | [`layout-composition-roadmap.md`](layout-composition-roadmap.md) | Layout roadmap |
@@ -95,6 +96,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md) | Sprint 071 evidence |
 | [`client-change-request-workflow.md`](client-change-request-workflow.md) | Post-approval change log and routing |
 | [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md) | Sprint 072 evidence |
+| [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) | Per-sprint report after client implementation work |
+| [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md) | Sprint 073 evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |
