@@ -82,7 +82,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client fork dry-run checklist polish | done | Post-intake checklist — [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) | — | Sprint 067 |
 | Client implementation handoff template polish | done | Post dry-run implementation planning — [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | — | Sprint 068 |
 | Client style direction intake polish | done | Plain-language style questionnaire — [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md), [`client-style-direction-intake.md`](client-style-direction-intake.md) | — | Sprint 069 |
-| Client proposal scope summary polish | planned | **Recommended Sprint 070** — intake + style → client-friendly proposal template | — | Sprint 070 candidate |
+| Client proposal scope summary polish | done | Client-facing v1 scope — [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | — | Sprint 070 |
+| Client approval and sign-off workflow polish | planned | **Recommended Sprint 071** — post-scope approval records, change requests | — | Sprint 071 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -217,4 +218,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 069. Next recommended: Sprint 070 — Client Proposal Scope Summary Polish — see [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md).*
+*Framework backlog version: Sprint 070. Next recommended: Sprint 071 — Client Approval And Sign-Off Workflow Polish — see [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).*

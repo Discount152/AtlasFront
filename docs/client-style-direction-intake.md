@@ -4,7 +4,7 @@
 
 **Developer-facing** translation maps answers into recipes, sections, modules, assets, and no-clone requirements before fork work.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md).
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md).
 
 Sprint 069 — **intake only**; no visual builder, no fake client, no implementation.
 
@@ -369,6 +369,7 @@ Send sections **2–6, 9–11** to the client as a questionnaire; keep **7–8, 
 ```txt
 real-client-kickoff-packet (business + goals)
   → client-style-direction-intake (this doc)
+  → client-proposal-scope-summary-template (client approval)
   → internal translation → kickoff summary + start gate
   → client-fork-procedure → dry-run → implementation handoff → build in fork
 ```

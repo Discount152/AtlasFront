@@ -1,0 +1,455 @@
+# Client Proposal / Scope Summary Template
+
+Turn completed **business intake** + **style direction** into a **client-facing scope summary** the client can read and approve **before** fork work and implementation.
+
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).
+
+Sprint 070 — **template only**; not a contract, not pricing, not a fake proposal.
+
+---
+
+## 1. Purpose And Audience
+
+**Audience:** Client and decision maker.
+
+**Share with the client:**
+
+> This summary confirms what the **first version** of your website includes, what we need from you, what is **not** included yet, and what must be ready before launch. When you approve this summary, we align on scope before build work begins.
+
+**Not for the client:** Recipe/module gate jargon — keep that in the [internal appendix](#6-recipe--module-translation-appendix-developer-only) below.
+
+**When to use:** After [`client-style-direction-intake.md`](client-style-direction-intake.md) and kickoff fields are drafted; **before** Client Fork Start Gate and [`client-fork-procedure.md`](client-fork-procedure.md).
+
+**This is not:** A legal contract, statement of work with pricing, or guarantee of launch date without blockers resolved.
+
+---
+
+## 2. Project Overview (Client-Facing)
+
+| Field | Value |
+| ----- | ----- |
+| Client / business name | |
+| Project name (if different) | |
+| Primary website goal | |
+| Target audience | |
+| Primary visitor action (call, quote, book, view work, etc.) | |
+| Preview milestone (internal review date) | |
+| Launch target (public go-live or TBD) | |
+| Current website / social links | |
+| Service area / location | |
+
+**One-paragraph site summary (plain language):**
+
+> Example: We are building a public website that helps visitors understand your services, see examples of your work, and contact you for quote requests.
+
+Write for this client: _______________________________________________
+
+---
+
+## 3. Recommended Site Structure (Client-Facing)
+
+**Included pages** (check and describe in normal words):
+
+| Page | Included? | Notes for client |
+| ---- | --------- | ---------------- |
+| Homepage | | |
+| About | | |
+| Services (list) | | |
+| Individual service pages | | How many: |
+| Gallery / portfolio | | |
+| FAQ | | |
+| Customer reviews / testimonials | | |
+| Team / staff | | |
+| Contact | | |
+| Privacy policy | | |
+| Terms | | |
+| Other: | | |
+
+**Intentionally not in v1:** _______________________________________________
+
+*(Internal routes: see appendix — e.g. `/services`, `/gallery`, `/contact`.)*
+
+---
+
+## 4. Recommended Website Style (Client-Facing)
+
+Summarize from [`client-style-direction-intake.md`](client-style-direction-intake.md):
+
+| Topic | Summary |
+| ----- | ------- |
+| Desired impression (professional, premium, friendly, etc.) | |
+| Brand personality | |
+| How the writing should sound | |
+| Example sites you liked (inspiration only) | |
+| Visual likes (light/dark, photos vs text, bold vs subtle) | |
+| Colors or styles to avoid | |
+
+**No-copy reminder for client:**
+
+> We use example websites to understand direction. We will **not** copy another site’s design, branding, text, or photos.
+
+**Your site should feel specific to your business** — not a reused template with only the name changed.
+
+*(Internal: Same framework quality system. Different client visual identity.)*
+
+---
+
+## 5. Included Sections / Features (Client-Facing)
+
+Check what visitors will see on the site:
+
+| Section / feature | Included in v1? | Notes |
+| ----------------- | --------------- | ----- |
+| Big intro at the top | | |
+| Services list | | |
+| Photos / gallery of work | | |
+| Before/after photos | | |
+| Customer reviews | | |
+| FAQ | | |
+| Team / staff profiles | | |
+| How-it-works / process | | |
+| Pricing or starting prices | | |
+| Service area / map | | |
+| Product showcase (info, not online store unless scoped) | | |
+| Contact buttons (phone, email) | | |
+| Contact form | | |
+| Booking link (external) | | |
+| Social media links | | |
+| Trust badges / certifications | | |
+| Newsletter signup | | Usually **not** in v1 |
+
+---
+
+## 6. Recipe / Module Translation Appendix (Developer Only)
+
+Populate after client-facing sections are drafted. **Not** required reading for the client.
+
+| AtlasFront field | Value |
+| ---------------- | ----- |
+| Primary recipe | `serviceBusiness` \| `studioPortfolio` \| `localBusiness` \| `productBrand` \| `landingPage` \| `personalBrand` |
+| Recipe rationale | |
+| Borrowed sections/patterns | |
+| Included modules | services, gallery, faq, testimonials, team, contact |
+| Excluded modules | |
+| Included routes | |
+| Excluded routes | |
+| Manual adoption | Per [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) |
+| Custom behavior requests | |
+| Future framework candidate notes | |
+
+**Future-only:** config-selected recipe switching, runtime recipe switcher.
+
+---
+
+## 7. Content Responsibilities
+
+### Client-facing
+
+| Content area | Provided by | Status | Launch-blocking? |
+| ------------ | ----------- | ------ | ---------------- |
+| Homepage text | Client / Developer / Mixed | | |
+| About | | | |
+| Services descriptions | | | |
+| Service detail pages | | | |
+| Gallery captions | | | |
+| FAQ answers | | | |
+| Testimonials (with permission) | | | |
+| Team bios | | | |
+| Contact page text | | | |
+| Search / page descriptions (SEO snippets) | | | |
+| Privacy / terms | | | |
+
+**Temporary preview copy** (OK for internal review only): _______________________________________________
+
+**Must replace before launch:** Starter/demo language from the reference site — never launch as final client copy without approval.
+
+### Developer
+
+- Wire approved copy into the client site
+- Flag missing content as blockers or documented limitations
+
+---
+
+## 8. Asset Responsibilities
+
+### Client-facing
+
+| Asset | Status | Preview OK? | Launch-blocking? |
+| ----- | ------ | ----------- | ---------------- |
+| Logo | Available now / Pending / Needs help / N/A | | |
+| Favicon / app icon | | | |
+| Social sharing image | | | |
+| Gallery / portfolio photos | | | |
+| Other page images | | | |
+| Brand colors | | | |
+| Font preferences | | | |
+| Brand guide | | | |
+
+**Overall visual readiness:** Local Client Preview | Public Launch Candidate — [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md)
+
+**Gallery:** If included, also [`gallery-asset-workflow.md`](gallery-asset-workflow.md).
+
+---
+
+## 9. Contact And Lead Handling
+
+### Client-facing
+
+**How visitors will reach you in v1:**
+
+| Method | Included? | Notes |
+| ------ | --------- | ----- |
+| Phone link / click-to-call | | |
+| Email link | | |
+| Social media link | | |
+| External booking or contact page | | |
+| Contact form on the site | | |
+| Form sends email automatically | | Often **separate phase** — see below |
+
+**Explain honestly:**
+
+- If the form is visible but **does not send email yet**, we will say so — it is for preview only unless a delivery service is added in a separate phase.
+- If phone/email/social is the main path, that can be enough for launch when agreed.
+
+### Developer appendix — contact outcome
+
+| Outcome | Selected | Meaning |
+| ------- | -------- | ------- |
+| **1 — Stub honest** | | Form may show; server returns honest “not configured” — preview only |
+| **2 — Alternate path** | | Phone/email/social/external is primary; form honest if shown |
+| **3 — Provider required** | | Separate implementation sprint in client fork — blocks public launch until done |
+
+Reference: [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
+
+---
+
+## 10. Backoffice / Admin / CMS / Ecommerce / Booking
+
+**Separate from “how the site looks.”** Capture if the client asked for:
+
+| Request | Classification |
+| ------- | -------------- |
+| Edit everything themselves (CMS) | |
+| Admin / dashboard | |
+| Online store / cart / checkout | |
+| Card payments (Stripe, etc.) | |
+| Booking system | |
+| Customer accounts / portal | |
+| Self-upload gallery | |
+| Analytics dashboard | |
+
+Use: **Included in v1** | **Future phase** | **Not included** | **Not requested** | **Needs separate discovery**
+
+If **Included in v1**, state explicitly: requires **separate authorization and plan** — not part of standard public website scope.
+
+---
+
+## 11. Preview Scope
+
+**Tell the client:**
+
+> **Preview** means the structure and direction are ready for you to review on a private/local link. **Preview does not mean the site is launch-ready.**
+
+| Topic | What to expect in preview |
+| ----- | ------------------------- |
+| Temporary placeholder text | |
+| Missing photos | |
+| Contact form behavior | |
+| Pages ready for your feedback | |
+| Known limitations | |
+
+**Feedback we need from you during preview:** copy accuracy, visual direction, missing sections, contact path clarity.
+
+---
+
+## 12. Launch Scope
+
+**Before public launch, we need:**
+
+| Requirement | Status |
+| ----------- | ------ |
+| Final approved copy (or accepted limitations) | |
+| Required brand assets in place | |
+| Contact path approved and working as described | |
+| Visual direction approved — site feels like **your** brand | |
+| Privacy/terms reviewed if applicable | |
+| All **launch blockers** resolved or **written Yellow acceptance** | |
+
+> **Launch blockers** must be fixed or explicitly accepted before the site goes public.
+
+Post-launch checks: [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+
+---
+
+## 13. Explicit V1 Non-Goals
+
+**Not included in this first version** (unless explicitly added above with authorization):
+
+- Online store, shopping cart, checkout, card payments
+- Content management system (client edits everything in a dashboard)
+- Admin / backoffice
+- Booking / scheduling system
+- Customer login / client portal
+- Blog or news section (in standard Core)
+- Contact form that automatically emails (unless Outcome 3 scoped and built)
+- Advanced gallery (filters, lightbox, uploads)
+- Drag-and-drop page builder
+- Automated “switch layout” tools
+
+These may be possible **later** as a separate phase — not “never.”
+
+---
+
+## 14. Future Phase / Later Requests
+
+| Request | When | Notes |
+| ------- | ---- | ----- |
+| | Future phase | |
+| | Needs discovery / estimate | |
+| | After v1 launch | |
+| | Depends on provider choice | |
+
+---
+
+## 15. Client Responsibilities
+
+The client agrees to provide or approve:
+
+- [ ] Accurate business information
+- [ ] Page and service content (or approve developer drafts)
+- [ ] Photos and brand assets (or agree to limitations)
+- [ ] Example sites and style feedback
+- [ ] Preferred contact method for visitors
+- [ ] Final text approval before launch
+- [ ] Legal/privacy/terms review if required
+- [ ] **Scope approval** (this document)
+- [ ] Launch approval when blockers are resolved
+- [ ] Domain/DNS access when deployment is scheduled (if applicable)
+
+---
+
+## 16. Developer / Build Responsibilities
+
+The build team will:
+
+- [ ] Create the client site copy from AtlasFront (after scope approval)
+- [ ] Apply the agreed homepage layout manually
+- [ ] Customize pages and sections per this summary
+- [ ] Replace reference/starter placeholder content
+- [ ] Place approved assets
+- [ ] Configure the agreed contact path honestly
+- [ ] Run quality checks (`lint`, `typecheck`, `build`)
+- [ ] Run local preview and document limitations
+- [ ] Run launch readiness review before go-live
+- [ ] Document blockers and next steps
+
+**Not promised in v1:** automated site generator, visual drag-and-drop editor, or instant CMS.
+
+---
+
+## 17. Approval / Sign-Off Meaning
+
+**When the client approves this summary, they agree to:**
+
+- The site goal and primary visitor action
+- Included pages and sections listed above
+- Visual direction and no-copy/no-clone approach
+- Who provides content and assets
+- Contact behavior as described
+- **V1 non-goals** and **future-phase** items as listed
+- Known preview limitations
+
+**Approval does not mean:**
+
+- Every future feature request is included
+- Admin, store, CMS, or booking is included unless stated in §10
+- Email-delivering contact form is included unless Outcome 3 is scoped
+- Public launch can happen before launch blockers are resolved
+- Pricing, legal contract, or fixed delivery date (unless separately documented)
+
+**Sign-off record:**
+
+| Field | Value |
+| ----- | ----- |
+| Approved by (name) | |
+| Role | |
+| Date | |
+| Version of this summary | |
+| Changes requested after approval | |
+
+If scope changes materially after approval, **update this summary** and re-approve before new implementation work.
+
+---
+
+## 18. Internal Implementation Summary (Developer Only)
+
+After client approval, copy into kickoff notes and [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md):
+
+```markdown
+## Scope approved — internal summary
+
+### Client-facing scope
+- Site goal:
+- Primary visitor action:
+- Included pages:
+- Included sections/features:
+- Visual direction:
+- Contact method (client words):
+- Content/assets needed:
+- V1 non-goals:
+
+### AtlasFront translation
+- Primary recipe:
+- Borrowed patterns:
+- Included modules:
+- Contact outcome: (1 | 2 | 3)
+- Asset readiness:
+- Gallery readiness:
+- Style / no-clone requirements:
+- Implementation lanes (first sprint):
+- Launch blockers:
+- Future-phase requests:
+```
+
+---
+
+## 19. Stop Conditions
+
+**Do not start the client fork** until:
+
+| Condition | Action |
+| --------- | ------ |
+| Client has not approved this scope summary | Complete §17 or document deferral |
+| Site goal unclear | Return to kickoff |
+| Pages/features unclear | Revise §3–§5 |
+| Contact behavior unresolved | Resolve §9 / contact gate |
+| Visual direction unresolved | Return to style intake |
+| High clone risk (only generic/starter look planned) | Revise style + assets plan |
+| Required content/assets missing with no owner/date | List as blockers |
+| Client expects store/CMS/booking in v1 but §10 says not included | Re-scope or separate authorization |
+| Client insists on copying another site | Reiterate §4; adjust scope |
+| Client treats preview as launch-ready | Clarify §11 vs §12 |
+
+---
+
+## Fillable Client Document (Copy For Delivery)
+
+Save as `CLIENT-SCOPE-SUMMARY.md` in client notes or send as PDF/email body derived from sections 2–17 (omit §6, §18).
+
+---
+
+## Workflow Placement
+
+```txt
+real-client-kickoff-packet (business goals)
+  → client-style-direction-intake
+  → client-proposal-scope-summary-template (this doc) + client approval
+  → Client Fork Start Gate
+  → client-fork-procedure → dry-run → implementation handoff
+```
+
+**Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+
+---
+
+*Client proposal / scope summary template version: Sprint 070.*
