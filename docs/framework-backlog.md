@@ -61,7 +61,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | First real client readiness gate | done | Gate before first real fork — [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | — | Sprint 047 |
 | Road Repave Audit plan | done | Placement + triggers — [`road-repave-audit-plan.md`](road-repave-audit-plan.md); **audit not executed** | First real client fork evidence | Sprint 047 |
 | Road Repave Audit execution | planned | Foundation hardening pass — output `phase-2-road-repave-audit.md` | After first real client fork | Repave plan Sprint 047 |
-| First **real** client fork (not dry run) | planned | Validate workflow in production; capture friction | Readiness gate Sprint 047; kickoff + index Sprint 046 | **Actual client** — business decision |
+| First real client intake (HI Seas Lures) | done | Kickoff recorded — [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | Scope split before fork | Sprint 048 |
+| First **real** client fork (not dry run) | planned | Create client copy after V1 scope confirmed | HI Seas kickoff Sprint 048; explicit authorization | Bronson scope decision |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
@@ -191,4 +192,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 047.*
+*Framework backlog version: Sprint 048.*

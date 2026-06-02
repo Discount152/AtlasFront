@@ -254,6 +254,8 @@ After kickoff summary is drafted, follow docs **in this order**:
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
+**Recorded kickoffs:** [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) (Sprint 048 — fork deferred pending scope).
+
 ---
 
-*Real client kickoff packet version: Sprint 046.*
+*Real client kickoff packet version: Sprint 048.*
