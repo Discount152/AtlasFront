@@ -79,7 +79,8 @@ This includes:
 | First real client intake recorded | HI Seas Lures kickoff | **Ready (intake)** | [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | Sprint 048 |
 | HI Seas V1 scope reconciliation | Full V1 build plan before fork | **Ready (plan)** | [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Sprint 049 |
 | First real client fork bootstrap | HI Seas sibling copy + productBrand at `/` | **Ready (fork)** | [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md) | Sprint 050 |
-| HI Seas content/config/asset baseline | Client identity + honest V1 copy | **Ready (client baseline)** | [`client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](client-kickoffs/hi-seas-lures-content-config-asset-baseline.md) | Sprint 051 — assets inventoried; catalog next |
+| HI Seas content/config/asset baseline | Client identity + honest V1 copy | **Ready (client baseline)** | [`client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](client-kickoffs/hi-seas-lures-content-config-asset-baseline.md) | Sprint 051 |
+| HI Seas static catalog /shop | Client-owned catalog preview | **Ready (shop preview)** | [`client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](client-kickoffs/hi-seas-lures-catalog-static-storefront.md) | Sprint 052 — checkout deferred |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |
