@@ -97,6 +97,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 
 | Doc | Role |
 | --- | ---- |
+| [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) | **Hub** — draft / preview / launch visual path |
+| [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md) | Sprint 065 evidence |
 | [`asset-starter-pack.md`](asset-starter-pack.md) | Asset baseline |
 | [`gallery-asset-workflow.md`](gallery-asset-workflow.md) | Gallery optional images — client workflow |
 | [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md) | Sprint 064 evidence |

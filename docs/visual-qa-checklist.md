@@ -2,7 +2,7 @@
 
 Practical **visual quality and contrast review** for AtlasFront **client forks** after token, branding, or layout changes.
 
-Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`theme-token-audit.md`](theme-token-audit.md).
+Related: [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`theme-token-audit.md`](theme-token-audit.md).
 
 Sprint 034 — **QA gate only**; not a theme system.
 

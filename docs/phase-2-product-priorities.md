@@ -236,13 +236,13 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 065 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Gallery polish: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).
+**Sprint 066 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Visual launch: [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Asset / visual launch QA alignment** | 3 | **Recommended Sprint 065** — visual QA + token gate + launch checklist path |
+| **Real client intake packet readiness polish** | 1 | **Recommended Sprint 066** — kickoff/fork path ready for next real client |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
-| **Second real client intake** | 1 / 6 | Business decision — not HI Seas default |
+| **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
 | **HI Seas full V1 rebuild** | deferred | Frozen — explicit reauthorization only |
 | **Contact provider implementation** | 2 | Deferred until launch need in client fork |
@@ -315,4 +315,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 064. See [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md) for Sprint 065 recommendation.*
+*Phase 2 product priorities version: Sprint 065. See [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md) for Sprint 066 recommendation.*

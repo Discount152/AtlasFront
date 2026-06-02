@@ -1,8 +1,12 @@
 # Assets and media
 
+**Visual launch hub:** [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — draft vs preview vs launch, reader path intake → deploy.
+
 Conventions for **static assets** in AtlasFront-based client sites.
 
 Related: [`customization-map.md`](customization-map.md), [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
+
+**Visual launch hub:** [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — draft vs preview vs launch, reader path intake → deploy.
 
 **Scope:** This doc covers **general media conventions**. For client fork **intake checklists** and **favicon/OG readiness**, see [`asset-starter-pack.md`](asset-starter-pack.md) and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 

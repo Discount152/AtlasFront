@@ -69,7 +69,7 @@ Complete **in AtlasFront main** before creating a client copy:
 | 9 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
 | 10 | Contact delivery expectations clarified — record Outcome **1 / 2 / 3** via [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview; provider **not** required until Outcome 3 at launch) — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
 | 11 | Legal copy responsibility clarified (client/legal replaces placeholders) |
-| 12 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; record gallery readiness: no / partial / launch-ready — [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`asset-starter-pack.md`](asset-starter-pack.md)) |
+| 12 | Asset / visual readiness clarified — [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) (logo, favicon, OG, gallery state, token plan) |
 | 13 | Deployment target known or explicitly deferred |
 
 ---

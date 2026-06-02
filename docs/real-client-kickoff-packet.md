@@ -160,7 +160,7 @@ Collect or document deferrals:
 
 **Workflow:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-preset-strategy.md`](visual-preset-strategy.md) (strategy only — no runtime preset switcher).
 
-**After token changes:** [`token-change-safety-gate.md`](token-change-safety-gate.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
+**Visual / assets:** [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`asset-starter-pack.md`](asset-starter-pack.md) quick table. **After token changes:** [`token-change-safety-gate.md`](token-change-safety-gate.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
 
 ---
 
