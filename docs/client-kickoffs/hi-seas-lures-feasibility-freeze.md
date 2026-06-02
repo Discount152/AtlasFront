@@ -73,6 +73,8 @@ Product detail routes, cart, checkout, Stripe, webhooks, builder, admin, invento
 
 ## Impact On AtlasFront Roadmap
 
+Sprint 054 recenter: [`../post-hi-seas-roadmap-recenter.md`](../post-hi-seas-roadmap-recenter.md). Lessons: [`hi-seas-lures-feasibility-lessons.md`](hi-seas-lures-feasibility-lessons.md).
+
 - **Default next work:** AtlasFront framework sprints ([`framework-backlog.md`](../framework-backlog.md), [`phase-2-product-priorities.md`](../phase-2-product-priorities.md)).
 - **HI Seas is not** the active rebuild target for contributors unless user says otherwise.
 - **First real client lessons** captured via feasibility evidence — optional second real client later.

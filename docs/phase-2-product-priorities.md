@@ -238,12 +238,14 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **AtlasFront framework roadmap / repave timing** | 1 / 6 | HI Seas feasibility **frozen** — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) |
-| **HI Seas full V1 rebuild** | deferred | Gated — explicit Bronson reauthorization only; not default contributor work |
-| **Road Repave Audit execution** | 1 / 6 | After first real client fork report |
+| **Road Repave Audit decision gate** | 1 / 6 | Go/no-go only — [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) |
+| **Framework docs consolidation** | 1 / 6 | Workflow/kickoff dedup |
+| **First full real client intake** | 1 / 6 | New client when ready — not HI Seas default |
+| **HI Seas full V1 rebuild** | deferred | Frozen — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) |
+| **Road Repave Audit execution** | deferred | **Not** auto-triggered by HI Seas feasibility — explicit auth or stronger friction |
 | **Contact provider implementation** | 2 | HI Seas V1 uses **outcome 2** (alternate path); provider sprint optional |
 
-**Completed:** Sprint 053 — HI Seas feasibility freeze (proof complete; rebuild paused). Sprint 052 (HI Seas) — static catalog + `/shop`. Sprint 051 (HI Seas) — content/config/asset baseline. Sprint 050 — HI Seas fork bootstrap. Sprint 049 — HI Seas V1 scope reconciliation. Sprint 048 — HI Seas Lures real client intake. Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 054 — post-HI Seas roadmap recenter + feasibility lessons. Sprint 053 — HI Seas freeze. Sprint 052 (HI Seas) — static catalog + `/shop`. Sprint 051 (HI Seas) — content/config/asset baseline. Sprint 050 — HI Seas fork bootstrap. Sprint 049 — HI Seas V1 scope reconciliation. Sprint 048 — HI Seas Lures real client intake. Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 

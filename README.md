@@ -4,7 +4,9 @@ AtlasFront is a reusable **Next.js framework/library** for premium service-busin
 
 ## Current status
 
-**Sprint 053 — complete.** HI Seas client fork **frozen as feasibility proof** — rebuild paused unless reauthorized. Evidence: [`docs/client-kickoffs/hi-seas-lures-feasibility-freeze.md`](docs/client-kickoffs/hi-seas-lures-feasibility-freeze.md). Framework roadmap resumes by default.
+**Sprint 054 — complete.** Post-HI Seas roadmap recenter — [`docs/post-hi-seas-roadmap-recenter.md`](docs/post-hi-seas-roadmap-recenter.md), lessons [`docs/client-kickoffs/hi-seas-lures-feasibility-lessons.md`](docs/client-kickoffs/hi-seas-lures-feasibility-lessons.md). **Default work: AtlasFront framework roadmap.** HI Seas fork frozen; Road Repave Audit **not run** (gated).
+
+**Sprint 053 — shipped earlier:** HI Seas feasibility freeze — [`docs/client-kickoffs/hi-seas-lures-feasibility-freeze.md`](docs/client-kickoffs/hi-seas-lures-feasibility-freeze.md).
 
 **Sprint 052 (HI Seas client) — shipped earlier:** Static `/shop` preview — [`docs/client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](docs/client-kickoffs/hi-seas-lures-catalog-static-storefront.md).
 

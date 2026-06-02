@@ -35,6 +35,8 @@ Make clear:
 
 **Large client builds (ecommerce, admin, builder, payments):** add a **V1 scope reconciliation** doc before fork — example: [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) (Sprint 049). Separates AtlasFront Core from client-fork implementation lanes.
 
+**Scope creep / feasibility-only:** if the goal is **framework proof** not full product rebuild, **freeze** the fork when proof is sufficient — see [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) and lessons [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md). Do not let phased V1 tables become an automatic contributor queue.
+
 **After first real client fork:** schedule [`road-repave-audit-plan.md`](road-repave-audit-plan.md) before Stage D automation.
 
 ---
