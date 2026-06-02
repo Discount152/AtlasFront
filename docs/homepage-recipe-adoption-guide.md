@@ -87,6 +87,10 @@ When two recipes seem close, preview both in AtlasFront main and compare section
 
 ## Manual Adoption Steps
 
+**Stop:** Do not adopt in AtlasFront main `/` (framework reference). Do not assume **config-selected recipe switching** exists (Stage D — gated).
+
+**Continue** in the **client fork** after fork procedure and kickoff allow work.
+
 ### 1. Preview in AtlasFront main
 
 Run `pnpm dev` in AtlasFront main. Open the matching preview route (see table above). Confirm section order, optional slots, and limitations fit the client.

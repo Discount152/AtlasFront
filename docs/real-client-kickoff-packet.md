@@ -222,7 +222,9 @@ Copy into the client fork report or project notes:
 
 ## Stop Conditions
 
-**Do not start the client fork** until resolved or explicitly accepted as launch blockers:
+**Stop — do not start the client fork** until resolved or explicitly accepted as launch blockers:
+
+**Continue** to [`client-fork-procedure.md`](client-fork-procedure.md) only when [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) allows (**Ready** or **Ready With Known Limitations**) **and** the table below is clear.
 
 | Condition | Why it blocks |
 | --------- | ------------- |
@@ -254,7 +256,7 @@ After kickoff summary is drafted, follow docs **in this order**:
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
-**Recorded kickoffs:** [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) (Sprint 048 — fork deferred pending scope).
+**Recorded kickoffs:** [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) (Sprint 048). **Current status:** HI Seas fork is **frozen** feasibility evidence — [`hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md). **Do not** treat HI Seas as the default next client unless explicitly reauthorized.
 
 ---
 

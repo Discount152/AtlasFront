@@ -21,6 +21,21 @@ It makes clear:
 
 Use with [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) for favicon and Open Graph specifics.
 
+### Quick intake checklist
+
+Copy into client notes; mark **Ready**, **Deferred** (document owner), or **N/A**:
+
+| # | Asset | Status | Notes |
+| - | ----- | ------ | ----- |
+| 1 | Logo / wordmark (if used) | | |
+| 2 | Favicon | | |
+| 3 | OG default image (1200×630 target) | | |
+| 4 | Gallery / portfolio images (if recipe needs them) | | |
+| 5 | Product/hero images (if `productBrand` / `studioPortfolio`) | | |
+| 6 | Team/headshots (if used) | | |
+
+**Continue** to local preview when gaps are documented; **stop** public launch if launch-critical assets are missing without written acceptance.
+
 ---
 
 ## Asset Categories

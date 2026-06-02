@@ -34,6 +34,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`framework-backlog.md`](framework-backlog.md) | Backlog status |
 | [`core-backlog-review.md`](core-backlog-review.md) | Backlog review + next sprint recommendation |
 | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Source-of-truth map; Sprint 058 pruning record |
+| [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 workflow polish record |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

@@ -6,6 +6,8 @@ Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`cli
 
 Sprint 047 — **evidence-based gate**; does not create a client fork or replace the kickoff packet.
 
+**Current status (Sprint 059):** Framework workflow is **Ready With Known Limitations**. Partial first-client evidence exists (HI Seas 050–053, **frozen**). **Second** real client uses this same gate. Road Repave **execution** remains **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md).
+
 ---
 
 ## Purpose
@@ -44,7 +46,7 @@ Inspected at Sprint 047 (`4b68d91` baseline). The following **exist and cross-li
 | **Deployment** | [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md) |
 | **Build health** | `pnpm lint`, `pnpm typecheck`, `pnpm build` pass on main (27 routes incl. `/recipes`, `/api/contact`) |
 
-**Not yet done:** A **first real client fork** with a named business and captured friction report. That is the next execution step, not a documentation blocker.
+**Evidence:** HI Seas feasibility fork (050–053) provides **partial** first-client proof — **frozen**, not launch-complete. **Next execution (business-gated):** second real client intake or an explicitly reauthorized client — not HI Seas by default.
 
 ---
 
@@ -114,11 +116,11 @@ Mark each before green-lighting a **first real** client fork.
 
 ## Gate Outcomes
 
-| Outcome | Meaning |
-| ------- | ------- |
-| **Ready** | All checklist items satisfied; real client identified; kickoff can start immediately |
-| **Ready With Known Limitations** | Manual workflow is complete; deferred systems documented; first fork may proceed if client accepts limitations |
-| **Not Ready** | One or more **blockers** below must be fixed before any real client fork |
+| Outcome | Meaning | Next step |
+| ------- | ------- | --------- |
+| **Ready** | All checklist items satisfied; real client identified | **Continue** → [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) |
+| **Ready With Known Limitations** | Manual workflow complete; deferred systems documented | **Continue** → kickoff if client accepts limitations (contact stub, manual recipes, etc.) |
+| **Not Ready** | Blocker present | **Stop** — fix blockers below; **do not fork** |
 
 ---
 
@@ -169,7 +171,7 @@ These are **expected** in AtlasFront main today. Document in kickoff summary and
 
 **Proceed when:** A **real** client commits (name, decision maker, scope) and kickoff stop conditions are cleared — not before.
 
-**After first real fork completes:** Schedule [**Road Repave Audit**](road-repave-audit-plan.md) before Stage D automation (config switching, validation helpers, generator, package extraction).
+**Road Repave (execution):** **Gated** — see [`road-repave-decision-gate.md`](road-repave-decision-gate.md). Do **not** run repave or create `phase-2-road-repave-audit.md` automatically after a fork. Plan: [`road-repave-audit-plan.md`](road-repave-audit-plan.md).
 
 ---
 
@@ -192,8 +194,8 @@ The first real client fork must produce a short report (client repo notes or `do
 | **Workflow friction** | What was confusing in docs |
 | **Framework backlog candidates** | Proposals for AtlasFront main — via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) |
 
-Feed results into [`road-repave-audit-plan.md`](road-repave-audit-plan.md) trigger review.
+Feed friction into [`framework-backlog.md`](framework-backlog.md). Repave trigger review: [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **not** automatic execution.
 
 ---
 
-*First real client readiness gate version: Sprint 047.*
+*First real client readiness gate version: Sprint 059. Workflow polish: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).*

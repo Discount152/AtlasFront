@@ -236,18 +236,17 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 059 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Pruning report: [`documentation-pruning-report.md`](documentation-pruning-report.md).
+**Sprint 060 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Workflow polish: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Manual workflow polish** | 1 / 4 / 6 | **Recommended Sprint 059** — recipe/visual/contact checklist refinement |
-| **Core API / public usage matrix sync** | 5 | Alternative if Core changes land first |
+| **Core API / public usage matrix sync** | 5 | **Recommended Sprint 060** — align reuse docs with Core |
 | **Second real client intake** | 1 / 6 | Business decision — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
 | **HI Seas full V1 rebuild** | deferred | Frozen — explicit reauthorization only |
 | **Contact provider implementation** | 2 | Deferred until launch need in client fork |
 
-**Completed:** Sprint 058 — documentation pruning. Sprint 057 — core backlog review. Sprint 056 — start-here + documentation map. Sprint 055 — Road Repave decision gate (keep gated). Sprint 054 — post-HI Seas recenter. Sprint 053 — HI Seas freeze. Sprint 052 (HI Seas) — static catalog + `/shop`. Sprint 051 (HI Seas) — content/config/asset baseline. Sprint 050 — HI Seas fork bootstrap. Sprint 049 — HI Seas V1 scope reconciliation. Sprint 048 — HI Seas Lures real client intake. Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
+**Completed:** Sprint 059 — manual workflow polish. Sprint 058 — documentation pruning. Sprint 057 — core backlog review. Sprint 056 — start-here + documentation map. Sprint 055 — Road Repave decision gate (keep gated). Sprint 054 — post-HI Seas recenter. Sprint 053 — HI Seas freeze. Sprint 052 (HI Seas) — static catalog + `/shop`. Sprint 051 (HI Seas) — content/config/asset baseline. Sprint 050 — HI Seas fork bootstrap. Sprint 049 — HI Seas V1 scope reconciliation. Sprint 048 — HI Seas Lures real client intake. Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 
@@ -315,4 +314,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 058. See [`documentation-pruning-report.md`](documentation-pruning-report.md) for source-of-truth map and Sprint 059 recommendation.*
+*Phase 2 product priorities version: Sprint 059. See [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) for Sprint 060 recommendation.*

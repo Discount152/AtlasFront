@@ -21,6 +21,13 @@ It makes clear:
 
 Run after [`token-change-safety-gate.md`](token-change-safety-gate.md) verification steps when tokens changed.
 
+### Pass / stop
+
+| Result | Meaning |
+| ------ | ------- |
+| **Pass** | No critical contrast/readability failures; limitations documented → **continue** to local preview / client review |
+| **Stop** | Illegible text, broken layout on key routes, or missing assets misrepresented as final → fix before calling draft ready |
+
 ---
 
 ## When To Use

@@ -20,6 +20,10 @@ It makes clear:
 
 Run this **in the client copy**, after customization and before stakeholder review or deploy prep.
 
+**Stop** if you are in AtlasFront main (use a client copy) or `pnpm build` fails.
+
+**Continue** to stakeholder review when build passes and route smoke below is acceptable for a **draft** (not launch — see launch checklist).
+
 ---
 
 ## Before Starting Dev Server
