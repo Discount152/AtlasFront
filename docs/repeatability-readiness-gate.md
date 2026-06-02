@@ -86,7 +86,8 @@ This includes:
 | Road Repave Audit decision gate | Formal go/no-go; audit not run | **Ready (gated)** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Sprint 055 — **keep gated** |
 | Documentation start-here + map | Doc navigation for agents/developers | **Ready** | [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | Sprint 056 |
 | Core backlog review | Next-work selection after HI Seas freeze + repave gate | **Ready** | [`core-backlog-review.md`](core-backlog-review.md) | Sprint 057 |
-| Documentation pruning pass | Source-of-truth map; stale workflow language corrected | **Ready** | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Sprint 058 — recommends Sprint 059 manual polish |
+| Documentation pruning pass | Source-of-truth map; stale workflow language corrected | **Ready** | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Sprint 058 |
+| Manual workflow polish | Stop/continue cues; client stage order | **Ready** | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 — recommends Sprint 060 API/matrix sync |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

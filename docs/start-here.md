@@ -52,11 +52,16 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 ### I am starting a client project
 
-1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md)
-2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)
-3. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)
+**Order:** readiness gate → kickoff → fork → recipe → content/config → assets/visual → contact decision → local preview → launch → deploy.
+
+1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
+2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **stop** if stop conditions hit
+3. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — stage map + stop/continue table
 4. [`client-fork-procedure.md`](client-fork-procedure.md)
-5. [`local-preview-checklist.md`](local-preview-checklist.md) → [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
+5. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
+6. [`local-preview-checklist.md`](local-preview-checklist.md) → [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
+
+Workflow polish reference: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).
 
 **Do not** default to HI Seas unless explicitly reauthorized.
 
@@ -131,6 +136,7 @@ Do not start without explicit sprint authorization and gate checks:
 ## Before Starting Any Sprint
 
 - [ ] Read [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
+- [ ] For client work: confirm workflow **stage** and **stop condition** ([`client-delivery-workflow-index.md`](client-delivery-workflow-index.md))
 - [ ] Confirm workspace is **AtlasFront main** (unless user names a client fork + authorization)
 - [ ] Classify work: framework / Core / client fork / evidence-only / future-only
 - [ ] If Stage D: check [`road-repave-decision-gate.md`](road-repave-decision-gate.md)
@@ -139,4 +145,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 058 — entry point updated with pruning source-of-truth map. Behavior unchanged in Core.*
+*Sprint 059 — manual workflow polish. Behavior unchanged in Core.*

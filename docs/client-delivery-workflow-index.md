@@ -26,6 +26,23 @@ Make clear:
 - Keep this index updated when new workflow docs ship.
 - **AtlasFront main** (`/`) remains framework/reference — client forks customize their own copy.
 
+### Execution order (manual)
+
+| Step | Stage | Stop if | Continue if |
+| ---- | ----- | ------- | ----------- |
+| 1 | Readiness gate | **Not Ready** | **Ready** or **Ready With Known Limitations** |
+| 2 | Kickoff packet | Stop conditions hit | Summary drafted |
+| 3 | Fork procedure | Gate/kickoff incomplete | Client copy created |
+| 4 | Recipe adoption | Recipe not chosen | `page.tsx` wired in **client copy** |
+| 5 | Content / config | — | Per [`customization-map.md`](customization-map.md) |
+| 6 | Assets / visual | — | [`asset-starter-pack.md`](asset-starter-pack.md); visual QA if tokens changed |
+| 7 | Contact decision | Outcome 3 without provider | Outcome documented ([`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md)) |
+| 8 | Local preview | Build fails / wrong repo | [`local-preview-checklist.md`](local-preview-checklist.md) pass |
+| 9 | Launch readiness | **Red** launch gate | Green/Yellow with written limits |
+| 10 | Deploy | — | [`deployment-runbook.md`](deployment-runbook.md) |
+
+**Do not** implement provider delivery, config-selected recipes, or repave **execution** in this chain unless explicitly authorized.
+
 ---
 
 ## Workflow Stages
@@ -137,7 +154,9 @@ first-real-client-readiness-gate.md
   → visual-qa-checklist.md (if tokens/visuals changed)
   → client-launch-readiness-checklist.md
   → deployment-runbook.md
-  → (after first real fork) road-repave-audit-plan.md → future phase-2-road-repave-audit.md
+
+Repave (optional, gated): road-repave-decision-gate.md → road-repave-audit-plan.md
+  (do NOT assume phase-2-road-repave-audit.md or execution now)
 ```
 
 ---

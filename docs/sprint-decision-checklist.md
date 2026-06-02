@@ -18,6 +18,18 @@ Before creating a **new** doc under `docs/`:
 
 ---
 
+## Client workflow rule
+
+For **client-related** sprints, before writing the prompt:
+
+1. Identify the workflow **stage** (0–10) in [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+2. Confirm **stop conditions** for that stage are not violated (gate, kickoff, contact outcome 3, launch Red, etc.).
+3. **Do not** target frozen HI Seas or repave **execution** unless the user explicitly authorizes.
+
+See [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) for polish record.
+
+---
+
 ## Sprint classification
 
 Check **one primary** category (secondary tags OK):

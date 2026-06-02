@@ -72,7 +72,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Docs start-here + documentation map | done | Entry points — [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | — | Sprint 056 |
 | Core backlog review | done | Next-work selection — [`core-backlog-review.md`](core-backlog-review.md) | — | Sprint 057 |
 | Framework docs pruning pass | done | Source-of-truth map — [`documentation-pruning-report.md`](documentation-pruning-report.md) | — | Sprint 058 |
-| Manual workflow polish | planned | **Recommended Sprint 059** — recipe/visual/contact checklist refinement | — | Sprint 059 candidate |
+| Manual workflow polish | done | Stop/continue cues + stage order — [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | — | Sprint 059 |
+| Core API / public usage matrix sync | planned | **Recommended Sprint 060** — docs audit after workflow polish | — | Sprint 060 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -207,4 +208,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 058. Next recommended: Sprint 059 — Manual Workflow Polish — see [`documentation-pruning-report.md`](documentation-pruning-report.md).*
+*Framework backlog version: Sprint 059. Next recommended: Sprint 060 — Core API / Public Usage Matrix Sync — see [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).*

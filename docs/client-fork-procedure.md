@@ -46,6 +46,14 @@ For post-customization setup steps (env, deploy), also see [`client-site-setup.m
 
 ## Pre-Fork Checklist
 
+**Stop — do not create a client fork yet if:**
+
+- [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) outcome is **Not Ready**, or
+- [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) **stop conditions** are unresolved, or
+- You are targeting **frozen HI Seas** (`hi-seas-lures-atlasfront`) without explicit reauthorization.
+
+**Continue** only after gate + kickoff allow fork work. Default workspace for new clients: a **new** sibling copy — not HI Seas unless authorized.
+
 Complete **in AtlasFront main** before creating a client copy:
 
 | # | Check |
@@ -56,13 +64,13 @@ Complete **in AtlasFront main** before creating a client copy:
 | 4 | `pnpm lint` passes |
 | 5 | `pnpm typecheck` passes |
 | 6 | `pnpm build` passes |
-| 7 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
-| 8 | Contact delivery expectations clarified — complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview, alternate path, or provider sprint before launch) |
-| 9 | Legal copy responsibility clarified (client/legal replaces placeholders) |
-| 10 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)) |
-| 11 | Deployment target known or explicitly deferred |
-
-Also review [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) if this is the first real client fork.
+| 7 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) passed (**Ready** or **Ready With Known Limitations**) |
+| 8 | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) completed; stop conditions cleared |
+| 9 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
+| 10 | Contact delivery expectations clarified — complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview; provider **not** required until Outcome 3 at launch) |
+| 11 | Legal copy responsibility clarified (client/legal replaces placeholders) |
+| 12 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)) |
+| 13 | Deployment target known or explicitly deferred |
 
 ---
 

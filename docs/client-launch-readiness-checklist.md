@@ -27,6 +27,8 @@ Complete [`client-intake-packet.md`](client-intake-packet.md) **before** the for
 
 **Local preview ≠ public launch.** A client copy may pass [`local-preview-checklist.md`](local-preview-checklist.md) (draft reviewable in browser) while still failing this launch gate (legal, assets, contact delivery, production URL).
 
+**Contact provider is not always required.** Complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) first — Outcomes **1** (stub honest) and **2** (alternate path) can allow launch; Outcome **3** blocks until provider implementation in the **client fork**.
+
 ---
 
 ## Launch Gate Outcomes

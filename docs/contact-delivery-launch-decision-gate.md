@@ -18,6 +18,16 @@ AtlasFront ships a contact form and API route that **validate** submissions but 
 
 **AtlasFront main** keeps the 501 stub. **Client forks** choose an outcome per launch.
 
+### Outcomes at a glance
+
+| Outcome | Launch with form? | Provider sprint? |
+| ------- | ----------------- | ---------------- |
+| **1 — Stub / honest limitation** | Yes, if copy is honest (501 visible) | **No** |
+| **2 — Alternate contact path** | Optional; primary CTA is mailto/tel/external | **No** |
+| **3 — Real provider** | **No** until implemented | **Yes** — blocks launch |
+
+**Stop** public launch on Outcome **3** until provider work completes in the client fork. **Do not** implement provider delivery in AtlasFront main by default.
+
 ---
 
 ## Decision Outcomes
