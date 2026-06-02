@@ -236,12 +236,13 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 069 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Implementation handoff: [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md).
+**Sprint 070 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Style intake: [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
 | **Client implementation handoff template polish** | 1 | **Done (Sprint 068)** — [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
-| **Client style direction intake polish** | 1 | **Recommended Sprint 069** — client-facing design questions → recipe/visual/no-clone |
+| **Client style direction intake polish** | 1 | **Done (Sprint 069)** — [`client-style-direction-intake.md`](client-style-direction-intake.md) |
+| **Client proposal scope summary polish** | 1 | **Recommended Sprint 070** — proposal/scope template from intake + style |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -316,4 +317,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 068. See [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) for Sprint 069 recommendation.*
+*Phase 2 product priorities version: Sprint 069. See [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md) for Sprint 070 recommendation.*

@@ -2,7 +2,7 @@
 
 Use **before** starting a **real** AtlasFront client fork — when a business has committed to a site and you are about to copy AtlasFront into a client-specific workspace.
 
-Related: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-intake-packet.md`](client-intake-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md).
+Related: [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-intake-packet.md`](client-intake-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md).
 
 Sprint 046 — kickoff packet; Sprint 066 — intake readiness polish (contact/visual/gallery/recipe wired). **Not** a fake client, not a generator, not contact implementation.
 
@@ -25,8 +25,9 @@ Make clear:
 ### Reader path (real client)
 
 1. [`start-here.md`](start-here.md) / [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — workflow context
-2. **This packet** — complete intake + kickoff summary
-3. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (only after start gate)
+2. **This packet** — business/site-goal intake + kickoff summary
+3. [`client-style-direction-intake.md`](client-style-direction-intake.md) — plain-language style/design questions (client-facing) + developer translation
+4. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (only after start gate)
 4. Recipe → contact → assets → preview → QA → launch → deploy (see [Handoff](#handoff-to-client-fork-procedure))
 
 ---
@@ -40,14 +41,15 @@ Make clear:
 | 1 | Business / public brand name |
 | 2 | Decision maker (copy, design, launch approval) |
 | 3 | Primary **site goal** (lead gen, portfolio, local info, product story, campaign, personal brand) |
-| 4 | **Homepage recipe** choice + rationale (`serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, `personalBrand`) |
+| 4 | **Homepage recipe** choice + rationale — from [`client-style-direction-intake.md`](client-style-direction-intake.md) translation + developer confirmation (`serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, `personalBrand`) |
 | 5 | **Routes/modules** in v1 (including gallery yes/no) |
 | 6 | **Content ownership** (client vs developer; what is placeholder) |
-| 7 | **Visual readiness** state per [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) |
-| 8 | **Gallery readiness** (no / partial / launch-ready) if `/gallery` in scope — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
-| 9 | **Contact outcome** **1**, **2**, or **3** — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
-| 10 | **Preview goal** (internal draft) vs **launch target** (public go-live date or deferred) |
-| 11 | **Explicit non-goals** for v1 agreed (see below) |
+| 7 | **Style direction** captured via [`client-style-direction-intake.md`](client-style-direction-intake.md) (feel, references, no-clone) |
+| 8 | **Visual readiness** state per [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) |
+| 9 | **Gallery readiness** (no / partial / launch-ready) if `/gallery` in scope — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
+| 10 | **Contact outcome** **1**, **2**, or **3** — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
+| 11 | **Preview goal** (internal draft) vs **launch target** (public go-live date or deferred) |
+| 12 | **Explicit non-goals** for v1 agreed (see below) |
 
 Also pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (AtlasFront workflow ready — not per-client content).
 
@@ -347,6 +349,7 @@ Validation dry runs may proceed with fictional scenarios; **real client kickoff*
 
 After kickoff summary is drafted, follow docs **in this order**:
 
+0. [`client-style-direction-intake.md`](client-style-direction-intake.md) — before start gate if not already done
 1. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (start gate complete)
 1b. [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) — post-copy verify, customization order, route smoke, sign-off
 1c. [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) — after dry-run sign-off; plan client-specific implementation sprints (no AtlasFront main work)
@@ -366,4 +369,4 @@ After kickoff summary is drafted, follow docs **in this order**:
 
 ---
 
-*Real client kickoff packet version: Sprint 066 (intake readiness polish). Evidence: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md).*
+*Real client kickoff packet version: Sprint 069 (style intake link). Evidence: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md).*

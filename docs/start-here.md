@@ -77,6 +77,7 @@ Adopt in **client fork** — do not replace AtlasFront main `/`.
 
 ### I am handling visual direction
 
+- [`client-style-direction-intake.md`](client-style-direction-intake.md) — **client-facing** style questions (before fork)
 - [`visual-preset-strategy.md`](visual-preset-strategy.md)
 - [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md)
 - [`visual-qa-checklist.md`](visual-qa-checklist.md)

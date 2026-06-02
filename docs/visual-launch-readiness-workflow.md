@@ -100,7 +100,7 @@ Visual launch readiness was spread across asset, favicon/OG, gallery, token, and
 
 | Step | Action | Docs |
 | ---- | ------ | ---- |
-| **1. Intake / kickoff** | Collect asset list, recipe, visual direction | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`asset-starter-pack.md`](asset-starter-pack.md) quick table |
+| **1. Intake / kickoff** | Collect asset list, recipe, visual direction | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`asset-starter-pack.md`](asset-starter-pack.md) quick table |
 | **2. Asset collection** | Logo, favicon, OG, gallery, licensing | [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
 | **3. Fork setup** | Place files in `public/`; wire content/metadata | [`client-fork-procedure.md`](client-fork-procedure.md) |
 | **4. Token / brand colors** (if needed) | Edit client `globals.css` only | [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`token-change-safety-gate.md`](token-change-safety-gate.md) |
