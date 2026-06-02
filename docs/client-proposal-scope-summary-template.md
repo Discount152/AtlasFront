@@ -349,7 +349,7 @@ The build team will:
 
 ## 17. Approval / Sign-Off Meaning
 
-**After the client reviews this summary**, record the outcome per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) (status, limitations, change requests, sign-off record in the **client fork** — not AtlasFront main).
+**After the client reviews this summary**, record the outcome per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md). **After approval**, post-approval edits use [`client-change-request-workflow.md`](client-change-request-workflow.md) (status, limitations, change requests, sign-off record in the **client fork** — not AtlasFront main).
 
 **When the client approves this summary, they agree to:**
 

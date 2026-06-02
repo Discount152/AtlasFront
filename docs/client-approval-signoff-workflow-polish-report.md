@@ -73,10 +73,8 @@ Sprint 071 defines **blank templates and rules** only. Filled `CLIENT-SCOPE-APPR
 
 ## Recommended Sprint 072
 
-**Path B (default):** `AtlasFront Sprint 072 — Client Change Request Workflow Polish`
-
-Post-approval change logging during implementation sprints — defer, re-scope, return to handoff. Docs-only.
+**Shipped (Sprint 072).** See [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md).
 
 ---
 
-*Sprint 071 complete.*
+*Sprint 071 complete. Next recommended: Sprint 073 — Client Implementation Sprint Report Template Polish.*
