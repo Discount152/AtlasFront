@@ -2,7 +2,7 @@
 
 Help developers **choose** and **manually adopt** the right homepage recipe in an AtlasFront client fork.
 
-Related: [`client-homepage-recipes.md`](client-homepage-recipes.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`customization-map.md`](customization-map.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`customization-map.md`](customization-map.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
 
 Sprint 044 — adoption dry run validated workflow — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md); Sprint 043 — recipe preview index; Sprint 042 — validation strategy cross-links; Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
 

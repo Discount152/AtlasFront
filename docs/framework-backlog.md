@@ -56,6 +56,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Contact provider adapter decision | done | Contract documented; provider not selected | Real delivery sprint | Client launch or explicit provider sprint |
 | Contact provider selection criteria | done | How to choose provider — [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | — | Sprint 045 |
 | Contact delivery launch decision gate | done | When stub vs implementation required — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | — | Sprint 045 |
+| Real client kickoff packet | done | Pre-fork intake + decisions — [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | — | Sprint 046 |
+| Client delivery workflow index | done | Ordered client-delivery doc map — [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | — | Sprint 046 |
+| First **real** client fork (not dry run) | planned | Validate workflow in production | Kickoff + index Sprint 046 | Business decision |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
@@ -185,4 +188,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 045.*
+*Framework backlog version: Sprint 046.*
