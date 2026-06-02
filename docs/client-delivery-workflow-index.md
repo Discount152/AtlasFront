@@ -32,7 +32,7 @@ Make clear:
 | ---- | ----- | ------- | ----------- |
 | 1 | Readiness gate | **Not Ready** | **Ready** or **Ready With Known Limitations** |
 | 2 | Kickoff packet | Stop conditions hit | Summary drafted |
-| 3 | Fork procedure | Gate/kickoff incomplete | Client copy created |
+| 3 | Fork procedure + dry-run checklist | Gate/kickoff incomplete | Client copy validated per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
 | 4 | Recipe adoption | Recipe not chosen | `page.tsx` wired in **client copy** |
 | 5 | Content / config | — | Per [`customization-map.md`](customization-map.md) |
 | 6 | Assets / visual | — | [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md); visual QA if tokens changed |
@@ -62,12 +62,12 @@ Make clear:
 
 ---
 
-### Stage 1 — Fork / Copy Setup
+### Stage 1 — Fork / Copy Setup + Dry-Run Validation
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`client-fork-procedure.md`](client-fork-procedure.md), [`customization-map.md`](customization-map.md), [`framework-vs-starter.md`](framework-vs-starter.md) |
-| **Outcome** | Safe client copy (sibling folder or repo); `origin` handled per procedure; pre-fork lint/typecheck/build on AtlasFront main |
+| **Docs** | [`client-fork-procedure.md`](client-fork-procedure.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`customization-map.md`](customization-map.md), [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md) |
+| **Outcome** | Safe client copy; `origin` handled; post-copy `pnpm install/lint/typecheck/build`; customization order, route smoke, sign-off template completed |
 
 ---
 
@@ -147,6 +147,7 @@ first-real-client-readiness-gate.md
   → real-client-kickoff-packet.md (complete intake + summary)
   → real-client-intake-packet-readiness-polish-report.md (Sprint 066 evidence)
   → client-fork-procedure.md
+  → client-fork-dry-run-checklist.md
   → homepage-recipe-adoption-guide.md
   → customization-map.md
   → visual-launch-readiness-workflow.md
@@ -228,6 +229,8 @@ Future automation is justified **only after repeated friction** across **2+ real
 ### Fork & customize
 
 - [`client-fork-procedure.md`](client-fork-procedure.md)
+- [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md)
+- [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md)
 - [`customization-map.md`](customization-map.md)
 - [`client-site-setup.md`](client-site-setup.md)
 - [`public-usage-matrix.md`](public-usage-matrix.md)

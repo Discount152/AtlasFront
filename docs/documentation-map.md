@@ -83,6 +83,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) | Sprint 066 evidence |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Ordered workflow |
 | [`client-fork-procedure.md`](client-fork-procedure.md) | Create client copy |
+| [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) | Post-intake fork validation |
+| [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md) | Sprint 067 evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |

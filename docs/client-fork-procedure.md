@@ -2,7 +2,7 @@
 
 Safe manual process for creating a **client-site copy** from AtlasFront.
 
-Related: [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
+Related: [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
 Sprint 046 — workflow index + kickoff packet — [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md). Sprint 044 — recipe adoption dry run — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md). Sprint 027 — canonical manual fork procedure.
 
@@ -157,6 +157,8 @@ pnpm build
 | **Any fail** | **Stop** — diagnose baseline before editing content/config. Do not patch around a broken baseline with client-only hacks. |
 
 Record the AtlasFront commit hash used as the copy source (`git rev-parse --short HEAD` in main before copy, or note clone timestamp).
+
+**Next:** Run the full post-intake workflow in [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) (customization order, route smoke, sign-off). Sprint 067 evidence: [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md).
 
 ---
 
