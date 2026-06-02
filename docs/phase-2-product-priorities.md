@@ -236,11 +236,11 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 067 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Intake polish: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md).
+**Sprint 068 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Dry-run polish: [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Client fork dry-run checklist polish** | 1 | **Recommended Sprint 067** — post-intake fork validation; no fake client |
+| **Client implementation handoff template polish** | 1 | **Recommended Sprint 068** — after dry-run sign-off; no fake fork |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -315,4 +315,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 066. See [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) for Sprint 067 recommendation.*
+*Phase 2 product priorities version: Sprint 067. See [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md) for Sprint 068 recommendation.*

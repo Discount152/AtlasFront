@@ -4,7 +4,7 @@ Determines whether a customized **AtlasFront client copy** is ready to be opened
 
 Related: [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
-Sprint 027 — local review gate (not public launch). **Prerequisite:** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) intake complete; client fork per [`client-fork-procedure.md`](client-fork-procedure.md).
+Sprint 027 — local review gate (not public launch). **Prerequisite:** Intake complete; fork created; [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) steps 1–8 (or equivalent) before calling preview done.
 
 ---
 
