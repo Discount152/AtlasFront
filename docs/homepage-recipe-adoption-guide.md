@@ -4,13 +4,15 @@ Help developers **choose** and **manually adopt** the right homepage recipe in a
 
 Related: [`client-homepage-recipes.md`](client-homepage-recipes.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`customization-map.md`](customization-map.md), [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md).
 
-Sprint 043 — recipe preview index; Sprint 042 — validation strategy cross-links; Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
+Sprint 044 — adoption dry run validated workflow — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md); Sprint 043 — recipe preview index; Sprint 042 — validation strategy cross-links; Sprint 041 — manual adoption workflow; **not** config-selected recipe switching.
 
 ---
 
 ## Browse Before You Choose
 
-Start at **`/recipes`** in AtlasFront main — the recipe preview index lists all six homepage recipes with short descriptions, comparison summary, and links to each preview route. Then return here for selection criteria and manual adoption steps.
+Start at **`/recipes`** in AtlasFront main (or in a client copy that still ships preview routes) — the recipe preview index lists all six homepage recipes with short descriptions, comparison summary, and links to each preview route. Then return here for selection criteria and manual adoption steps.
+
+**Validated:** Sprint 044 dry run — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md) — confirmed this workflow with **serviceBusiness** in a scratch copy (single `page.tsx` change).
 
 ---
 

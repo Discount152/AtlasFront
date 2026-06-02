@@ -78,6 +78,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Recipe content contract audit | done | Per-recipe content shape audit | — | Sprint 042 |
 | Recipe/content validation strategy | done | Manual validation gates — no runtime helpers yet | — | Sprint 042 |
 | Recipe preview index | done | Browse all previews at `/recipes` | — | Sprint 043 |
+| Recipe adoption dry run | done | Manual serviceBusiness adoption validated — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md) | — | Sprint 044 |
 | Runtime recipe/content validation helpers | planned | Automated mismatch detection in forks | Validation strategy documented Sprint 042 | Repeated fork errors despite manual gates |
 | Optional feature-slot controls (config) | planned | Global toggles — Stage B+ | Content-driven slots done Sprint 031–040 | Repeated fork need for config flags |
 | Static visual preset token files | planned | Stage C2 | Manual adoption patterns repeat | 2+ forks same aesthetic |
@@ -182,4 +183,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 043.*
+*Framework backlog version: Sprint 044.*

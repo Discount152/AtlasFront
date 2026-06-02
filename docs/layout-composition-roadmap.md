@@ -171,9 +171,11 @@ When implementing Stage 2+:
 
 ## Recommended Next Implementation Candidate
 
-**Next (not automatic):** **config-selected homepage recipe strategy**, **runtime recipe/content validation helpers**, or **contact provider selection criteria** — see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) for manual adoption today; browse previews at `/recipes`; [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md) and [`recipe-validation-strategy.md`](recipe-validation-strategy.md) for content contract and manual validation gates.
+**Manual adoption dry run (Sprint 044):** Validated — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md). **serviceBusiness** adopted in scratch copy via single `src/app/page.tsx` swap; lint/typecheck/build and route smoke passed.
 
-**Why next:** Six manual homepage recipes, a recipe preview index at `/recipes`, a manual adoption guide, and a documented content contract + validation strategy now exist. Fork friction may shift from "choosing among recipes" to repeated manual `page.tsx` composition, config-selected switching need, or launch-time contact delivery decisions.
+**Next (not automatic):** **config-selected homepage recipe strategy**, **runtime recipe/content validation helpers**, or **contact provider selection criteria** — manual adoption remains sufficient per dry run; browse previews at `/recipes`; see [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md).
+
+**Why next:** Six recipes, preview index, adoption guide, contract audit, validation strategy, and a successful adoption dry run exist. Config-selected switching is still deferred until **2+ real forks** show repeated composition friction.
 
 Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) when a real client or fork documents homepage friction beyond the current six-recipe family.
 
@@ -191,4 +193,4 @@ Revisit this roadmap:
 
 ---
 
-*Layout composition roadmap version: Sprint 043.*
+*Layout composition roadmap version: Sprint 044.*
