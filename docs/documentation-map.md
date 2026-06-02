@@ -79,7 +79,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | Doc | Role |
 | --- | ---- |
 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Pre-fork gate |
-| [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | Kickoff |
+| [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | **Primary** real-client intake + start gate |
+| [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) | Sprint 066 evidence |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Ordered workflow |
 | [`client-fork-procedure.md`](client-fork-procedure.md) | Create client copy |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |

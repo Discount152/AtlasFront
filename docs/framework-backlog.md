@@ -2,7 +2,7 @@
 
 Structured backlog for **AtlasFront framework/library** work. **Not implemented here**—tracking only.
 
-Related: [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md), [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md), [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`core-backlog-review.md`](core-backlog-review.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
+Related: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md), [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md), [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`core-backlog-review.md`](core-backlog-review.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 **Status key:** `done` | `active` | `planned` | `deferred` | `blocked`
 
@@ -78,7 +78,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Contact module launch boundary polish | done | Outcomes 1/2/3 aligned — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) | — | Sprint 063 |
 | Gallery optional image / asset workflow polish | done | Optional `image` workflow — [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md) | — | Sprint 064 |
 | Asset / visual launch QA alignment | done | Visual launch hub — [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) | — | Sprint 065 |
-| Real client intake packet readiness polish | planned | **Recommended Sprint 066** — intake/kickoff ready for next fork | — | Sprint 066 candidate |
+| Real client intake packet readiness polish | done | Kickoff start gate + handoff — [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) | — | Sprint 066 |
+| Client fork dry-run checklist polish | planned | **Recommended Sprint 067** — post-intake fork validation checklist | — | Sprint 067 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -213,4 +214,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 065. Next recommended: Sprint 066 — Real Client Intake Packet Readiness Polish — see [`asset-visual-launch-qa-alignment-report.md`](asset-visual-launch-qa-alignment-report.md).*
+*Framework backlog version: Sprint 066. Next recommended: Sprint 067 — Client Fork Dry-Run Checklist Polish — see [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md).*
