@@ -243,7 +243,7 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 
 ### Next (when reuse or client demands)
 
-3. **Gallery — client assets** — Add `image` objects to content when `public/images/gallery/` files exist.
+3. ~~**Gallery — optional image / asset workflow polish**~~ — **Done** Sprint 064 — [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md).
 4. **Services — optional `ServiceCard`** — Only if homepage or index needs shared card outside `/services` route.
 5. **Team — photo fields + card** — When client supplies headshots ([`assets-and-media.md`](assets-and-media.md)).
 6. **FAQ / testimonials — shared list components** — Only if embedded elsewhere (homepage, service detail).
@@ -282,4 +282,4 @@ Align with [`starter-freeze-policy.md`](starter-freeze-policy.md) and [`module-g
 
 ---
 
-*Audit date: Sprint 015; gallery Level 2: Sprint 016; HEAD sync: Sprint 062 — [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md).*
+*Audit date: Sprint 015; gallery Level 2: Sprint 016; HEAD sync: Sprint 062; gallery asset polish: Sprint 064 — [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

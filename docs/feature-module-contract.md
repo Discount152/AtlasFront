@@ -111,6 +111,8 @@ Core (ui/, lib/)
 
 ### Gallery — `src/features/gallery/`
 
+**Assets:** Optional `image` per item; starter omits images. Client workflow: [`gallery-asset-workflow.md`](gallery-asset-workflow.md).
+
 | Owns | Content-owned |
 | ---- | ------------- |
 | `GalleryImage`, `GalleryItem` types | Items + page intro in `src/content/gallery/gallery.content.ts` |

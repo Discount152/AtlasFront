@@ -90,7 +90,8 @@ This includes:
 | Manual workflow polish | Stop/continue cues; client stage order | **Ready** | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 |
 | Core API / public usage matrix sync | Core API + matrix aligned to HEAD source | **Ready** | [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) | Sprint 060 |
 | Feature module maturity sync | Six modules; levels 2–3 confirmed at HEAD | **Ready** | [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) | Sprint 062 |
-| Contact launch boundary polish | Outcomes 1/2/3 aligned; 501 stub documented | **Ready** | [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) | Sprint 063 — recommends Sprint 064 gallery polish |
+| Contact launch boundary polish | Outcomes 1/2/3 aligned; 501 stub documented | **Ready** | [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) | Sprint 063 |
+| Gallery optional image / asset workflow | Optional `image`; readiness states; client workflow | **Ready** | [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md) | Sprint 064 — recommends Sprint 065 visual QA alignment |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

@@ -236,11 +236,11 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 064 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Contact polish: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md).
+**Sprint 065 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Gallery polish: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Gallery optional image / asset workflow polish** | 3 | **Recommended Sprint 064** — Level 2 gallery + asset starter alignment |
+| **Asset / visual launch QA alignment** | 3 | **Recommended Sprint 065** — visual QA + token gate + launch checklist path |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business decision — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -315,4 +315,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 063. See [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) for Sprint 064 recommendation.*
+*Phase 2 product priorities version: Sprint 064. See [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md) for Sprint 065 recommendation.*

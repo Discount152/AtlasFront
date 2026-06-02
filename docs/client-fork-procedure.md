@@ -69,7 +69,7 @@ Complete **in AtlasFront main** before creating a client copy:
 | 9 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
 | 10 | Contact delivery expectations clarified — record Outcome **1 / 2 / 3** via [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview; provider **not** required until Outcome 3 at launch) — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
 | 11 | Legal copy responsibility clarified (client/legal replaces placeholders) |
-| 12 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; see [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md)) |
+| 12 | Asset availability clarified (logo, favicon, OG, gallery — supplied or explicitly deferred; record gallery readiness: no / partial / launch-ready — [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`asset-starter-pack.md`](asset-starter-pack.md)) |
 | 13 | Deployment target known or explicitly deferred |
 
 ---
@@ -216,7 +216,7 @@ Recommended sequence:
 5. **Homepage composition** — if the client needs a client-facing homepage instead of the framework reference, use [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) for **selection and manual adoption** among **`serviceBusiness`** (service-led), **`studioPortfolio`** (visual/portfolio-led), **`localBusiness`** (location/contact-forward), **`productBrand`** (product/category/brand-story — not ecommerce), **`landingPage`** (single-offer conversion — not marketing automation), or **`personalBrand`** (individual/personality-led — not blog/newsletter/booking) in the client copy's `src/app/page.tsx` ([`client-homepage-recipes.md`](client-homepage-recipes.md)); customize the matching content file. Preview recipes in AtlasFront main at `/recipes/service-business`, `/recipes/studio-portfolio`, `/recipes/local-business`, `/recipes/product-brand`, `/recipes/landing-page`, or `/recipes/personal-brand` before adopting. After adoption, validate recipe content per [`recipe-validation-strategy.md`](recipe-validation-strategy.md) — TypeScript, preview inspection, and local QA. Document whether further changes are one-off or a reusable recipe candidate.
 6. **Core pages** — about, services page framing, contact copy
 7. **Service records** — `src/content/services/services.content.ts` (slugs drive `/services/[slug]`)
-8. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/`
+8. **Gallery / portfolio** — `src/content/gallery/gallery.content.ts` + `public/images/gallery/` — see [`gallery-asset-workflow.md`](gallery-asset-workflow.md) (optional `image` until assets ready)
 9. **FAQ** — `src/content/faqs/faqs.content.ts`
 10. **Contact decision** — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md); if real delivery needed, [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) before implementation
 11. **Contact copy** — honest about 501 stub or configured delivery in `contact.content.ts`

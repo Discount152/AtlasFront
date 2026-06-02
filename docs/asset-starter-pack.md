@@ -178,8 +178,9 @@ Gallery requires `image.alt` whenever `image` is set — see [`assets-and-media.
 
 ## Gallery / Portfolio Asset Notes
 
-- **Gallery module:** Items may **omit** `image` — `GalleryCard` shows placeholder text.
-- **Client forks:** Add `public/images/gallery/*` and set `image: { src, alt }` in `gallery.content.ts`.
+- **Gallery module:** Items may **omit** `image` — `GalleryCard` shows honest placeholder text (`Image placeholder for {title}`).
+- **Client forks:** Add `public/images/gallery/*` and set `image: { src, alt }` in `gallery.content.ts`. Full workflow: [`gallery-asset-workflow.md`](gallery-asset-workflow.md). Sprint 064 evidence: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).
+- **Readiness states:** **No images yet** (draft OK) → **Partial images** (document pending IDs) → **Launch-ready images** (required when gallery is primary proof).
 - **Portfolio-heavy sites:** Replace placeholders before launch; `studioPortfolio` featured work benefits from real imagery.
 - **Not in scope:** lightbox, filters, upload pipeline, CMS sync.
 

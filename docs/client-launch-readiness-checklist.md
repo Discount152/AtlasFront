@@ -67,7 +67,8 @@ Follow [`asset-starter-pack.md`](asset-starter-pack.md) (collection and placemen
 | Logo installed | | Developer | `public/logos/` — see [`asset-starter-pack.md`](asset-starter-pack.md) |
 | Favicon installed | | Developer | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
 | OG default image installed or metadata wired | | Developer | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) |
-| Gallery images installed **or** omission intentionally accepted | | Client / Developer | |
+| Gallery asset readiness documented (no / partial / launch-ready) | | Client / Developer | [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
+| Gallery images installed **or** omission intentionally accepted (Yellow) | | Client / Developer | Launch-blocking when gallery is primary proof |
 | Alt text reviewed for meaningful images | | Client / Developer | |
 | Image rights / licensing confirmed | | Client | |
 

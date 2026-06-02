@@ -154,7 +154,7 @@ If a **future provider sprint** has been implemented, update expectations and do
 | About page client-specific | |
 | Services listing client-specific | |
 | Service detail pages render for all active slugs | |
-| Gallery present or intentionally placeholder (labeled) | | See [`asset-starter-pack.md`](asset-starter-pack.md) |
+| Gallery present or intentionally placeholder (labeled) | | Items may omit `image` — honest card placeholders OK for preview; see [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
 | FAQ client-relevant | |
 | Contact page **honest** about delivery status (501 / not configured) | |
 | Team/testimonials real or **clearly** placeholder | |

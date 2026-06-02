@@ -89,7 +89,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | **testimonials** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
 | **team** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
 | **contact** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2 form; delivery **future-only** |
-| `GalleryCard` | gallery | Feature-Owned | Yes, feature-owned | props | No content imports |
+| `GalleryCard` | gallery | Feature-Owned | Yes, feature-owned | props | Optional `image`; placeholder when omitted — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
 | `GalleryGrid` | gallery | Feature-Owned | Yes, feature-owned | props | Empty state built-in |
 | `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Provider-neutral; posts to 501 API — [`contact-provider-contract.md`](contact-provider-contract.md), launch outcomes [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
 | `getServices()` | services | Feature-Owned | Yes, feature-owned | feature content | |
@@ -149,4 +149,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 063. Contact boundary: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md). Feature modules: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md). Route baseline: 27.*
+*Matrix version: Sprint 064. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md). Route baseline: 27.*

@@ -42,7 +42,9 @@ Keep filenames **lowercase, hyphenated, descriptive**. Prefer **WebP** or **SVG*
 
 ## Gallery assets
 
-### Current Core behavior (Sprint 016)
+**Workflow:** [`gallery-asset-workflow.md`](gallery-asset-workflow.md) — optional vs launch-blocking images, folder pattern, checklist. **Sprint 064:** [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).
+
+### Current Core behavior (Sprint 016; verified Sprint 064 @ `560af7c`)
 
 Gallery items live in `src/content/gallery/gallery.content.ts`. The `GalleryItem` type includes:
 
