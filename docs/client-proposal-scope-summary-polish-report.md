@@ -78,10 +78,8 @@ Pricing automation, legal contract generation, visual builder, provider/CMS/ecom
 
 ## Recommended Sprint 071
 
-**Path B (default):** `AtlasFront Sprint 071 — Client Approval And Sign-Off Workflow Polish`
-
-Polish approval records, change requests after approval, scope-change return-to-intake rules. Docs-only; no fake proposal.
+**Shipped (Sprint 071).** See [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md).
 
 ---
 
-*Sprint 070 complete.*
+*Sprint 070 complete. Next recommended: Sprint 072 — Client Change Request Workflow Polish.*

@@ -369,7 +369,8 @@ Send sections **2–6, 9–11** to the client as a questionnaire; keep **7–8, 
 ```txt
 real-client-kickoff-packet (business + goals)
   → client-style-direction-intake (this doc)
-  → client-proposal-scope-summary-template (client approval)
+  → client-proposal-scope-summary-template
+  → client-approval-signoff-workflow (record in client fork)
   → internal translation → kickoff summary + start gate
   → client-fork-procedure → dry-run → implementation handoff → build in fork
 ```

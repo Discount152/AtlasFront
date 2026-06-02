@@ -236,14 +236,15 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 071 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Proposal scope: [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).
+**Sprint 072 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Approval workflow: [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
 | **Client implementation handoff template polish** | 1 | **Done (Sprint 068)** — [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
 | **Client style direction intake polish** | 1 | **Done (Sprint 069)** — [`client-style-direction-intake.md`](client-style-direction-intake.md) |
 | **Client proposal scope summary polish** | 1 | **Done (Sprint 070)** — [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) |
-| **Client approval and sign-off workflow polish** | 1 | **Recommended Sprint 071** — approval records, scope changes after sign-off |
+| **Client approval and sign-off workflow polish** | 1 | **Done (Sprint 071)** — [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) |
+| **Client change request workflow polish** | 1 | **Recommended Sprint 072** — post-approval change log during implementation |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -318,4 +319,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 070. See [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md) for Sprint 071 recommendation.*
+*Phase 2 product priorities version: Sprint 071. See [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md) for Sprint 072 recommendation.*

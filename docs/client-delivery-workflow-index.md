@@ -33,8 +33,9 @@ Make clear:
 | 1 | Readiness gate | **Not Ready** | **Ready** or **Ready With Known Limitations** |
 | 2 | Kickoff packet | Stop conditions hit | Summary drafted |
 | 2b | Style direction intake | Business goals unknown | [`client-style-direction-intake.md`](client-style-direction-intake.md) completed + translated |
-| 2c | Proposal / scope summary | Style/intake incomplete | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) approved by client |
-| 3 | Fork procedure + dry-run checklist | Gate/kickoff/scope incomplete | Client copy validated per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
+| 2c | Proposal / scope summary | Style/intake incomplete | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) sent to client |
+| 2d | Approval / sign-off | Scope not reviewed | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — approved or routed per status |
+| 3 | Fork procedure + dry-run checklist | Gate/kickoff/approval incomplete | Client copy validated per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
 | 3b | Implementation handoff | Dry-run sign-off missing | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) completed in fork |
 | 4 | Recipe adoption | Recipe not chosen | `page.tsx` wired in **client copy** |
 | 5 | Content / config | — | Per [`customization-map.md`](customization-map.md) |
@@ -74,6 +75,15 @@ Make clear:
 | **Outcome** | Client-facing v1 scope approved; pages, features, style, content, assets, contact, non-goals, preview vs launch documented; internal recipe/module appendix captured |
 
 **Not in this stage:** pricing, legal contract, fake proposal, or fork implementation.
+
+### Stage 0d — Approval / Sign-Off
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md) |
+| **Outcome** | Approval status recorded; limitations and change requests logged; sign-off in **client fork** (not AtlasFront main); proceed only if status allows |
+
+**Not in this stage:** legal contract, pricing, fake approval record, or fork implementation.
 
 **Large client builds (ecommerce, admin, builder, payments):** add a **V1 scope reconciliation** doc before fork — example: [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) (Sprint 049). Separates AtlasFront Core from client-fork implementation lanes.
 
@@ -179,6 +189,7 @@ first-real-client-readiness-gate.md
   → real-client-kickoff-packet.md (complete intake + summary)
   → client-style-direction-intake.md
   → client-proposal-scope-summary-template.md
+  → client-approval-signoff-workflow.md
   → real-client-intake-packet-readiness-polish-report.md (Sprint 066 evidence)
   → client-fork-procedure.md
   → client-fork-dry-run-checklist.md
@@ -261,6 +272,8 @@ Future automation is justified **only after repeated friction** across **2+ real
 - [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md)
 - [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md)
 - [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md)
+- [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md)
+- [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md)
 - [`client-intake-packet.md`](client-intake-packet.md)
 - [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md)
 - [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
