@@ -54,7 +54,7 @@ Port **3001** — all listed routes returned **200** in Sprint 050 smoke. `/` se
 
 ## Next Client Sprint
 
-**HI Seas Sprint 051 — Content / Config / Asset Baseline** (not ecommerce yet).
+**HI Seas Sprint 052 — Product catalog data model + static storefront plan** — see [`hi-seas-lures-content-config-asset-baseline.md`](hi-seas-lures-content-config-asset-baseline.md) (Sprint 051 complete).
 
 Phased V1 sequence: [`hi-seas-lures-v1-scope-plan.md`](hi-seas-lures-v1-scope-plan.md).
 
