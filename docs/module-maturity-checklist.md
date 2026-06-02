@@ -2,7 +2,7 @@
 
 Reusable checklist for auditing AtlasFront **feature modules** at each maturity level.
 
-Related: [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md).
+Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`framework-backlog.md`](framework-backlog.md), [`module-governance.md`](module-governance.md).
 
 Use when adding a new module or before promoting a module to the next level. Also requires [`module-governance.md`](module-governance.md) §6 (advancement rule).
 

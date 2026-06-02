@@ -6,6 +6,8 @@ Related: [`feature-module-contract.md`](feature-module-contract.md), [`feature-m
 
 Sprint 022 — audit only; **no module refactors** in this sprint.
 
+**Re-verified Sprint 062:** All six modules **Clean** at HEAD (`72d2435`). No `src/features/catalog`. No HI Seas code in `src/features/`.
+
 ---
 
 ## Purpose

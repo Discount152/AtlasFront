@@ -124,6 +124,7 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | --- | ---- |
 | [`feature-module-contract.md`](feature-module-contract.md) | Module contract |
 | [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) | Maturity audit |
+| [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) | Sprint 062 HEAD sync record |
 | [`module-maturity-checklist.md`](module-maturity-checklist.md) | Checklist |
 | [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) | Content boundaries |
 | [`module-roadmap.md`](module-roadmap.md) | Module roadmap |

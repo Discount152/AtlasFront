@@ -88,7 +88,8 @@ This includes:
 | Core backlog review | Next-work selection after HI Seas freeze + repave gate | **Ready** | [`core-backlog-review.md`](core-backlog-review.md) | Sprint 057 |
 | Documentation pruning pass | Source-of-truth map; stale workflow language corrected | **Ready** | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Sprint 058 |
 | Manual workflow polish | Stop/continue cues; client stage order | **Ready** | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 |
-| Core API / public usage matrix sync | Core API + matrix aligned to HEAD source | **Ready** | [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) | Sprint 060 — recommends Sprint 061 maturity sync |
+| Core API / public usage matrix sync | Core API + matrix aligned to HEAD source | **Ready** | [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) | Sprint 060 |
+| Feature module maturity sync | Six modules; levels 2–3 confirmed at HEAD | **Ready** | [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) | Sprint 062 — recommends Sprint 063 contact polish |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

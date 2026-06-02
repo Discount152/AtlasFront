@@ -149,4 +149,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 060. Sync: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md). Committed route baseline: 27 (excludes uncommitted local example routes).*
+*Matrix version: Sprint 062. Feature modules: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md). Core sync: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md). Route baseline: 27.*

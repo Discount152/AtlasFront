@@ -237,4 +237,6 @@ No critical mismatch in UI primitive list, feature module set, or contact 501 co
 
 ---
 
-*Sprint 060 — Core API / public usage sync complete. Inspection baseline: commit `6b7bb92`.*
+**Follow-up:** Sprint 062 — [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) (feature levels confirmed at HEAD).
+
+*Sprint 060 — Core API / public usage sync complete. Inspection baseline: commit `72d2435`.*
