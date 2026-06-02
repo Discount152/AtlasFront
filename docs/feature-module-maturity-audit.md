@@ -2,7 +2,9 @@
 
 Sprint 015 audit of AtlasFront **feature modules** under `src/features/`—maturity levels, gaps, and prioritized improvement order.
 
-Related: [`feature-module-contract.md`](feature-module-contract.md), [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
+Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
+
+**Latest sync:** Sprint 062 — HEAD at `72d2435`; levels unchanged.
 
 ---
 
@@ -235,8 +237,9 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 
 ### Now (highest framework leverage — candidates)
 
-1. **Contact — provider contract decision** — Document env shape, error codes, adapter seam (design only; delivery deferred).
-2. **Header/footer config-coupling** — ~~Layout decoupling~~ complete (Sprint 018).
+1. **Contact — launch boundary polish** — Level 2 module + 501 stub; link maturity docs to [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (Sprint 063 candidate).
+2. ~~**Contact — provider contract decision**~~ — **Done** Sprint 045 (`contact-provider-contract.md`, selection criteria, launch gate).
+3. ~~**Header/footer config-coupling**~~ — **Done** Sprint 018.
 
 ### Next (when reuse or client demands)
 
@@ -279,4 +282,4 @@ Align with [`starter-freeze-policy.md`](starter-freeze-policy.md) and [`module-g
 
 ---
 
-*Audit date: Sprint 015; gallery Level 2 update: Sprint 016.*
+*Audit date: Sprint 015; gallery Level 2: Sprint 016; HEAD sync: Sprint 062 — [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md).*
