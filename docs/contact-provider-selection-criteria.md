@@ -2,9 +2,11 @@
 
 Help choose a **contact delivery provider** when a real client launch requires working form email — without selecting a provider in AtlasFront main today.
 
-Related: [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
+Related: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`public-usage-matrix.md`](public-usage-matrix.md).
 
-Sprint 045 — **decision guidance only**; no implementation, no provider selected, no SDKs.
+Sprint 045 — **decision guidance only**; no implementation, no provider selected, no SDKs. Sprint 063 — aligned with launch outcomes (read **only** when Outcome **3** is chosen).
+
+> **Open this doc only after** [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) confirms **Outcome 3 — Provider implementation required**. Outcomes **1** and **2** do **not** require provider selection.
 
 ---
 
@@ -23,7 +25,7 @@ Make clear:
 
 ## Current Contact State
 
-Inspected from AtlasFront main at Sprint 045 (`3401b0a` baseline).
+Inspected from AtlasFront main at Sprint 063 (`8940439` baseline; behavior unchanged from Sprint 045).
 
 | Item | Actual behavior |
 | ---- | ---------------- |
@@ -164,4 +166,4 @@ Revisit when:
 
 ---
 
-*Contact provider selection criteria version: Sprint 045. Provider: not selected. Delivery: not implemented.*
+*Contact provider selection criteria version: Sprint 063. Provider: not selected. Delivery: not implemented. Use only when launch gate Outcome 3 is chosen.*

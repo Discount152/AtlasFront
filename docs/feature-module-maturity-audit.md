@@ -237,7 +237,7 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 
 ### Now (highest framework leverage — candidates)
 
-1. **Contact — launch boundary polish** — Level 2 module + 501 stub; link maturity docs to [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (Sprint 063 candidate).
+1. ~~**Contact — launch boundary polish**~~ — **Done** Sprint 063 — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md).
 2. ~~**Contact — provider contract decision**~~ — **Done** Sprint 045 (`contact-provider-contract.md`, selection criteria, launch gate).
 3. ~~**Header/footer config-coupling**~~ — **Done** Sprint 018.
 

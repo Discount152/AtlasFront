@@ -166,17 +166,20 @@ Collect or document deferrals:
 
 ### Contact Delivery
 
+Record primary outcome in kickoff summary: **1** stub honest / **2** alternate path / **3** provider required. Guide: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md).
+
 | Question | Notes |
 | -------- | ----- |
-| Must the **built-in form send email** at launch? | If yes → implementation sprint required |
-| Is **mailto / phone / social / external form** enough? | Outcome 2 in launch gate |
+| Must the **built-in form send email** at launch? | If yes → **Outcome 3** + implementation sprint in client fork |
+| Is **mailto / phone / social / external form** enough? | **Outcome 2** — built-in form optional or honestly limited |
+| Local preview only, client accepts 501? | **Outcome 1** — not for public launch that promises form delivery |
 | Who owns the **recipient inbox**? | |
 | Is **DNS / domain** access available for provider verification? | |
 | Who maintains **provider credentials**? | |
 
 **Decide using:** [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
 
-**If provider needed:** [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) + [`contact-provider-contract.md`](contact-provider-contract.md).
+**If Outcome 3:** [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) (choose provider) + [`contact-provider-contract.md`](contact-provider-contract.md) (implement in client fork). **Do not** open selection criteria for Outcomes 1 or 2.
 
 **Today in starter:** valid form POST → **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — honest UI, no fake success.
 

@@ -236,12 +236,12 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 063 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Feature sync: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md).
+**Sprint 064 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Contact polish: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
-| **Contact module launch boundary polish** | 2 / 5 | **Recommended Sprint 063** — Level 2 contact + launch gate alignment |
-| **Gallery optional-image workflow polish** | 3 | Alternative docs-only |
+| **Gallery optional image / asset workflow polish** | 3 | **Recommended Sprint 064** — Level 2 gallery + asset starter alignment |
+| **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business decision — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
 | **HI Seas full V1 rebuild** | deferred | Frozen — explicit reauthorization only |
@@ -315,4 +315,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 062. See [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) for Sprint 063 recommendation.*
+*Phase 2 product priorities version: Sprint 063. See [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) for Sprint 064 recommendation.*

@@ -166,20 +166,10 @@ All six modules match documented levels after HEAD inspection. Levels were not u
 
 ## Recommended Next Step
 
-### AtlasFront Sprint 063 — Contact Module Launch Boundary Polish
+### AtlasFront Sprint 063 — Contact Module Launch Boundary Polish — **Done**
 
-**Type:** Docs-only — tighten how **contact Level 2** + [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) connect to feature module docs and client workflow index.
-
-**Why:**
-
-- Contact is the only module with Level 2 **and** a Core API stub — highest misread risk at launch
-- Maturity sync confirms no code change needed now
-- Aligns launch Outcomes 1/2/3 with `ContactForm` behavior without provider implementation in main
-
-**Alternatives:** Gallery optional-image workflow polish; second real client intake (business-gated); Core docs final alignment pass.
-
-**Do not recommend:** Road Repave execution, HI Seas rebuild, new feature modules, ecommerce in Core.
+See [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md). **Next recommended:** Sprint 064 — Gallery Optional Image / Asset Workflow Polish.
 
 ---
 
-*Sprint 062 — feature module maturity sync complete. Next recommended: Sprint 063 — Contact Module Launch Boundary Polish.*
+*Sprint 062 — feature module maturity sync complete. Sprint 063 contact boundary polish complete.*

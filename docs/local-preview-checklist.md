@@ -136,7 +136,7 @@ Invoke-WebRequest -Uri "http://localhost:3000/api/contact" -Method POST -Body $b
 
 If a **future provider sprint** has been implemented, update expectations and document in the client repo — do not assume delivery in the default AtlasFront stub.
 
-**Local preview can pass with the 501 stub** when the contact page and `ContactForm` are honest and launch uses [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) outcomes 1 or 2. Public launch with working form delivery requires a separate implementation sprint.
+**Local preview can pass with the 501 stub** when the contact page and `ContactForm` are honest and launch uses [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) outcomes **1** or **2**. A passing local preview does **not** by itself authorize Outcome **1** on a misleading public launch. Public launch with working form delivery requires Outcome **3** and a separate implementation sprint in the **client fork**. See [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md).
 
 ---
 

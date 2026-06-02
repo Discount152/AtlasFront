@@ -2,7 +2,7 @@
 
 Structured backlog for **AtlasFront framework/library** work. **Not implemented here**—tracking only.
 
-Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`core-backlog-review.md`](core-backlog-review.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
+Related: [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md), [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`core-backlog-review.md`](core-backlog-review.md), [`framework-roadmap.md`](framework-roadmap.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`module-roadmap.md`](module-roadmap.md), [`project-direction.md`](project-direction.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md).
 
 **Status key:** `done` | `active` | `planned` | `deferred` | `blocked`
 
@@ -75,7 +75,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Manual workflow polish | done | Stop/continue cues + stage order — [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | — | Sprint 059 |
 | Core API / public usage matrix sync | done | Source sync — [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) | — | Sprint 060 |
 | Feature module maturity sync | done | HEAD sync — [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md) | — | Sprint 062 |
-| Contact module launch boundary polish | planned | **Recommended Sprint 063** — link L2 contact + launch gate docs | — | Sprint 063 candidate |
+| Contact module launch boundary polish | done | Outcomes 1/2/3 aligned — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) | — | Sprint 063 |
+| Gallery optional image / asset workflow polish | planned | **Recommended Sprint 064** — Level 2 gallery + asset docs | — | Sprint 064 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -210,4 +211,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 062. Next recommended: Sprint 063 — Contact Module Launch Boundary Polish — see [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md).*
+*Framework backlog version: Sprint 063. Next recommended: Sprint 064 — Gallery Optional Image / Asset Workflow Polish — see [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md).*
