@@ -48,6 +48,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`core-api.md`](core-api.md) | Core API overview |
 | [`core-api-stability-review.md`](core-api-stability-review.md) | Stability review |
 | [`public-usage-matrix.md`](public-usage-matrix.md) | Reuse guidance |
+| [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) | Sprint 060 source-to-doc sync |
 | [`package-extraction-notes.md`](package-extraction-notes.md) | Future extraction |
 | [`architecture.md`](architecture.md) | Architecture overview |
 | [`development-standards.md`](development-standards.md) | Dev standards |

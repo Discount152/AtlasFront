@@ -2,7 +2,7 @@
 
 Reference for AtlasFront’s **reusable Core foundation**—what starter routes and client forks should import, extend, and keep generic.
 
-Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`architecture.md`](architecture.md), [`design-system.md`](design-system.md).
+Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md), [`framework-roadmap.md`](framework-roadmap.md), [`core-boundary.md`](core-boundary.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`architecture.md`](architecture.md), [`design-system.md`](design-system.md).
 
 ---
 
@@ -10,7 +10,7 @@ Related: [`framework-roadmap.md`](framework-roadmap.md), [`core-boundary.md`](co
 
 **AtlasFront Core** is the reusable website-building layer shared across the starter/reference site and future client projects.
 
-**Stability guide (Sprint 019):** For reuse safety tiers and a per-API matrix, see [`core-api-stability-review.md`](core-api-stability-review.md) and [`public-usage-matrix.md`](public-usage-matrix.md). This document describes **what exists**; those docs classify **how safe** each area is to reuse.
+**Stability guide:** For reuse safety tiers and a per-API matrix, see [`core-api-stability-review.md`](core-api-stability-review.md) and [`public-usage-matrix.md`](public-usage-matrix.md). Latest source sync: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) (Sprint 060). This document describes **what exists**; those docs classify **how safe** each area is to reuse.
 
 Core provides:
 
@@ -36,6 +36,8 @@ Core does **not** own authored business copy. Routes compose Core + feature help
 | `src/app/sitemap.ts` | Sitemap route (uses `siteConfig.url` + service slugs) |
 | `src/app/robots.ts` | Robots route (points to sitemap URL) |
 | `src/app/api/contact/route.ts` | Contact POST contract (501 stub today) |
+| `src/components/recipes/homepage/` | Client homepage **recipe** components (not Core primitives) |
+| `src/app/recipes/` | Recipe **preview** routes (framework inspection only) |
 
 **Import alias:** use `@/` for all internal imports (see [`development-standards.md`](development-standards.md)).
 
@@ -227,9 +229,36 @@ Acts as a Core/starter **delivery contract stub**—not production email deliver
 
 Both rebuild when `NEXT_PUBLIC_SITE_URL` changes.
 
+**Sitemap scope (HEAD):** Static paths are starter marketing routes only (`/`, `/about`, `/services`, `/gallery`, `/faq`, `/contact`, `/testimonials`, `/team`, `/privacy`, `/terms`) plus `/services/{slug}`. **`/recipes` and recipe previews are excluded** — correct for preview-only routes.
+
 ---
 
-## 9. Theming
+## 9. Client homepage recipes (recipe-owned)
+
+Located in `src/components/recipes/homepage/`. Paired content in `src/content/pages/*-home.content.ts`.
+
+| Recipe ID | Component | Preview route (AtlasFront main) |
+| --------- | --------- | ------------------------------- |
+| `serviceBusiness` | `ServiceBusinessHomepage` | `/recipes/service-business` |
+| `studioPortfolio` | `StudioPortfolioHomepage` | `/recipes/studio-portfolio` |
+| `localBusiness` | `LocalBusinessHomepage` | `/recipes/local-business` |
+| `productBrand` | `ProductBrandHomepage` | `/recipes/product-brand` |
+| `landingPage` | `LandingPageHomepage` | `/recipes/landing-page` |
+| `personalBrand` | `PersonalBrandHomepage` | `/recipes/personal-brand` |
+
+- **Classification:** Recipe-owned / evolving client recipe — see [`public-usage-matrix.md`](public-usage-matrix.md).
+- **Framework `/`:** Uses reference homepage (`home.content.ts`, `PlannedModulesSection`) — **not** a default client recipe.
+- **Client forks:** Wire chosen recipe in `src/app/page.tsx`; do **not** copy `/recipes/*` URLs to production unless intentional.
+- **Browse:** `/recipes` index lists all six previews.
+- **Not implemented:** Config-selected switching, runtime validation helpers — Stage D, gated ([`road-repave-decision-gate.md`](road-repave-decision-gate.md)).
+
+See [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md).
+
+**HI Seas catalog/shop/ecommerce patterns are not Core** — they belong in the frozen client fork only.
+
+---
+
+## 10. Theming
 
 - **Tokens:** `src/styles/globals.css` (CSS variables + `@theme` bridge).
 - **Notes:** `src/config/theme.config.ts` (non-visual defaults).
@@ -239,7 +268,7 @@ Client branding changes tokens in `globals.css`; Core components consume semanti
 
 ---
 
-## 10. What is not Core
+## 11. What is not Core
 
 Not implemented in Core today—future optional modules:
 
@@ -257,7 +286,7 @@ Not implemented in Core today—future optional modules:
 
 ---
 
-## 11. Stability summary
+## 12. Stability summary
 
 | Tier | Examples | Expectation |
 | ---- | -------- | ----------- |
@@ -279,4 +308,4 @@ Not implemented in Core today—future optional modules:
 
 ---
 
-*Core API doc version: Sprint 019.*
+*Core API doc version: Sprint 060. Sync: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md).*

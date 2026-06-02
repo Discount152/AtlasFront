@@ -2,7 +2,7 @@
 
 Classifies AtlasFront’s **current API surface** by reuse safety and stability—for client forks and future handoffs.
 
-Related: [`public-usage-matrix.md`](public-usage-matrix.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`package-extraction-notes.md`](package-extraction-notes.md).
+Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`package-extraction-notes.md`](package-extraction-notes.md).
 
 ---
 
@@ -52,6 +52,8 @@ For a practical per-API matrix, see [`public-usage-matrix.md`](public-usage-matr
 | Contact API route | **Evolving Core** (contract) | **501 stub** — not real delivery |
 | Feature modules | **Feature-Owned** | Maturity levels 2–3; see § Feature modules |
 | Package extraction / generator / CMS / providers | **Future-Only** | Not implemented |
+| Homepage recipe components (×6) | **Recipe-owned** | Manual adoption in client forks — not Core primitives |
+| `/recipes` preview index + routes | **Reference/preview-only** | Excluded from sitemap; not client production default |
 
 ---
 
@@ -165,6 +167,21 @@ From [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) (Spr
 
 ---
 
+### Homepage recipes (recipe-owned)
+
+Six components under `src/components/recipes/homepage/` with matching `src/content/pages/*-home.content.ts` modules.
+
+| API | Classification | Notes |
+| --- | -------------- | ----- |
+| `ServiceBusinessHomepage` … `PersonalBrandHomepage` | **Recipe-owned** | Evolving client recipe; optional content-driven slots |
+| `/recipes` | **Reference/preview-only** | Discovery index — not sitemap-listed |
+| `/recipes/*` (six previews) | **Reference/preview-only** | Inspect in main; adopt component in client fork |
+| Framework `/` reference homepage | **Starter/Reference-Specific** | `PlannedModulesSection` rhythm — not a recipe |
+
+**Do not** classify recipes as Stable Core. **Do not** promote HI Seas ecommerce/catalog patterns into Core.
+
+---
+
 ## Current risks / watch items
 
 - **Do not** treat `PlannedModulesSection` or demo homepage wiring as Stable Core.
@@ -181,7 +198,8 @@ From [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) (Spr
 Revisit this document when:
 
 - **Before** any package extraction pilot
-- **After** a first **real** client fork (not dry run)
+- **After** Core API / matrix sync (Sprint 060 — [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md))
+- **After** additional real client fork evidence (HI Seas partial proof frozen — not launch-complete)
 - **After** changing feature module maturity (new Level 2+ components)
 - **After** adding a contact **provider contract** (Sprint 020) or real delivery
 - **Before** generator/CLI or monorepo evaluation
@@ -199,4 +217,4 @@ Revisit this document when:
 
 ---
 
-*Review version: Sprint 020.*
+*Review version: Sprint 060. Sync: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md).*
