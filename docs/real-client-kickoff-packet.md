@@ -2,7 +2,7 @@
 
 Use **before** starting a **real** AtlasFront client fork — when a business has committed to a site and you are about to copy AtlasFront into a client-specific workspace.
 
-Related: [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-intake-packet.md`](client-intake-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md).
+Related: [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-intake-packet.md`](client-intake-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md).
 
 Sprint 046 — kickoff packet; Sprint 066 — intake readiness polish (contact/visual/gallery/recipe wired). **Not** a fake client, not a generator, not contact implementation.
 
@@ -27,15 +27,16 @@ Make clear:
 1. [`start-here.md`](start-here.md) / [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — workflow context
 2. **This packet** — business/site-goal intake + kickoff summary
 3. [`client-style-direction-intake.md`](client-style-direction-intake.md) — plain-language style/design questions (client-facing) + developer translation
-4. [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — client-facing scope summary + approval before fork
-5. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (only after start gate + scope approval)
+4. [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — client-facing scope summary
+5. [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — record approval status + sign-off before fork
+6. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (only after start gate + scope approval)
 4. Recipe → contact → assets → preview → QA → launch → deploy (see [Handoff](#handoff-to-client-fork-procedure))
 
 ---
 
 ## Client Fork Start Gate
 
-**Do not create or customize a client fork** until all rows are **known** or **explicitly deferred** with owner + date, and the client has approved [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) (or equivalent written scope sign-off):
+**Do not create or customize a client fork** until all rows are **known** or **explicitly deferred** with owner + date, and the client has approved scope per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) (status **Approved to proceed** or **Approved with accepted limitations**; sign-off record in client fork):
 
 
 | # | Must be known |
@@ -352,8 +353,9 @@ Validation dry runs may proceed with fictional scenarios; **real client kickoff*
 After kickoff summary is drafted, follow docs **in this order**:
 
 0. [`client-style-direction-intake.md`](client-style-direction-intake.md) — before start gate if not already done
-0b. [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — client approval before fork
-1. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (start gate + scope approval complete)
+0b. [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — scope summary for client review
+0c. [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — record approval before fork
+1. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (start gate + approval complete)
 1b. [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) — post-copy verify, customization order, route smoke, sign-off
 1c. [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) — after dry-run sign-off; plan client-specific implementation sprints (no AtlasFront main work)
 2. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) + [`client-homepage-recipes.md`](client-homepage-recipes.md) — manual recipe adoption

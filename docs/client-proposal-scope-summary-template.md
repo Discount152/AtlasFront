@@ -2,7 +2,7 @@
 
 Turn completed **business intake** + **style direction** into a **client-facing scope summary** the client can read and approve **before** fork work and implementation.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).
+Related: [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).
 
 Sprint 070 — **template only**; not a contract, not pricing, not a fake proposal.
 
@@ -349,6 +349,8 @@ The build team will:
 
 ## 17. Approval / Sign-Off Meaning
 
+**After the client reviews this summary**, record the outcome per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) (status, limitations, change requests, sign-off record in the **client fork** — not AtlasFront main).
+
 **When the client approves this summary, they agree to:**
 
 - The site goal and primary visitor action
@@ -443,7 +445,8 @@ Save as `CLIENT-SCOPE-SUMMARY.md` in client notes or send as PDF/email body deri
 ```txt
 real-client-kickoff-packet (business goals)
   → client-style-direction-intake
-  → client-proposal-scope-summary-template (this doc) + client approval
+  → client-proposal-scope-summary-template (this doc)
+  → client-approval-signoff-workflow (record status + sign-off)
   → Client Fork Start Gate
   → client-fork-procedure → dry-run → implementation handoff
 ```

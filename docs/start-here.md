@@ -56,7 +56,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
 2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **stop** if stop conditions hit
-3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — client scope approval
+3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — scope review + approval record
 4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — stage map + stop/continue table
 5. [`client-fork-procedure.md`](client-fork-procedure.md)
 6. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
