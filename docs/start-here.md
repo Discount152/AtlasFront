@@ -52,14 +52,15 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 ### I am starting a client project
 
-**Order:** readiness gate → kickoff → fork → recipe → content/config → assets/visual → contact decision → local preview → launch → deploy.
+**Order:** readiness gate → kickoff → style intake → proposal scope approval → fork → recipe → content/config → assets/visual → contact decision → local preview → launch → deploy.
 
 1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
 2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **stop** if stop conditions hit
-3. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — stage map + stop/continue table
-4. [`client-fork-procedure.md`](client-fork-procedure.md)
-5. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
-6. [`local-preview-checklist.md`](local-preview-checklist.md) → [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
+3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — client scope approval
+4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — stage map + stop/continue table
+5. [`client-fork-procedure.md`](client-fork-procedure.md)
+6. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
+7. [`local-preview-checklist.md`](local-preview-checklist.md) → [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
 
 Workflow polish reference: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).
 

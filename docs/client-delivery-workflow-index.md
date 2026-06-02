@@ -33,7 +33,8 @@ Make clear:
 | 1 | Readiness gate | **Not Ready** | **Ready** or **Ready With Known Limitations** |
 | 2 | Kickoff packet | Stop conditions hit | Summary drafted |
 | 2b | Style direction intake | Business goals unknown | [`client-style-direction-intake.md`](client-style-direction-intake.md) completed + translated |
-| 3 | Fork procedure + dry-run checklist | Gate/kickoff incomplete | Client copy validated per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
+| 2c | Proposal / scope summary | Style/intake incomplete | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) approved by client |
+| 3 | Fork procedure + dry-run checklist | Gate/kickoff/scope incomplete | Client copy validated per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
 | 3b | Implementation handoff | Dry-run sign-off missing | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) completed in fork |
 | 4 | Recipe adoption | Recipe not chosen | `page.tsx` wired in **client copy** |
 | 5 | Content / config | — | Per [`customization-map.md`](customization-map.md) |
@@ -64,6 +65,15 @@ Make clear:
 | **Outcome** | Client answers in plain language; developer translation to recipe, modules, visual direction, no-clone, asset readiness; internal summary ready for handoff |
 
 **Not in this stage:** visual builder, preset runtime switching, or fork implementation.
+
+### Stage 0c — Proposal / Scope Summary (client approval)
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md) |
+| **Outcome** | Client-facing v1 scope approved; pages, features, style, content, assets, contact, non-goals, preview vs launch documented; internal recipe/module appendix captured |
+
+**Not in this stage:** pricing, legal contract, fake proposal, or fork implementation.
 
 **Large client builds (ecommerce, admin, builder, payments):** add a **V1 scope reconciliation** doc before fork — example: [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) (Sprint 049). Separates AtlasFront Core from client-fork implementation lanes.
 
@@ -168,6 +178,7 @@ Minimum doc chain for a first real client fork:
 first-real-client-readiness-gate.md
   → real-client-kickoff-packet.md (complete intake + summary)
   → client-style-direction-intake.md
+  → client-proposal-scope-summary-template.md
   → real-client-intake-packet-readiness-polish-report.md (Sprint 066 evidence)
   → client-fork-procedure.md
   → client-fork-dry-run-checklist.md
@@ -248,6 +259,8 @@ Future automation is justified **only after repeated friction** across **2+ real
 - [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)
 - [`client-style-direction-intake.md`](client-style-direction-intake.md)
 - [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md)
+- [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md)
+- [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md)
 - [`client-intake-packet.md`](client-intake-packet.md)
 - [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md)
 - [`sprint-decision-checklist.md`](sprint-decision-checklist.md)

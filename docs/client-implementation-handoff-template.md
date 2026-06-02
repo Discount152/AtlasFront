@@ -2,7 +2,7 @@
 
 Use **after** [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) sign-off — when a validated client fork is ready for **client-specific implementation sprints** (not AtlasFront main, not a fake client).
 
-Related: [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 Sprint 068 — **template only**; no implementation in this doc.
 
@@ -14,7 +14,7 @@ Bridge from **validated fork** → **planned client work** → **launch** withou
 
 | Phase | Doc |
 | ----- | --- |
-| Intake | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-style-direction-intake.md`](client-style-direction-intake.md) |
+| Intake + approved scope | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-style-direction-intake.md`](client-style-direction-intake.md) + [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) |
 | Fork + dry-run | [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
 | **This template** | Implementation planning + per-sprint report-back |
 | Launch | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) |

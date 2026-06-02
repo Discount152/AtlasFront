@@ -89,6 +89,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) | Sprint 068 evidence |
 | [`client-style-direction-intake.md`](client-style-direction-intake.md) | Client-facing style/design questionnaire + developer translation |
 | [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md) | Sprint 069 evidence |
+| [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Client-facing v1 scope + approval |
+| [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md) | Sprint 070 evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |

@@ -95,10 +95,8 @@ Visual builder, drag-and-drop, preset runtime switching, config recipe switcher,
 
 ## Recommended Sprint 070
 
-**Path B (default):** `AtlasFront Sprint 070 — Client Proposal Scope Summary Polish`
-
-Turn intake + style direction + recipe/modules + assets + contact + non-goals into a client-friendly proposal/scope summary template. Docs-only; no fake fork.
+**Shipped (Sprint 070).** See [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).
 
 ---
 
-*Sprint 069 complete.*
+*Sprint 069 complete. Next recommended: Sprint 071 — Client Approval And Sign-Off Workflow Polish.*
