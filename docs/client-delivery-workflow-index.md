@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 078):** end-to-end workflow now documented through post-launch handoff and maintenance intake (Sprints 066–077). HI Seas feasibility fork is **frozen** (evidence only). Road Repave Audit **execution** is **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md). For live next-work guidance: [`start-here.md`](start-here.md), [`core-backlog-review.md`](core-backlog-review.md).
+**Current status (Sprint 079):** Phase 2 repeatability **closed** at the docs/workflow layer — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md). This index remains the canonical ordered path (066–078 chain). HI Seas **frozen**. Road Repave **gated**. Next: Phase 3 planning (Sprint 080 default). Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -349,4 +349,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 078 — end-to-end chain through post-launch handoff and maintenance intake; confirmed canonical ordered path.*
+*Client delivery workflow index version: Sprint 079 — Phase 2 closed; canonical ordered path unchanged.*

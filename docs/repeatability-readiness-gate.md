@@ -105,7 +105,8 @@ This includes:
 | Client QA / launch blocker triage workflow | QA findings + launch blockers in client fork | **Ready** | [`client-qa-launch-blocker-triage-workflow-polish-report.md`](client-qa-launch-blocker-triage-workflow-polish-report.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) | Sprint 075 |
 | Client launch sign-off / go-live decision workflow | `CLIENT-LAUNCH-SIGNOFF.md`, `CLIENT-GO-LIVE-DECISION.md` in fork | **Ready** | [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) | Sprint 076 |
 | Post-launch handoff / maintenance intake | `CLIENT-POST-LAUNCH-HANDOFF.md`, `CLIENT-MAINTENANCE-REQUESTS.md` in fork | **Ready** | [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) | Sprint 077 |
-| End-to-end workflow navigation audit | Entry → intake → ... → maintenance navigable and non-contradictory | **Ready** | [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md) | Sprint 078 — recommends Sprint 079 Phase 2 closure review |
+| End-to-end workflow navigation audit | Entry → intake → ... → maintenance navigable and non-contradictory | **Ready** | [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md) | Sprint 078 |
+| Phase 2 repeatability closure review | Phase 2 docs/workflow layer complete enough to close | **Ready (Phase 2 closed)** | [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Sprint 079 — recommends Sprint 080 Phase 3 planning |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |
@@ -200,12 +201,9 @@ Sprint 023 was **Yellow — Green-leaning** (strong foundation, fork unproven). 
 
 **Current sprint selection:** [`start-here.md`](start-here.md), [`core-backlog-review.md`](core-backlog-review.md), [`documentation-pruning-report.md`](documentation-pruning-report.md).
 
-When repeatability is **Green**, follow this sequence for a real client engagement:
+When repeatability is **Green**, follow the **canonical ordered path** in [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) (intake through post-launch maintenance). Entry routing: [`start-here.md`](start-here.md).
 
-1. **Intake** — Complete [`client-intake-packet.md`](client-intake-packet.md) (identity, scope, contact/legal decisions, assets, deployment).
-2. **Fork** — Create client copy per [`client-fork-procedure.md`](client-fork-procedure.md); customize per [`client-site-setup.md`](client-site-setup.md) and [`customization-map.md`](customization-map.md).
-3. **Local preview** — Run [`local-preview-checklist.md`](local-preview-checklist.md) before stakeholder review.
-4. **Launch** — Before public go-live, run [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+**Phase 2 status (Sprint 079):** closed at the documentation/workflow layer — see [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md). Operational proof (full launch, second client) remains for Phase 3 / real-client work.
 
 Controlled validation is complete ([`dry-runs/controlled-client-fork-validation.md`](dry-runs/controlled-client-fork-validation.md)). Launch still requires client decisions on:
 

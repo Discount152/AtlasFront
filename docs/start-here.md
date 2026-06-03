@@ -23,7 +23,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 ## Current Project Status
 
-- **Phase 2:** Make AtlasFront repeatable for real client delivery
+- **Phase 2:** **Closed (Sprint 079)** — repeatability workflow documented end-to-end (066–078). Closure: [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md). **Phase 3** (maintenance/operating workflow) opens with Sprint 080 planning unless a real client forces repairs first
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** (Sprints 066–077): intake → style direction → proposal/scope → scope approval → fork start gate → dry-run → implementation handoff → sprint report → preview feedback → QA/blocker triage → launch readiness → launch sign-off → go-live decision → deploy → post-launch handoff → maintenance/update intake. Canonical ordered path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)
@@ -148,4 +148,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 078 — end-to-end client workflow navigation audit; entry routing updated to the full 066–077 chain. Behavior unchanged in Core.*
+*Sprint 079 — Phase 2 repeatability closure review; Phase 2 closed at docs/workflow layer. Behavior unchanged in Core.*

@@ -91,7 +91,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client launch sign-off and go-live decision polish | done | Launch sign-off + go-live — [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) | — | Sprint 076 |
 | Post-launch client handoff and maintenance intake polish | done | Handoff + MNT log — [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) | — | Sprint 077 |
 | Client workflow end-to-end navigation audit | done | Audit — [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md); navigation docs aligned to full 066–077 chain | — | Sprint 078 |
-| Phase 2 repeatability closure review | planned | **Recommended Sprint 079** — confirm Phase 2 closure readiness | — | Sprint 079 candidate |
+| Phase 2 repeatability closure review | done | Phase 2 closed at docs layer — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Road Repave remains gated | Sprint 079 |
+| Phase 3 maintenance systems planning | planned | **Recommended Sprint 080** — open Phase 3 planning after closure | — | Sprint 080 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
