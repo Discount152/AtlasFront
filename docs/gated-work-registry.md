@@ -143,7 +143,7 @@ Phase 3 **plans** maintenance; it does not auto-start:
 
 - Real maintenance work in a client fork (unless user names fork + scope)
 - Fake `MNT-###` or filled maintenance logs in main
-- Upstream→fork merge automation (strategy only until authorized)
+- Upstream→fork merge automation (manual strategy: [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — until authorized)
 - Treating every client tweak as Core promotion
 
 See [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) for operating model.

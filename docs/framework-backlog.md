@@ -97,7 +97,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Maintenance sprint template and reporting polish | done | Plan §27a–§27b + report §12e — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | — | Sprint 082 |
 | Known limitation follow-up tracking polish | done | §32 lifecycle — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Reference-first; no KL-### | Sprint 083 |
 | Future-phase request tracking polish | done | §33 lifecycle — [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md) | Reference-first; no FP-### | Sprint 084 |
-| Client fork upkeep / upstream update strategy polish | planned | **Recommended Sprint 085** — Lane E | Planning-only | Sprint 085 candidate |
+| Client fork upkeep / upstream update strategy polish | done | [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md) | Planning-only | Sprint 085 |
+| Framework candidate capture polish | planned | **Recommended Sprint 086** — Lane F | — | Sprint 086 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

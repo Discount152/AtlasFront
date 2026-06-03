@@ -311,6 +311,21 @@ Align with post-launch **§33** register. Use **reference-first** refs (handoff 
 
 **Summary counts (optional):** Newly captured __ | Converted to CR __ | Still deferred __ | Reclassified as MNT __ | Framework candidate logged __ | Closed __
 
+### Upstream update (§34)
+
+If this sprint applied AtlasFront main improvements to the client fork — see [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md).
+
+| Field | Value |
+| ----- | ----- |
+| Upstream applied? | Yes / No |
+| AtlasFront source commit(s) | |
+| Method | manual port / cherry-pick / merge / rebase / docs-only |
+| Related MNT / CR / §32 / §33 | |
+| Conflicts (file + decision) | |
+| Verification | lint / typecheck / build + manual routes (pass/fail) |
+| Client input needed | |
+| Next action | |
+
 ### Client input
 
 - **Content received:**

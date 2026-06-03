@@ -163,6 +163,8 @@ Evidence: [`future-phase-request-tracking-polish-report.md`](future-phase-reques
 
 ## 8. Client Fork Upkeep (Planning Level)
 
+**Canonical strategy (Sprint 085):** [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md).
+
 | Rule | Detail |
 | ---- | ------ |
 | Client-specific changes | Stay in client fork (`src/content/`, `src/config/`, client assets) |
@@ -172,19 +174,17 @@ Evidence: [`future-phase-request-tracking-polish-report.md`](future-phase-reques
 | Friction signal | Repeated fork pain → backlog candidate, not silent Core edit |
 | Core promotion | Reusable module/API changes need **framework sprint** in main — not smuggled via client fork |
 
+Post-launch integration: post-launch doc **§34** + maintenance plan §27a / report §12e.
+
 ---
 
-## 9. AtlasFront Upstream-To-Client-Fork Update Strategy (Planning Only)
+## 9. AtlasFront Upstream-To-Client-Fork Update Strategy
 
-**Not implemented in Sprint 080.** Questions for a future Lane E sprint:
+**Canonical (Sprint 085):** [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — decision model, customization protection, conflict reporting, verification, MNT/CR/§32/§33 links.
 
-1. **Identify** useful AtlasFront improvements (security, Core fix, recipe fix, doc-only).
-2. **Decide** whether a given client fork should pull (client-specific divergence may block).
-3. **Avoid overwriting** client customization — merge/conflict report required.
-4. **Verify** after update: lint/typecheck/build + spot-check client routes.
-5. **When** update work becomes its own sprint: breaking Core API, recipe contract change, or multi-file conflict.
+Summary: deliberate port of AtlasFront main improvements into a client fork (manual port, cherry-pick, merge, or docs-only) — **never** blind overwrite of client customization; gated work per registry §4.
 
-Default until strategy exists: **manual** cherry-pick or selective copy with written conflict notes in fork.
+Evidence: [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md).
 
 ---
 
@@ -265,7 +265,9 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane D (shipped Sprint 084):** Future-phase request tracking §33 — [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md).
 
-**Default next:** `AtlasFront Sprint 085 — Client Fork Upkeep / Upstream Update Strategy Polish` (Lane E).
+**Lane E (shipped Sprint 085):** Client fork upkeep / upstream strategy — [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md).
+
+**Default next:** `AtlasFront Sprint 086 — Framework Candidate Capture Polish` (Lane F).
 
 ---
 
@@ -275,4 +277,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–D refined (081–084). Next: Lane E Sprint 085 (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–E refined (081–085). Next: Lane F Sprint 086 (default).*

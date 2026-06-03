@@ -281,7 +281,8 @@ When dry-run sign-off is complete and blockers are known:
 3. Do **not** auto-start contact provider, ecommerce, or Road Repave
 4. Feed reusable friction to [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
 5. Before public launch: [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) → [`first-deploy-checklist.md`](first-deploy-checklist.md)
+6. After launch: post-launch handoff → ongoing upkeep; upstream ports per [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) + post-launch §34
 
 ---
 
-*Client fork dry-run checklist version: Sprint 068 (handoff pointer).*
+*Client fork dry-run checklist version: Sprint 085 — post-launch upkeep pointer.*
