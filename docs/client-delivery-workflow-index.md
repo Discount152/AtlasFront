@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 092):** Approval/sign-off final review — [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md). Proposal (091), intake (090), preflight (089). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 093):** Fork start gate final review — [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md). Approval (092) through preflight (089). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -38,7 +38,7 @@ Make clear:
 | 2b | Style direction intake | Business goals unknown | [`client-style-direction-intake.md`](client-style-direction-intake.md) completed + translated |
 | 2c | Proposal / scope summary | Style/intake incomplete | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) sent to client |
 | 2d | Approval / sign-off | Scope not reviewed | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — approved or routed per status |
-| 3 | Fork procedure + dry-run checklist | Gate/kickoff/approval incomplete | Client copy validated per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
+| 3 | Fork start gate + fork procedure | Gate/approval incomplete | [`client-fork-procedure.md`](client-fork-procedure.md#client-fork-start-gate-after-scope-approval) pass → copy → [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
 | 3b | Implementation handoff | Dry-run sign-off missing | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) completed in fork |
 | 4 | Recipe adoption | Recipe not chosen | `page.tsx` wired in **client copy** |
 | 5 | Content / config | — | Per [`customization-map.md`](customization-map.md) |
@@ -211,7 +211,8 @@ first-real-client-readiness-gate.md
   → client-style-direction-intake.md
   → client-proposal-scope-summary-template.md
   → client-approval-signoff-workflow.md (CLIENT-SCOPE-APPROVAL.md)
-  → client-fork-procedure.md
+  → client-fork-procedure.md#client-fork-start-gate-after-scope-approval
+  → client-fork-procedure.md (create copy)
   → client-fork-dry-run-checklist.md
   → client-implementation-handoff-template.md
   → homepage-recipe-adoption-guide.md

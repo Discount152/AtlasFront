@@ -60,9 +60,11 @@ Recipe/module tables here are **discovery and mapping** — final inclusion is d
 
 ---
 
-## Client Fork Start Gate
+## Client Fork Start Gate (project-fit fields)
 
-**Do not create or customize a client fork** until all rows are **known** or **explicitly deferred** with owner + date, and the client has approved scope per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) (status **Approved to proceed** or **Approved with accepted limitations**; sign-off record in client fork):
+**Workflow order:** preflight → kickoff/intake → proposal → **approval** → **[fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval)** (canonical checklist in fork procedure) → create fork.
+
+**Do not create or customize a client fork** until scope is approved per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) (**Approved to proceed** or **Approved with accepted limitations**; `CLIENT-SCOPE-APPROVAL.md` in private workspace) **and** all rows below are **known** or **explicitly deferred** with owner + date:
 
 
 | # | Must be known |

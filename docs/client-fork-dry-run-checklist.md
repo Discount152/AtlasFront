@@ -2,9 +2,9 @@
 
 Post-intake checklist for **creating and validating a real client fork** immediately after [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **without** performing this sprint in AtlasFront main and **without** a fake client.
 
-Related: [`client-fork-procedure.md`](client-fork-procedure.md), [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
-Sprint 067 — **documentation only**; not a generator, not an automated dry-run, not HI Seas work.
+Sprint 067 — dry-run checklist; Sprint 093 — aligned with fork start gate. **Documentation only** — not a generator, not HI Seas work.
 
 **Historical validation evidence (fictional scenarios):** [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md). Do **not** copy fake business names into a real fork.
 
@@ -12,21 +12,39 @@ Sprint 067 — **documentation only**; not a generator, not an automated dry-run
 
 ## Purpose
 
-After intake and **Client Fork Start Gate** pass, this checklist makes fork setup **repeatable and auditable** before deep client implementation.
+After **scope approval** and **[fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval)** pass, this checklist validates the fork **after** copy — before deep implementation.
 
 | Phase | Doc |
 | ----- | --- |
-| Before fork | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) |
-| Copy/create fork | [`client-fork-procedure.md`](client-fork-procedure.md) |
-| **This checklist** | Post-copy → customization → preview → sign-off |
+| Approval | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — `CLIENT-SCOPE-APPROVAL` |
+| Fork start gate | [`client-fork-procedure.md`](client-fork-procedure.md#client-fork-start-gate-after-scope-approval) |
+| Copy/create fork | [`client-fork-procedure.md`](client-fork-procedure.md) — Creating A Client Copy |
+| **This checklist** | Post-copy → customization → preview → dry-run sign-off |
 | After sign-off | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
 | Public launch | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) |
+
+**Not:** fork start gate (runs **before** copy); not implementation handoff (runs **after** this sign-off).
+
+---
+
+## 0. Handoff from fork start gate
+
+Confirm passed [`client-fork-procedure.md` fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval):
+
+| Handoff field | Recorded |
+| ------------- | -------- |
+| `CLIENT-SCOPE-APPROVAL.md` reference | |
+| Private fork path | |
+| Approved recipe, routes, modules | |
+| Contact outcome 1/2/3 | |
+| Gated-work routing | |
+| Yellow / missing inputs | |
 
 ---
 
 ## 1. Intake Completion Check
 
-**Stop — return to intake** if any row is unknown without documented owner/deferral:
+**Stop — return to intake** if any row is unknown without documented owner/deferral (should already pass fork start gate):
 
 | # | Confirmed in kickoff summary |
 | - | ---------------------------- |
