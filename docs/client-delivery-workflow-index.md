@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 085):** Fork upkeep/upstream strategy + post-launch §32–§34 + maintenance plan/report. Pre-launch = this index; post-launch = [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md). HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 086):** Framework candidate capture + Phase 3 post-launch lanes (§32–§35). Pre-launch = this index; post-launch = [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md). HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -349,4 +349,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 085 — fork upkeep / upstream strategy.*
+*Client delivery workflow index version: Sprint 086 — framework candidate capture.*

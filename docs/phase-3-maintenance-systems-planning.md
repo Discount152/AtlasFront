@@ -190,16 +190,13 @@ Evidence: [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](clien
 
 ## 10. Framework Candidate Capture
 
-| Signal | Possible promotion |
-| ------ | ------------------ |
-| Same request type across 2+ clients | Checklist/template in docs |
-| Same section/visual pattern | Recipe variant or module extraction |
-| Same asset workflow gap | Asset doc improvement |
-| Same contact provider ask | Provider sprint (gated) |
-| Same QA/regression class | QA checklist addition |
-| Same maintenance reporting gap | Template § refinement |
+**Canonical workflow (Sprint 086):** [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) — signals, capture fields, statuses, evidence model, promotion path, stop conditions.
 
-**One client request does not automatically become Core.** Use [`sprint-decision-checklist.md`](sprint-decision-checklist.md) + [`framework-backlog.md`](framework-backlog.md).
+Summary: capture reusable signals from MNT/CR/§32/§33/fork upkeep/QA → evaluate evidence → [`framework-backlog.md`](framework-backlog.md) → [`sprint-decision-checklist.md`](sprint-decision-checklist.md) → gated/repave gates when relevant → **explicit** framework sprint for Core.
+
+**One client request is evidence, not approval.** Post-launch capture: §12e + §35 pointer.
+
+Evidence: [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
 
 ---
 
@@ -267,7 +264,9 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane E (shipped Sprint 085):** Client fork upkeep / upstream strategy — [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md).
 
-**Default next:** `AtlasFront Sprint 086 — Framework Candidate Capture Polish` (Lane F).
+**Lane F (shipped Sprint 086):** Framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
+
+**Default next:** `AtlasFront Sprint 087 — Real-Client Operating Readiness Dry-Run Planning` (Lane G planning).
 
 ---
 
@@ -277,4 +276,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–E refined (081–085). Next: Lane F Sprint 086 (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–F refined (081–086). Next: Lane G Sprint 087 dry-run planning (default).*
