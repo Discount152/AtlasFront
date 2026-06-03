@@ -85,14 +85,18 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `src/app/sitemap.ts` | App convention | Evolving Core | Yes | route convention + content | Uses `getServices()` |
 | `src/app/robots.ts` | App convention | Evolving Core | Yes | route convention + config | |
 | `POST /api/contact` | App API | Evolving Core (contract) | Use carefully | route convention | **501 stub** — see [`contact-provider-contract.md`](contact-provider-contract.md) |
-| **services** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3; `getServices()`, `getServiceBySlug()` |
 | **gallery** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2; optional `image`; readiness helper (`gallery-readiness.ts`); no upload/lightbox/CMS |
+| **team** module | Feature | Feature-Owned | Yes, feature-owned | `TeamMemberCard`, `TeamGrid`, getters | Level 2 (104); optional `photo`; `team-readiness.ts` |
+| **services** module | Feature | Feature-Owned | Yes, feature-owned | `ServiceCard`, `ServicesList`, getters | Level 2 list UI (104); `getServiceBySlug()`; detail route in app |
 | **faq** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
 | **testimonials** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
-| **team** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
 | **contact** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2 form; delivery **future-only** |
 | `GalleryCard` | gallery | Feature-Owned | Yes, feature-owned | props | Optional `image`; placeholder when omitted — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
 | `GalleryGrid` | gallery | Feature-Owned | Yes, feature-owned | props | Empty state built-in |
+| `TeamMemberCard` | team | Feature-Owned | Yes, feature-owned | props | Optional `photo`; honest placeholder when omitted |
+| `TeamGrid` | team | Feature-Owned | Yes, feature-owned | props | Readiness note via `showReadinessNote` |
+| `ServiceCard` | services | Feature-Owned | Yes, feature-owned | props | List card with link + detail CTA |
+| `ServicesList` | services | Feature-Owned | Yes, feature-owned | props | Grid wrapper + empty state |
 | `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Provider-neutral; posts to 501 API — [`contact-provider-contract.md`](contact-provider-contract.md), launch outcomes [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
 | `getServices()` | services | Feature-Owned | Yes, feature-owned | feature content | |
 | `getServiceBySlug()` | services | Feature-Owned | Yes, feature-owned | feature content | |

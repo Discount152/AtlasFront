@@ -47,6 +47,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`module-recipe-hardening-roadmap-report.md`](module-recipe-hardening-roadmap-report.md) | Sprint 101 evidence |
 | [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md) | Sprint 102 — gallery hardening implementation |
 | [`homepage-recipe-variation-hardening-report.md`](homepage-recipe-variation-hardening-report.md) | Sprint 103 — recipe variation + no-clone guardrails |
+| [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md) | Sprint 104 — team + services feature components |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

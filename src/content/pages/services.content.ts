@@ -6,7 +6,10 @@ export const servicesPageContent = {
   eyebrow: "Modules",
   title: "Services",
   intro:
-    "Modular offerings you can mix for launch, then extend when the business is ready for more.",
+    "Framework starter service lines — replace titles, descriptions, and detail bodies per client.",
+  listIntro:
+    "List cards use the services module component. Detail pages use each service slug—no CMS or cart in Core.",
+  listDetailLabel: "View details",
   ctaTitle: "Not sure where to start?",
   ctaBody:
     "Tell us what success looks like in the first 90 days—we will recommend the smallest viable slice.",
