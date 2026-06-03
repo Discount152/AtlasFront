@@ -53,7 +53,7 @@ Sprint 058 established source-of-truth ownership. Sprint 059 makes **manual** cl
 | [`visual-qa-checklist.md`](visual-qa-checklist.md) | pass/stop summary | Usable as gate before preview sign-off |
 | [`start-here.md`](start-here.md) | client workflow order box | Faster agent routing |
 | [`sprint-decision-checklist.md`](sprint-decision-checklist.md) | client workflow stage rule | Confirm stage before sprint |
-| [`README.md`](README.md) | Sprint 059 status | — |
+| [`README.md`](../README.md) | Sprint 059 status | — |
 | [`framework-backlog.md`](framework-backlog.md) | Sprint 059 done; 060 candidate | — |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | next sprint recommendation | — |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | evidence row | — |

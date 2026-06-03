@@ -53,7 +53,7 @@ This sprint **shortened duplicates**, **linked to source-of-truth docs**, and **
 | [`sprint-decision-checklist.md`](sprint-decision-checklist.md) | Source-of-truth rule before creating new docs |
 | [`documentation-map.md`](documentation-map.md) | Pruning report entry; maintenance rule tightened |
 | [`start-here.md`](start-here.md) | Link to source-of-truth map (this report) |
-| [`README.md`](README.md) | Sprint 058 status |
+| [`README.md`](../README.md) | Sprint 058 status |
 | [`framework-backlog.md`](framework-backlog.md) | Sprint 058 done; Sprint 059 candidate |
 
 ---

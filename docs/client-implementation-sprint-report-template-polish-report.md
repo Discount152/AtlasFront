@@ -42,7 +42,7 @@ Sprint 073 — docs-only evidence. No fake sprint report, fork, or implementatio
 | [`client-change-request-workflow.md`](client-change-request-workflow.md) | §16 → sprint report template |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Post-handoff reporting note |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 073 status |
+| [`README.md`](../README.md) | Sprint 073 status |
 | [`framework-backlog.md`](framework-backlog.md) | 073 done; 074 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |

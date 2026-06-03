@@ -28,6 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
+- **Product/code direction:** Sprint 100 chose **module/recipe hardening** as the next product milestone — [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md). Real-client go/no-go is **deferred** until a real client is authorized.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -166,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 099 — start readiness packet shipped. Workflow-doc polish stopped. Next: go/no-go review when real client ready (100).*
+*Sprint 100 — audit hygiene fixes + product/code roadmap decision. Workflow-doc polish stopped. Next: Sprint 101 module/recipe hardening roadmap. Real-client go/no-go deferred until a client is authorized.*

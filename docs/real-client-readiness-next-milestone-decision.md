@@ -12,7 +12,7 @@ Related: [`docs-workflow-operating-system-closure-review.md`](docs-workflow-oper
 | ----- | ----- |
 | **Chosen next milestone** | **Path A — Authorized real-client readiness / first-client preparation** |
 | **Recommended Sprint 099** | `AtlasFront Sprint 099 — Authorized Real-Client Start Readiness Packet` (**done**) |
-| **Recommended Sprint 100** | `AtlasFront Sprint 100 — Authorized Real-Client Go / No-Go Review` |
+| **Recommended Sprint 100** | **Superseded** — Sprint 100 became audit hygiene + product/code roadmap decision ([`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)); real-client go/no-go **deferred** until a real client is authorized |
 | **Workflow-doc polish status** | **Stopped** — OS closed 097; no new polish lane |
 | **Gated items status** | Unchanged — see [`gated-work-registry.md`](gated-work-registry.md) |
 | **Practical stop confirmation** | Stop workflow-doc polish unless real blocker |

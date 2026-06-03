@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 100 — Authorized Real-Client Go / No-Go Review** (when a real client is ready) — or product sprint via [`sprint-decision-checklist.md`](sprint-decision-checklist.md). Start packet: [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md). Workflow-doc polish **stopped** (097).
+**Sprint 101 — Module And Recipe Hardening Roadmap** — chosen in the Sprint 100 product/code decision ([`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)). Real-client go/no-go is **deferred** until a real client is authorized; apply [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) then. Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md). Workflow-doc polish **stopped** (097).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -272,7 +272,9 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Docs/workflow operating system closure review** | 1 | **Done (Sprint 097)** — [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) |
 | **Real-client readiness / next milestone decision** | 1 | **Done (Sprint 098)** — [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md) |
 | **Authorized real-client start readiness packet** | 1 | **Done (Sprint 099)** — [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) |
-| **Authorized real-client go / no-go review** | 1 | **Recommended Sprint 100** |
+| **Authorized real-client go / no-go review** | 1 | **Deferred** — when a real client is authorized |
+| **Audit hygiene fixes + product/code roadmap decision** | 1 | **Done (Sprint 100)** — [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md) |
+| **Module and recipe hardening roadmap** | 4 | **Recommended Sprint 101** |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |

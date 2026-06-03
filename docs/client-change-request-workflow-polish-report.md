@@ -43,7 +43,7 @@ Sprint 072 — docs-only evidence. No fake client, proposal, approval, change re
 | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | §13 change-request report items |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Implementation-phase note |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 072 status |
+| [`README.md`](../README.md) | Sprint 072 status |
 | [`framework-backlog.md`](framework-backlog.md) | 072 done; 073 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |

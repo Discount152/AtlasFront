@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 099):** Start readiness packet — [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md). Milestone 098; workflow OS closed (097). **Polish reports = evidence only.** HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
+**Current status (Sprint 100):** Workflow OS closed (097); product/code direction chosen ([`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)) — real-client go/no-go **deferred** until a client is authorized. Start readiness packet (099): [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md). **Polish reports = evidence only.** HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
 
 ---
 
@@ -396,4 +396,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 099 — start readiness packet.*
+*Client delivery workflow index version: Sprint 100 — product/code direction recorded; workflow unchanged (start readiness packet 099).*

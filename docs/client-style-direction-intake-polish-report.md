@@ -51,7 +51,7 @@ Sprint 069 — docs-only evidence. No client fork, fake client, visual builder, 
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Stage 0b + quick path |
 | [`documentation-map.md`](documentation-map.md) | Index new docs |
 | [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) | Style intake at intake step |
-| [`README.md`](README.md) | Sprint 069 status |
+| [`README.md`](../README.md) | Sprint 069 status |
 | [`framework-backlog.md`](framework-backlog.md) | 069 done; 070 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Priorities table |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Style intake row **Ready** |

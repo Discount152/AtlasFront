@@ -86,7 +86,9 @@ Resume docs workflow work only if:
 
 ```txt
 AtlasFront Sprint 099 — Authorized Real-Client Start Readiness Packet (done)
-AtlasFront Sprint 100 — Authorized Real-Client Go / No-Go Review (when client ready)
+AtlasFront Sprint 100 — Audit Hygiene Fixes + Product Code Roadmap Decision (done)
+AtlasFront Sprint 101 — Module And Recipe Hardening Roadmap (recommended)
+Real-client go/no-go — deferred until a real client is authorized
 ```
 
 ---

@@ -1016,7 +1016,7 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 **Lane F (Sprint 086):** framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
 
-**Lane G (087–099):** start readiness packet — [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md). **Default next:** Sprint 100 go/no-go when real client ready.
+**Lane G (087–099):** start readiness packet — [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md). **Default next:** Sprint 101 module/recipe hardening roadmap (Sprint 100 product/code decision — [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)). Real-client go/no-go deferred until a client is authorized.
 
 ---
 

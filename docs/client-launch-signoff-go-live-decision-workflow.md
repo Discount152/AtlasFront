@@ -67,7 +67,7 @@ preview approval ≠ implementation complete ≠ QA complete ≠ launch sign-off
 
 | Status | Meaning | Deploy? | Next step | Record in |
 | ------ | ------- | ------- | --------- | --------- |
-| **Approved for go-live** | Green; no blocking issues | Yes, after go-live record | [`CLIENT-GO-LIVE-DECISION.md`](CLIENT-GO-LIVE-DECISION.md) | Launch sign-off |
+| **Approved for go-live** | Green; no blocking issues | Yes, after go-live record | `CLIENT-GO-LIVE-DECISION.md` | Launch sign-off |
 | **Approved for go-live with Yellow acceptances** | Launch with written limitations | Yes, after go-live record | Document each Yellow in both records | Launch sign-off + LB log |
 | **Not approved — blockers remain** | Red or open P0/P1 | **No** | QA triage / fix | `CLIENT-LAUNCH-BLOCKERS.md` |
 | **Not approved — client input needed** | Waiting on client | **No** | Client task | Launch sign-off notes |

@@ -47,7 +47,7 @@ Sprint 075 — docs-only evidence. No fake client, preview, feedback, QA finding
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Steps 8c–9 QA triage |
 | [`local-preview-checklist.md`](local-preview-checklist.md) | QA pass pointer |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 075 status |
+| [`README.md`](../README.md) | Sprint 075 status |
 | [`framework-backlog.md`](framework-backlog.md) | 075 done; 076 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |
