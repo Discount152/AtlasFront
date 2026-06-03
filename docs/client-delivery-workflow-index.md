@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 097):** Docs/workflow OS **closed** — [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) (polish: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md)). **Polish reports = evidence only, not execution queues.** Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
+**Current status (Sprint 098):** Next milestone = **authorized real-client start readiness** — [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md). Workflow OS closed (097). **Polish reports = evidence only.** HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
 
 ---
 

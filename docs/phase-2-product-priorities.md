@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 089 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md).
+**Sprint 099 — Authorized Real-Client Start Readiness Packet** — see [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md). Workflow-doc polish **stopped** (097). Select code/product sprints via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) only when explicitly scoped.
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -270,7 +270,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Real-client implementation handoff final review** | 1 | **Done (Sprint 095)** — [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md) |
 | **Docs/workflow operating system final polish** | 1 | **Done (Sprint 096)** — [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) |
 | **Docs/workflow operating system closure review** | 1 | **Done (Sprint 097)** — [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) |
-| **Real-client readiness / next milestone decision** | 1 | **Recommended Sprint 098** |
+| **Real-client readiness / next milestone decision** | 1 | **Done (Sprint 098)** — [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md) |
+| **Authorized real-client start readiness packet** | 1 | **Recommended Sprint 099** |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
