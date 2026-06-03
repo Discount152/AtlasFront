@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 082 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md).
+**Sprint 083 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -254,7 +254,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Phase 2 repeatability closure review** | 1 | **Done (Sprint 079)** — Phase 2 closed; [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) |
 | **Phase 3 maintenance systems planning** | 1 | **Done (Sprint 080)** — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) |
 | **Maintenance request workflow refinement** | 1 | **Done (Sprint 081)** — [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md) |
-| **Maintenance sprint template and reporting polish** | 1 | **Recommended Sprint 082** — Lane B |
+| **Maintenance sprint template and reporting polish** | 1 | **Done (Sprint 082)** — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) |
+| **Known limitation follow-up tracking polish** | 1 | **Recommended Sprint 083** — Lane C |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -329,4 +330,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 081. See [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md) for Sprint 082 recommendation.*
+*Phase 2 product priorities version: Sprint 082. See [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) for Sprint 083 recommendation.*

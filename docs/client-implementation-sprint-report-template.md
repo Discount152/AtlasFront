@@ -244,21 +244,106 @@ Per [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff
 
 ---
 
-## 12e. Maintenance Sprint Status (post-launch maintenance sprints only)
+## 12e. Maintenance Sprint Report (post-launch maintenance sprints only)
 
-Per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §16–§28 (intake, statuses §18, planning §27):
+Per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §27–§28 (plan §27a **before** work; this section **after** work).
 
-| MNT ID | Summary | Status (§18) |
-| ------ | ------- | ------------ |
-| | | |
+### Maintenance-only report path
 
-**Files/routes:** (brief — see §6–§7 if needed)
+For **very small** maintenance sprints (e.g. single copy line, one image swap), you may file:
 
-**Verification:** lint / typecheck / build — Pass / Fail
+- **Minimal header:** sprint title, client fork reference, dates, commits (below)
+- **This §12e block only**
 
-**Remaining client responsibilities:**
+You do **not** need to paste every launch-era section (§7–§12d, §13–§17) when they do not apply. Still run verification and scope control. Larger or multi-MNT sprints should use more of the full template as relevant.
 
-**Next action:**
+---
+
+### Header
+
+- **Sprint title:**
+- **Client fork / project reference:**
+- **Branch:**
+- **Starting commit:**
+- **Ending commit:**
+
+### MNT / CR / future-phase summary
+
+| MNT ID | Summary | Outcome (§18) | Notes |
+| ------ | ------- | ------------- | ----- |
+| | | Resolved / Closed / → CR / Deferred / Rejected | |
+
+- **Related CR-###:** (if any; link MNT conversions)
+- **Future-phase items touched:** (handoff §10 — deferred / logged only)
+- **Rejected / deferred MNT (not done this sprint):**
+
+**Boundaries:** MNT = routine post-launch work. CR = scope change. Do not blur.
+
+### Changes
+
+- **Summary of changes:**
+- **Files changed:** (paths or categories)
+- **Pages/routes affected:**
+- **Modules/features affected:** (services, gallery, contact, recipe, etc.)
+- **Contact path touched?** Yes / No — outcome unchanged per launch approval
+- **Metadata/SEO touched?** Yes / No
+- **Assets/images touched?** Yes / No
+
+### Known limitations / Yellow
+
+| Limitation | Launch ref | Resolved? | Still open? | → Future phase? |
+| ---------- | ---------- | --------- | ----------- | --------------- |
+| | | | | |
+
+### Client input
+
+- **Content received:**
+- **Assets received:**
+- **Approvals received:**
+- **Client input still pending:**
+- **Blocked by missing client input:**
+
+### Verification
+
+```bash
+git status
+pnpm lint
+pnpm typecheck
+pnpm build
+```
+
+| Check | Result |
+| ----- | ------ |
+| lint | Pass / Fail |
+| typecheck | Pass / Fail |
+| build | Pass / Fail |
+
+**Manual checks (when relevant):** affected routes load; contact works as approved; changed content/images visible; responsive spot-check; no starter/demo copy on touched pages.
+
+### Framework / Core candidates
+
+| Candidate | Related MNT | Repeated need? | Recorded in backlog? | Implemented in Core? |
+| --------- | ----------- | -------------- | -------------------- | -------------------- |
+| | | | No — candidate only | **No** unless separate framework sprint |
+
+One MNT does **not** automatically become Core work.
+
+### Commit / push
+
+- **Commits in fork:**
+- **Pushed to remote:** Yes / No / N/A
+
+### Closeout — recommended next action (pick one)
+
+- Close completed MNT(s)
+- Continue same maintenance lane (another small sprint)
+- Plan another maintenance sprint
+- Convert open item to change request (CR-###)
+- Defer item to future phase
+- Return to client for input
+- Run QA/regression check
+- Log framework backlog candidate (no Core implementation here)
+- Stop — blocker (describe)
 
 ---
 
@@ -454,7 +539,7 @@ Use sections 3–20 above. Title format:
 (paste §12d)
 
 ## 10e. Maintenance Sprint (if post-launch maintenance sprint)
-(paste §12e)
+(paste full §12e — or maintenance-only path: minimal header + §12e only; see §12e intro)
 
 ## 11. Preview Limitations / Launch Blockers
 (paste §13)
@@ -496,4 +581,4 @@ handoff → implementation sprint(s) → this report → … → launch → post
 
 ---
 
-*Client implementation sprint report template version: Sprint 077 (§12e maintenance sprint).*
+*Client implementation sprint report template version: Sprint 082 (§12e maintenance sprint report expanded).*

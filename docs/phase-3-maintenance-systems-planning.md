@@ -259,9 +259,9 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 ## 16. Sprint 081 Recommendation
 
-**Path B (shipped Sprint 081):** Maintenance request workflow refined in [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §14–§31 — evidence [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md).
+**Lane B (shipped Sprint 082):** Plan §27a–§27b + expanded §12e — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md).
 
-**Default next:** `AtlasFront Sprint 082 — Maintenance Sprint Template And Reporting Polish` (Lane B).
+**Default next:** `AtlasFront Sprint 083 — Known Limitation Follow-Up Tracking Polish` (Lane C).
 
 ---
 
@@ -271,4 +271,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lane A refined Sprint 081. Next: Lane B Sprint 082 (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–B refined (081–082). Next: Lane C Sprint 083 (default).*
