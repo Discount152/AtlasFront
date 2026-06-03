@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 090):** Intake stack final review — [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md). Preflight (089): [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 091):** Proposal/scope final review — [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md). Intake (090), preflight (089). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -89,8 +89,8 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md) |
-| **Outcome** | Client-facing v1 scope approved; pages, features, style, content, assets, contact, non-goals, preview vs launch documented; internal recipe/module appendix captured |
+| **Docs** | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) (§1b–1h, §17 complete), [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md) |
+| **Outcome** | Agreed v1 scope in private workspace; included/excluded, assumptions, Yellow, gated routing documented; ready for approval workflow |
 
 **Not in this stage:** pricing, legal contract, fake proposal, or fork implementation.
 

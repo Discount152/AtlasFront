@@ -98,6 +98,8 @@ Referenced [`gated-work-registry.md`](gated-work-registry.md) only; no full regi
 AtlasFront Sprint 091 — Real-Client Proposal Scope Packet Final Review
 ```
 
+*(Completed — see [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md).)*
+
 Default Path B — review proposal/scope + approval handoff after intake stack is ready; still no fake records or client execution.
 
 ---

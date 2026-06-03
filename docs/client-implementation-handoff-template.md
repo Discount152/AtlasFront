@@ -14,7 +14,7 @@ Bridge from **validated fork** → **planned client work** → **launch** withou
 
 | Phase | Doc |
 | ----- | --- |
-| Intake + approved scope | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-style-direction-intake.md`](client-style-direction-intake.md) + [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) |
+| Intake + approved scope | Kickoff + style + [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) + [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) (`CLIENT-SCOPE-APPROVAL` in fork) |
 | Fork + dry-run | [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
 | **This template** | Implementation planning + per-sprint report-back |
 | Launch | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) |
