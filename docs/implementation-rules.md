@@ -2,7 +2,7 @@
 
 Practical rules for **future implementation sprints**—preventing code and integration drift.
 
-Related: [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md), [`development-standards.md`](development-standards.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`gated-work-registry.md`](gated-work-registry.md), [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md), [`development-standards.md`](development-standards.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md).
 
 ---
 
@@ -11,6 +11,8 @@ Related: [`module-governance.md`](module-governance.md), [`sprint-decision-check
 This document defines **how to implement** AtlasFront changes once a sprint passes [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 It complements governance (what to build) with execution rules (how to build without breaking boundaries).
+
+**Client-specific implementation** runs in the **client fork** only — follow [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) and [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md); report per [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md). Guardrails: [`gated-work-registry.md`](gated-work-registry.md).
 
 ---
 
@@ -108,4 +110,4 @@ Before implementing a captured candidate: [`framework-candidate-capture-workflow
 
 ---
 
-*Implementation rules version: Sprint 086 — framework candidate capture pointer.*
+*Implementation rules version: Sprint 096 — client workflow index pointer.*

@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 095):** Implementation handoff final review — [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md). Lane G through dry-run (094). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 096):** Docs/workflow operating system final polish — [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md). Lane G reviews (089–095) integrated; **no fourth navigation hub**. Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
 
 ---
 
@@ -27,6 +27,32 @@ Make clear:
 - This is the **navigation page** for client delivery — not a substitute for [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) or [`client-fork-procedure.md`](client-fork-procedure.md).
 - Keep this index updated when new workflow docs ship.
 - **AtlasFront main** (`/`) remains framework/reference — client forks customize their own copy.
+- **Filled client records** → client fork or private PM only — see [`gated-work-registry.md`](gated-work-registry.md) §2.
+
+### Canonical doc ownership (one job per stage)
+
+| Stage | Canonical doc | Not a substitute for |
+| ----- | ------------- | -------------------- |
+| Product readiness | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Kickoff packet |
+| Engagement preflight | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | Intake |
+| Kickoff / intake | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-intake-packet.md`](client-intake-packet.md) | Proposal |
+| Style direction | [`client-style-direction-intake.md`](client-style-direction-intake.md) | Fork procedure |
+| Proposal / scope | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Approval workflow |
+| Scope approval | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) | Launch sign-off |
+| Fork start gate | [`client-fork-procedure.md`](client-fork-procedure.md#client-fork-start-gate-after-scope-approval) | Dry-run checklist |
+| Fork copy | [`client-fork-procedure.md`](client-fork-procedure.md) | Implementation handoff |
+| Fork dry-run | [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) | Implementation |
+| Implementation handoff | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | Sprint report |
+| Implementation sprint | [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) | Handoff |
+| Preview feedback | [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) | Change requests only |
+| QA / blockers | [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) | Preview feedback |
+| Launch readiness | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) | Scope approval |
+| Launch sign-off / go-live | [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) | Scope approval |
+| Deploy | [`deployment-runbook.md`](deployment-runbook.md) | Launch readiness alone |
+| Post-launch + maintenance | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) | Pre-launch index |
+| Change requests | [`client-change-request-workflow.md`](client-change-request-workflow.md) | Maintenance requests |
+| Fork upkeep | [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) | Repave execution |
+| Framework candidates | [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) | Core implementation |
 
 ### Execution order (manual)
 
@@ -53,8 +79,12 @@ Make clear:
 | 10 | Deploy | Sign-off/go-live not Green/Yellow | [`deployment-runbook.md`](deployment-runbook.md) |
 | 11 | Post-launch handoff | Handoff not recorded | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — `CLIENT-POST-LAUNCH-HANDOFF.md` after post-launch checks |
 | 12 | Maintenance / update intake | Request not logged, misrouted, or unreported | Post-launch §14–§30 (`MNT-###`); plan §27a → sprint → report §12e; **→ CR** if scope changes |
+| 12b | Known limitations (post-launch) | Untracked Yellow/blockers | Post-launch **§32** register; reference-first in sprint reports |
+| 12c | Future-phase tracking | Gated work treated as MNT | Post-launch **§33** register; **→ CR** if scope change |
+| 12d | Fork upkeep / upstream | Unplanned ports | [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) |
+| 12e | Framework candidates | Silent Core promotion | [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) — backlog only |
 
-**Do not** implement provider delivery, config-selected recipes, or repave **execution** in this chain unless explicitly authorized.
+**Do not** implement provider delivery, config-selected recipes, automated route smoke/reporting, or repave **execution** in this chain unless explicitly authorized.
 
 ---
 
@@ -230,6 +260,8 @@ first-real-client-readiness-gate.md
   → client-launch-signoff-go-live-decision-workflow.md (CLIENT-LAUNCH-SIGNOFF.md, CLIENT-GO-LIVE-DECISION.md)
   → deployment-runbook.md
   → post-launch-client-handoff-maintenance-intake.md (CLIENT-POST-LAUNCH-HANDOFF.md, CLIENT-MAINTENANCE-REQUESTS.md, maintenance-requests/MNT-###.md)
+  → client-fork-upkeep-upstream-update-strategy.md (upstream ports when needed)
+  → framework-candidate-capture-workflow.md (signals → framework-backlog.md)
 
 Repave (optional, gated): road-repave-decision-gate.md → road-repave-audit-plan.md
   (do NOT assume phase-2-road-repave-audit.md or execution now)
@@ -361,4 +393,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 088 — operating readiness review complete.*
+*Client delivery workflow index version: Sprint 096 — docs/workflow operating system final polish.*

@@ -268,7 +268,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Real-client fork start gate final review** | 1 | **Done (Sprint 093)** — [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md) |
 | **Real-client fork dry-run checklist final review** | 1 | **Done (Sprint 094)** — [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md) |
 | **Real-client implementation handoff final review** | 1 | **Done (Sprint 095)** — [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md) |
-| **Real-client implementation sprint report final review** | 1 | **Recommended Sprint 096** |
+| **Docs/workflow operating system final polish** | 1 | **Done (Sprint 096)** — [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) |
+| **Docs/workflow operating system closure review** | 1 | **Recommended Sprint 097** |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |

@@ -2,7 +2,7 @@
 
 Practical guide for deploying an **AtlasFront-based client site** safely. Host-agnostic by default; platform notes where helpful.
 
-Related: [`first-deploy-checklist.md`](first-deploy-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`qa-checklist.md`](qa-checklist.md).
+Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) (step 10), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`qa-checklist.md`](qa-checklist.md).
 
 ---
 

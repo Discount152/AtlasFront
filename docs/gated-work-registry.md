@@ -2,7 +2,7 @@
 
 **Canonical list** of work that must **not** be recommended or started automatically in AtlasFront sprints.
 
-Related: [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`road-repave-decision-gate.md`](road-repave-decision-gate.md), [`implementation-rules.md`](implementation-rules.md), [`start-here.md`](start-here.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
+Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`road-repave-decision-gate.md`](road-repave-decision-gate.md), [`implementation-rules.md`](implementation-rules.md), [`start-here.md`](start-here.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
 
 Sprint 080 — consolidates repeated “Do Not Recommend Automatically” boilerplate from sprint prompts.
 
@@ -53,7 +53,7 @@ Unless the sprint **explicitly** scopes the work:
 
 Do not create in **AtlasFront main**:
 
-- `CLIENT-SCOPE-APPROVAL.md`, `CLIENT-LAUNCH-SIGNOFF.md`, `CLIENT-GO-LIVE-DECISION.md`
+- `CLIENT-SCOPE-APPROVAL.md`, `CLIENT-IMPLEMENTATION-HANDOFF.md`, `CLIENT-LAUNCH-SIGNOFF.md`, `CLIENT-GO-LIVE-DECISION.md`
 - `CLIENT-POST-LAUNCH-HANDOFF.md`, `CLIENT-MAINTENANCE-REQUESTS.md`, `CLIENT-CHANGE-REQUESTS.md`
 - `CLIENT-QA-FINDINGS.md`, `CLIENT-LAUNCH-BLOCKERS.md`
 - `preview-feedback/PF-###.md`, `maintenance-requests/MNT-###.md`, `sprint-reports/SPRINT-###.md` (filled)
