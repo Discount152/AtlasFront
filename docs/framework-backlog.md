@@ -115,7 +115,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Docs/workflow operating system final polish | done | [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) | Whole-chain closure (096); includes sprint report review | Sprint 096 |
 | Docs/workflow operating system closure review | done | [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) — closed with minor caveats | Stop workflow-doc polish | Sprint 097 |
 | Real-client readiness / next milestone decision | done | [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md) — Path A chosen | Post-closure direction | Sprint 098 |
-| Authorized real-client start readiness packet | planned | **Recommended Sprint 099** | Business authorization + go/no-go; no fake client | Sprint 099 candidate |
+| Authorized real-client start readiness packet | done | [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) | Before preflight; no fake client | Sprint 099 |
+| Authorized real-client go / no-go review | planned | **Recommended Sprint 100** | Apply packet when real client ready | Sprint 100 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

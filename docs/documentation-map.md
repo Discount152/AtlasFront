@@ -39,7 +39,9 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 workflow polish record |
 | [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) | Sprint 096 whole-system workflow polish |
 | [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) | Sprint 097 — OS closed; stop polish treadmill |
-| [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md) | Sprint 098 — next milestone + Sprint 099 recommendation |
+| [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md) | Sprint 098 — next milestone decision |
+| [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) | Sprint 099 — go/no-go before preflight |
+| [`authorized-real-client-start-readiness-packet-report.md`](authorized-real-client-start-readiness-packet-report.md) | Sprint 099 evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
@@ -85,6 +87,7 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | Doc | Role |
 | --- | ---- |
 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Pre-fork gate (product) |
+| [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) | **Before preflight** — authorized engagement go/no-go |
 | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | **Before intake** — engagement authorization + placement |
 | [`real-client-engagement-preflight-packet-polish-report.md`](real-client-engagement-preflight-packet-polish-report.md) | Sprint 089 evidence |
 | [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) | Sprint 090 intake stack review |

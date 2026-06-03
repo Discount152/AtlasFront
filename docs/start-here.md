@@ -27,7 +27,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md). Post-launch entry: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
-- **Real client workflow** documented **end-to-end** — **closed at docs layer (Sprint 097)**. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Next milestone (098):** authorized real-client start readiness — [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md). **Do not** treat polish/final-review reports as execution queues.
+- **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -60,8 +60,8 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 Key entry docs (the index links the rest in order):
 
 1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
-1b. [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — verify full operating path (docs-only; **no** fake client)
-1c. [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) — **before intake**; filled copy in private workspace only; **stop** if preflight stop conditions
+1a. [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) — **Go** before preflight; filled copy in private workspace only; **no** fake client
+1b. [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) — before intake; private filled copy; **stop** if preflight stop conditions
 2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-intake-packet.md`](client-intake-packet.md) — primary kickoff + field companion ([`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md)); **stop** if intake stop conditions
 3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — scope review + approval record
 4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — **canonical** stage map + stop/continue table (fork → implementation → preview → QA → launch sign-off → go-live → deploy → post-launch → maintenance)
@@ -166,4 +166,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 098 — milestone: authorized real-client start readiness (099). Workflow-doc polish stopped. Routing: delivery index + milestone decision doc.*
+*Sprint 099 — start readiness packet shipped. Workflow-doc polish stopped. Next: go/no-go review when real client ready (100).*

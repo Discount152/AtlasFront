@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 098):** Next milestone = **authorized real-client start readiness** — [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md). Workflow OS closed (097). **Polish reports = evidence only.** HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
+**Current status (Sprint 099):** Start readiness packet — [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md). Milestone 098; workflow OS closed (097). **Polish reports = evidence only.** HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
 
 ---
 
@@ -33,7 +33,8 @@ Make clear:
 
 | Stage | Canonical doc | Not a substitute for |
 | ----- | ------------- | -------------------- |
-| Product readiness | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Kickoff packet |
+| Product readiness | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Start readiness |
+| **Authorized start readiness** | [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) | Preflight |
 | Engagement preflight | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | Intake |
 | Kickoff / intake | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-intake-packet.md`](client-intake-packet.md) | Proposal |
 | Style direction | [`client-style-direction-intake.md`](client-style-direction-intake.md) | Fork procedure |
@@ -59,6 +60,7 @@ Make clear:
 | Step | Stage | Stop if | Continue if |
 | ---- | ----- | ------- | ----------- |
 | 1 | Readiness gate | **Not Ready** | **Ready** or **Ready With Known Limitations** |
+| 1a | Authorized start readiness | Stop / fake test / no authorization / no workspace | **Go** → [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) |
 | 1b | Engagement preflight | Stop / no authorization / no private workspace | **Proceed to intake** per [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) |
 | 2 | Kickoff packet | Stop conditions hit | Summary drafted |
 | 2b | Style direction intake | Business goals unknown | [`client-style-direction-intake.md`](client-style-direction-intake.md) completed + translated |
@@ -236,6 +238,7 @@ Minimum doc chain for a first real client fork:
 
 ```txt
 first-real-client-readiness-gate.md
+  → authorized-real-client-start-readiness-packet.md (private filled copy; Go)
   → real-client-engagement-preflight-packet.md (private filled copy; Proceed to intake)
   → real-client-kickoff-packet.md (complete intake + summary)
   → client-style-direction-intake.md
@@ -393,4 +396,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 097 — docs/workflow OS closed.*
+*Client delivery workflow index version: Sprint 099 — start readiness packet.*

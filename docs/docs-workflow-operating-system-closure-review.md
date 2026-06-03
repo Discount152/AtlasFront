@@ -85,7 +85,8 @@ Resume docs workflow work only if:
 **Completed Sprint 098** — decision: [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md).
 
 ```txt
-AtlasFront Sprint 099 — Authorized Real-Client Start Readiness Packet
+AtlasFront Sprint 099 — Authorized Real-Client Start Readiness Packet (done)
+AtlasFront Sprint 100 — Authorized Real-Client Go / No-Go Review (when client ready)
 ```
 
 ---
