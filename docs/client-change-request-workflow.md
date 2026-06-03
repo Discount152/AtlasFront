@@ -26,7 +26,7 @@ Sprint 072 — **workflow only**; no pricing, legal terms, automation, or fake c
 
 **Not:** Commercial contract amendments or repricing (outside these docs).
 
-**After launch:** Routine updates use **`MNT-###`** per post-launch §14–§30. **Known limitations** that need scope change → **this** workflow (`CR-###`) per post-launch **§32** (not silent MNT). **Future-phase items** → post-launch **§33**; if promoted into active scope-changing work, route through **`CR-###`** here (some promotions need **new phase / re-intake** instead). When converting: MNT **Converted to change request** + **CR-###**; update §32/§33 register status.
+**After launch:** Routine updates use **`MNT-###`** per post-launch §14–§30. **Known limitations** that need scope change → **this** workflow (`CR-###`) per post-launch **§32** (not silent MNT). **Future-phase items** → post-launch **§33**; if promoted into active scope-changing work, route through **`CR-###`** here (some promotions need **new phase / re-intake** instead). **Upstream updates** from AtlasFront main that change scope, contact outcome, or modules → **CR-###** before implement — see [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) + post-launch §34. When converting: MNT **Converted to change request** + **CR-###**; update §32/§33 register status.
 
 ---
 

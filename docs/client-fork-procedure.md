@@ -290,4 +290,12 @@ For **public launch**, continue to [`client-launch-readiness-checklist.md`](clie
 
 ---
 
-*Client fork procedure version: Sprint 042.*
+## After Launch — Fork Upkeep And Upstream Updates
+
+Post-launch maintenance uses [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) (MNT, §32, §33, §34).
+
+**Upstream updates** from AtlasFront main into an existing client fork are **planned** work only — see [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md). Do not auto-merge main into client forks; protect client customization; report conflicts; verify with lint/typecheck/build + route smoke.
+
+---
+
+*Client fork procedure version: Sprint 085 — post-launch upstream pointer.*

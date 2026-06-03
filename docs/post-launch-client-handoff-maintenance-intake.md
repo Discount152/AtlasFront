@@ -2,9 +2,9 @@
 
 After go-live: record **what launched**, what **limitations and future work** remain, and how **ongoing updates** are submitted — without scope drift or fake support contracts.
 
-Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md), [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md), [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md), [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
-Sprint 077 — handoff + intake; Sprint 081 — request workflow; Sprint 082 — maintenance sprint plan/report; Sprint 083 — known limitation §32; Sprint 084 — future-phase §33. No maintenance work, deploy, pricing, legal, or SLA language in these docs.
+Sprint 077 — handoff + intake; Sprint 081 — MNT workflow; Sprint 082 — plan/report; Sprint 083 — §32 limitations; Sprint 084 — §33 future-phase; Sprint 085 — §34 fork upkeep/upstream. No maintenance work, deploy, pricing, legal, or SLA language in these docs.
 
 ---
 
@@ -558,6 +558,8 @@ Copy into the **client fork** (or private PM) **before** the maintenance sprint.
 - **Future-phase items reclassified as MNT:** (MNT-### — miscategorized only)
 - **Client input needed for future-phase items:** (pending list)
 - **Framework/Core candidate logged:** (backlog note — not silent Core)
+- **Upstream update this sprint?** (Y/N — if Y: AtlasFront source commit, method, §34)
+- **Upstream conflicts resolved:** (file list or none)
 - **Related limitation → MNT links:** (MNT-### per §32)
 - **Verification plan:** lint / typecheck / build + manual route/content checks (§12e)
 - **Commit/push expectation:** fork commits; push when client/process allows
@@ -954,6 +956,29 @@ Pause before advancing when: item needs **gated-work registry** §4 review; pric
 
 ---
 
+## 34. Client Fork Upkeep And Upstream Updates
+
+**Canonical strategy:** [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — full decision model, protection rules, conflict reporting, verification, stop conditions.
+
+**Post-launch summary:**
+
+| Topic | Rule |
+| ----- | ---- |
+| Purpose | Keep forks maintainable; protect client customization |
+| Upstream update | Deliberate port from AtlasFront main — not automatic sync |
+| When to sprint | Fork `src/` or behavior change → §27a + §12e |
+| MNT | May request upstream fix; classify §17 |
+| CR | Scope/contact/module change from upstream → **CR-###** first |
+| §32 / §33 | Update registers if limitation/future-phase affected |
+| Framework candidate | Repeated fork pain → backlog — not silent Core |
+| Gated work | [`gated-work-registry.md`](gated-work-registry.md) §4 — reference only |
+
+**Never** blindly overwrite client copy, assets, brand, contact outcome, or filled records with starter defaults.
+
+Planning checklist and conflict table: strategy doc §7–§9. Verification: strategy doc §10.
+
+---
+
 ## 31. Phase 3 Workflow Placement
 
 ```txt
@@ -962,6 +987,7 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
   → CLIENT-MAINTENANCE-REQUESTS.md / MNT-### (ongoing)
   → §32 known limitation register (ongoing)
   → §33 future-phase register (ongoing)
+  → optional §34 upstream update (planned maintenance sprint)
   → classify → plan (§27a) → maintenance sprint OR → CR OR → §33 deferral
   → report via implementation sprint template §12e
 ```
@@ -974,7 +1000,9 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 **Lane C (Sprint 083):** known limitation §32 — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md).
 
-**Lane D (Sprint 084):** future-phase §33 — [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md). **Default next:** Sprint 085 client fork upkeep / upstream strategy (Lane E).
+**Lane D (Sprint 084):** future-phase §33 — [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md).
+
+**Lane E (Sprint 085):** fork upkeep / upstream — [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md). **Default next:** Sprint 086 framework candidate capture (Lane F).
 
 ---
 
@@ -992,4 +1020,4 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 ---
 
-*Post-launch handoff and maintenance intake version: Sprint 084 — §33 future-phase tracking (reference-first; no FP-###). §32 limitations; §10 launch snapshot.*
+*Post-launch handoff and maintenance intake version: Sprint 085 — §34 fork upkeep/upstream (strategy doc). §32–§33; §10 snapshot.*
