@@ -30,11 +30,14 @@ AtlasFront ships a contact form and API route that **validate** submissions but 
 
 ### Source of truth
 
-| Need | Doc |
-| ---- | --- |
+| Need | Doc / source |
+| ---- | ------------ |
 | API / 501 / adapter boundary | [`contact-provider-contract.md`](contact-provider-contract.md) |
+| Shared API codes + stub response | `src/features/contact/lib/contact-api.ts` |
+| Outcome metadata (not runtime) | `src/features/contact/lib/contact-delivery-boundary.ts` |
 | **This gate** — Outcomes 1 / 2 / 3 | This file |
 | Provider choice (Outcome 3 only) | [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) |
+| Sprint 105 implementation evidence | [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md) |
 | Sprint 063 alignment evidence | [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
 
 ---

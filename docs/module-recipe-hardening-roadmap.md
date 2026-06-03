@@ -16,7 +16,8 @@ Related: [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md),
 | **Recommended Sprint 102** | `AtlasFront Sprint 102 — Gallery Module Hardening Implementation` (**done** — [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md)) |
 | **Recommended Sprint 103** | `AtlasFront Sprint 103 — Homepage Recipe Variation Hardening` (**done** — [`homepage-recipe-variation-hardening-report.md`](homepage-recipe-variation-hardening-report.md)) |
 | **Recommended Sprint 104** | `AtlasFront Sprint 104 — Team And Services Module UI Hardening` (**done** — [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md)) |
-| **Recommended Sprint 105** | `AtlasFront Sprint 105 — Contact Module Boundary Hardening` |
+| **Recommended Sprint 105** | `AtlasFront Sprint 105 — Contact Module Boundary Hardening` (**done** — [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md)) |
+| **Recommended Sprint 106** | `AtlasFront Sprint 106 — Testimonials And FAQ UI Hardening` |
 | **Workflow-doc polish** | **Stopped** |
 | **Gated items** | Unchanged — [`gated-work-registry.md`](gated-work-registry.md) |
 
@@ -215,4 +216,4 @@ AtlasFront Sprint 102 — Gallery Module Hardening Implementation
 
 ---
 
-*Sprint 101 roadmap. Gallery (102), recipes (103), team/services (104) done. Next: Sprint 105 contact boundary.*
+*Sprint 101 roadmap. Gallery–contact boundary (102–105) done. Next: Sprint 106 testimonials/FAQ UI.*

@@ -270,7 +270,7 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane G (complete Sprint 087–088):** Operating readiness plan + review — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Decision: **Ready with minor follow-up** (docs layer).
 
-**Default next:** `AtlasFront Sprint 105 — Contact Module Boundary Hardening` (Sprint 104 team/services done). Real-client go/no-go deferred until a real client is authorized.
+**Default next:** `AtlasFront Sprint 106 — Testimonials And FAQ UI Hardening` (Sprint 105 contact boundary done). Real-client go/no-go deferred until a real client is authorized.
 
 ---
 

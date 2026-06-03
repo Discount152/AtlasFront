@@ -10,7 +10,9 @@ Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync
 
 **Gallery hardening (Sprint 102):** [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md).
 
-**Team/services UI (Sprint 104):** `TeamMemberCard`, `TeamGrid`, `ServiceCard`, `ServicesList`, optional `photo` — [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md).
+**Team/services UI (Sprint 104):** [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md).
+
+**Contact boundary (Sprint 105):** Shared API codes, studio panel, delivery notice — [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md). Provider still gated.
 
 ---
 
