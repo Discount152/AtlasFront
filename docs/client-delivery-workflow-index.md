@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 088):** Operating readiness **review** complete — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) (**Ready with minor follow-up** at docs layer). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 089):** Engagement **preflight packet** — [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md). Operating readiness review (088): [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -33,6 +33,7 @@ Make clear:
 | Step | Stage | Stop if | Continue if |
 | ---- | ----- | ------- | ----------- |
 | 1 | Readiness gate | **Not Ready** | **Ready** or **Ready With Known Limitations** |
+| 1b | Engagement preflight | Stop / no authorization / no private workspace | **Proceed to intake** per [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) |
 | 2 | Kickoff packet | Stop conditions hit | Summary drafted |
 | 2b | Style direction intake | Business goals unknown | [`client-style-direction-intake.md`](client-style-direction-intake.md) completed + translated |
 | 2c | Proposal / scope summary | Style/intake incomplete | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) sent to client |
@@ -58,6 +59,15 @@ Make clear:
 ---
 
 ## Workflow Stages
+
+### Stage 0a — Engagement Preflight
+
+| Item | Detail |
+| ---- | ------ |
+| **Docs** | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-engagement-preflight-packet-polish-report.md`](real-client-engagement-preflight-packet-polish-report.md) |
+| **Outcome** | Authorization + private workspace + gated/contact/no-clone screening recorded in **private** workspace; decision **Proceed to intake** (or routed pause/reject) |
+
+**Not in this stage:** filled preflight in AtlasFront main; proposal/scope; fork creation.
 
 ### Stage 0 — Project Fit / Kickoff
 
@@ -196,6 +206,7 @@ Minimum doc chain for a first real client fork:
 
 ```txt
 first-real-client-readiness-gate.md
+  → real-client-engagement-preflight-packet.md (private filled copy; Proceed to intake)
   → real-client-kickoff-packet.md (complete intake + summary)
   → client-style-direction-intake.md
   → client-proposal-scope-summary-template.md

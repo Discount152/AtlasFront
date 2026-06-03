@@ -2,7 +2,7 @@
 
 Determines whether AtlasFront is **ready to start a first real client fork** using the current **manual** workflow — before any client copy is created.
 
-Related: [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md).
+Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md).
 
 Sprint 047 — **evidence-based gate**; does not create a client fork or replace the kickoff packet.
 
@@ -17,7 +17,7 @@ This document answers: **“Can we accept a real client project and fork AtlasFr
 Make clear:
 
 - This **does not** create the client fork — it gates the decision to start one.
-- This **does not** replace [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — run kickoff **after** this gate says proceed.
+- This **does not** replace [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) or [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — run **engagement preflight** then kickoff **after** this gate says proceed.
 - Client work happens in a **separate client copy** — AtlasFront main stays the product.
 - Assessment is based on **documented workflow + dry-run evidence**, not a hypothetical client site in main.
 
@@ -120,8 +120,8 @@ Mark each before green-lighting a **first real** client fork.
 
 | Outcome | Meaning | Next step |
 | ------- | ------- | --------- |
-| **Ready** | All checklist items satisfied; real client identified | **Continue** → [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) |
-| **Ready With Known Limitations** | Manual workflow complete; deferred systems documented | **Continue** → kickoff if client accepts limitations (contact stub, manual recipes, etc.) |
+| **Ready** | All checklist items satisfied; real client identified | **Continue** → [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) → kickoff |
+| **Ready With Known Limitations** | Manual workflow complete; deferred systems documented | **Continue** → engagement preflight → kickoff if client accepts limitations (contact stub, manual recipes, etc.) |
 | **Not Ready** | Blocker present | **Stop** — fix blockers below; **do not fork** |
 
 ---

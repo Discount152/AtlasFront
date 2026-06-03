@@ -10,7 +10,7 @@ Sprint 046 — kickoff packet; Sprint 066 — intake readiness polish (contact/v
 
 ## Purpose
 
-**Prerequisites for real clients:** Pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (AtlasFront product ready). Before fork: operating path per [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — **no** fake client simulation; filled records only in client fork.
+**Prerequisites for real clients:** Pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (AtlasFront product ready). Complete [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) (**Proceed to intake**) in a **private workspace** — authorization, record placement, gated/contact screening — before formal kickoff/intake. Operating path: [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — **no** fake client simulation; filled records only in client fork.
 
 This packet answers: **“Should we take this project, and what do we need before forking AtlasFront?”**
 
@@ -25,6 +25,7 @@ Make clear:
 ### Reader path (real client)
 
 1. [`start-here.md`](start-here.md) / [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — workflow context
+1b. [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) — engagement authorization + placement (**before** this packet)
 2. **This packet** — business/site-goal intake + kickoff summary
 3. [`client-style-direction-intake.md`](client-style-direction-intake.md) — plain-language style/design questions (client-facing) + developer translation
 4. [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — client-facing scope summary

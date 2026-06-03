@@ -114,7 +114,8 @@ This includes:
 | Future-phase request tracking | §33 lifecycle; reference-first | **Ready** | [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md) | Sprint 084 |
 | Client fork upkeep / upstream strategy | Strategy doc + §34 | **Ready** | [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md) | Sprint 085 |
 | Framework candidate capture | Capture workflow + §35 | **Ready** | [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md) | Sprint 086 |
-| Real-client operating readiness | Plan + review | **Ready with minor follow-up** (docs layer) | [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) | Sprint 088 — recommends Sprint 089 preflight |
+| Real-client operating readiness | Plan + review | **Ready with minor follow-up** (docs layer) | [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) | Sprint 088 |
+| Real-client engagement preflight packet | Before intake | **Ready** | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | Sprint 089 |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |
