@@ -120,7 +120,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Audit hygiene fixes + product/code roadmap decision | done | [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md) | Docs-only audit repair + decision | Sprint 100 |
 | Module and recipe hardening roadmap | done | [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md) | Planning only; no implementation | Sprint 101 |
 | Gallery module hardening implementation | done | [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md) | Readiness helper, card/grid a11y — no images added in main | Sprint 102 |
-| Homepage recipe variation hardening | planned | **Recommended Sprint 103** | Clone-risk reduction | Sprint 103 candidate |
+| Homepage recipe variation hardening | done | [`homepage-recipe-variation-hardening-report.md`](homepage-recipe-variation-hardening-report.md) | `recipe-variation.ts` + `/recipes` index | Sprint 103 |
+| Team and services module UI hardening | planned | **Recommended Sprint 104** | ServiceCard, TeamMemberCard, photos | Sprint 104 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

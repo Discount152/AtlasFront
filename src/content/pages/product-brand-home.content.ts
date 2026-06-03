@@ -1,8 +1,7 @@
 import type { ProductBrandHomeContent } from "@/components/recipes/homepage/product-brand-homepage.types";
 
-/** Generic starter copy for the productBrand homepage recipe — replace in client forks.
- *  Omit optional keys (featuredProducts, categories, brandStory, benefits, proofPreview, buyingCta) to hide sections.
- *  Not ecommerce — no cart, checkout, or inventory. */
+/** Recipe: productBrand — rhythm: products → categories → brand story (recipe-variation.ts).
+ *  Not ecommerce — no cart/checkout. Generic starter only. Omit optional keys to hide sections. */
 export const productBrandHomeContent = {
   hero: {
     eyebrow: "Product brand homepage",

@@ -1,8 +1,7 @@
 import type { PersonalBrandHomeContent } from "@/components/recipes/homepage/personal-brand-homepage.types";
 
-/** Generic starter copy for the personalBrand homepage recipe — replace in client forks.
- *  Omit optional keys (credibility, offers, story, featured, proofPreview, cta) to hide sections.
- *  Not blog/newsletter/course/membership/booking — no provider delivery. */
+/** Recipe: personalBrand — rhythm: credibility → offers → story (recipe-variation.ts).
+ *  Person-led — no PrinciplesSection trust grid. Not blog/booking. Generic starter. Omit keys to hide sections. */
 export const personalBrandHomeContent = {
   hero: {
     eyebrow: "Personal brand homepage",

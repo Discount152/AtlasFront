@@ -85,6 +85,44 @@ When two recipes seem close, preview both in AtlasFront main and compare section
 
 ---
 
+## No-Clone Minimum Variation (Sprint 103)
+
+**Rule:** Same framework quality system. Different client visual identity.
+
+A recipe is a **rhythm**, not a finished homepage. Logo swap + default starter copy is **not** client-ready.
+
+**Source metadata:** [`src/components/recipes/homepage/recipe-variation.ts`](../src/components/recipes/homepage/recipe-variation.ts) — per-recipe section order, differentiation levers, minimum variation, and anti-patterns. The `/recipes` index surfaces this for comparison.
+
+### Before launch, change at least
+
+| Area | Expectation |
+| ---- | ----------- |
+| Visual preset | Apply manual token/preset workflow — do not ship default reference colors/fonts as the client brand |
+| Hero | Rewrite eyebrow, title, subtitle, and CTAs for the client offer |
+| Optional slots | Omit sections that do not fit (empty arrays or omit keys per contract audit) |
+| Copy rhythm | Match the chosen recipe — do not paste another recipe's section order via copy-only |
+| Assets | Gallery/team/product slots need real assets or documented Yellow limitations |
+| Supporting routes | `/services`, `/gallery`, `/team`, etc. must reflect the client — not starter placeholders sitewide |
+
+### Anti-patterns (reject at QA)
+
+- Default starter hero with only business name/logo changed
+- All optional sections left filled with generic placeholder items
+- studioPortfolio or productBrand chosen but serviceBusiness-style process copy retained
+- Claiming portfolio or product proof while image slots remain text-only without Yellow acceptance
+- Implying ecommerce, booking, CMS editing, or config-selected recipe switching (all gated / not implemented)
+
+### Combine recipe + preset + content
+
+1. Choose recipe (matrix + decision tree + `/recipes` comparison).
+2. Apply visual preset ([`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md)).
+3. Replace content per [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md).
+4. Run visual QA ([`visual-qa-checklist.md`](visual-qa-checklist.md)).
+
+**Not in scope:** runtime recipe registry, config-selected switching, visual builder, drag-and-drop editor.
+
+---
+
 ## Manual Adoption Steps
 
 **Stop:** Do not adopt in AtlasFront main `/` (framework reference). Do not assume **config-selected recipe switching** exists (Stage D — gated).

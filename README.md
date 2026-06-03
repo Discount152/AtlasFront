@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 102 — complete.** Gallery module hardening — [`docs/gallery-module-hardening-implementation-report.md`](docs/gallery-module-hardening-implementation-report.md). **Next recommended:** Sprint 103 — Homepage Recipe Variation Hardening. Real-client go/no-go is **deferred** until a real client is authorized. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 103 — complete.** Homepage recipe variation hardening — [`docs/homepage-recipe-variation-hardening-report.md`](docs/homepage-recipe-variation-hardening-report.md). **Next recommended:** Sprint 104 — Team And Services Module UI Hardening. Real-client go/no-go is **deferred** until a real client is authorized. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 102 — shipped earlier:** Gallery module hardening — [`docs/gallery-module-hardening-implementation-report.md`](docs/gallery-module-hardening-implementation-report.md).
 
 **Sprint 101 — shipped earlier:** Module and recipe hardening roadmap — [`docs/module-recipe-hardening-roadmap.md`](docs/module-recipe-hardening-roadmap.md).
 

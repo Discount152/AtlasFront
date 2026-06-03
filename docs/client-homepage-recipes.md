@@ -53,6 +53,23 @@ It makes clear:
 
 ---
 
+## Recipe variation model (Sprint 103)
+
+Recipes are **starting points**, not client-ready sites. **Logo swap alone is insufficient.**
+
+| Fact | Detail |
+| ---- | ------ |
+| Variation metadata | `src/components/recipes/homepage/recipe-variation.ts` — section order, levers, minimum variation, no-clone anti-patterns |
+| Discovery UI | `/recipes` index — compares rhythms and guardrails |
+| Shared Core | `HeroSection`, sometimes `PrinciplesSection` or `MarketingCtaSection` — identity comes from preset + copy + slot omission + assets |
+| Client-ready identity | Requires visual preset, rewritten copy, section choices, real assets, and differentiated supporting pages |
+
+**No-clone rule:** Same framework quality system. Different client visual identity.
+
+**Not implemented:** config-selected recipe switching, runtime registry, CMS recipe editing, visual builder, ecommerce checkout, booking.
+
+---
+
 ## Current Recipes
 
 | Recipe | Status | Best for | Route / usage | Notes |
