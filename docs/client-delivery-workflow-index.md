@@ -44,8 +44,11 @@ Make clear:
 | 8 | Local preview | Build fails / wrong repo | [`local-preview-checklist.md`](local-preview-checklist.md) pass |
 | 8b | Preview feedback | Feedback not logged/classified | [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) — route to fix / CR / QA / blocker |
 | 8c | QA / blocker triage | Unlogged P0/P1 or hidden blockers | [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) — `CLIENT-QA-FINDINGS.md`, `CLIENT-LAUNCH-BLOCKERS.md` |
-| 9 | Launch readiness | **Red** launch gate | Green/Yellow with written limits |
-| 10 | Deploy | — | [`deployment-runbook.md`](deployment-runbook.md) |
+| 9 | Launch readiness | **Red** launch gate | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) Green/Yellow |
+| 9b | Launch sign-off | Not approved / open P0/P1 | [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) — `CLIENT-LAUNCH-SIGNOFF.md` |
+| 9c | Go-live decision | Hold or blockers remain | `CLIENT-GO-LIVE-DECISION.md` — deploy only if proceed |
+| 10 | Deploy | Sign-off/go-live not Green/Yellow | [`deployment-runbook.md`](deployment-runbook.md) |
+| 11 | Post-launch handoff | — | Sprint 077 (future doc) after post-launch checks |
 
 **Do not** implement provider delivery, config-selected recipes, or repave **execution** in this chain unless explicitly authorized.
 

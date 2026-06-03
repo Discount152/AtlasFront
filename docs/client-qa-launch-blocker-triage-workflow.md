@@ -2,7 +2,7 @@
 
 Classify, track, resolve, **Yellow-accept**, or defer **QA findings** and **launch blockers** before public launch — without hiding unsafe or incomplete client work.
 
-Related: [`qa-checklist.md`](qa-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-qa-launch-blocker-triage-workflow-polish-report.md`](client-qa-launch-blocker-triage-workflow-polish-report.md).
+Related: [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`qa-checklist.md`](qa-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-qa-launch-blocker-triage-workflow-polish-report.md`](client-qa-launch-blocker-triage-workflow-polish-report.md).
 
 Sprint 075 — **workflow only**; no fake QA findings, launch blockers, pricing, legal terms, or automated QA/blocker tooling.
 
@@ -426,7 +426,8 @@ preview feedback → QA pass (qa-checklist + visual QA)
   → log QA findings + launch blockers (this doc)
   → triage: fix / defer / accept / reject / CR
   → update sprint report §12c + launch checklist
-  → Green/Yellow/Red → deploy only when safe
+  → launch sign-off + go-live decision — client-launch-signoff-go-live-decision-workflow.md
+  → deploy only when Green/Yellow per deployment-runbook.md
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).

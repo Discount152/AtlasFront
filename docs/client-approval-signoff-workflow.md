@@ -20,6 +20,8 @@ Sprint 071 — **workflow only**; not legal contract, not pricing, not a fake ap
 
 **When:** After the client has reviewed the proposal/scope summary; **before** Client Fork Start Gate and [`client-fork-procedure.md`](client-fork-procedure.md).
 
+**Not launch approval:** Sprint 071 covers **scope approval before fork/implementation** only. Final **launch sign-off** and **go-live decision** belong to [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) (`CLIENT-LAUNCH-SIGNOFF.md`, `CLIENT-GO-LIVE-DECISION.md` in the client fork). **Do not treat scope approval as permission to launch.**
+
 ---
 
 ## 2. Approval Statuses

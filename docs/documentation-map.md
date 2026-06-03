@@ -102,6 +102,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-preview-feedback-workflow-polish-report.md`](client-preview-feedback-workflow-polish-report.md) | Sprint 074 evidence |
 | [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) | QA findings + launch blocker triage before public launch |
 | [`client-qa-launch-blocker-triage-workflow-polish-report.md`](client-qa-launch-blocker-triage-workflow-polish-report.md) | Sprint 075 evidence |
+| [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) | Final launch sign-off and go-live decision (fork records) |
+| [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md) | Sprint 076 evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |
