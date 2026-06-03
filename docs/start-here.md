@@ -4,6 +4,8 @@
 
 Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth ownership: [`documentation-pruning-report.md`](documentation-pruning-report.md). Repo overview: [`../README.md`](../README.md).
 
+**Navigation source-of-truth roles:** this doc (`start-here.md`) = **entry routing**; [`documentation-map.md`](documentation-map.md) = **documentation catalog**; [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) = **canonical ordered client workflow path**. The full client chain is maintained in the index, not duplicated here.
+
 ---
 
 ## Purpose
@@ -24,7 +26,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Phase 2:** Make AtlasFront repeatable for real client delivery
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
-- **Real client workflow** docs in place (kickoff, fork, preview, launch)
+- **Real client workflow** documented **end-to-end** (Sprints 066–077): intake → style direction → proposal/scope → scope approval → fork start gate → dry-run → implementation handoff → sprint report → preview feedback → QA/blocker triage → launch readiness → launch sign-off → go-live decision → deploy → post-launch handoff → maintenance/update intake. Canonical ordered path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -52,15 +54,14 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 ### I am starting a client project
 
-**Order:** readiness gate → kickoff → style intake → proposal scope approval → fork → recipe → content/config → assets/visual → contact decision → local preview → launch → deploy.
+**Canonical ordered path:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — follow its execution-order table (steps 1–12) with stop/continue conditions. The full chain runs: intake → style direction → proposal/scope → scope approval → fork start gate → dry-run → implementation handoff → sprint report → preview feedback → QA/blocker triage → launch readiness → launch sign-off → go-live decision → deploy → post-launch handoff → maintenance/update intake.
+
+Key entry docs (the index links the rest in order):
 
 1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
 2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **stop** if stop conditions hit
 3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — scope review + approval record
-4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — stage map + stop/continue table
-5. [`client-fork-procedure.md`](client-fork-procedure.md)
-6. [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md)
-7. [`local-preview-checklist.md`](local-preview-checklist.md) → [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md)
+4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — **canonical** stage map + stop/continue table (fork → implementation → preview → QA → launch sign-off → go-live → deploy → post-launch → maintenance)
 
 Workflow polish reference: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).
 
@@ -147,4 +148,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 059 — manual workflow polish. Behavior unchanged in Core.*
+*Sprint 078 — end-to-end client workflow navigation audit; entry routing updated to the full 066–077 chain. Behavior unchanged in Core.*
