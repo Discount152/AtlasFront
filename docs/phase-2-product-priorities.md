@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 084 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md).
+**Sprint 085 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -256,7 +256,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Maintenance request workflow refinement** | 1 | **Done (Sprint 081)** — [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md) |
 | **Maintenance sprint template and reporting polish** | 1 | **Done (Sprint 082)** — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) |
 | **Known limitation follow-up tracking polish** | 1 | **Done (Sprint 083)** — post-launch §32 |
-| **Future-phase request tracking polish** | 1 | **Recommended Sprint 084** — Lane D |
+| **Future-phase request tracking polish** | 1 | **Done (Sprint 084)** — post-launch §33 |
+| **Client fork upkeep / upstream update strategy polish** | 1 | **Recommended Sprint 085** — Lane E |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -331,4 +332,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 083. See [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) for Sprint 084 recommendation.*
+*Phase 2 product priorities version: Sprint 084. See [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md) for Sprint 085 recommendation.*

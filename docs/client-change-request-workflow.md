@@ -26,7 +26,7 @@ Sprint 072 — **workflow only**; no pricing, legal terms, automation, or fake c
 
 **Not:** Commercial contract amendments or repricing (outside these docs).
 
-**After launch:** Routine updates use **`MNT-###`** per post-launch §14–§30. **Known limitations** that need scope change → **this** workflow (`CR-###`) per post-launch **§32** (not silent MNT). When converting: MNT **Converted to change request** + **CR-###**; update §32 register status.
+**After launch:** Routine updates use **`MNT-###`** per post-launch §14–§30. **Known limitations** that need scope change → **this** workflow (`CR-###`) per post-launch **§32** (not silent MNT). **Future-phase items** → post-launch **§33**; if promoted into active scope-changing work, route through **`CR-###`** here (some promotions need **new phase / re-intake** instead). When converting: MNT **Converted to change request** + **CR-###**; update §32/§33 register status.
 
 ---
 
@@ -268,6 +268,8 @@ Examples: recurring section variant, intake field, gallery friction, contact pro
 | Recorded in | Proposal §14 + change log |
 
 Deferred ≠ included now. Deferred ≠ forgotten.
+
+**After launch:** Track deferred and promoted items in post-launch **§33** ([`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)). Promotion into current scope usually → **`CR-###`**; some items → new phase/re-intake; some remain deferred or rejected.
 
 ---
 

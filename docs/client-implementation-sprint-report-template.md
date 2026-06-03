@@ -274,7 +274,7 @@ You do **not** need to paste every launch-era section (§7–§12d, §13–§17)
 | | | Resolved / Closed / → CR / Deferred / Rejected | |
 
 - **Related CR-###:** (if any; link MNT conversions)
-- **Future-phase items touched:** (handoff §10 — deferred / logged only)
+- **Future-phase summary:** (see §33 register below — deferred / CR / reclassified only)
 - **Rejected / deferred MNT (not done this sprint):**
 
 **Boundaries:** MNT = routine post-launch work. CR = scope change. Do not blur.
@@ -300,6 +300,16 @@ Align with post-launch **§32** register. Use **reference-first** refs (handoff 
 **Summary counts (optional):** Resolved __ | Still open __ | Converted to MNT __ | Converted to CR __ | Deferred to future phase __ | Accepted as-is __
 
 **Yellow follow-up:** List Yellow items addressed or still open; link launch sign-off / LB log.
+
+### Future-phase requests (§33)
+
+Align with post-launch **§33** register. Use **reference-first** refs (handoff §10 row, LB/QA, §32 ref) — not required `FP-###`.
+
+| Future-phase reference | Description | Status after sprint | Newly captured? | Converted to CR | Still deferred | Reclassified as MNT | Framework/Core candidate | Client input needed | Verification / note |
+| ---------------------- | ------------- | ------------------- | --------------- | --------------- | -------------- | ------------------- | ------------------------ | ------------------- | ------------------- |
+| | | | | | | | | | |
+
+**Summary counts (optional):** Newly captured __ | Converted to CR __ | Still deferred __ | Reclassified as MNT __ | Framework candidate logged __ | Closed __
 
 ### Client input
 
