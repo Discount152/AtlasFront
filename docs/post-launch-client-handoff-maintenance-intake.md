@@ -1016,7 +1016,7 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 **Lane F (Sprint 086):** framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
 
-**Lane G (Sprint 087–096):** docs/workflow OS polish — [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md). **Default next:** Sprint 097 closure review.
+**Lane G (Sprint 087–097):** docs/workflow OS closed — [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md). **Default next:** Sprint 098 milestone decision. **Stop** workflow-doc polish unless real blocker.
 
 ---
 

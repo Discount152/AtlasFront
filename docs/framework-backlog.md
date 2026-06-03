@@ -113,7 +113,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Real-client fork dry-run checklist final review | done | [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md) | After fork start gate | Sprint 094 |
 | Real-client implementation handoff final review | done | [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md) | After dry-run readiness | Sprint 095 |
 | Docs/workflow operating system final polish | done | [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) | Whole-chain closure (096); includes sprint report review | Sprint 096 |
-| Docs/workflow operating system closure review | planned | **Recommended Sprint 097** | Final sign-off if no repair | Sprint 097 candidate |
+| Docs/workflow operating system closure review | done | [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) — closed with minor caveats | Stop workflow-doc polish | Sprint 097 |
+| Real-client readiness / next milestone decision | planned | **Recommended Sprint 098** | Post-closure direction | Sprint 098 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

@@ -270,7 +270,7 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane G (complete Sprint 087–088):** Operating readiness plan + review — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Decision: **Ready with minor follow-up** (docs layer).
 
-**Default next:** `AtlasFront Sprint 097 — Docs Workflow Operating System Closure Review` (whole-system polish done Sprint 096).
+**Default next:** `AtlasFront Sprint 098 — Real-Client Readiness / Next Milestone Decision` (docs/workflow OS closed Sprint 097).
 
 ---
 
@@ -280,4 +280,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–G + docs OS polish (081–096). Next: Sprint 097 closure review (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Docs/workflow OS closed (097). Next: Sprint 098 milestone decision (default).*

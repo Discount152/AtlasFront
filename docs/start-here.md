@@ -27,7 +27,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md). Post-launch entry: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
-- **Real client workflow** documented **end-to-end** (066–077 polish + 087–096 Lane G reviews + Sprint 096 whole-system polish): readiness → **preflight** → intake → style → proposal → approval → fork start → dry-run → implementation handoff → sprint report → preview → QA → launch → sign-off → deploy → post-launch → maintenance → known limitations → future-phase → fork upkeep → framework candidates. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — evidence: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md)
+- **Real client workflow** documented **end-to-end** — **closed at docs layer (Sprint 097)**. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). Closure: [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md). Polish: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md). **Do not** treat `*-polish-report.md` or `real-client-*-final-review-report.md` as execution queues.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -166,4 +166,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 088 — operating readiness review complete (Lane G). Behavior unchanged in Core.*
+*Sprint 097 — docs/workflow operating system closed. Use delivery index + closure review for routing; stop workflow-doc polish treadmill.*
