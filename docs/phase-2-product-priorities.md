@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 104 — Team And Services Module UI Hardening** — next P1 in [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md). Recipe variation **done** (103). Real-client go/no-go **deferred**. Workflow-doc polish **stopped** (097).
+**Sprint 105 — Contact Module Boundary Hardening** — next P1 in [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md). Team/services **done** (104). Real-client go/no-go **deferred**. Workflow-doc polish **stopped** (097).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -277,7 +277,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Module and recipe hardening roadmap** | 4 | **Done (Sprint 101)** — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md) |
 | **Gallery module hardening implementation** | 4 | **Done (Sprint 102)** — [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md) |
 | **Homepage recipe variation hardening** | 4 | **Done (Sprint 103)** — [`homepage-recipe-variation-hardening-report.md`](homepage-recipe-variation-hardening-report.md) |
-| **Team and services module UI hardening** | 4 | **Recommended Sprint 104** |
+| **Team and services module UI hardening** | 4 | **Done (Sprint 104)** — [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md) |
+| **Contact module boundary hardening** | 4 | **Recommended Sprint 105** |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |

@@ -6,9 +6,11 @@ export const teamPageContent = {
   eyebrow: "People",
   title: "Team",
   description:
-    "The people behind AtlasFront-style delivery: creative, engineering, and client success.",
+    "Framework starter roster — generic bios for inspection, not a real client team page.",
   intro:
-    "Demo bios for the starter framework. Swap in your real studio roster and photography when you brand the starter for production.",
+    "Example team members for the starter framework. Replace names, roles, bios, and photos in a client fork.",
+  readinessIntro:
+    "No headshots are wired in this reference site—that is expected. A launch-ready team page needs real photos and alt text for every member you publish.",
   ctaTitle: "Need a full delivery crew?",
   ctaBody:
     "We assemble the right mix of strategy, design, and engineering for each engagement.",

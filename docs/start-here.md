@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product/code direction:** Sprint 103 recipe variation hardening shipped — [`homepage-recipe-variation-hardening-report.md`](homepage-recipe-variation-hardening-report.md). **Next:** Sprint 104 team + services UI. Real-client go/no-go **deferred** until a real client is authorized.
+- **Product/code direction:** Sprint 104 team + services UI shipped — [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md). **Next:** Sprint 105 contact boundary (not provider). Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 103 — recipe variation hardening. Workflow-doc polish stopped. Next: Sprint 104 team/services UI. Real-client go/no-go deferred.*
+*Sprint 104 — team/services UI hardening. Workflow-doc polish stopped. Next: Sprint 105 contact boundary. Real-client go/no-go deferred.*

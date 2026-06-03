@@ -1,10 +1,8 @@
-import Link from "next/link";
 import { servicesPageContent } from "@/content/pages/services.content";
 import { Container } from "@/components/layout/container";
 import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
 import { PageHeroSection } from "@/components/sections/page-hero-section";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import { ServicesList } from "@/features/services/components/services-list";
 import { getServices } from "@/features/services/data/get-services";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -25,34 +23,18 @@ export default function ServicesPage() {
         description={servicesPageContent.intro}
       />
 
+      <p className="max-w-2xl text-sm text-muted-foreground">
+        {servicesPageContent.listIntro}
+      </p>
+
       <section aria-labelledby="services-list-heading">
         <h2 id="services-list-heading" className="sr-only">
           Service offerings
         </h2>
-        <ul className="grid gap-6 sm:grid-cols-2">
-          {services.map((service) => (
-            <li key={service.slug}>
-              <Card className="flex h-full flex-col justify-between gap-4">
-                <div className="space-y-2">
-                  <h3 className="text-xl font-semibold text-foreground">
-                    <Link
-                      href={`/services/${service.slug}`}
-                      className="text-foreground underline-offset-4 hover:underline"
-                    >
-                      {service.title}
-                    </Link>
-                  </h3>
-                  <p className="text-sm text-muted-foreground">
-                    {service.description}
-                  </p>
-                </div>
-                <Button href={`/services/${service.slug}`} variant="outline">
-                  View details
-                </Button>
-              </Card>
-            </li>
-          ))}
-        </ul>
+        <ServicesList
+          services={services}
+          detailLabel={servicesPageContent.listDetailLabel}
+        />
       </section>
 
       <MarketingCtaSection
