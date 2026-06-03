@@ -2,9 +2,9 @@
 
 After go-live: record **what launched**, what **limitations and future work** remain, and how **ongoing updates** are submitted — without scope drift or fake support contracts.
 
-Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
-Sprint 077 — **handoff + intake only**; no maintenance work, deploy, pricing, legal, or SLA language.
+Sprint 077 — handoff + intake; Sprint 081 — maintenance request workflow refinement (Lane A). No maintenance work, deploy, pricing, legal, or SLA language in these docs.
 
 ---
 
@@ -255,143 +255,353 @@ No deployment automation or automated monitoring.
 
 ---
 
-## 14. Maintenance / Update Request Intake
+## 14. Maintenance Request Purpose
 
-**Ongoing log:** `docs/CLIENT-MAINTENANCE-REQUESTS.md` (append) or `docs/maintenance-requests/MNT-###.md`.
+A **maintenance request** is a post-launch ask for an update, correction, follow-up, fix, or review after the site is live.
+
+A maintenance request is **not** automatically:
+
+- a scope expansion or new phase,
+- a framework/Core change in AtlasFront main,
+- an emergency with legal/SLA meaning,
+- a support contract or priced estimate,
+- approval to build CMS/admin/ecommerce/booking/provider systems.
+
+**Guardrails:** [`gated-work-registry.md`](gated-work-registry.md) — repeat only items relevant to the request.
+
+---
+
+## 15. Maintenance Request Record / Log
+
+| Record | Use |
+| ------ | --- |
+| **`docs/CLIENT-MAINTENANCE-REQUESTS.md`** | Ongoing append log in **client fork** |
+| **`docs/maintenance-requests/MNT-###.md`** | Optional one file per request when the log row is not enough |
+
+| Rule | Detail |
+| ---- | ------ |
+| **Filled records** | Client fork or private PM only — **never** AtlasFront main |
+| **`MNT-###`** | Post-launch maintenance/update IDs only |
+| **`CR-###` / `CLIENT-CHANGE-REQUESTS.md`** | Scope-changing requests — [`client-change-request-workflow.md`](client-change-request-workflow.md) |
+| **Do not merge** | Maintenance log into launch sign-off, go-live, or scope approval records |
+
+**No separate `docs/maintenance-request-workflow.md`** — this section is the durable workflow (Sprint 081); avoids a fourth post-launch doc surface.
+
+---
+
+## 16. Maintenance Request Intake Fields
+
+Copy into the log or `MNT-###` file:
 
 ```markdown
-## Maintenance Request — [title]
+## Maintenance Request — MNT-### — [title]
 
+- **Request ID:** MNT-###
 - **Client / business:**
-- **Requested by / date:**
+- **Requested by:**
+- **Date requested:**
+- **Title:**
 - **Description (client language):**
-- **Affected page/route/section/module:**
-- **Affected area:** content / asset / contact / style / bug / feature idea
-- **Urgency:** Urgent / Normal
-- **Classification:** (see §15)
-- **Status:** New / In progress / Resolved / Deferred / Rejected / → CR
+- **Affected page/route:**
+- **Affected section/module:**
+- **Affected area:** content / asset / contact / style / functionality / build
+- **Request type:** (see §17)
+- **Priority / urgency:** (see §19)
+- **Status:** (see §18)
+- **Decision:** accepted / deferred / rejected / → CR / future phase / discovery
 - **Owner:**
-- **Related CR:** CR-### if converted
-- **Maintenance sprint ref:** sprint report ID if any
-- **Date resolved:**
+- **Related Yellow acceptance:** (ID or handoff §9 reference)
+- **Related change request:** CR-### if converted
+- **Related future-phase item:** (handoff §10 row)
+- **Related maintenance sprint:** SPRINT-### or report filename
+- **Date resolved / deferred / rejected:**
 ```
 
-No pricing or legal fields.
+**Do not add:** pricing, cost, legal contract, SLA, or response-time fields.
 
 ---
 
-## 15. Maintenance Request Classifications
+## 17. Maintenance Request Types And Routing
 
-| Classification | Route |
-| -------------- | ----- |
-| Small content update | Normal maintenance sprint |
-| Asset/image update | Maintenance; client assets if needed |
-| Contact/hours/business info | Maintenance; CR if outcome changes |
-| Bug/regression report | Urgent if live-critical; QA note |
-| QA follow-up | Link QA log |
-| Yellow acceptance follow-up | Planned MNT; may close Yellow |
-| Future-phase request | Future table; not v1 unless CR |
-| Scope expansion | **→ Change request** |
-| Provider/service change | CR or separate discovery |
-| Framework/Core candidate | Governed sprint in main |
-| Not included / rejected | Document reason |
-| Needs separate discovery | Pause; meeting |
-
----
-
-## 16. Urgent Fix Vs Normal Update
-
-**Classification guidance only** — not SLA language, response-time guarantees, maintenance contracts, or pricing.
-
-| Urgent (live impact) | Normal |
-| -------------------- | ------ |
-| Critical route broken | Small copy edit |
-| Contact path broken | New image |
-| Wrong public phone/email | FAQ tweak |
-| Severe layout break | Testimonial add |
-| Deploy regression | Future feature idea |
-| Primary CTA blocked | Minor visual polish |
-
-Urgent items may skip queue informally but still get logged as `MNT-###`.
+| Type | Route | Next action |
+| ---- | ----- | ----------- |
+| **Small content update** | Normal maintenance sprint | Classify → plan → implement in fork |
+| **Asset/image update** | Maintenance sprint; client supplies assets | Verify asset rights/size per asset docs |
+| **Contact/hours/business info** | Maintenance if same outcome; **→ CR** if Outcome 1/2/3 changes | See contact launch gate |
+| **Bug/regression report** | Urgent if live-critical (§20); else normal | Capture expected/actual; verify after fix (§24) |
+| **QA follow-up** | Link `CLIENT-QA-FINDINGS.md` | May be urgent if launch-related regression |
+| **Yellow acceptance follow-up** | Planned MNT; may close Yellow (§23) | Reference launch sign-off / handoff §9 |
+| **Future-phase request** | Future-phase table (§22); **not** current maintenance unless CR | Discovery before commitment |
+| **Scope expansion** | **→ Change request** (§21) | Do not implement as silent MNT |
+| **Provider/service change** | Future phase / discovery / **→ CR** | Provider not in Core by default — registry §4 |
+| **Framework/Core candidate** | Log; backlog via sprint checklist | Client fix stays in fork unless framework sprint authorized |
+| **Not included / rejected** | Document reason in log | Status → Rejected |
+| **Needs separate discovery** | Pause implementation | Meeting before estimate or scope |
 
 ---
 
-## 17. Post-Launch Change Request Handling
+## 18. Request Statuses
 
-Use [`client-change-request-workflow.md`](client-change-request-workflow.md) when a maintenance request:
-
-- Changes approved scope  
-- Adds page/route or module/feature  
-- Changes contact **outcome**  
-- Adds CMS/admin/ecommerce/booking  
-- Changes visual direction substantially  
-- Needs AtlasFront Core work  
-- Moves v1 non-goals into active work  
-
-**Routine maintenance** (copy, images, hours, bugs inside scope) stays in `CLIENT-MAINTENANCE-REQUESTS.md`.
-
----
-
-## 18. Maintenance Sprint Reporting
-
-Use [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e for maintenance sprints — **no separate report doc**.
-
-Include: MNT IDs addressed, files changed, routes affected, verification, client responsibilities, new blockers, commit status, next action.
+| Status | Meaning | What happens next |
+| ------ | ------- | ----------------- |
+| **New** | Logged; not triaged | Classify §17; set priority §19 |
+| **Needs clarification** | Unclear ask | Ask client; update record |
+| **Accepted for maintenance** | In scope; normal priority | Queue maintenance sprint §27 |
+| **Accepted for urgent fix** | Live issue; triage first | Implement/verify before normal queue |
+| **Accepted for later maintenance sprint** | Valid; not this sprint | Keep in log; plan next sprint |
+| **Converted to change request** | Scope changed | Open CR-###; close or link MNT |
+| **Deferred to future phase** | Post-v1 / gated platform | Handoff §10; not current work |
+| **Rejected / not included** | Out of scope or declined | Record reason |
+| **Needs separate discovery** | Too large/unclear | Pause; discovery meeting |
+| **Client input needed** | Blocked on assets/copy/approval | List in sprint report §12e |
+| **Blocked** | Access/credentials/gate | Resolve blocker or escalate |
+| **Resolved** | Fix shipped; verified | Update Yellow/future tables if needed |
+| **Closed** | No further action | Archive note in log |
 
 ---
 
-## 19. Post-Launch Record Placement
+## 19. Priority / Urgency Model
+
+**Classification only** — not SLA, response-time guarantee, or maintenance contract language.
+
+| Priority | Meaning |
+| -------- | ------- |
+| **Urgent live fix** | Live site has a practical problem to triage before normal updates (§20) |
+| **Normal maintenance** | Approved post-launch update within existing scope |
+| **Later maintenance** | Accepted but scheduled for a future maintenance sprint |
+| **Future phase** | Not current maintenance scope |
+| **Rejected / not included** | Will not be done (or not now) |
+
+Urgent items should still get an **`MNT-###`** ID even if handled immediately.
+
+---
+
+## 20. Routine Update Vs Urgent Fix
+
+| Routine (normal maintenance) | Urgent live fix |
+| ---------------------------- | --------------- |
+| Copy change, FAQ/service wording | Live contact path broken |
+| Image swap, testimonial add | Wrong phone/email on public site |
+| Hours/business info (same behavior) | Critical route broken |
+| Metadata/SEO tweak | Severe layout break on key pages |
+| Minor visual polish inside scope | Build/deploy regression on production |
+| Yellow follow-up when not live-critical | Primary CTA unusable |
+| | Serious accessibility/usability on primary flows |
+
+**Urgent** means operational triage priority — **not** a legal or support-SLA term.
+
+---
+
+## 21. Maintenance Request Vs Change Request
+
+**Stay MNT** when the request:
+
+- Updates existing approved content or assets,
+- Fixes a bug/regression inside approved scope,
+- Follows up on a Yellow accepted limitation,
+- Updates business/contact info **without** changing contact outcome,
+- Does not add pages, modules, or gated platform behavior.
+
+**Convert or route to CR** ([`client-change-request-workflow.md`](client-change-request-workflow.md)) when the request:
+
+- Adds a page/route or module/feature,
+- Changes contact **outcome** (Outcome 1/2/3),
+- Adds provider implementation, CMS, admin, ecommerce, booking, or client portal,
+- Changes visual direction or site goal materially,
+- Requires AtlasFront Core changes in main,
+- Turns a future-phase item into current work without approval.
+
+Log the conversion: MNT status **Converted to change request** + new **CR-###**.
+
+---
+
+## 22. Maintenance Request Vs Future-Phase Request
+
+**Future-phase examples** (not current maintenance unless CR + approval):
+
+CMS/admin/backoffice, ecommerce, booking, client portal, provider-backed contact, advanced gallery (lightbox/upload), blog/news, major new page groups, motion systems, new integrations, client self-editing.
+
+| Rule | Detail |
+| ---- | ------ |
+| Future phase ≠ approved now | Log in handoff §10; do not start build |
+| May need discovery | Status **Needs separate discovery** |
+| Operation-critical ask | If client insists on launch-critical gated work → CR + explicit authorization, not silent MNT |
+
+---
+
+## 23. Provider / CMS / Admin / Ecommerce / Booking Requests
+
+Per [`gated-work-registry.md`](gated-work-registry.md) — these systems are **not** in AtlasFront Core by default.
+
+| Classification | When to use |
+| -------------- | ----------- |
+| **Future phase** | Client wants capability later |
+| **Needs separate discovery** | Size/impact unknown |
+| **Converted to change request** | Client wants it in current scope |
+| **Not included / rejected** | Out of agreement or v1 |
+| **Explicitly authorized separate scope** | User/Bronson authorized a dedicated sprint |
+
+Do **not** imply CMS/ecommerce/provider exists because the site is live.
+
+---
+
+## 24. Yellow Acceptance Follow-Up
+
+A **Yellow at launch** item may become:
+
+| Outcome | Action |
+| ------- | ------ |
+| Normal maintenance MNT | Planned fix in fork |
+| Future-phase row | Handoff §10 |
+| Known limitation (unchanged) | Document if client defers |
+| Rejected / not included | Client chooses not to address |
+
+Capture in MNT when relevant:
+
+- Original Yellow description,
+- Launch record reference (`CLIENT-LAUNCH-SIGNOFF.md` / blocker log),
+- Follow-up decision and owner,
+- Target maintenance sprint if known.
+
+Closing a Yellow item should update handoff §9 and optionally QA log.
+
+---
+
+## 25. Bug / Regression Handling
+
+For **Bug/regression report** type, record:
+
+| Field | Purpose |
+| ----- | ------- |
+| Expected behavior | What should happen |
+| Actual behavior | What happens now |
+| Affected route/page/module | Scope of fix |
+| Primary CTA/contact impact | Urgent vs normal |
+| Severity | Team judgment — not SLA |
+| Client input needed? | Assets, copy, repro steps |
+| Verification after fix | lint/typecheck/build + route smoke |
+
+Do not implement fixes in AtlasFront main during workflow-only sprints.
+
+---
+
+## 26. Framework / Core Candidate Handling
+
+A maintenance request may signal an **AtlasFront candidate** when:
+
+- The same pattern appears across **2+ clients** (or repeated in one client’s log),
+- Docs/checklists are missing a repeated step,
+- QA/regression class suggests a reusable guardrail.
+
+| Rule | Detail |
+| ---- | ------ |
+| One MNT ≠ automatic Core | Log candidate; use [`sprint-decision-checklist.md`](sprint-decision-checklist.md) |
+| Client-specific fix | Stays in **client fork** unless framework sprint authorized |
+| Promotion | [`framework-backlog.md`](framework-backlog.md) — not automatic next sprint |
+
+---
+
+## 27. Maintenance Sprint Planning Handoff
+
+**Ready for a maintenance sprint** when:
+
+- Request classified (§17) and status accepted (§18),
+- Owner assigned,
+- Affected routes/modules known,
+- Scope approved (not unresolved CR/future-phase),
+- Required client input available or listed as pending,
+- Priority clear (§19),
+- Verification expectations defined (lint/typecheck/build + route smoke).
+
+**Not ready** when:
+
+- Unclear ask, missing client input, needs discovery,
+- Scope expansion unresolved,
+- Belongs to future phase or gated platform without CR,
+- Would require Core/main work without framework sprint,
+- Stop conditions (§29) apply.
+
+---
+
+## 28. Maintenance Sprint Reporting Handoff
+
+Use [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) **§12e** — no separate maintenance report doc.
+
+Each maintenance sprint report should include:
+
+- **MNT IDs** addressed (table in §12e),
+- Files changed and routes affected,
+- Verification results,
+- Client input still pending,
+- Known limitations / Yellow updates,
+- Future-phase table updates if needed,
+- Commit/push status in fork,
+- Next action (close MNT, new MNT, → CR, defer).
+
+---
+
+## 29. Post-Launch Record Placement
 
 | Location | Content |
 | -------- | ------- |
-| AtlasFront `docs/` | This workflow + blank templates |
+| AtlasFront `docs/` | This workflow + templates only |
 | Fork `CLIENT-POST-LAUNCH-HANDOFF.md` | One-time handoff |
 | Fork `CLIENT-MAINTENANCE-REQUESTS.md` | Ongoing requests |
+| Fork `maintenance-requests/MNT-###.md` | Optional per-request detail |
 | Private PM | Optional mirror |
 
-Never commit real client post-launch details to AtlasFront main.
+Never commit filled client post-launch or maintenance details to AtlasFront main.
 
 ---
 
-## 20. Stop Conditions
+## 30. Stop Conditions
 
-**Pause or escalate** before treating work as routine maintenance when:
+**Pause or escalate** before accepting or planning maintenance when:
 
-- Pricing/legal/support agreement needed outside AtlasFront docs  
-- CMS/admin/ecommerce/booking requested without scope  
-- Provider credentials unavailable  
-- AtlasFront Core change required in main  
-- Site goal changes materially → new phase  
-- Copy-another-site request  
-- Urgent live issue — handle before normal queue  
-- Private client data would land in AtlasFront main  
+- Pricing/legal/support agreement needed outside these docs,
+- CMS/admin/ecommerce/booking/provider requested without scope/CR ([`gated-work-registry.md`](gated-work-registry.md)),
+- Provider credentials or access unavailable,
+- AtlasFront **Core** change required in main without framework sprint,
+- Site goal changes materially → new phase / intake,
+- Copy-another-site / no-clone conflict,
+- **Urgent live fix** should be triaged before normal queue,
+- Private client data would be stored in AtlasFront main,
+- Request is really scope expansion disguised as a “small tweak.”
 
 ---
 
-## 21. Next Workflow Trigger
-
-If this workflow is complete and links are clean, default next Phase 2 step:
+## 31. Phase 3 Workflow Placement
 
 ```txt
-AtlasFront Sprint 078 — Client Workflow End-To-End Navigation Audit
+Phase 2 (closed): intake → … → launch → deploy → handoff
+Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
+  → CLIENT-MAINTENANCE-REQUESTS.md / MNT-### (ongoing)
+  → classify → maintenance sprint OR → CR OR → future phase
+  → report via implementation sprint template §12e
 ```
 
-Audit intake → post-launch for navigable, linked, non-contradictory docs before Phase 2 closure review. Do **not** run that audit in Sprint 077.
+| Doc | Role |
+| --- | ---- |
+| [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) | Phase 3 lanes and operating model |
+| [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Pre-launch canonical path (steps 1–12) |
+| This doc | Post-launch handoff + **maintenance request workflow** |
+
+**Default next docs sprint after 081:** maintenance sprint template/reporting polish (Lane B) — see [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md).
 
 ---
 
-## Workflow Placement
+## Workflow Placement (summary)
 
 ```txt
 … → launch sign-off → go-live decision → deploy (runbook)
   → post-launch checks (launch readiness checklist)
   → CLIENT-POST-LAUNCH-HANDOFF.md
-  → CLIENT-MAINTENANCE-REQUESTS.md (ongoing)
+  → CLIENT-MAINTENANCE-REQUESTS.md / MNT-### (ongoing)
   → change requests when scope changes
 ```
 
-**Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+**Pre-launch map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 ---
 
-*Post-launch client handoff and maintenance intake version: Sprint 077.*
+*Post-launch handoff and maintenance intake version: Sprint 081 — maintenance request workflow refinement (Lane A).*

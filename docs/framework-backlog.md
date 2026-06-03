@@ -93,7 +93,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client workflow end-to-end navigation audit | done | Audit — [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md); navigation docs aligned to full 066–077 chain | — | Sprint 078 |
 | Phase 2 repeatability closure review | done | Phase 2 closed at docs layer — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Road Repave remains gated | Sprint 079 |
 | Phase 3 maintenance systems planning | done | Operating model + registry — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`gated-work-registry.md`](gated-work-registry.md) | — | Sprint 080 |
-| Maintenance request workflow refinement | planned | **Recommended Sprint 081** — Lane A docs polish | — | Sprint 081 candidate |
+| Maintenance request workflow refinement | done | Lane A — [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md); workflow §14–§31 in post-launch doc | — | Sprint 081 |
+| Maintenance sprint template and reporting polish | planned | **Recommended Sprint 082** — Lane B | — | Sprint 082 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
