@@ -43,7 +43,7 @@ Sprint 071 — docs-only evidence. No fake client, proposal, approval record, fo
 | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | Reader path + gate requires approval record |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Stage 0d + execution step |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 071 status |
+| [`README.md`](../README.md) | Sprint 071 status |
 | [`framework-backlog.md`](framework-backlog.md) | 071 done; 072 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |

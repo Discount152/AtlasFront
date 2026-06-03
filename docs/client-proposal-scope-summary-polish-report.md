@@ -47,7 +47,7 @@ Sprint 070 — docs-only evidence. No fake client, fake proposal, fork, pricing,
 | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | Upstream approved scope |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Stage 0c + quick path |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 070 status |
+| [`README.md`](../README.md) | Sprint 070 status |
 | [`framework-backlog.md`](framework-backlog.md) | 070 done; 071 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |

@@ -45,7 +45,7 @@ Sprint 074 — docs-only evidence. No fake client, preview, feedback, change req
 | [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) | §12b preview feedback status |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Steps 8b–8d preview feedback |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 074 status |
+| [`README.md`](../README.md) | Sprint 074 status |
 | [`framework-backlog.md`](framework-backlog.md) | 074 done; 075 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |

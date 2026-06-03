@@ -13,7 +13,11 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 099 — complete.** Authorized real-client start readiness packet — [`docs/authorized-real-client-start-readiness-packet.md`](docs/authorized-real-client-start-readiness-packet.md). **Next recommended:** Sprint 100 — Authorized Real-Client Go / No-Go Review (when a real client is ready). Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 100 — complete.** Audit hygiene fixes + product/code roadmap decision — [`docs/product-code-roadmap-decision.md`](docs/product-code-roadmap-decision.md). **Next recommended:** Sprint 101 — Module And Recipe Hardening Roadmap. Real-client go/no-go is **deferred** until a real client is authorized. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 099 — shipped earlier:** Authorized real-client start readiness packet — [`docs/authorized-real-client-start-readiness-packet.md`](docs/authorized-real-client-start-readiness-packet.md).
+
+**Sprints 093–098 — shipped earlier:** Fork start gate, fork dry-run/implementation-handoff reviews, docs/workflow operating-system polish + closure, and the real-client next-milestone decision — all indexed in [`docs/documentation-map.md`](docs/documentation-map.md).
 
 **Sprint 092 — shipped earlier:** Approval/sign-off review — [`docs/real-client-approval-signoff-packet-final-review-report.md`](docs/real-client-approval-signoff-packet-final-review-report.md).
 

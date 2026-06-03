@@ -42,6 +42,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md) | Sprint 098 — next milestone decision |
 | [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) | Sprint 099 — go/no-go before preflight |
 | [`authorized-real-client-start-readiness-packet-report.md`](authorized-real-client-start-readiness-packet-report.md) | Sprint 099 evidence |
+| [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md) | Sprint 100 — audit hygiene + product/code milestone decision |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
@@ -69,7 +70,6 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 
 | Doc | Role |
 | --- | ---- |
-| [`recipes-list.md`](recipes-list.md) | **Full recipe list** — routes, files, sections |
 | [`client-homepage-recipes.md`](client-homepage-recipes.md) | Recipe catalog (detailed) |
 | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Manual adoption |
 | [`homepage-template-strategy.md`](homepage-template-strategy.md) | Template strategy |

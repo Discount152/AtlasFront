@@ -45,7 +45,7 @@ Sprint 077 — docs-only evidence. No fake handoff, maintenance request, launch,
 | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) | Handoff copy-in note |
 | [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) | §12e maintenance sprint |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 077 status |
+| [`README.md`](../README.md) | Sprint 077 status |
 | [`framework-backlog.md`](framework-backlog.md) | 077 done; 078 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |

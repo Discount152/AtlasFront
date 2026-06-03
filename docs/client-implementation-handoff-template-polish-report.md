@@ -53,7 +53,7 @@ Repo search confirmed terminology alignment with [`client-fork-dry-run-checklist
 | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | Step 1c in fork handoff order |
 | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) | Related link |
 | [`qa-checklist.md`](qa-checklist.md) | Pointer after dry-run |
-| [`README.md`](README.md) | Sprint 068 status |
+| [`README.md`](../README.md) | Sprint 068 status |
 | [`framework-backlog.md`](framework-backlog.md) | 068 done; 069 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Priorities + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Handoff row **Ready** |

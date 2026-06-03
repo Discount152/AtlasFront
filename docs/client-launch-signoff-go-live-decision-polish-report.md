@@ -47,7 +47,7 @@ Sprint 076 — docs-only evidence. No fake launch, sign-off, QA, blockers, or de
 | [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) | Downstream launch sign-off link |
 | [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) | §12d launch sign-off / go-live (final sprints) |
 | [`documentation-map.md`](documentation-map.md) | Index |
-| [`README.md`](README.md) | Sprint 076 status |
+| [`README.md`](../README.md) | Sprint 076 status |
 | [`framework-backlog.md`](framework-backlog.md) | 076 done; 077 candidate |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Table + footer |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Row **Ready** |
