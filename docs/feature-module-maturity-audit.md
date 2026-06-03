@@ -4,9 +4,9 @@ Sprint 015 audit of AtlasFront **feature modules** under `src/features/`—matur
 
 Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`feature-module-contract.md`](feature-module-contract.md), [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`framework-backlog.md`](framework-backlog.md), [`core-boundary.md`](core-boundary.md).
 
-**Latest sync:** Sprint 062 — HEAD at `72d2435`; levels unchanged.
+**Latest sync:** Sprint 107 — HEAD at `004be49`; levels updated after hardening chain 102–106 — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md).
 
-**Hardening roadmap (Sprint 101):** Implementation order — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md).
+**Hardening roadmap (Sprint 101):** Implementation order — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md) — **chain complete** (102–106).
 
 **Gallery hardening (Sprint 102):** [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md).
 
@@ -54,12 +54,12 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 
 | Module | Level | Module owns | Content / route owns | Main gaps | Recommended next step |
 | ------ | ----- | ----------- | -------------------- | --------- | --------------------- |
-| **services** | **3** | `Service` type, `getServices()`, `getServiceBySlug()` | Records + page framing in `src/content/`; list/detail UI in routes | No `ServiceCard` component; detail layout in route | Optional card component when second consumer exists |
-| **gallery** | **2** | `GalleryImage`, `GalleryItem`, `getGalleryItems()`, `GalleryCard`, `GalleryGrid` | Page intro + route CTAs in content/route | Lightbox/filters/upload; starter items omit `image` | Defer lightbox until client need |
-| **faq** | **2** | `Faq` type, `getFaqs()`, `FaqAccordionItem`, `FaqList` | Page intro/CTA in content; route composes list | Recipe previews still inline | Reuse `FaqList` on second surface if needed |
-| **testimonials** | **2** | `Testimonial` type, `getTestimonials()`, `TestimonialCard`, `TestimonialsGrid` | Records + disclaimer; `verified?` readiness (106) | Recipe previews still inline | Mark `verified: true` when publishing real quotes |
-| **team** | **3** | `TeamMember` type, `getTeamMembers()` | Records + page intro in content; card grid in route | No `TeamMemberCard`; no photo field on type | Add `photoSrc?` when assets exist |
-| **contact** | **2** | `ContactForm`, `ContactPageModel`, `getContactPageContent()` | Page copy in content; studio block in route; API in Core | No provider adapter implemented | Provider implementation when client launch needs email |
+| **services** | **2** | `ServiceCard`, `ServicesList`, getters, types | Records + page framing; detail layout in `/services/[slug]` route | Detail page layout not extracted | Defer detail component until reuse need |
+| **gallery** | **2** | `GalleryCard`, `GalleryGrid`, `gallery-readiness`, getters | Page intro + route CTAs in content/route | Lightbox/filters/upload; starter items omit `image` | Add `image` in fork when assets exist |
+| **faq** | **2** | `FaqAccordionItem`, `FaqList`, getters, types | Page intro/CTA; route composes list | Recipe `faqPreview` inline | Wire `FaqList` only if preview parity needed |
+| **testimonials** | **2** | `TestimonialCard`, `TestimonialsGrid`, `testimonial-readiness`, getters | Records + disclaimer; `verified?` readiness | Recipe previews inline; starter unverified | Mark `verified: true` for real quotes |
+| **team** | **2** | `TeamMemberCard`, `TeamGrid`, `team-readiness`, getters | Records + page intro; optional `photo` | Starter omits photos | Add `photo` when headshots exist |
+| **contact** | **2** | `ContactForm`, `ContactStudioPanel`, `ContactDeliveryNotice`, boundary libs | Page copy; `siteConfig` studio injected at route | No provider adapter | Provider sprint when Outcome 3 required (gated) |
 
 ---
 
@@ -72,17 +72,17 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | Area | Detail |
 | ---- | ------ |
 | **Files** | `types/service.types.ts`, `data/get-services.ts`, `data/get-service-by-slug.ts` |
-| **Components** | None |
+| **Components** | `ServiceCard`, `ServicesList` (Sprint 104) |
 | **Content source** | `src/content/services/services.content.ts` (records); `src/content/pages/services.content.ts` (page framing + detail labels) |
 | **Types** | `Service`: `slug`, `title`, `description`, optional `detailBody` |
 | **Helpers** | `getServices()`, `getServiceBySlug(slug)` — sync, read static content |
-| **Routes** | `/services`, `/services/[slug]`; `sitemap.ts`; homepage `PlannedModulesSection` sample |
+| **Routes** | `/services` — `ServicesList`; `/services/[slug]` — detail layout in route; `sitemap.ts` |
 | **Dependencies** | Content only; no cross-feature imports |
-| **Reusable now** | Types + getters; stable slug lookup; detail body in content (Sprint 011) |
-| **Starter/reference-owned** | Service list cards, detail page layout, breadcrumb, CTAs from `servicesPageContent` |
-| **Maturity** | **Level 3** — adapter-ready getters; types sufficient for CMS swap |
-| **Gaps** | No feature components; no per-service rich fields (features list, pricing); no empty-state helper |
-| **Recommended next** | Keep Level 3 until CMS or second UI consumer; then consider `ServiceCard` / extended `Service` fields |
+| **Reusable now** | Types, getters, list card components; empty state in `ServicesList` |
+| **Starter/reference-owned** | Detail page layout, breadcrumb, CTAs from `servicesPageContent` |
+| **Maturity** | **Level 2** — list UI extracted; getters adapter-ready |
+| **Gaps** | Detail layout in route; no per-service rich fields (features list, pricing) |
+| **Recommended next** | Extract detail shell only if second consumer appears; extend `Service` when client needs |
 
 ---
 
@@ -120,11 +120,11 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | **Helpers** | `getFaqs()` |
 | **Routes** | `/faq` — composes `FaqList`; native details/summary in feature component |
 | **Dependencies** | Content only |
-| **Reusable now** | Types + getter; accordion pattern proven in route |
-| **Starter/reference-owned** | Accordion markup, CTA section wiring, technical footer note |
-| **Maturity** | **Level 3** — getter/type stable for adapter |
-| **Gaps** | Accordion is route-owned; no shared component if multiple FAQ surfaces needed |
-| **Recommended next** | Defer `FaqAccordion` component until second route or embed needs it |
+| **Reusable now** | Types, getter, `FaqList` / `FaqAccordionItem` |
+| **Starter/reference-owned** | CTA section wiring; readiness intro in page content |
+| **Maturity** | **Level 2** — accordion extracted (Sprint 106); getters adapter-ready |
+| **Gaps** | Recipe `faqPreview` uses inline markup, not `FaqList` |
+| **Recommended next** | Wire `FaqList` into recipe previews only if parity required |
 
 ---
 
@@ -141,11 +141,11 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | **Helpers** | `getTestimonials()` |
 | **Routes** | `/testimonials` — grid + readiness note; page disclaimer retained |
 | **Dependencies** | Content only |
-| **Reusable now** | Types + getter |
-| **Starter/reference-owned** | Card layout, footer attribution labels ("Source:", "Location:") |
-| **Maturity** | **Level 3** — adapter-ready data layer |
-| **Gaps** | No `TestimonialCard`; no rating/date fields; no verification flag |
-| **Recommended next** | Defer card component; extend type only when client needs fields |
+| **Reusable now** | Types, getter, card/grid, readiness helpers |
+| **Starter/reference-owned** | Page disclaimer; demo quotes without `verified: true` |
+| **Maturity** | **Level 2** — grid UI extracted (Sprint 106); getters adapter-ready |
+| **Gaps** | Recipe testimonial previews inline; starter fiction not verified |
+| **Recommended next** | Set `verified: true` when publishing; optional recipe preview wiring |
 
 ---
 
@@ -155,18 +155,18 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 
 | Area | Detail |
 | ---- | ------ |
-| **Files** | `types/team.types.ts`, `data/get-team-members.ts` |
-| **Components** | None |
+| **Files** | `types/team.types.ts`, `data/get-team-members.ts`, `lib/team-readiness.ts` |
+| **Components** | `TeamMemberCard`, `TeamGrid` (Sprint 104) |
 | **Content source** | `src/content/team/team.content.ts`; `src/content/pages/team.content.ts` |
-| **Types** | `TeamMember`: `id`, `name`, `role`, `bio`, optional `specialties[]` — **no photo** |
+| **Types** | `TeamMember` + optional `photo` (`src`, `alt`) |
 | **Helpers** | `getTeamMembers()` |
-| **Routes** | `/team` — card grid inline |
+| **Routes** | `/team` — `TeamGrid` with readiness note |
 | **Dependencies** | Content only |
-| **Reusable now** | Types + getter |
-| **Starter/reference-owned** | Card grid markup, specialty badges |
-| **Maturity** | **Level 3** — adapter-ready data layer |
-| **Gaps** | No photo/`src` on type; no `TeamMemberCard` component |
-| **Recommended next** | Add optional `photoSrc` + alt when asset pattern exists; defer card until reuse |
+| **Reusable now** | Types, getter, card/grid, photo placeholder honesty |
+| **Starter/reference-owned** | Starter roster without photos |
+| **Maturity** | **Level 2** — grid UI extracted; getters adapter-ready |
+| **Gaps** | Starter has no headshots; partial photo state possible in forks |
+| **Recommended next** | Add `photo` per member when assets exist in `public/` |
 
 ---
 
@@ -176,19 +176,19 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 
 | Area | Detail |
 | ---- | ------ |
-| **Files** | `types/contact.types.ts`, `data/get-contact-page-content.ts`, `components/contact-form.tsx` |
-| **Components** | `ContactForm` (client) — Core form primitives |
+| **Files** | `types/contact.types.ts`, `data/get-contact-page-content.ts`, `lib/contact-api.ts`, `lib/contact-delivery-boundary.ts` |
+| **Components** | `ContactForm`, `ContactStudioPanel`, `ContactDeliveryNotice` (Sprint 105) |
 | **Content source** | `src/content/pages/contact.content.ts` |
-| **Types** | `ContactPageModel`, `ContactFormLabels` — explicit feature-owned types (Sprint 021) |
+| **Types** | `ContactPageModel`, `ContactStudioInfo`, form labels — feature-owned (Sprint 021+) |
 | **Helpers** | `getContactPageContent()` |
-| **API** | `POST /api/contact` in Core — **501** `CONTACT_DELIVERY_NOT_CONFIGURED` |
-| **Routes** | `/contact` — hero, studio info from `siteConfig`, form via `ContactForm` |
-| **Dependencies** | Core UI; Core API route; `siteConfig` in route (not module) |
-| **Reusable now** | Form component with honest 501 handling; getter for page model |
-| **Starter/reference-owned** | Studio address block in route; metadata imports content directly |
-| **Maturity** | **Level 2** — feature component exists; delivery not adapter-ready |
+| **API** | `POST /api/contact` — **501** via shared `contact-api.ts` |
+| **Routes** | `/contact` — boundary notice, studio panel, form; `siteConfig.business` injected once |
+| **Dependencies** | Core UI; Core API route |
+| **Reusable now** | Honest 501 UX; outcome copy; studio panel; shared API codes |
+| **Starter/reference-owned** | Route wires `siteConfig` into studio panel |
+| **Maturity** | **Level 2** — boundary hardened; delivery not adapter-ready |
 | **Gaps** | No provider adapter; no rate limit/spam layer |
-| **Recommended next** | Provider implementation sprint when client launch needs email |
+| **Recommended next** | Provider implementation when Outcome 3 required (gated, client-fork) |
 
 **Future considerations (document only):** rate limiting, honeypot, provider webhooks, CRM adapter—none implemented.
 
@@ -229,7 +229,7 @@ Routes import page content for metadata/heroes + feature helpers for records. Ex
 | gallery | Yes | Starter items may omit `image`; add assets in `public/` for production |
 | faq | Yes | — |
 | testimonials | Yes | — |
-| team | Yes | Optional photo fields |
+| team | Yes | Starter omits `photo`; readiness helpers document state |
 | contact | No | Provider + decoupled types |
 
 ### Spot check (Sprint 015; contact types Sprint 021; full audit Sprint 022)
@@ -254,15 +254,17 @@ Routes import page content for metadata/heroes + feature helpers for records. Ex
 ### Next (when reuse or client demands)
 
 3. ~~**Gallery — optional image / asset workflow polish**~~ — **Done** Sprint 064 — [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md).
-4. **Services — optional `ServiceCard`** — Only if homepage or index needs shared card outside `/services` route.
-5. **Team — photo fields + card** — When client supplies headshots ([`assets-and-media.md`](assets-and-media.md)).
-6. **FAQ / testimonials — wire shared components into recipe previews** — Only if homepage previews need parity with `/faq` and `/testimonials`.
+4. ~~**Services — `ServiceCard` + list**~~ — **Done** Sprint 104.
+5. ~~**Team — photo + card**~~ — **Done** Sprint 104 (optional `photo`; starter photo-less).
+6. ~~**FAQ / testimonials — shared list components**~~ — **Done** Sprint 106.
+7. **Recipe previews — wire `FaqList` / `TestimonialsGrid`** — Only if homepage previews need parity with module routes.
+8. **Services — detail layout component** — Only if second consumer beyond `/services/[slug]`.
 
 ### Later
 
-7. **CMS adapters** — Behind existing getters per module.
-8. **Level 4 packaging** — No module qualifies yet ([`package-extraction-notes.md`](package-extraction-notes.md)).
-9. **Contact hardening** — Rate limits, spam, CRM—after provider exists.
+9. **CMS adapters** — Behind existing getters per module.
+10. **Level 4 packaging** — No module qualifies yet ([`package-extraction-notes.md`](package-extraction-notes.md)).
+11. **Contact hardening** — Rate limits, spam, CRM—after provider exists.
 
 ---
 
@@ -274,8 +276,8 @@ Examples:
 
 - **Do:** Gallery `src` + component (enables real client galleries).
 - **Do:** Contact provider contract (enables production forms).
-- **Defer:** Prettier testimonial cards with no second consumer.
-- **Defer:** FAQ component extraction while single `/faq` route suffices.
+- **Defer:** Recipe preview wiring until parity with module routes is required.
+- **Defer:** Contact provider until Outcome 3 and real client scope (gated).
 
 Align with [`starter-freeze-policy.md`](starter-freeze-policy.md) and [`module-governance.md`](module-governance.md).
 
@@ -292,4 +294,4 @@ Align with [`starter-freeze-policy.md`](starter-freeze-policy.md) and [`module-g
 
 ---
 
-*Audit date: Sprint 015; gallery Level 2: Sprint 016; HEAD sync: Sprint 062; gallery asset polish: Sprint 064 — [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Audit date: Sprint 015; gallery Level 2: Sprint 016; hardening chain: Sprints 102–106; full re-sync: Sprint 107 — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md).*

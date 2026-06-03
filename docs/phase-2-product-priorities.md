@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 107 — Module And Recipe Hardening Review** — next after P0–P2 chain (102–106). Real-client go/no-go **deferred**. Workflow-doc polish **stopped** (097).
+**Hardening chain closed (Sprint 107).** No mandatory product sprint until user selection. Candidates: real client intake, contact provider (gated), optional recipe preview wiring. Real-client go/no-go **deferred**. Workflow-doc polish **stopped** (097).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -280,7 +280,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Team and services module UI hardening** | 4 | **Done (Sprint 104)** — [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md) |
 | **Contact module boundary hardening** | 4 | **Done (Sprint 105)** — [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md) |
 | **Testimonials and FAQ UI hardening** | 4 | **Done (Sprint 106)** — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md) |
-| **Module and recipe hardening review** | 4 | **Recommended Sprint 107** |
+| **Module and recipe hardening review** | 4 | **Done (Sprint 107)** — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |

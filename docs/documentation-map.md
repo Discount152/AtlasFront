@@ -50,6 +50,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md) | Sprint 104 — team + services feature components |
 | [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md) | Sprint 105 — contact boundary (501 preserved) |
 | [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md) | Sprint 106 — testimonials + FAQ UI components |
+| [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) | Sprint 107 — post-hardening maturity/matrix review |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

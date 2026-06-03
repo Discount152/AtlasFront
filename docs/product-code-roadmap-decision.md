@@ -138,4 +138,4 @@ See Sprint 100 report §4 — README, start-here, documentation-map, backlog, ph
 
 ---
 
-*Sprint 100 — audit hygiene fixes + product/code roadmap decision. Sprint 101 roadmap done. Next: Sprint 102 gallery hardening.*
+*Sprint 100 — product/code roadmap decision. Path B hardening chain **complete** (Sprints 101–107) — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md).*

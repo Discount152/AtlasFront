@@ -124,7 +124,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Team and services module UI hardening | done | [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md) | ServiceCard, TeamGrid, optional photo | Sprint 104 |
 | Contact module boundary hardening | done | [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md) | 501 preserved; shared API codes | Sprint 105 |
 | Testimonials and FAQ UI hardening | done | [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md) | Card + accordion components | Sprint 106 |
-| Module and recipe hardening review | planned | **Recommended Sprint 107** | Re-run maturity audit | Sprint 107 candidate |
+| Module and recipe hardening review | done | [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) | Maturity audit + matrix sync | Sprint 107 |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
