@@ -2,7 +2,7 @@
 
 Short manual pass before tagging a release or handing off a client build.
 
-For first-time client setup, see [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), and [`customization-map.md`](customization-map.md). For **post-intake fork setup**, see [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md). After dry-run sign-off, see [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) before deep client implementation sprints. After each implementation sprint, fill [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) in the client fork. After client preview review, log and route feedback per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md). For **local draft preview** before deploy, see [`local-preview-checklist.md`](local-preview-checklist.md). For **assets and visual launch**, see [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`asset-starter-pack.md`](asset-starter-pack.md), and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md). After token changes: [`visual-qa-checklist.md`](visual-qa-checklist.md). Before declaring starter-ready, see [`starter-readiness-checklist.md`](starter-readiness-checklist.md) and [`template-readiness-audit.md`](template-readiness-audit.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md) and [`first-deploy-checklist.md`](first-deploy-checklist.md).
+For first-time client setup, see [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), and [`customization-map.md`](customization-map.md). For **post-intake fork setup**, see [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md). After dry-run sign-off, see [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) before deep client implementation sprints. After each implementation sprint, fill [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) in the client fork. After client preview review, log and route feedback per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md). **After this checklist,** log QA findings and launch blockers per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) (`CLIENT-QA-FINDINGS.md`, `CLIENT-LAUNCH-BLOCKERS.md` in the fork). For **local draft preview** before deploy, see [`local-preview-checklist.md`](local-preview-checklist.md). For **assets and visual launch**, see [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`asset-starter-pack.md`](asset-starter-pack.md), and [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md). After token changes: [`visual-qa-checklist.md`](visual-qa-checklist.md). Before declaring starter-ready, see [`starter-readiness-checklist.md`](starter-readiness-checklist.md) and [`template-readiness-audit.md`](template-readiness-audit.md). For deploy, see [`deployment-runbook.md`](deployment-runbook.md) and [`first-deploy-checklist.md`](first-deploy-checklist.md).
 
 ## Commands
 
@@ -76,3 +76,13 @@ Watch for horizontal scroll, cramped nav, or full-width CTA overflow. See typogr
 
 - Resize to mobile width: header/footer usable, no horizontal scroll on core pages.
 - DevTools console: no repeating errors on navigation across the checklist routes.
+
+---
+
+## After QA — Triage And Log
+
+1. For each defect found, create **QA-###** in `docs/CLIENT-QA-FINDINGS.md` per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md).
+2. Promote **P0/P1** items to **LB-###** in `docs/CLIENT-LAUNCH-BLOCKERS.md` when they block public launch.
+3. Summarize in the sprint report §12c and launch checklist Green/Yellow/Red.
+
+*QA checklist version: Sprint 075.*

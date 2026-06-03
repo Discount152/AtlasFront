@@ -2,7 +2,7 @@
 
 Fill **after each client-specific implementation sprint** in the **client fork** — so the next sprint (human, planning, or engineering) can continue without guessing.
 
-Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 Sprint 073 — **blank template only**; no fake sprint report, no automated reporting.
 
@@ -211,6 +211,26 @@ Per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md)
 
 ---
 
+## 12c. QA And Launch Blocker Triage Status
+
+Per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md):
+
+| QA ID | Summary | Severity | Status |
+| ----- | ------- | -------- | ------ |
+| | | P0–P3 | |
+
+| LB ID | Summary | Severity | Status | Yellow accepted? |
+| ----- | ------- | -------- | ------ | ---------------- |
+| | | P0/P1 | | Yes / No |
+
+**Counts:** New QA __ | Resolved QA __ | New LB __ | Resolved LB __ | Yellow accepted __ | Open P0/P1 __
+
+**Launch gate this sprint:** Green / Yellow / Red — notes: _______________________________________________
+
+**QA pass run:** Yes / No — [`qa-checklist.md`](qa-checklist.md) + visual QA if applicable
+
+---
+
 ## 13. Preview Limitations / Launch Blockers
 
 | Type | Description | Owner | Client input? | Blocks further impl? |
@@ -293,6 +313,7 @@ Confirm for this sprint:
 - [ ] No silent CMS/store/admin/booking/provider in Core  
 - [ ] No unlogged change requests  
 - [ ] Preview feedback from last round logged and routed  
+- [ ] QA findings and launch blockers triaged (no hidden P0/P1)  
 - [ ] No AtlasFront main edits for client work  
 - [ ] No real client private data committed to AtlasFront main  
 - [ ] Future-only items not implemented without authorization  
@@ -341,6 +362,7 @@ Use [`sprint-decision-checklist.md`](sprint-decision-checklist.md) before Core w
 | Unresolved scope change | [`client-change-request-workflow.md`](client-change-request-workflow.md) |
 | Unlogged change request | Log first |
 | Unlogged preview feedback | [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) |
+| Unresolved P0/P1 launch blocker | [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) |
 | Contact → Outcome 3 without plan | Contact gate |
 | CMS/store/booking without authorization | Re-scope |
 | High no-clone risk near launch | Visual + asset plan |
@@ -394,6 +416,9 @@ Use sections 3–20 above. Title format:
 ## 10b. Preview Feedback Status
 (paste §12b)
 
+## 10c. QA And Launch Blocker Triage
+(paste §12c)
+
 ## 11. Preview Limitations / Launch Blockers
 (paste §13)
 
@@ -427,11 +452,11 @@ Use sections 3–20 above. Title format:
 ## Workflow Placement
 
 ```txt
-handoff → implementation sprint(s) → this report → local preview → preview feedback → next sprint decision
+handoff → implementation sprint(s) → this report → local preview → preview feedback → QA triage → next sprint decision
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 ---
 
-*Client implementation sprint report template version: Sprint 074 (§12b preview feedback).*
+*Client implementation sprint report template version: Sprint 075 (§12c QA/blocker triage).*

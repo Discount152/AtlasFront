@@ -2,7 +2,7 @@
 
 Collect, classify, and route **client feedback after a local or internal preview** — without silent scope creep.
 
-Related: [`local-preview-checklist.md`](local-preview-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-preview-feedback-workflow-polish-report.md`](client-preview-feedback-workflow-polish-report.md).
+Related: [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-preview-feedback-workflow-polish-report.md`](client-preview-feedback-workflow-polish-report.md).
 
 Sprint 074 — **workflow only**; no fake preview, feedback, pricing, legal terms, or automated feedback tooling.
 
@@ -341,6 +341,8 @@ Update report **after** preview round when feedback drives the next sprint.
 ---
 
 ## 18. Launch Readiness Integration
+
+After routing feedback, run QA/blocker triage per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) so P0/P1 items are in `CLIENT-LAUNCH-BLOCKERS.md`.
 
 Preview feedback updates launch posture:
 
