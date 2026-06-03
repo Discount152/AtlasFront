@@ -264,7 +264,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Real-client engagement preflight packet polish** | 1 | **Done (Sprint 089)** — [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) |
 | **Real-client engagement intake packet final review** | 1 | **Done (Sprint 090)** — [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) |
 | **Real-client proposal scope packet final review** | 1 | **Done (Sprint 091)** — [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md) |
-| **Real-client approval sign-off packet final review** | 1 | **Recommended Sprint 092** |
+| **Real-client approval sign-off packet final review** | 1 | **Done (Sprint 092)** — [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md) |
+| **Real-client fork start gate final review** | 1 | **Recommended Sprint 093** |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -339,4 +340,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 091. See [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md) for Sprint 092 recommendation.*
+*Phase 2 product priorities version: Sprint 092. See [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md) for Sprint 093 recommendation.*

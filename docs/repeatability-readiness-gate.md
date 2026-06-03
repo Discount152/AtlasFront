@@ -118,6 +118,7 @@ This includes:
 | Real-client engagement preflight packet | Before intake | **Ready** | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | Sprint 089 |
 | Real-client intake stack (kickoff + companion) | After preflight | **Ready** | [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) | Sprint 090 |
 | Real-client proposal/scope packet | After intake | **Ready** | [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md) | Sprint 091 |
+| Real-client approval/sign-off workflow | After proposal | **Ready** | [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md) | Sprint 092 |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

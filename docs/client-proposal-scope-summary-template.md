@@ -535,7 +535,7 @@ Transfer to [`client-approval-signoff-workflow.md`](client-approval-signoff-work
 | Missing inputs / Yellow | §1d, §1h |
 | Launch blockers (if known) | §12 |
 
-Statuses: **Approved to proceed**, **Approved with accepted limitations**, or route per approval workflow §2.
+Statuses: **Approved to proceed**, **Approved with accepted limitations**, or route per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) §2 — final review: [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md).
 
 ---
 

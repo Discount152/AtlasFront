@@ -99,7 +99,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Client-facing v1 scope (after intake) |
 | [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md) | Sprint 091 evidence |
 | [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md) | Sprint 070 evidence |
-| [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) | Post-scope approval statuses, sign-off, change requests |
+| [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) | Scope approval before fork (`CLIENT-SCOPE-APPROVAL`) |
+| [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md) | Sprint 092 evidence |
 | [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md) | Sprint 071 evidence |
 | [`client-change-request-workflow.md`](client-change-request-workflow.md) | Post-approval change log and routing |
 | [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md) | Sprint 072 evidence |
