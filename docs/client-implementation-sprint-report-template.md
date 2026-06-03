@@ -246,10 +246,10 @@ Per [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff
 
 ## 12e. Maintenance Sprint Status (post-launch maintenance sprints only)
 
-Per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md):
+Per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §16–§28 (intake, statuses §18, planning §27):
 
-| MNT ID | Summary | Status |
-| ------ | ------- | ------ |
+| MNT ID | Summary | Status (§18) |
+| ------ | ------- | ------------ |
 | | | |
 
 **Files/routes:** (brief — see §6–§7 if needed)

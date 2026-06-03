@@ -26,7 +26,7 @@ Sprint 072 — **workflow only**; no pricing, legal terms, automation, or fake c
 
 **Not:** Commercial contract amendments or repricing (outside these docs).
 
-**After launch:** Small fixes, copy edits, asset swaps, and routine updates go through **`CLIENT-MAINTENANCE-REQUESTS.md`** per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md). Requests that change scope, add pages/modules/features, alter contact outcomes, or introduce CMS/admin/ecommerce/booking route through **this** change request workflow. Do not blur routine maintenance with scope-changing change requests.
+**After launch:** Routine updates use **`CLIENT-MAINTENANCE-REQUESTS.md`** / **`MNT-###`** per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §14–§30 (classify §17; CR boundary §21). Scope-changing asks → **this** workflow (`CR-###`). When converting: set MNT status **Converted to change request** and link **CR-###**.
 
 ---
 
