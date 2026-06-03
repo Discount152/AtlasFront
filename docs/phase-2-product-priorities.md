@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 101 — Module And Recipe Hardening Roadmap** — chosen in the Sprint 100 product/code decision ([`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)). Real-client go/no-go is **deferred** until a real client is authorized; apply [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) then. Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md). Workflow-doc polish **stopped** (097).
+**Sprint 102 — Gallery Module Hardening Implementation** — first target in [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md). Real-client go/no-go **deferred** until authorized. Workflow-doc polish **stopped** (097).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -274,7 +274,9 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Authorized real-client start readiness packet** | 1 | **Done (Sprint 099)** — [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) |
 | **Authorized real-client go / no-go review** | 1 | **Deferred** — when a real client is authorized |
 | **Audit hygiene fixes + product/code roadmap decision** | 1 | **Done (Sprint 100)** — [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md) |
-| **Module and recipe hardening roadmap** | 4 | **Recommended Sprint 101** |
+| **Module and recipe hardening roadmap** | 4 | **Done (Sprint 101)** — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md) |
+| **Gallery module hardening implementation** | 4 | **Recommended Sprint 102** |
+| **Homepage recipe variation hardening** | 4 | Sprint 103 candidate |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |

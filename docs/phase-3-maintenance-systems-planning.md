@@ -270,7 +270,7 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane G (complete Sprint 087–088):** Operating readiness plan + review — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Decision: **Ready with minor follow-up** (docs layer).
 
-**Default next:** `AtlasFront Sprint 101 — Module And Recipe Hardening Roadmap` (Sprint 100 product/code decision — [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)). Real-client go/no-go deferred until a real client is authorized.
+**Default next:** `AtlasFront Sprint 102 — Gallery Module Hardening Implementation` (Sprint 101 roadmap — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md)). Real-client go/no-go deferred until a real client is authorized.
 
 ---
 
@@ -280,4 +280,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Product/code decision (100). Next: Sprint 101 module/recipe hardening roadmap. Real-client go/no-go deferred.*
+*Phase 3 maintenance systems planning — Sprint 080. Hardening roadmap (101). Next: Sprint 102 gallery hardening. Real-client go/no-go deferred.*
