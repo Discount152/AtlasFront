@@ -13,7 +13,7 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 075 — complete.** Client QA and launch blocker triage — [`docs/client-qa-launch-blocker-triage-workflow.md`](docs/client-qa-launch-blocker-triage-workflow.md), report [`docs/client-qa-launch-blocker-triage-workflow-polish-report.md`](docs/client-qa-launch-blocker-triage-workflow-polish-report.md). **Next recommended:** Sprint 076 — Client Launch Sign-Off And Go-Live Decision Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 076 — complete.** Client launch sign-off and go-live decision — [`docs/client-launch-signoff-go-live-decision-workflow.md`](docs/client-launch-signoff-go-live-decision-workflow.md), report [`docs/client-launch-signoff-go-live-decision-polish-report.md`](docs/client-launch-signoff-go-live-decision-polish-report.md). **Next recommended:** Sprint 077 — Post-Launch Client Handoff And Maintenance Intake Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
 
 **Sprint 072 — shipped earlier:** Client change request workflow — [`docs/client-change-request-workflow.md`](docs/client-change-request-workflow.md).
 

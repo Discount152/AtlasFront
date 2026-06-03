@@ -2,7 +2,7 @@
 
 Fill **after each client-specific implementation sprint** in the **client fork** — so the next sprint (human, ChatGPT, or Cursor) can continue without guessing.
 
-Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+Related: [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 Sprint 073 — **blank template only**; no fake sprint report, no automated reporting.
 
@@ -231,6 +231,19 @@ Per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-tri
 
 ---
 
+## 12d. Launch Sign-Off / Go-Live Status (final sprints only)
+
+Per [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) — not scope approval (`CLIENT-SCOPE-APPROVAL.md`):
+
+| Field | Value |
+| ----- | ----- |
+| Launch sign-off recorded | Yes / No / N/A — `CLIENT-LAUNCH-SIGNOFF.md` |
+| Launch decision status | Approved / Yellow / Not approved / Paused |
+| Go-live decision | Proceed / Hold / N/A |
+| Launch gate | Green / Yellow / Red |
+
+---
+
 ## 13. Preview Limitations / Launch Blockers
 
 | Type | Description | Owner | Client input? | Blocks further impl? |
@@ -419,6 +432,9 @@ Use sections 3–20 above. Title format:
 ## 10c. QA And Launch Blocker Triage
 (paste §12c)
 
+## 10d. Launch Sign-Off / Go-Live (if final sprint)
+(paste §12d)
+
 ## 11. Preview Limitations / Launch Blockers
 (paste §13)
 
@@ -459,4 +475,4 @@ handoff → implementation sprint(s) → this report → local preview → previ
 
 ---
 
-*Client implementation sprint report template version: Sprint 075 (§12c QA/blocker triage).*
+*Client implementation sprint report template version: Sprint 076 (§12d launch sign-off / go-live).*

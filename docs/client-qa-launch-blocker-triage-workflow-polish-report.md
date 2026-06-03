@@ -63,10 +63,10 @@ Sprint 075 — docs-only evidence. No fake client, preview, feedback, QA finding
 
 ## Recommended Sprint 076
 
-**Path B (default):** `AtlasFront Sprint 076 — Client Launch Sign-Off And Go-Live Decision Polish`
+**Delivered Sprint 076:** [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md).
 
-Final client launch approval and go-live decision workflow after QA, preview feedback, and blockers are resolved or Yellow-accepted. Docs-only.
+**Next (default):** Sprint 077 — Post-Launch Client Handoff And Maintenance Intake Polish.
 
 ---
 
-*Sprint 075 complete.*
+*Sprint 075 complete. Launch sign-off: Sprint 076.*

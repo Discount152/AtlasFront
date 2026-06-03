@@ -12,6 +12,8 @@ This runbook helps you go from a configured client fork to a verified production
 
 AtlasFront is a **manual starter**—there is no managed deploy pipeline in Core. You own the hosting account, env vars, and verification.
 
+**Launch gate:** Run deployment only after **launch sign-off** and **go-live decision** are **Green** or **Yellow-accepted** per [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) (`CLIENT-LAUNCH-SIGNOFF.md`, `CLIENT-GO-LIVE-DECISION.md` in the client fork). Scope approval ([`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md)) is **not** sufficient.
+
 ---
 
 ## Pre-deploy checklist

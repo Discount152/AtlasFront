@@ -2,7 +2,7 @@
 
 Determines whether a **customized AtlasFront client site** is ready for **public launch**—distinct from framework or starter readiness.
 
-Related: [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+Related: [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
 Sprint 026 — launch gate documentation only.
 
@@ -184,17 +184,20 @@ These may be **Yellow** launch only if **documented and client-approved**:
 
 ## Final Launch Sign-Off
 
-| Role | Name | Approval (Y/N) | Date | Notes |
-| ---- | ---- | ---------------- | ---- | ----- |
-| Client / business owner | | | | |
-| Developer | | | | |
-| Content reviewer | | | | |
-| Legal reviewer (if applicable) | | | | |
-| Deployment owner | | | | |
+Complete filled records in the **client fork** per [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md):
 
-**Launch gate outcome:** Green / Yellow / Red
+- `docs/CLIENT-LAUNCH-SIGNOFF.md` — client/build approve **going public**
+- `docs/CLIENT-GO-LIVE-DECISION.md` — confirm **deploy/publish now**
 
-**Accepted limitations (if Yellow):**
+**Do not** store launch approval in `CLIENT-SCOPE-APPROVAL.md` (scope approval is pre-implementation only).
+
+| Check | Done |
+| ----- | ---- |
+| Launch gate outcome recorded (Green / Yellow / Red) | |
+| Yellow acceptances written in launch sign-off + blocker log | |
+| Go-live decision allows deploy (if deploying) | |
+
+**External legal review:** If a legal reviewer is listed, that is **client-provided counsel** reviewing privacy/terms — not AtlasFront legal sign-off, contract language, or legal advice.
 
 ---
 
@@ -216,4 +219,4 @@ Capture issues in client repo notes; port reusable framework fixes back to Atlas
 
 ---
 
-*Client launch readiness checklist version: Sprint 037.*
+*Client launch readiness checklist version: Sprint 076 (operational rows; decision records in launch sign-off workflow).*
