@@ -2,7 +2,7 @@
 
 Log, classify, and route **client-requested changes** after scope approval — during implementation sprints in the **client fork**.
 
-Related: [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) (preview notes — convert to CR when scope changes), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) (routine post-launch updates — not CR), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) (preview notes — convert to CR when scope changes), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md).
 
 Sprint 072 — **workflow only**; no pricing, legal terms, automation, or fake change requests.
 
@@ -25,6 +25,8 @@ Sprint 072 — **workflow only**; no pricing, legal terms, automation, or fake c
 - **Filled change logs live in the client fork** — not AtlasFront main.
 
 **Not:** Commercial contract amendments or repricing (outside these docs).
+
+**After launch:** Small fixes, copy edits, asset swaps, and routine updates go through **`CLIENT-MAINTENANCE-REQUESTS.md`** per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md). Requests that change scope, add pages/modules/features, alter contact outcomes, or introduce CMS/admin/ecommerce/booking route through **this** change request workflow. Do not blur routine maintenance with scope-changing change requests.
 
 ---
 
@@ -354,6 +356,7 @@ approval sign-off
   → local preview → preview feedback (classify; convert to CR when needed)
   → each sprint: log changes → route → report
   → launch when blockers clear
+  → post-launch: maintenance log; CR when scope changes
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).

@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 077 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md).
+**Sprint 078 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -249,7 +249,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Client preview feedback workflow polish** | 1 | **Done (Sprint 074)** — [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) |
 | **Client QA and launch blocker triage workflow polish** | 1 | **Done (Sprint 075)** — [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) |
 | **Client launch sign-off and go-live decision polish** | 1 | **Done (Sprint 076)** — [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) |
-| **Post-launch client handoff and maintenance intake polish** | 1 | **Recommended Sprint 077** — after go-live |
+| **Post-launch client handoff and maintenance intake polish** | 1 | **Done (Sprint 077)** — [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) |
+| **Client workflow end-to-end navigation audit** | 1 | **Recommended Sprint 078** — Phase 2 closure review |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -324,4 +325,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 076. See [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md) for Sprint 077 recommendation.*
+*Phase 2 product priorities version: Sprint 077. See [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md) for Sprint 078 recommendation.*
