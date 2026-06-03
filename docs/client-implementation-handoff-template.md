@@ -2,7 +2,7 @@
 
 Use **after** [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) sign-off — when a validated client fork is ready for **client-specific implementation sprints** (not AtlasFront main, not a fake client).
 
-Related: [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md), [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 Sprint 068 — **template only**; no implementation in this doc.
 
@@ -34,8 +34,8 @@ Bridge from **validated fork** → **planned client work** → **launch** withou
 | 3 | Post-copy `pnpm install`, `lint`, `typecheck`, `build` pass |
 | 4 | Local preview baseline works |
 | 5 | Route smoke done or deferred with reason |
-| 6 | [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) sign-off recorded |
-| 7 | Known blockers listed (may be non-empty) |
+| 6 | Dry-run sign-off with result **Ready for implementation handoff** (or **Needs follow-up** with owners) — see checklist §11–§14 |
+| 7 | Known blockers / follow-ups listed (may be non-empty) |
 
 ---
 

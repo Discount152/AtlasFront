@@ -91,8 +91,9 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Ordered workflow |
 | [`client-fork-procedure.md`](client-fork-procedure.md) | Fork start gate + create client copy |
 | [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md) | Sprint 093 evidence |
-| [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) | Post-intake fork validation |
+| [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) | Post-copy fork validation (after fork start gate) |
 | [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md) | Sprint 067 evidence |
+| [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md) | Sprint 094 evidence |
 | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | Post dry-run sign-off → client implementation planning |
 | [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) | Sprint 068 evidence |
 | [`client-style-direction-intake.md`](client-style-direction-intake.md) | Client-facing style/design questionnaire + developer translation |
