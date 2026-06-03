@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 079 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md).
+**Sprint 080 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -251,7 +251,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Client launch sign-off and go-live decision polish** | 1 | **Done (Sprint 076)** — [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) |
 | **Post-launch client handoff and maintenance intake polish** | 1 | **Done (Sprint 077)** — [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) |
 | **Client workflow end-to-end navigation audit** | 1 | **Done (Sprint 078)** — [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md) |
-| **Phase 2 repeatability closure review** | 1 | **Recommended Sprint 079** — confirm Phase 2 closure readiness |
+| **Phase 2 repeatability closure review** | 1 | **Done (Sprint 079)** — Phase 2 closed; [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) |
+| **Phase 3 maintenance systems planning** | 1 | **Recommended Sprint 080** — post-closure operating workflow planning |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -326,4 +327,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 078. See [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md) for Sprint 079 recommendation.*
+*Phase 2 product priorities version: Sprint 079. Phase 2 closed at workflow layer. See [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) for Sprint 080 recommendation.*
