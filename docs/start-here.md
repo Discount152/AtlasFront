@@ -60,6 +60,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 Key entry docs (the index links the rest in order):
 
 1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
+1b. [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — verify full operating path (docs-only; **no** fake client)
 2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **stop** if stop conditions hit
 3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — scope review + approval record
 4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — **canonical** stage map + stop/continue table (fork → implementation → preview → QA → launch sign-off → go-live → deploy → post-launch → maintenance)
@@ -164,4 +165,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 086 — framework candidate capture (Lane F). Behavior unchanged in Core.*
+*Sprint 087 — real-client operating readiness dry-run plan (Lane G). Behavior unchanged in Core.*

@@ -13,9 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 086 — complete.** Framework candidate capture (Lane F) — [`docs/framework-candidate-capture-polish-report.md`](docs/framework-candidate-capture-polish-report.md); canonical workflow [`docs/framework-candidate-capture-workflow.md`](docs/framework-candidate-capture-workflow.md); post-launch **§35**. **Next recommended:** Sprint 087 — Real-Client Operating Readiness Dry-Run Planning. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 087 — complete.** Real-client operating readiness dry-run plan (Lane G) — [`docs/real-client-operating-readiness-dry-run-planning-report.md`](docs/real-client-operating-readiness-dry-run-planning-report.md); plan [`docs/real-client-operating-readiness-dry-run-plan.md`](docs/real-client-operating-readiness-dry-run-plan.md). **Next recommended:** Sprint 088 — Real-Client Operating Readiness Review. Entry: [`docs/start-here.md`](docs/start-here.md).
 
-**Sprint 085 — shipped earlier:** Fork upkeep / upstream — [`docs/client-fork-upkeep-upstream-update-strategy-polish-report.md`](docs/client-fork-upkeep-upstream-update-strategy-polish-report.md).
+**Sprint 086 — shipped earlier:** Framework candidate capture — [`docs/framework-candidate-capture-polish-report.md`](docs/framework-candidate-capture-polish-report.md).
 
 **Sprint 082 — shipped earlier:** Maintenance sprint plan/reporting — [`docs/maintenance-sprint-template-reporting-polish-report.md`](docs/maintenance-sprint-template-reporting-polish-report.md).
 
