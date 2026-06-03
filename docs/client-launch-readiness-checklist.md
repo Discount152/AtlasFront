@@ -25,7 +25,7 @@ This checklist covers **client-specific** launch gates:
 
 Complete [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) (+ [`client-intake-packet.md`](client-intake-packet.md)) **before** the fork; use **this checklist** before pointing production DNS at the site.
 
-**Local preview ≠ public launch.** A client copy may pass [`local-preview-checklist.md`](local-preview-checklist.md) (draft reviewable in browser) while still failing this launch gate (legal, assets, contact delivery, production URL). **Visual assets:** use [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — Public Launch Candidate State vs Local Client Preview State.
+**Local preview ≠ public launch.** A client copy may pass [`local-preview-checklist.md`](local-preview-checklist.md) (draft reviewable in browser) while still failing this launch gate (legal, assets, contact delivery, production URL). Preview feedback that blocks launch must be triaged per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) and recorded here as blockers or Yellow acceptances. **Visual assets:** use [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — Public Launch Candidate State vs Local Client Preview State.
 
 **Contact provider is not always required.** Complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) first — Outcomes **1** (stub honest) and **2** (alternate path) can allow launch; Outcome **3** blocks until provider implementation in the **client fork**.
 

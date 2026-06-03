@@ -2,7 +2,7 @@
 
 Log, classify, and route **client-requested changes** after scope approval — during implementation sprints in the **client fork**.
 
-Related: [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md).
+Related: [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) (preview notes — convert to CR when scope changes), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md).
 
 Sprint 072 — **workflow only**; no pricing, legal terms, automation, or fake change requests.
 
@@ -351,6 +351,7 @@ Append to `CLIENT-CHANGE-REQUESTS.md`:
 approval sign-off
   → fork → dry-run → implementation handoff
   → implementation sprints (this doc active)
+  → local preview → preview feedback (classify; convert to CR when needed)
   → each sprint: log changes → route → report
   → launch when blockers clear
 ```

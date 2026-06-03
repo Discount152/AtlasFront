@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 074 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md).
+**Sprint 075 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`client-preview-feedback-workflow-polish-report.md`](client-preview-feedback-workflow-polish-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -246,7 +246,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Client approval and sign-off workflow polish** | 1 | **Done (Sprint 071)** — [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) |
 | **Client change request workflow polish** | 1 | **Done (Sprint 072)** — [`client-change-request-workflow.md`](client-change-request-workflow.md) |
 | **Client implementation sprint report template polish** | 1 | **Done (Sprint 073)** — [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) |
-| **Client preview feedback workflow polish** | 1 | **Recommended Sprint 074** — preview feedback → CR / QA / launch |
+| **Client preview feedback workflow polish** | 1 | **Done (Sprint 074)** — [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) |
+| **Client QA and launch blocker triage workflow polish** | 1 | **Recommended Sprint 075** — QA findings + launch blockers |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -321,4 +322,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 073. See [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md) for Sprint 074 recommendation.*
+*Phase 2 product priorities version: Sprint 074. See [`client-preview-feedback-workflow-polish-report.md`](client-preview-feedback-workflow-polish-report.md) for Sprint 075 recommendation.*

@@ -2,7 +2,7 @@
 
 Determines whether a customized **AtlasFront client copy** is ready to be opened locally and reviewed as a **draft**.
 
-Related: [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) (record preview/route results per sprint), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
+Related: [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) (classify and route client feedback after preview), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) (record preview/route results per sprint), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-site-setup.md`](client-site-setup.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
 Sprint 027 — local review gate (not public launch). **Prerequisite:** Intake complete; fork created; [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) steps 1–8 (or equivalent) before calling preview done.
 
@@ -259,6 +259,19 @@ Ready for local review / Ready with limitations / Not ready
 
 ---
 
+## After Preview — Collect Feedback
+
+When the client or stakeholder finishes reviewing the draft:
+
+1. Log each item in the client fork per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) (`docs/CLIENT-PREVIEW-FEEDBACK.md`).
+2. Classify (copy, asset, QA defect, launch blocker, scope change, future phase, etc.).
+3. Route: current sprint fix, change request, QA pass, launch checklist, defer, or reject.
+4. Summarize in the next [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12b.
+
+**Preview feedback ≠ change request** until scope impact is confirmed — see workflow §6.
+
+---
+
 ## Link To Launch Checklist
 
 Local preview confirms a **draft** is reviewable in the browser.
@@ -267,4 +280,4 @@ For **public launch**, use [`client-launch-readiness-checklist.md`](client-launc
 
 ---
 
-*Local preview checklist version: Sprint 042.*
+*Local preview checklist version: Sprint 074.*
