@@ -13,7 +13,8 @@ Related: [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md),
 | Field | Value |
 | ----- | ----- |
 | **Modules/recipes to harden first** | **Gallery** (P0 implementation), then **homepage recipe variation** (P0 clone-risk), then **team** + **services** route UI (P1), then **contact boundary** (P1, not provider), then **faq** / **testimonials** (P2) |
-| **Recommended Sprint 102** | `AtlasFront Sprint 102 — Gallery Module Hardening Implementation` |
+| **Recommended Sprint 102** | `AtlasFront Sprint 102 — Gallery Module Hardening Implementation` (**done** — [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md)) |
+| **Recommended Sprint 103** | `AtlasFront Sprint 103 — Homepage Recipe Variation Hardening` |
 | **Workflow-doc polish** | **Stopped** |
 | **Gated items** | Unchanged — [`gated-work-registry.md`](gated-work-registry.md) |
 
@@ -212,4 +213,4 @@ AtlasFront Sprint 102 — Gallery Module Hardening Implementation
 
 ---
 
-*Sprint 101 — module and recipe hardening roadmap. Implementation begins Sprint 102.*
+*Sprint 101 — module and recipe hardening roadmap. Gallery hardening done Sprint 102. Next: Sprint 103 recipe variation.*

@@ -4,7 +4,9 @@ export const galleryPageContent = {
   eyebrow: "Visuals",
   title: "Gallery",
   intro:
-    "Visual placeholders for case studies and studio work. Swap in real photography when assets are ready—no upload pipeline in Core yet.",
+    "Framework starter gallery: text-only items until real photography is added in a client fork. No upload pipeline, CMS, or lightbox in Core.",
+  readinessIntro:
+    "This reference site has no gallery images wired yet—that is expected. A launch-ready gallery needs real client assets and alt text on every item.",
   ctaPrimary: {
     label: "Discuss a shoot",
     href: "/contact",
@@ -16,29 +18,36 @@ export const galleryPageContent = {
 } as const;
 
 /**
- * Starter gallery items may omit `image` until a client project adds real
- * public assets (e.g. `public/images/gallery/*.webp`). See docs/assets-and-media.md.
+ * Starter gallery items intentionally omit `image`.
+ *
+ * Readiness states (see `src/features/gallery/lib/gallery-readiness.ts`):
+ * - **no-images** — current starter (honest placeholders in UI)
+ * - **partial** — some items with `image`, others without
+ * - **launch-ready** — every item has `image` with non-empty `src` and `alt`
+ *
+ * Client forks: add files under `public/images/gallery/` and wire `image` per item.
+ * Do not use fake client portfolio photos in AtlasFront main.
  */
 export const galleryItems: GalleryItem[] = [
   {
     id: "studio-session-01",
     title: "Studio consultation",
     description:
-      "Discovery workshop notes translated into a modular site map.",
+      "Example slot for process or workshop imagery—replace with real assets in a client fork.",
     category: "Process",
   },
   {
     id: "craft-detail-02",
     title: "Craft detail",
     description:
-      "Macro photography highlighting materials and finishes.",
+      "Example slot for materials or finish photography—add `image` when assets exist.",
     category: "Detail",
   },
   {
-    id: "client-experience-03",
-    title: "Client experience",
+    id: "spaces-03",
+    title: "Spaces and environment",
     description:
-      "Wayfinding and lighting design captured for the gallery module.",
+      "Example slot for space or context shots—omit `image` until launch assets are ready.",
     category: "Spaces",
   },
 ];

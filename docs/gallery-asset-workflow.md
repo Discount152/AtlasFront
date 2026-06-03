@@ -43,7 +43,18 @@ type GalleryItem = {
 };
 ```
 
-**Rendering:** `GalleryCard` uses Next.js `<Image>` when `image` is set; otherwise shows honest placeholder text: `Image placeholder for {title}`.
+**Rendering:** `GalleryCard` uses Next.js `<Image>` when `image` has non-empty `src` and `alt`; otherwise shows a generic **“No image added yet”** placeholder (not portfolio proof).
+
+**Readiness states (Sprint 102):** `src/features/gallery/lib/gallery-readiness.ts` — `empty`, `no-images`, `partial`, `launch-ready`. `GalleryGrid` can show an honest note via `showReadinessNote` (used on `/gallery`).
+
+| State | Meaning |
+| ----- | ------- |
+| `empty` | No gallery items in content |
+| `no-images` | Items exist; none have wired `image` (AtlasFront starter) |
+| `partial` | Some items have `image`, others do not |
+| `launch-ready` | Every item has `image` with `src` + `alt` |
+
+**Still not implemented:** lightbox, upload, CMS, filters, media manager.
 
 ---
 

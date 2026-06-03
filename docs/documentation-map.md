@@ -45,6 +45,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md) | Sprint 100 — audit hygiene + product/code milestone decision |
 | [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md) | Sprint 101 — module/recipe hardening plan + Sprint 102+ sequence |
 | [`module-recipe-hardening-roadmap-report.md`](module-recipe-hardening-roadmap-report.md) | Sprint 101 evidence |
+| [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md) | Sprint 102 — gallery hardening implementation |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

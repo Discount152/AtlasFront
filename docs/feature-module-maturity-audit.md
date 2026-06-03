@@ -6,7 +6,9 @@ Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync
 
 **Latest sync:** Sprint 062 — HEAD at `72d2435`; levels unchanged.
 
-**Hardening roadmap (Sprint 101):** Implementation order and readiness classifications — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md). Re-audit after hardening sprints 102+.
+**Hardening roadmap (Sprint 101):** Implementation order — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md).
+
+**Gallery hardening (Sprint 102):** Readiness states, card/grid a11y, honest placeholders — [`gallery-module-hardening-implementation-report.md`](gallery-module-hardening-implementation-report.md).
 
 ---
 
