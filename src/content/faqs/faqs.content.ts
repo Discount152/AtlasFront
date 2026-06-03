@@ -5,6 +5,8 @@ export const faqPageContent = {
   title: "FAQ",
   intro:
     "Straight answers about how AtlasFront ships and what stays out of scope in early sprints.",
+  readinessIntro:
+    "Answers below are starter framework copy—replace questions and answers in a client fork. The accordion uses native details/summary (no extra client bundle).",
   ctaTitle: "Still have questions?",
   ctaBody:
     "Reach out and we will point you to the right module or integration path.",

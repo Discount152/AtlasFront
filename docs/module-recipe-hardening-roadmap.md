@@ -17,7 +17,8 @@ Related: [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md),
 | **Recommended Sprint 103** | `AtlasFront Sprint 103 — Homepage Recipe Variation Hardening` (**done** — [`homepage-recipe-variation-hardening-report.md`](homepage-recipe-variation-hardening-report.md)) |
 | **Recommended Sprint 104** | `AtlasFront Sprint 104 — Team And Services Module UI Hardening` (**done** — [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md)) |
 | **Recommended Sprint 105** | `AtlasFront Sprint 105 — Contact Module Boundary Hardening` (**done** — [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md)) |
-| **Recommended Sprint 106** | `AtlasFront Sprint 106 — Testimonials And FAQ UI Hardening` |
+| **Recommended Sprint 106** | `AtlasFront Sprint 106 — Testimonials And FAQ UI Hardening` (**done** — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md)) |
+| **Recommended Sprint 107** | `AtlasFront Sprint 107 — Module And Recipe Hardening Review` |
 | **Workflow-doc polish** | **Stopped** |
 | **Gated items** | Unchanged — [`gated-work-registry.md`](gated-work-registry.md) |
 
@@ -191,7 +192,7 @@ A module or recipe is **client-ready baseline** when it is:
 | **103** | **Homepage Recipe Variation Hardening** | Differentiation checklist + recipe default/content guardrails; optional shared “variation” section patterns — **no** config registry |
 | **104** | **Team And Services Module UI Hardening** | `photoSrc?`, `TeamMemberCard`, `ServiceCard`; reduce route duplication |
 | **105** | **Contact Module Boundary Hardening** | Route/module boundary, outcome copy, verification — **no** provider |
-| **106** | **Testimonials And FAQ UI Hardening** | Optional shared card/accordion components if reuse justified |
+| **106** | **Testimonials And FAQ UI Hardening** | **Done** — `TestimonialCard`, `TestimonialsGrid`, `FaqAccordionItem`, `FaqList` |
 | **107+** | **Module/recipe hardening review** | Re-run maturity audit; update public usage matrix |
 
 **Do not** schedule micro polish-only sprints. Group by module family where safe.
@@ -216,4 +217,4 @@ AtlasFront Sprint 102 — Gallery Module Hardening Implementation
 
 ---
 
-*Sprint 101 roadmap. Gallery–contact boundary (102–105) done. Next: Sprint 106 testimonials/FAQ UI.*
+*Sprint 101 roadmap. Module hardening chain (102–106) done. Next: Sprint 107 hardening review.*

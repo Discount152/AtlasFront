@@ -2,9 +2,9 @@ import { MarketingCtaSection } from "@/components/sections/marketing-cta-section
 import { PageHeroSection } from "@/components/sections/page-hero-section";
 import { Container } from "@/components/layout/container";
 import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
 import { testimonialsPageContent } from "@/content/pages/testimonials.content";
 import { getTestimonials } from "@/features/testimonials/data/get-testimonials";
+import { TestimonialsGrid } from "@/features/testimonials/components/testimonials-grid";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
@@ -24,31 +24,16 @@ export default function TestimonialsPage() {
         description={testimonialsPageContent.intro}
       />
 
-      <ul className="grid gap-6 md:grid-cols-2">
-        {items.map((item) => (
-          <li key={item.id}>
-            <Card className="flex h-full flex-col gap-4">
-              <blockquote className="text-base leading-relaxed text-foreground">
-                “{item.quote}”
-              </blockquote>
-              <footer className="mt-auto space-y-2 border-t border-border pt-4 text-sm text-muted-foreground">
-                <p className="font-medium text-foreground">{item.name}</p>
-                <p>{item.role}</p>
-                <p>
-                  <span className="text-muted-foreground">Source: </span>
-                  {item.company}
-                </p>
-                {item.location ? (
-                  <p>
-                    <span className="text-muted-foreground">Location: </span>
-                    {item.location}
-                  </p>
-                ) : null}
-              </footer>
-            </Card>
-          </li>
-        ))}
-      </ul>
+      <p className="max-w-2xl text-sm text-muted-foreground">
+        {testimonialsPageContent.readinessIntro}
+      </p>
+
+      <section aria-labelledby="testimonials-grid-heading">
+        <h2 id="testimonials-grid-heading" className="sr-only">
+          Testimonials
+        </h2>
+        <TestimonialsGrid testimonials={items} showReadinessNote />
+      </section>
 
       <MarketingCtaSection
         titleId="testimonials-page-cta"

@@ -123,7 +123,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Homepage recipe variation hardening | done | [`homepage-recipe-variation-hardening-report.md`](homepage-recipe-variation-hardening-report.md) | `recipe-variation.ts` + `/recipes` index | Sprint 103 |
 | Team and services module UI hardening | done | [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md) | ServiceCard, TeamGrid, optional photo | Sprint 104 |
 | Contact module boundary hardening | done | [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md) | 501 preserved; shared API codes | Sprint 105 |
-| Testimonials and FAQ UI hardening | planned | **Recommended Sprint 106** | If reuse justifies | Sprint 106 candidate |
+| Testimonials and FAQ UI hardening | done | [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md) | Card + accordion components | Sprint 106 |
+| Module and recipe hardening review | planned | **Recommended Sprint 107** | Re-run maturity audit | Sprint 107 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
@@ -176,7 +177,7 @@ After Now items or when a **client launch** forces priority.
 | Real contact delivery | deferred | Production need | Provider selection + adapter implementation | First client requires email |
 | Gallery client assets in content | deferred | Starter omits `image` by design | Client supplies files | Fork with `public/images/gallery/` |
 | Services `ServiceCard` component | deferred | Route UI sufficient today | Second consumer need | Homepage or embed reuse |
-| FAQ / testimonials / team reusable components | deferred | Route-owned UI at Level 3 | Reuse need | Second route or embed |
+| FAQ / testimonials shared components | done | Sprint 106 | Recipe previews still inline | Wire previews if second consumer needed |
 | Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
 | Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
 | Favicon/OG asset baseline in starter | deferred | Guidance docs exist Sprint 037 | Client supplies files | Client fork launch |
