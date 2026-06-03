@@ -84,7 +84,6 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Semantic tokens (`globals.css`) | Core styles | Stable Core | Yes | semantic tokens | CSS variables in `globals.css` |
 | `src/app/sitemap.ts` | App convention | Evolving Core | Yes | route convention + content | Uses `getServices()` |
 | `src/app/robots.ts` | App convention | Evolving Core | Yes | route convention + config | |
-| `POST /api/contact` | App API | Evolving Core (contract) | Use carefully | route convention | **501 stub** — see [`contact-provider-contract.md`](contact-provider-contract.md) |
 | **gallery** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2; optional `image`; readiness helper (`gallery-readiness.ts`); no upload/lightbox/CMS |
 | **team** module | Feature | Feature-Owned | Yes, feature-owned | `TeamMemberCard`, `TeamGrid`, getters | Level 2 (104); optional `photo`; `team-readiness.ts` |
 | **services** module | Feature | Feature-Owned | Yes, feature-owned | `ServiceCard`, `ServicesList`, getters | Level 2 list UI (104); `getServiceBySlug()`; detail route in app |
@@ -97,7 +96,10 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `TeamGrid` | team | Feature-Owned | Yes, feature-owned | props | Readiness note via `showReadinessNote` |
 | `ServiceCard` | services | Feature-Owned | Yes, feature-owned | props | List card with link + detail CTA |
 | `ServicesList` | services | Feature-Owned | Yes, feature-owned | props | Grid wrapper + empty state |
-| `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Provider-neutral; posts to 501 API — [`contact-provider-contract.md`](contact-provider-contract.md), launch outcomes [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
+| `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Content-driven 501 message; no fake success |
+| `ContactStudioPanel` | contact | Feature-Owned | Yes, feature-owned | props | mailto/tel studio block; config injected at route |
+| `ContactDeliveryNotice` | contact | Feature-Owned | Yes, feature-owned | props | Honest Outcome 1 boundary on `/contact` |
+| `POST /api/contact` | App API | Evolving Core (contract) | Use carefully | imports `contact-api.ts` | **501 stub** — shared codes with form |
 | `getServices()` | services | Feature-Owned | Yes, feature-owned | feature content | |
 | `getServiceBySlug()` | services | Feature-Owned | Yes, feature-owned | feature content | |
 | `getGalleryItems()` | gallery | Feature-Owned | Yes, feature-owned | feature content | |
