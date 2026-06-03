@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 081):** Phase 3 maintenance request workflow refined (§14–§31 in post-launch doc). Pre-launch path = this index; post-launch = [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md). HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 082):** Maintenance sprint plan §27a–§27b + report §12e polished. Pre-launch = this index; post-launch = [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md). HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -51,7 +51,7 @@ Make clear:
 | 9c | Go-live decision | Hold or blockers remain | `CLIENT-GO-LIVE-DECISION.md` — deploy only if proceed |
 | 10 | Deploy | Sign-off/go-live not Green/Yellow | [`deployment-runbook.md`](deployment-runbook.md) |
 | 11 | Post-launch handoff | Handoff not recorded | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — `CLIENT-POST-LAUNCH-HANDOFF.md` after post-launch checks |
-| 12 | Maintenance / update intake | Request not logged or misrouted | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §14–§30 — `MNT-###`; **→ CR** if scope changes |
+| 12 | Maintenance / update intake | Request not logged, misrouted, or unreported | Post-launch §14–§30 (`MNT-###`); plan §27a → sprint → report §12e; **→ CR** if scope changes |
 
 **Do not** implement provider delivery, config-selected recipes, or repave **execution** in this chain unless explicitly authorized.
 
@@ -349,4 +349,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 081 — maintenance intake step 12 aligned to MNT workflow.*
+*Client delivery workflow index version: Sprint 082 — step 12 includes plan §27a and report §12e.*

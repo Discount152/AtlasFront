@@ -2,9 +2,9 @@
 
 After go-live: record **what launched**, what **limitations and future work** remain, and how **ongoing updates** are submitted — without scope drift or fake support contracts.
 
-Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
-Sprint 077 — handoff + intake; Sprint 081 — maintenance request workflow refinement (Lane A). No maintenance work, deploy, pricing, legal, or SLA language in these docs.
+Sprint 077 — handoff + intake; Sprint 081 — request workflow (Lane A); Sprint 082 — maintenance sprint plan/reporting (Lane B). No maintenance work, deploy, pricing, legal, or SLA language in these docs.
 
 ---
 
@@ -521,22 +521,105 @@ A maintenance request may signal an **AtlasFront candidate** when:
 - Would require Core/main work without framework sprint,
 - Stop conditions (§29) apply.
 
+### Plan → report split
+
+| Phase | When | Where |
+| ----- | ---- | ----- |
+| **Maintenance sprint plan** | **Before** work starts | Client fork / private PM notes — copy §27a below |
+| **Maintenance sprint report** | **After** work completes | [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e (or maintenance-only path §12e intro) |
+
+Do not start fork implementation without a written plan when scope spans multiple MNTs, urgent fixes, or unclear boundaries.
+
+---
+
+## 27a. Maintenance Sprint Plan Template
+
+Copy into the **client fork** (or private PM) **before** the maintenance sprint. Not in AtlasFront main.
+
+```markdown
+# Maintenance Sprint Plan — [sprint title]
+
+- **Client fork / project reference:**
+- **Branch name (if relevant):**
+- **Related MNT-### IDs:**
+- **Related CR-### IDs (if any):**
+- **Request classification summary:** (types from §17 — urgent / normal / multi-MNT per §27b)
+- **Approved maintenance scope:**
+- **Out-of-scope items:**
+- **Affected pages/routes/modules:**
+- **Expected files/areas:** (content, config, public assets, components)
+- **Required client inputs:** (copy, assets, approvals — or “pending: …”)
+- **Known limitations affected:** (Yellow / handoff §9 references)
+- **Future-phase items affected:** (handoff §10 — log only; not in scope unless CR)
+- **Verification plan:** lint / typecheck / build + manual route/content checks (§12e)
+- **Commit/push expectation:** fork commits; push when client/process allows
+- **Report-back expectation:** §12e after sprint (maintenance-only path if small scope)
+- **Stop conditions triggered?** (§30 — if yes, pause)
+```
+
+No pricing, cost, legal contract, or SLA/response-time fields.
+
+---
+
+## 27b. Urgent, Normal, And Multi-MNT Maintenance Sprints
+
+**Urgent** is a **practical classification only** — not a support SLA or guaranteed response time.
+
+### Urgent fix sprint
+
+Use when priority is **Urgent live fix** (§19) — e.g. live contact path broken, wrong public phone/email, critical route broken, severe layout break, primary CTA unusable, serious usability on primary flows, deploy regression.
+
+| Rule | Detail |
+| ---- | ------ |
+| Plan | May be short (often single `MNT-###`) but still recorded |
+| Queue | Triage before normal maintenance backlog |
+| Report | Full §12e verification; document what was fixed |
+
+### Normal maintenance sprint
+
+Use for **Normal maintenance** / **Later maintenance** priority — copy, images, FAQ, testimonials, hours/contact within same outcome, metadata, minor polish, non-critical Yellow follow-up.
+
+| Rule | Detail |
+| ---- | ------ |
+| Scope | Explicit approved scope — no silent new features |
+| Report | Standard §12e; do not skip verification for “small” edits |
+
+### Multi-request maintenance sprint
+
+**OK to group** `MNT-###` when:
+
+- Requests are small and related (same area or same content pass),
+- Combined scope stays clear,
+- No unresolved CR, future-phase, or gated platform work is bundled in,
+- Verification remains manageable in one sprint.
+
+**Do not group** when:
+
+- One request is **urgent** — handle urgent first (separate sprint or first in plan with explicit order),
+- One request is scope-changing → **CR** first,
+- One request needs **separate discovery**,
+- Grouping hides complexity or mixes gated provider/CMS/ecommerce/booking work,
+- One request would require AtlasFront Core without authorization.
+
 ---
 
 ## 28. Maintenance Sprint Reporting Handoff
 
 Use [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) **§12e** — no separate maintenance report doc.
 
-Each maintenance sprint report should include:
+**After work:** fill §12e in the client fork. For very small sprints, use the **maintenance-only report path** described in the template (minimal header + §12e) — not every launch-era section.
 
-- **MNT IDs** addressed (table in §12e),
-- Files changed and routes affected,
-- Verification results,
-- Client input still pending,
-- Known limitations / Yellow updates,
-- Future-phase table updates if needed,
-- Commit/push status in fork,
-- Next action (close MNT, new MNT, → CR, defer).
+Reporting must support **MNT / CR / future-phase** boundaries (see template §12e):
+
+| Outcome | Report shows |
+| ------- | ------------ |
+| MNT completed as maintenance | MNT ID → **Resolved** / **Closed** |
+| MNT converted to CR | MNT → **Converted to change request** + **CR-###** |
+| MNT deferred to future phase | Status + handoff §10 row updated |
+| MNT rejected / not included | Reason in log |
+| Framework/Core candidate | Logged in §12e — **not** implemented in Core unless authorized |
+
+Do not blur **MNT** (routine post-launch) with **CR** (scope change).
 
 ---
 
@@ -576,7 +659,7 @@ Never commit filled client post-launch or maintenance details to AtlasFront main
 Phase 2 (closed): intake → … → launch → deploy → handoff
 Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
   → CLIENT-MAINTENANCE-REQUESTS.md / MNT-### (ongoing)
-  → classify → maintenance sprint OR → CR OR → future phase
+  → classify → plan (§27a) → maintenance sprint OR → CR OR → future phase
   → report via implementation sprint template §12e
 ```
 
@@ -586,7 +669,7 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Pre-launch canonical path (steps 1–12) |
 | This doc | Post-launch handoff + **maintenance request workflow** |
 
-**Default next docs sprint after 081:** maintenance sprint template/reporting polish (Lane B) — see [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md).
+**Lane B (Sprint 082):** maintenance sprint plan §27a–§27b + expanded report §12e — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md). **Default next:** Sprint 083 known-limitation follow-up polish.
 
 ---
 
@@ -604,4 +687,4 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 ---
 
-*Post-launch handoff and maintenance intake version: Sprint 081 — maintenance request workflow refinement (Lane A).*
+*Post-launch handoff and maintenance intake version: Sprint 082 — maintenance sprint plan §27a–§27b + reporting handoff §28.*

@@ -113,6 +113,7 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) | Sprint 080 Phase 3 maintenance operating model + lanes |
 | [`gated-work-registry.md`](gated-work-registry.md) | Canonical gated-work / guardrails (replaces prompt boilerplate) |
 | [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md) | Sprint 081 Lane A evidence |
+| [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | Sprint 082 Lane B evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |
