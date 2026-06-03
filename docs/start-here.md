@@ -27,7 +27,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md). Post-launch entry: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
-- **Real client workflow** documented **end-to-end** — **closed at docs layer (Sprint 097)**. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). Closure: [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md). Polish: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md). **Do not** treat `*-polish-report.md` or `real-client-*-final-review-report.md` as execution queues.
+- **Real client workflow** documented **end-to-end** — **closed at docs layer (Sprint 097)**. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Next milestone (098):** authorized real-client start readiness — [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md). **Do not** treat polish/final-review reports as execution queues.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -166,4 +166,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 097 — docs/workflow operating system closed. Use delivery index + closure review for routing; stop workflow-doc polish treadmill.*
+*Sprint 098 — milestone: authorized real-client start readiness (099). Workflow-doc polish stopped. Routing: delivery index + milestone decision doc.*

@@ -82,11 +82,11 @@ Resume docs workflow work only if:
 
 ## Recommended next milestone
 
-```txt
-AtlasFront Sprint 098 — Real-Client Readiness / Next Milestone Decision
-```
+**Completed Sprint 098** — decision: [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md).
 
-Choose among: authorized real-client use, product/code, contact provider, module/recipe hardening, admin/backoffice planning, roadmap refresh, packaging gate — based on business priority, not more workflow polish.
+```txt
+AtlasFront Sprint 099 — Authorized Real-Client Start Readiness Packet
+```
 
 ---
 

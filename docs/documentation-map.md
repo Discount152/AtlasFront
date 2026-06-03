@@ -39,6 +39,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 workflow polish record |
 | [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) | Sprint 096 whole-system workflow polish |
 | [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) | Sprint 097 — OS closed; stop polish treadmill |
+| [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md) | Sprint 098 — next milestone + Sprint 099 recommendation |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
