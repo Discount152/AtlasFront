@@ -148,6 +148,8 @@ The client workflow is documented **end-to-end and navigable** from a single ent
 
 ## 12. Recommended Next Step
 
-**Path A (clean audit):** [`AtlasFront Sprint 079 — Phase 2 Repeatability Closure Review`]. The audit found only secondary-surface staleness, all now repaired; no repair sprint is needed.
+**Path B (default — clean audit):** `AtlasFront Sprint 079 — Phase 2 Repeatability Closure Review`. The audit found only secondary-surface staleness, all repaired in this sprint, so no Path A repair sprint is needed.
+
+*(Convention: Path A = audit finds unresolved gaps → recommend a focused repair sprint; Path B = workflow clean → proceed to the next planned sprint. A clean audit maps to Path B.)*
 
 *Audit report version: Sprint 078.*
