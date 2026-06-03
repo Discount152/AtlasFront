@@ -87,8 +87,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | **gallery** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2; optional `image`; readiness helper (`gallery-readiness.ts`); no upload/lightbox/CMS |
 | **team** module | Feature | Feature-Owned | Yes, feature-owned | `TeamMemberCard`, `TeamGrid`, getters | Level 2 (104); optional `photo`; `team-readiness.ts` |
 | **services** module | Feature | Feature-Owned | Yes, feature-owned | `ServiceCard`, `ServicesList`, getters | Level 2 list UI (104); `getServiceBySlug()`; detail route in app |
-| **faq** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
-| **testimonials** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
+| **faq** module | Feature | Feature-Owned | Yes, feature-owned | `FaqAccordionItem`, `FaqList`, getters | Level 2 list UI (106) |
+| **testimonials** module | Feature | Feature-Owned | Yes, feature-owned | `TestimonialCard`, `TestimonialsGrid`, getters | Level 2 grid UI (106); `verified?` readiness |
 | **contact** module | Feature | Feature-Owned | Yes, feature-owned | `ContactForm`, `ContactStudioPanel`, getters | Level 2 (105); 501 stub; `contact-api.ts` + `contact-delivery-boundary.ts` |
 | `GalleryCard` | gallery | Feature-Owned | Yes, feature-owned | props | Optional `image`; placeholder when omitted — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
 | `GalleryGrid` | gallery | Feature-Owned | Yes, feature-owned | props | Empty state built-in |

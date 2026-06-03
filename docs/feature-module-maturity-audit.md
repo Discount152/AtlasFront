@@ -14,6 +14,8 @@ Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync
 
 **Contact boundary (Sprint 105):** Shared API codes, studio panel, delivery notice — [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md). Provider still gated.
 
+**Testimonials / FAQ UI (Sprint 106):** `TestimonialCard`, `TestimonialsGrid`, `FaqList` — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md).
+
 ---
 
 ## 1. Purpose
@@ -54,8 +56,8 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | ------ | ----- | ----------- | -------------------- | --------- | --------------------- |
 | **services** | **3** | `Service` type, `getServices()`, `getServiceBySlug()` | Records + page framing in `src/content/`; list/detail UI in routes | No `ServiceCard` component; detail layout in route | Optional card component when second consumer exists |
 | **gallery** | **2** | `GalleryImage`, `GalleryItem`, `getGalleryItems()`, `GalleryCard`, `GalleryGrid` | Page intro + route CTAs in content/route | Lightbox/filters/upload; starter items omit `image` | Defer lightbox until client need |
-| **faq** | **3** | `Faq` type, `getFaqs()` | Page intro/CTA in content; accordion markup in route | No shared `FaqList` component | Defer component until reuse need |
-| **testimonials** | **3** | `Testimonial` type, `getTestimonials()` | Records + page disclaimer in content; card UI in route | No `TestimonialCard` component | Defer component until reuse need |
+| **faq** | **2** | `Faq` type, `getFaqs()`, `FaqAccordionItem`, `FaqList` | Page intro/CTA in content; route composes list | Recipe previews still inline | Reuse `FaqList` on second surface if needed |
+| **testimonials** | **2** | `Testimonial` type, `getTestimonials()`, `TestimonialCard`, `TestimonialsGrid` | Records + disclaimer; `verified?` readiness (106) | Recipe previews still inline | Mark `verified: true` when publishing real quotes |
 | **team** | **3** | `TeamMember` type, `getTeamMembers()` | Records + page intro in content; card grid in route | No `TeamMemberCard`; no photo field on type | Add `photoSrc?` when assets exist |
 | **contact** | **2** | `ContactForm`, `ContactPageModel`, `getContactPageContent()` | Page copy in content; studio block in route; API in Core | No provider adapter implemented | Provider implementation when client launch needs email |
 
@@ -112,11 +114,11 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | Area | Detail |
 | ---- | ------ |
 | **Files** | `types/faq.types.ts`, `data/get-faqs.ts` |
-| **Components** | None |
+| **Components** | `FaqAccordionItem`, `FaqList` (Sprint 106) |
 | **Content source** | `src/content/faqs/faqs.content.ts` (page intro, CTA, `faqs` array) |
 | **Types** | `Faq`: `question`, `answer` |
 | **Helpers** | `getFaqs()` |
-| **Routes** | `/faq` — native `<details>` accordion inline; route footer note |
+| **Routes** | `/faq` — composes `FaqList`; native details/summary in feature component |
 | **Dependencies** | Content only |
 | **Reusable now** | Types + getter; accordion pattern proven in route |
 | **Starter/reference-owned** | Accordion markup, CTA section wiring, technical footer note |
@@ -133,11 +135,11 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | Area | Detail |
 | ---- | ------ |
 | **Files** | `types/testimonial.types.ts`, `data/get-testimonials.ts` |
-| **Components** | None |
+| **Components** | `TestimonialCard`, `TestimonialsGrid`, `testimonial-readiness` (Sprint 106) |
 | **Content source** | `src/content/testimonials/testimonials.content.ts` (records); `src/content/pages/testimonials.content.ts` (intro, disclaimer) |
-| **Types** | `Testimonial`: `id`, `quote`, `name`, `role`, `company`, optional `location` |
+| **Types** | `Testimonial`: core fields + optional `verified`, `rating`, `publishedAt` |
 | **Helpers** | `getTestimonials()` |
-| **Routes** | `/testimonials` — card grid inline; disclaimer from page content (Sprint 011) |
+| **Routes** | `/testimonials` — grid + readiness note; page disclaimer retained |
 | **Dependencies** | Content only |
 | **Reusable now** | Types + getter |
 | **Starter/reference-owned** | Card layout, footer attribution labels ("Source:", "Location:") |
@@ -217,7 +219,7 @@ Routes import page content for metadata/heroes + feature helpers for records. Ex
 
 ### Missing reusable feature components
 
-Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, team, services keep list/card UI in routes—**acceptable at Level 3** until reuse justifies extraction.
+**Gallery**, **contact**, **team**, **services**, **testimonials**, and **faq** have Level 2 feature components (Sprints 102–106). Recipe homepage previews may still use inline markup until a second consumer warrants wiring shared components.
 
 ### Adapter-readiness
 
@@ -254,7 +256,7 @@ Only **contact** and **gallery** have Level 2 components. FAQ, testimonials, tea
 3. ~~**Gallery — optional image / asset workflow polish**~~ — **Done** Sprint 064 — [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md).
 4. **Services — optional `ServiceCard`** — Only if homepage or index needs shared card outside `/services` route.
 5. **Team — photo fields + card** — When client supplies headshots ([`assets-and-media.md`](assets-and-media.md)).
-6. **FAQ / testimonials — shared list components** — Only if embedded elsewhere (homepage, service detail).
+6. **FAQ / testimonials — wire shared components into recipe previews** — Only if homepage previews need parity with `/faq` and `/testimonials`.
 
 ### Later
 
