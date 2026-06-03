@@ -2,6 +2,8 @@
 
 Grouped index of AtlasFront documentation. **Start with** [`start-here.md`](start-here.md).
 
+**Navigation source-of-truth roles:** [`start-here.md`](start-here.md) = entry routing; this doc = **documentation catalog**; [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) = canonical ordered client workflow path.
+
 Sprint 056 — navigation map; update when adding durable workflow docs.
 
 ---
@@ -106,6 +108,7 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md) | Sprint 076 evidence |
 | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) | Post-launch handoff + maintenance request intake |
 | [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md) | Sprint 077 evidence |
+| [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md) | Sprint 078 end-to-end navigation audit evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |
@@ -224,4 +227,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map.*
+*Sprint 056 — documentation map. Updated Sprint 078 — added end-to-end navigation audit report; confirmed source-of-truth roles.*

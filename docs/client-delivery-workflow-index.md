@@ -8,7 +8,9 @@ Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`pro
 
 Sprint 046 — navigation index only; does not replace detailed checklists.
 
-**Current status (Sprint 058):** HI Seas feasibility fork is **frozen** (evidence only). Road Repave Audit **execution** is **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md). For live next-work guidance: [`start-here.md`](start-here.md), [`core-backlog-review.md`](core-backlog-review.md).
+**This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
+
+**Current status (Sprint 078):** end-to-end workflow now documented through post-launch handoff and maintenance intake (Sprints 066–077). HI Seas feasibility fork is **frozen** (evidence only). Road Repave Audit **execution** is **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md). For live next-work guidance: [`start-here.md`](start-here.md), [`core-backlog-review.md`](core-backlog-review.md).
 
 ---
 
@@ -197,8 +199,7 @@ first-real-client-readiness-gate.md
   → real-client-kickoff-packet.md (complete intake + summary)
   → client-style-direction-intake.md
   → client-proposal-scope-summary-template.md
-  → client-approval-signoff-workflow.md
-  → real-client-intake-packet-readiness-polish-report.md (Sprint 066 evidence)
+  → client-approval-signoff-workflow.md (CLIENT-SCOPE-APPROVAL.md)
   → client-fork-procedure.md
   → client-fork-dry-run-checklist.md
   → client-implementation-handoff-template.md
@@ -207,10 +208,16 @@ first-real-client-readiness-gate.md
   → visual-launch-readiness-workflow.md
   → asset-starter-pack.md (+ social-preview-and-favicon-guide.md + gallery-asset-workflow.md)
   → contact-delivery-launch-decision-gate.md
+  → client-change-request-workflow.md (CLIENT-CHANGE-REQUESTS.md — during implementation)
+  → client-implementation-sprint-report-template.md (sprint-reports/SPRINT-###.md)
   → local-preview-checklist.md
+  → client-preview-feedback-workflow.md (preview-feedback/PF-###.md)
+  → client-qa-launch-blocker-triage-workflow.md (CLIENT-QA-FINDINGS.md, CLIENT-LAUNCH-BLOCKERS.md)
   → visual-qa-checklist.md (if tokens/visuals changed)
   → client-launch-readiness-checklist.md
+  → client-launch-signoff-go-live-decision-workflow.md (CLIENT-LAUNCH-SIGNOFF.md, CLIENT-GO-LIVE-DECISION.md)
   → deployment-runbook.md
+  → post-launch-client-handoff-maintenance-intake.md (CLIENT-POST-LAUNCH-HANDOFF.md, CLIENT-MAINTENANCE-REQUESTS.md, maintenance-requests/MNT-###.md)
 
 Repave (optional, gated): road-repave-decision-gate.md → road-repave-audit-plan.md
   (do NOT assume phase-2-road-repave-audit.md or execution now)
@@ -342,4 +349,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 047.*
+*Client delivery workflow index version: Sprint 078 — end-to-end chain through post-launch handoff and maintenance intake; confirmed canonical ordered path.*

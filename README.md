@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 077 — complete.** Post-launch handoff and maintenance intake — [`docs/post-launch-client-handoff-maintenance-intake.md`](docs/post-launch-client-handoff-maintenance-intake.md), report [`docs/post-launch-client-handoff-maintenance-intake-polish-report.md`](docs/post-launch-client-handoff-maintenance-intake-polish-report.md). **Next recommended:** Sprint 078 — Client Workflow End-To-End Navigation Audit. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 078 — complete.** Client workflow end-to-end navigation audit — [`docs/client-workflow-end-to-end-navigation-audit-report.md`](docs/client-workflow-end-to-end-navigation-audit-report.md). Entry routing (`docs/start-here.md`) and the canonical ordered path ([`docs/client-delivery-workflow-index.md`](docs/client-delivery-workflow-index.md)) now reflect the full 066–077 chain. **Next recommended:** Sprint 079 — Phase 2 Repeatability Closure Review. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 077 — shipped earlier:** Post-launch handoff and maintenance intake — [`docs/post-launch-client-handoff-maintenance-intake.md`](docs/post-launch-client-handoff-maintenance-intake.md).
 
 **Sprint 072 — shipped earlier:** Client change request workflow — [`docs/client-change-request-workflow.md`](docs/client-change-request-workflow.md).
 
