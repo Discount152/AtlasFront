@@ -165,4 +165,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 087 — real-client operating readiness dry-run plan (Lane G). Behavior unchanged in Core.*
+*Sprint 088 — operating readiness review complete (Lane G). Behavior unchanged in Core.*

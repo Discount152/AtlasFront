@@ -13,9 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 087 — complete.** Real-client operating readiness dry-run plan (Lane G) — [`docs/real-client-operating-readiness-dry-run-planning-report.md`](docs/real-client-operating-readiness-dry-run-planning-report.md); plan [`docs/real-client-operating-readiness-dry-run-plan.md`](docs/real-client-operating-readiness-dry-run-plan.md). **Next recommended:** Sprint 088 — Real-Client Operating Readiness Review. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 088 — complete.** Real-client operating readiness review (Lane G) — [`docs/real-client-operating-readiness-review-report.md`](docs/real-client-operating-readiness-review-report.md); **Ready with minor follow-up** at docs layer. **Next recommended:** Sprint 089 — Real-Client Engagement Preflight Packet Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
 
-**Sprint 086 — shipped earlier:** Framework candidate capture — [`docs/framework-candidate-capture-polish-report.md`](docs/framework-candidate-capture-polish-report.md).
+**Sprint 087 — shipped earlier:** Operating readiness plan — [`docs/real-client-operating-readiness-dry-run-plan.md`](docs/real-client-operating-readiness-dry-run-plan.md).
 
 **Sprint 082 — shipped earlier:** Maintenance sprint plan/reporting — [`docs/maintenance-sprint-template-reporting-polish-report.md`](docs/maintenance-sprint-template-reporting-polish-report.md).
 

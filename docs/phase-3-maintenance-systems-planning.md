@@ -268,9 +268,9 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane F (shipped Sprint 086):** Framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
 
-**Lane G (shipped Sprint 087):** Real-client operating readiness dry-run **plan** — [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md).
+**Lane G (complete Sprint 087–088):** Operating readiness plan + review — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Decision: **Ready with minor follow-up** (docs layer).
 
-**Default next:** `AtlasFront Sprint 088 — Real-Client Operating Readiness Review` (docs-only walk of §5 checklist — still no fake records).
+**Default next:** `AtlasFront Sprint 089 — Real-Client Engagement Preflight Packet Polish`.
 
 ---
 
@@ -280,4 +280,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–G planning complete (081–087). Next: Sprint 088 readiness review (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–G complete at docs layer (081–088). Next: Sprint 089 engagement preflight (default).*
