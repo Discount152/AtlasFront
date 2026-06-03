@@ -2,17 +2,17 @@
 
 Safe manual process for creating a **client-site copy** from AtlasFront.
 
-Related: [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
+Related: [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`client-site-setup.md`](client-site-setup.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-intake-packet.md`](client-intake-packet.md), [`customization-map.md`](customization-map.md), [`homepage-template-strategy.md`](homepage-template-strategy.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`recipe-validation-strategy.md`](recipe-validation-strategy.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`core-boundary.md`](core-boundary.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`assets-and-media.md`](assets-and-media.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md).
 
-Sprint 046 — workflow index + kickoff packet — [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md). Sprint 044 — recipe adoption dry run — [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md). Sprint 027 — canonical manual fork procedure.
+Sprint 046 — workflow index + kickoff; Sprint 093 — **canonical fork start gate** (this doc). Sprint 044 — recipe adoption dry run. Sprint 027 — manual fork procedure.
 
 ---
 
 ## Start here (real client projects)
 
-1. **[`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)** — intake + **Client Fork Start Gate** (before fork). Scope: [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md). Approval: [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — record in client fork, not AtlasFront main.
-2. **[`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)** — ordered map of all client-delivery docs.
-3. **This document** — create and customize the client copy.
+1. Preflight → kickoff/intake → proposal → approval — see [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+2. **[Client Fork Start Gate](#client-fork-start-gate-after-scope-approval)** (this doc) — **after** `CLIENT-SCOPE-APPROVAL.md` in private workspace.
+3. **Creating a client copy** (below) → [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) → implementation handoff.
 
 For field-level intake tables, also use [`client-intake-packet.md`](client-intake-packet.md).
 
@@ -44,6 +44,164 @@ For post-customization setup steps (env, deploy), also see [`client-site-setup.m
 
 ---
 
+## Client Fork Start Gate (after scope approval)
+
+**Canonical gate** before creating or customizing a client fork. Confirms approved scope is ready for fork setup — **not** implementation, launch, deploy, or maintenance.
+
+**Handoff from:** [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) §16c (`CLIENT-SCOPE-APPROVAL.md` recorded).
+
+**Not:**
+
+| Not fork start gate | Where |
+| ------------------- | ----- |
+| Scope approval | Approval workflow (before this gate) |
+| Fork copy steps | [Creating A Client Copy](#creating-a-client-copy) below |
+| Dry-run validation | [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) |
+| Implementation | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) after dry-run sign-off |
+
+```txt
+Same framework quality system.
+Different client visual identity.
+```
+
+### Boundaries
+
+| vs | Rule |
+| -- | ---- |
+| **Approval** | Approval confirms client accepted scope; this gate confirms **readiness to create/use** the fork |
+| **Fork procedure** | Gate = whether; procedure = how to copy |
+| **Dry-run** | After fork exists; validates setup — does not replace this gate |
+| **Implementation handoff** | After dry-run sign-off only |
+
+### Required pre-fork records (private workspace / client fork only)
+
+| Record | Location | Required before fork? |
+| ------ | -------- | --------------------- |
+| Preflight decision | Private PM / notes | Yes — Proceed to intake |
+| Kickoff summary + intake tables | Private area | Yes |
+| Style direction answers | Private area | Yes if visual scope |
+| Proposal/scope (`CLIENT-SCOPE-SUMMARY` or equivalent) | Private area | Yes |
+| **`CLIENT-SCOPE-APPROVAL.md`** | Client fork or private PM | **Yes** |
+| Accepted limitations / Yellow | In approval or sign-off | If status = with limitations |
+
+**Do not** store filled records in AtlasFront main ([`gated-work-registry.md`](gated-work-registry.md) §2).
+
+### Private workspace / fork placement
+
+| Field | Value |
+| ----- | ----- |
+| Private workspace / PM location | |
+| Planned client fork path (sibling folder) | e.g. `Frameworks/atlasfront-{client-slug}/` |
+| Planned repo name (if remote) | |
+| Branch for initial setup (if any) | e.g. `main` or `client-setup` |
+| Who owns fork workspace | Developer / agency / client |
+| Where filled records will live | Fork `docs/` or private PM |
+
+**AtlasFront main** stays clean — no client copy inside `AtlasFront/`.
+
+### Approved scope confirmation
+
+Confirm against `CLIENT-SCOPE-APPROVAL.md` and proposal:
+
+| Check | OK |
+| ----- | -- |
+| Approved v1 site goal + primary CTA | |
+| Approved pages/routes | |
+| Approved modules (services, gallery, faq, testimonials, team, contact) | |
+| Approved recipe + rationale | |
+| Content responsibilities | |
+| Asset responsibilities | |
+| Excluded / deferred / gated items acknowledged | |
+
+Also complete field rows from [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md#client-fork-start-gate) (items 1–12).
+
+### Contact outcome (before fork)
+
+| Outcome | Fork may proceed if |
+| ------- | ------------------- |
+| **1 — Stub honest** | Approved; preview limitation documented |
+| **2 — Alternate path** | Approved; primary path documented |
+| **3 — Provider required** | Approved **and** separate provider scope acknowledged — not silent v1 |
+
+**Stop** if Outcome 3 needed but not approved/scoped. Main repo: **501** stub — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
+
+### Gated-work (before fork)
+
+Per [`gated-work-registry.md`](gated-work-registry.md) — confirm each gated request is:
+
+| Treatment | OK |
+| --------- | -- |
+| Excluded from v1 | |
+| Future phase | |
+| Separate discovery | |
+| Separate authorized scope | |
+
+**Stop** if CMS/admin/ecommerce/booking/automation treated as routine fork customization.
+
+### No-clone / visual differentiation
+
+| Check | OK |
+| ----- | -- |
+| Not logo/name swap only | |
+| No copy-another-site requirement unresolved | |
+| Style direction sufficient for differentiation | |
+| Proposal/approval captured no-clone commitment | |
+
+### Content / asset readiness
+
+| Check | OK |
+| ----- | -- |
+| Starter copy replacement plan | |
+| Copy ownership + approval path | |
+| Logo / favicon / OG status (or Yellow) | |
+| Gallery/team images + rights if in scope | |
+| Launch-blocking vs Yellow gaps listed | |
+
+### Missing inputs / Yellow
+
+| Item | Blocks fork? | Yellow proceed? | Track later |
+| ---- | ------------ | --------------- | ----------- |
+| | | | |
+
+### Fork start gate complete
+
+When all sections above pass → proceed to [Pre-Fork Checklist](#pre-fork-checklist) (AtlasFront main health) → [Creating A Client Copy](#creating-a-client-copy).
+
+### Stop before fork
+
+| Condition | Action |
+| --------- | ------ |
+| No `CLIENT-SCOPE-APPROVAL.md` | Complete approval workflow |
+| Approval status not approved | §2 approval statuses |
+| Private fork path unknown | Plan workspace |
+| Filled records would go to main | Private only |
+| Contact unresolved | Contact gate |
+| Gated work unresolved | Re-scope proposal |
+| Clone/copy unresolved | Style intake |
+| HI Seas without reauthorization | Use new sibling copy |
+| Pricing/legal/SLA outside docs | Business process |
+
+### Handoff to dry-run (after fork created)
+
+Pass to [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md):
+
+| Field | Source |
+| ----- | ------ |
+| Fork path / repo | Placement table |
+| AtlasFront source commit | Copy time |
+| Approved scope ref | `CLIENT-SCOPE-APPROVAL` |
+| Recipe, routes, modules, contact outcome | Kickoff + approval |
+| Yellow / missing inputs | Above table |
+| Expected checks | install, lint, typecheck, build, route smoke |
+
+### Handoff to implementation (later)
+
+```txt
+fork start gate → fork procedure → dry-run sign-off → implementation handoff
+```
+
+---
+
 ## Pre-Fork Checklist
 
 **Stop — do not create a client fork yet if:**
@@ -52,7 +210,7 @@ For post-customization setup steps (env, deploy), also see [`client-site-setup.m
 - [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) **stop conditions** are unresolved, or
 - You are targeting **frozen HI Seas** (`hi-seas-lures-atlasfront`) without explicit reauthorization.
 
-**Continue** only after gate + kickoff allow fork work. Default workspace for new clients: a **new** sibling copy — not HI Seas unless authorized.
+**Continue** only after [Client Fork Start Gate](#client-fork-start-gate-after-scope-approval) passes. Default: **new** sibling copy — not HI Seas unless authorized.
 
 Complete **in AtlasFront main** before creating a client copy:
 

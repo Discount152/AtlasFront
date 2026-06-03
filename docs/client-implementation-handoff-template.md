@@ -29,7 +29,7 @@ Bridge from **validated fork** → **planned client work** → **launch** withou
 
 | # | Confirmed |
 | - | --------- |
-| 1 | Real-client intake + Client Fork Start Gate complete |
+| 1 | Scope approved + [`client-fork-procedure.md` fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval) complete |
 | 2 | Client fork created per [`client-fork-procedure.md`](client-fork-procedure.md) |
 | 3 | Post-copy `pnpm install`, `lint`, `typecheck`, `build` pass |
 | 4 | Local preview baseline works |

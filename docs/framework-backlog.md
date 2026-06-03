@@ -109,7 +109,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Real-client engagement intake packet final review | done | [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) | After preflight | Sprint 090 |
 | Real-client proposal scope packet final review | done | [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md) | After intake stack | Sprint 091 |
 | Real-client approval sign-off packet final review | done | [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md) | After proposal/scope | Sprint 092 |
-| Real-client fork start gate final review | planned | **Recommended Sprint 093** | After approval | Sprint 093 candidate |
+| Real-client fork start gate final review | done | [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md) | After approval | Sprint 093 |
+| Real-client fork dry-run checklist final review | planned | **Recommended Sprint 094** | After fork start gate | Sprint 094 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

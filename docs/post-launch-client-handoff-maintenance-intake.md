@@ -1016,7 +1016,7 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 **Lane F (Sprint 086):** framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
 
-**Lane G (Sprint 087–092):** preflight → intake → proposal → approval — [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md). **Default next:** Sprint 093 fork start gate final review.
+**Lane G (Sprint 087–093):** preflight → approval → fork start gate — [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md). **Default next:** Sprint 094 fork dry-run final review.
 
 ---
 

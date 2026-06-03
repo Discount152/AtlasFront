@@ -439,7 +439,7 @@ Do **not** authorize fork when:
 
 ## 16c. Handoff to fork start gate
 
-Pass to kickoff **Client Fork Start Gate** table + [`client-fork-procedure.md`](client-fork-procedure.md) Pre-Fork Checklist:
+Pass to **[`client-fork-procedure.md` Client Fork Start Gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval)** (canonical) + kickoff field table + Pre-Fork Checklist:
 
 | Handoff | Source |
 | ------- | ------ |
