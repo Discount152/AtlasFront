@@ -4,7 +4,17 @@ Use **before writing or starting** a future AtlasFront engineering sprint prompt
 
 **Unsure where to start?** Read [`start-here.md`](start-here.md) and [`documentation-map.md`](documentation-map.md) first. **Choosing next work?** See [`core-backlog-review.md`](core-backlog-review.md).
 
-Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
+Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`gated-work-registry.md`](gated-work-registry.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
+
+---
+
+## Gated work (before scoping)
+
+**Do not paste the full gated list into sprint prompts.** Use [`gated-work-registry.md`](gated-work-registry.md) as canonical; repeat only items **relevant** to this sprint.
+
+Road Repave: check [`road-repave-decision-gate.md`](road-repave-decision-gate.md) only when sprint touches architecture, extraction, CLI, config switching, or major doc consolidation — default **keep gated**.
+
+Phase 3 maintenance sprints: see [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) — no fake `MNT-###` in main, no automation by default.
 
 ---
 
@@ -130,4 +140,4 @@ Use [`module-governance.md`](module-governance.md) for advancement and stop rule
 
 ---
 
-*Checklist version: Sprint 017.*
+*Checklist version: Sprint 080 — gated-work registry reference added.*

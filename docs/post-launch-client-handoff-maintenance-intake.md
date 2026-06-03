@@ -2,7 +2,7 @@
 
 After go-live: record **what launched**, what **limitations and future work** remain, and how **ongoing updates** are submitted — without scope drift or fake support contracts.
 
-Related: [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
 Sprint 077 — **handoff + intake only**; no maintenance work, deploy, pricing, legal, or SLA language.
 

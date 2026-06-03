@@ -23,7 +23,8 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 ## Current Project Status
 
-- **Phase 2:** **Closed (Sprint 079)** — repeatability workflow documented end-to-end (066–078). Closure: [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md). **Phase 3** (maintenance/operating workflow) opens with Sprint 080 planning unless a real client forces repairs first
+- **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
+- **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md). Post-launch entry: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** (Sprints 066–077): intake → style direction → proposal/scope → scope approval → fork start gate → dry-run → implementation handoff → sprint report → preview feedback → QA/blocker triage → launch readiness → launch sign-off → go-live decision → deploy → post-launch handoff → maintenance/update intake. Canonical ordered path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)
@@ -66,6 +67,17 @@ Key entry docs (the index links the rest in order):
 Workflow polish reference: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).
 
 **Do not** default to HI Seas unless explicitly reauthorized.
+
+### I am handling post-launch maintenance
+
+**After go-live** — not a new delivery project; use Phase 3 operating model.
+
+1. [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) — lanes, classification, fork upkeep (planning)
+2. [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — handoff + `MNT-###` intake
+3. [`client-change-request-workflow.md`](client-change-request-workflow.md) — if scope changes (not routine tweaks)
+4. [`gated-work-registry.md`](gated-work-registry.md) — what not to auto-start (automation, CMS, provider, etc.)
+
+Work in **client fork**; do not add filled maintenance records to AtlasFront main.
 
 ### I am choosing a homepage recipe
 
@@ -119,6 +131,8 @@ The audit is **not** active. Do not create `phase-2-road-repave-audit.md` or run
 
 ## Current Gated Work
 
+**Full registry:** [`gated-work-registry.md`](gated-work-registry.md) — canonical list; sprint prompts should reference it instead of repeating every item.
+
 Do not start without explicit sprint authorization and gate checks:
 
 | Item | Gate doc |
@@ -148,4 +162,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 079 — Phase 2 repeatability closure review; Phase 2 closed at docs/workflow layer. Behavior unchanged in Core.*
+*Sprint 080 — Phase 3 maintenance systems planning + gated-work registry. Behavior unchanged in Core.*

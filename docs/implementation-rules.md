@@ -2,7 +2,7 @@
 
 Practical rules for **future implementation sprints**—preventing code and integration drift.
 
-Related: [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`development-standards.md`](development-standards.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md).
+Related: [`module-governance.md`](module-governance.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`development-standards.md`](development-standards.md), [`feature-module-contract.md`](feature-module-contract.md), [`core-boundary.md`](core-boundary.md), [`gated-work-registry.md`](gated-work-registry.md).
 
 ---
 
@@ -100,4 +100,4 @@ Report results in the sprint report-back. See [`qa-checklist.md`](qa-checklist.m
 
 ---
 
-*Implementation rules version: Sprint 017.*
+*Implementation rules version: Sprint 080 — see [`gated-work-registry.md`](gated-work-registry.md) for default deferrals.*

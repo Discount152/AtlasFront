@@ -109,7 +109,9 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) | Post-launch handoff + maintenance request intake |
 | [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md) | Sprint 077 evidence |
 | [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md) | Sprint 078 end-to-end navigation audit evidence |
-| [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Sprint 079 Phase 2 closure decision + Sprint 080 recommendation |
+| [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Sprint 079 Phase 2 closure decision |
+| [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) | Sprint 080 Phase 3 maintenance operating model + lanes |
+| [`gated-work-registry.md`](gated-work-registry.md) | Canonical gated-work / guardrails (replaces prompt boilerplate) |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |
@@ -228,4 +230,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 079 — Phase 2 closure review; Phase 2 closed at workflow layer.*
+*Sprint 056 — documentation map. Updated Sprint 080 — Phase 3 planning + gated-work registry.*
