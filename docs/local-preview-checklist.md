@@ -267,6 +267,7 @@ When the client or stakeholder finishes reviewing the draft:
 2. Classify (copy, asset, QA defect, launch blocker, scope change, future phase, etc.).
 3. Route: current sprint fix, change request, QA pass, launch checklist, defer, or reject.
 4. Summarize in the next [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12b.
+5. Run [`qa-checklist.md`](qa-checklist.md); triage defects per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) §12c.
 
 **Preview feedback ≠ change request** until scope impact is confirmed — see workflow §6.
 

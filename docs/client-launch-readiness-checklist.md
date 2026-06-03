@@ -2,7 +2,7 @@
 
 Determines whether a **customized AtlasFront client site** is ready for **public launch**—distinct from framework or starter readiness.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
+Related: [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-intake-packet.md`](client-intake-packet.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md), [`client-site-setup.md`](client-site-setup.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`qa-checklist.md`](qa-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`starter-readiness-checklist.md`](starter-readiness-checklist.md).
 
 Sprint 026 — launch gate documentation only.
 
@@ -25,7 +25,7 @@ This checklist covers **client-specific** launch gates:
 
 Complete [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) (+ [`client-intake-packet.md`](client-intake-packet.md)) **before** the fork; use **this checklist** before pointing production DNS at the site.
 
-**Local preview ≠ public launch.** A client copy may pass [`local-preview-checklist.md`](local-preview-checklist.md) (draft reviewable in browser) while still failing this launch gate (legal, assets, contact delivery, production URL). Preview feedback that blocks launch must be triaged per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) and recorded here as blockers or Yellow acceptances. **Visual assets:** use [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — Public Launch Candidate State vs Local Client Preview State.
+**Local preview ≠ public launch.** A client copy may pass [`local-preview-checklist.md`](local-preview-checklist.md) (draft reviewable in browser) while still failing this launch gate (legal, assets, contact delivery, production URL). Preview feedback and QA findings must be triaged per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) and [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md). Record launch blockers in fork `CLIENT-LAUNCH-BLOCKERS.md`; Yellow acceptances must be written here and in the blocker log — do not launch on **Red** while unresolved P0/P1 items exist. **Visual assets:** use [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md) — Public Launch Candidate State vs Local Client Preview State.
 
 **Contact provider is not always required.** Complete [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) first — Outcomes **1** (stub honest) and **2** (alternate path) can allow launch; Outcome **3** blocks until provider implementation in the **client fork**.
 
@@ -35,9 +35,9 @@ Complete [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) (+ [`c
 
 | Outcome | Meaning | When |
 | ------- | ------- | ---- |
-| **Green** | Ready to launch publicly | All hard blockers resolved; accepted limitations documented |
-| **Yellow** | Launch only with **written acceptance** of documented limitations | e.g. no contact delivery yet, gallery placeholders, analytics deferred |
-| **Red** | **Do not launch** | Hard blocker present |
+| **Green** | Ready to launch publicly | All P0/P1 blockers resolved; Yellow acceptances documented in `CLIENT-LAUNCH-BLOCKERS.md` |
+| **Yellow** | Launch only with **written acceptance** of documented limitations | e.g. no contact delivery yet, gallery placeholders, analytics deferred — see triage workflow §9 |
+| **Red** | **Do not launch** | Unresolved P0/P1 launch blocker in fork log |
 
 Record outcome and date in the sign-off section below.
 

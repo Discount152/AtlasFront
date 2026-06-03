@@ -63,10 +63,10 @@ Blank workflow in AtlasFront; `docs/CLIENT-PREVIEW-FEEDBACK.md` (or `docs/previe
 
 ## Recommended Sprint 075
 
-**Path B (default):** `AtlasFront Sprint 075 — Client QA And Launch Blocker Triage Workflow Polish`
+**Delivered Sprint 075:** [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md).
 
-Polish how QA findings and launch blockers are classified, tracked, resolved, accepted, or deferred before public launch. Docs-only.
+**Next (default):** Sprint 076 — Client Launch Sign-Off And Go-Live Decision Polish.
 
 ---
 
-*Sprint 074 complete.*
+*Sprint 074 complete. QA/blocker triage: Sprint 075.*
