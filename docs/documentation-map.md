@@ -38,6 +38,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Source-of-truth map; Sprint 058 pruning record |
 | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 workflow polish record |
 | [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) | Sprint 096 whole-system workflow polish |
+| [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md) | Sprint 097 — OS closed; stop polish treadmill |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
