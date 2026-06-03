@@ -118,7 +118,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Authorized real-client start readiness packet | done | [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) | Before preflight; no fake client | Sprint 099 |
 | Authorized real-client go / no-go review | deferred | When a real client is authorized | Apply packet in private workspace | Not a numbered sprint yet |
 | Audit hygiene fixes + product/code roadmap decision | done | [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md) | Docs-only audit repair + decision | Sprint 100 |
-| Module and recipe hardening roadmap | planned | **Recommended Sprint 101** | Planning only; no implementation | Sprint 101 candidate |
+| Module and recipe hardening roadmap | done | [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md) | Planning only; no implementation | Sprint 101 |
+| Gallery module hardening implementation | planned | **Recommended Sprint 102** | Reference images, a11y, launch states — no lightbox/upload/CMS | Sprint 102 candidate |
+| Homepage recipe variation hardening | planned | Sprint 103 candidate | Clone-risk reduction; no config registry | After gallery |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

@@ -13,7 +13,8 @@ Related: [`real-client-readiness-next-milestone-decision.md`](real-client-readin
 | **Audit hygiene fixes** | Applied — 4/4 (phantom recipe link, 12 historical README links, private-record dead link, README 093–098 gap) |
 | **Real-client go / no-go status** | **Deferred** — AtlasFront still under construction; no authorized real client ready |
 | **Chosen next product/code milestone** | **Path B — Module And Recipe Hardening Roadmap** |
-| **Recommended Sprint 101** | `AtlasFront Sprint 101 — Module And Recipe Hardening Roadmap` |
+| **Recommended Sprint 101** | `AtlasFront Sprint 101 — Module And Recipe Hardening Roadmap` (**done** — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md)) |
+| **Recommended Sprint 102** | `AtlasFront Sprint 102 — Gallery Module Hardening Implementation` |
 | **Workflow-doc polish status** | **Stopped** — OS closed 097; no new polish lane; historical reports are evidence only |
 | **Gated items status** | Unchanged — see [`gated-work-registry.md`](gated-work-registry.md) |
 | **Practical stop confirmation** | Stop unless a real blocker appears |
@@ -137,4 +138,4 @@ See Sprint 100 report §4 — README, start-here, documentation-map, backlog, ph
 
 ---
 
-*Sprint 100 — audit hygiene fixes + product/code roadmap decision. Next: Sprint 101 module/recipe hardening roadmap.*
+*Sprint 100 — audit hygiene fixes + product/code roadmap decision. Sprint 101 roadmap done. Next: Sprint 102 gallery hardening.*
