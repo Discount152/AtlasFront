@@ -7,6 +7,10 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/cn";
+import {
+  CONTACT_API_CODE,
+  type ContactApiCode,
+} from "@/features/contact/lib/contact-api";
 
 type ContactFormLabels = {
   name: string;
@@ -14,23 +18,30 @@ type ContactFormLabels = {
   message: string;
 };
 
-type ContactFormProps = {
-  labels: ContactFormLabels;
-  formNote: string;
-  className?: string;
-};
-
-type ContactApiNotConfigured = {
+type ContactApiResponse = {
   ok?: boolean;
-  code?: string;
+  code?: ContactApiCode | string;
   message?: string;
 };
 
+export type ContactFormProps = {
+  labels: ContactFormLabels;
+  formNote: string;
+  /** Content-driven copy for 501 CONTACT_DELIVERY_NOT_CONFIGURED — must stay honest. */
+  notConfiguredMessage: string;
+  className?: string;
+};
+
 /**
- * Posts to `/api/contact`. Delivery is a stub (501) until a provider is wired;
- * the UI never shows fake success.
+ * Posts to `/api/contact`. Delivery is a stub (501) in AtlasFront main until a
+ * provider is wired in a client fork; the UI never shows fake success.
  */
-export function ContactForm({ labels, formNote, className }: ContactFormProps) {
+export function ContactForm({
+  labels,
+  formNote,
+  notConfiguredMessage,
+  className,
+}: ContactFormProps) {
   const [pending, setPending] = useState(false);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const [statusTone, setStatusTone] = useState<"error" | null>(null);
@@ -54,21 +65,19 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
         body: JSON.stringify({ name, email, message }),
       });
 
-      let data: ContactApiNotConfigured | null = null;
+      let data: ContactApiResponse | null = null;
       try {
-        data = (await response.json()) as ContactApiNotConfigured;
+        data = (await response.json()) as ContactApiResponse;
       } catch {
         data = null;
       }
 
       if (
         response.status === 501 &&
-        data?.code === "CONTACT_DELIVERY_NOT_CONFIGURED"
+        data?.code === CONTACT_API_CODE.CONTACT_DELIVERY_NOT_CONFIGURED
       ) {
         setStatusTone("error");
-        setStatusMessage(
-          "Contact form delivery is not configured in this starter yet.",
-        );
+        setStatusMessage(notConfiguredMessage);
         return;
       }
 
@@ -82,7 +91,7 @@ export function ContactForm({ labels, formNote, className }: ContactFormProps) {
         return;
       }
 
-      // Reserved for a future configured success path (real delivery).
+      // Reserved for a future configured success path (real delivery in client fork).
       setStatusTone(null);
       setStatusMessage(null);
     } catch {

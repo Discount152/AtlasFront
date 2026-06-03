@@ -90,7 +90,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | **services** module | Feature | Feature-Owned | Yes, feature-owned | `ServiceCard`, `ServicesList`, getters | Level 2 list UI (104); `getServiceBySlug()`; detail route in app |
 | **faq** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
 | **testimonials** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
-| **contact** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2 form; delivery **future-only** |
+| **contact** module | Feature | Feature-Owned | Yes, feature-owned | `ContactForm`, `ContactStudioPanel`, getters | Level 2 (105); 501 stub; `contact-api.ts` + `contact-delivery-boundary.ts` |
 | `GalleryCard` | gallery | Feature-Owned | Yes, feature-owned | props | Optional `image`; placeholder when omitted — [`gallery-asset-workflow.md`](gallery-asset-workflow.md) |
 | `GalleryGrid` | gallery | Feature-Owned | Yes, feature-owned | props | Empty state built-in |
 | `TeamMemberCard` | team | Feature-Owned | Yes, feature-owned | props | Optional `photo`; honest placeholder when omitted |

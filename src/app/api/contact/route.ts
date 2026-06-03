@@ -1,10 +1,8 @@
 import { NextResponse } from "next/server";
-
-const CONTACT_DELIVERY_NOT_CONFIGURED = {
-  ok: false,
-  code: "CONTACT_DELIVERY_NOT_CONFIGURED",
-  message: "Contact form delivery is not configured yet.",
-} as const;
+import {
+  CONTACT_API_CODE,
+  CONTACT_DELIVERY_NOT_CONFIGURED_RESPONSE,
+} from "@/features/contact/lib/contact-api";
 
 function isNonEmptyString(value: unknown): value is string {
   return typeof value === "string" && value.trim().length > 0;
@@ -18,7 +16,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         ok: false,
-        code: "INVALID_JSON",
+        code: CONTACT_API_CODE.INVALID_JSON,
         message: "Request body must be valid JSON.",
       },
       { status: 400 },
@@ -29,7 +27,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         ok: false,
-        code: "INVALID_BODY",
+        code: CONTACT_API_CODE.INVALID_BODY,
         message: "Request body must be a JSON object.",
       },
       { status: 400 },
@@ -45,13 +43,15 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         ok: false,
-        code: "VALIDATION_ERROR",
+        code: CONTACT_API_CODE.VALIDATION_ERROR,
         message: "Name, email, and message are required.",
       },
       { status: 400 },
     );
   }
 
-  // Stub only: delivery is never configured in this starter.
-  return NextResponse.json(CONTACT_DELIVERY_NOT_CONFIGURED, { status: 501 });
+  // Stub only: delivery is never configured in AtlasFront main (Outcome 1).
+  return NextResponse.json(CONTACT_DELIVERY_NOT_CONFIGURED_RESPONSE, {
+    status: 501,
+  });
 }
