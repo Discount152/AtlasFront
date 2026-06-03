@@ -330,9 +330,7 @@ Never commit real client launch details to AtlasFront main.
 After **go-live decision = proceed** and deploy per runbook:
 
 1. Run **Post-Launch Checks** in [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).  
-2. Start **post-launch handoff** workflow (planned **Sprint 077**): delivered scope, known limitations, future-phase table, maintenance/update path, client responsibilities after launch.
-
-Do **not** build full post-launch handoff in Sprint 076 — pointer only.
+2. Complete **post-launch handoff** per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — `CLIENT-POST-LAUNCH-HANDOFF.md`, then route ongoing work via `CLIENT-MAINTENANCE-REQUESTS.md`.
 
 ---
 
@@ -343,7 +341,7 @@ Do **not** build full post-launch handoff in Sprint 076 — pointer only.
   → CLIENT-LAUNCH-SIGNOFF.md
   → CLIENT-GO-LIVE-DECISION.md
   → deployment-runbook (if Green/Yellow)
-  → post-launch handoff (Sprint 077)
+  → post-launch handoff — post-launch-client-handoff-maintenance-intake.md
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).

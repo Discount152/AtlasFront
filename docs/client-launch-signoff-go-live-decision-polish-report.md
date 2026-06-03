@@ -65,8 +65,10 @@ Sprint 076 — docs-only evidence. No fake launch, sign-off, QA, blockers, or de
 
 ## Recommended Sprint 077
 
-**Path B (default):** `AtlasFront Sprint 077 — Post-Launch Client Handoff And Maintenance Intake Polish`
+**Delivered Sprint 077:** [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md).
+
+**Next (default):** Sprint 078 — Client Workflow End-To-End Navigation Audit.
 
 ---
 
-*Sprint 076 complete.*
+*Sprint 076 complete. Post-launch handoff: Sprint 077.*

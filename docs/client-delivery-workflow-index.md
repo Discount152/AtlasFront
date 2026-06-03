@@ -48,7 +48,8 @@ Make clear:
 | 9b | Launch sign-off | Not approved / open P0/P1 | [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) — `CLIENT-LAUNCH-SIGNOFF.md` |
 | 9c | Go-live decision | Hold or blockers remain | `CLIENT-GO-LIVE-DECISION.md` — deploy only if proceed |
 | 10 | Deploy | Sign-off/go-live not Green/Yellow | [`deployment-runbook.md`](deployment-runbook.md) |
-| 11 | Post-launch handoff | — | Sprint 077 (future doc) after post-launch checks |
+| 11 | Post-launch handoff | Handoff not recorded | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — `CLIENT-POST-LAUNCH-HANDOFF.md` after post-launch checks |
+| 12 | Maintenance / update intake | Request not logged | `CLIENT-MAINTENANCE-REQUESTS.md`; CR if scope changes |
 
 **Do not** implement provider delivery, config-selected recipes, or repave **execution** in this chain unless explicitly authorized.
 
@@ -182,8 +183,8 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`deployment-runbook.md`](deployment-runbook.md) (ops), [`framework-backlog.md`](framework-backlog.md) (friction → product), versioning/changelog — **future candidate** |
-| **Outcome** | Client handoff; capture friction for AtlasFront backlog; post-launch maintenance checklist — **not yet a dedicated doc** |
+| **Docs** | [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) § Post-Launch Checks, [`deployment-runbook.md`](deployment-runbook.md) |
+| **Outcome** | `CLIENT-POST-LAUNCH-HANDOFF.md` completed; ongoing requests in `CLIENT-MAINTENANCE-REQUESTS.md`; scope changes via change request workflow |
 
 ---
 

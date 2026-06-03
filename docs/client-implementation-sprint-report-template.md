@@ -2,7 +2,7 @@
 
 Fill **after each client-specific implementation sprint** in the **client fork** — so the next sprint (human, ChatGPT, or Cursor) can continue without guessing.
 
-Related: [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 Sprint 073 — **blank template only**; no fake sprint report, no automated reporting.
 
@@ -244,6 +244,24 @@ Per [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff
 
 ---
 
+## 12e. Maintenance Sprint Status (post-launch maintenance sprints only)
+
+Per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md):
+
+| MNT ID | Summary | Status |
+| ------ | ------- | ------ |
+| | | |
+
+**Files/routes:** (brief — see §6–§7 if needed)
+
+**Verification:** lint / typecheck / build — Pass / Fail
+
+**Remaining client responsibilities:**
+
+**Next action:**
+
+---
+
 ## 13. Preview Limitations / Launch Blockers
 
 | Type | Description | Owner | Client input? | Blocks further impl? |
@@ -435,6 +453,9 @@ Use sections 3–20 above. Title format:
 ## 10d. Launch Sign-Off / Go-Live (if final sprint)
 (paste §12d)
 
+## 10e. Maintenance Sprint (if post-launch maintenance sprint)
+(paste §12e)
+
 ## 11. Preview Limitations / Launch Blockers
 (paste §13)
 
@@ -468,11 +489,11 @@ Use sections 3–20 above. Title format:
 ## Workflow Placement
 
 ```txt
-handoff → implementation sprint(s) → this report → local preview → preview feedback → QA triage → next sprint decision
+handoff → implementation sprint(s) → this report → … → launch → post-launch handoff → maintenance requests (§12e) → next sprint decision
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 ---
 
-*Client implementation sprint report template version: Sprint 076 (§12d launch sign-off / go-live).*
+*Client implementation sprint report template version: Sprint 077 (§12e maintenance sprint).*
