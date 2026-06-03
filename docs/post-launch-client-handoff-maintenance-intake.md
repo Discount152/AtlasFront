@@ -1016,7 +1016,7 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 **Lane F (Sprint 086):** framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
 
-**Lane G (Sprint 087):** operating readiness dry-run plan — [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md). **Default next:** Sprint 088 readiness review (docs-only).
+**Lane G (Sprint 087–088):** operating readiness — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). **Default next:** Sprint 089 engagement preflight polish.
 
 ---
 

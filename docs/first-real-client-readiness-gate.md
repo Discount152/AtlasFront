@@ -6,7 +6,7 @@ Related: [`real-client-operating-readiness-dry-run-plan.md`](real-client-operati
 
 Sprint 047 — **evidence-based gate**; does not create a client fork or replace the kickoff packet.
 
-**Current status (Sprint 059):** Framework workflow is **Ready With Known Limitations**. Partial first-client evidence exists (HI Seas 050–053, **frozen**). **Second** real client uses this same gate. Road Repave **execution** remains **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md).
+**Current status (Sprint 088 review):** Framework workflow is **Ready With Known Limitations** at the docs layer — see [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Partial first-client evidence (HI Seas 050–053, **frozen**). **Second** real client uses this gate + operating plan. Road Repave **execution** remains **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md).
 
 ---
 

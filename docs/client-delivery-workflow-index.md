@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 087):** Real-client operating readiness dry-run **plan** — [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md). Pre-launch = this index; post-launch = post-launch doc. Phase 3 lanes A–G documented. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 088):** Operating readiness **review** complete — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) (**Ready with minor follow-up** at docs layer). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -349,4 +349,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 087 — operating readiness dry-run plan.*
+*Client delivery workflow index version: Sprint 088 — operating readiness review complete.*

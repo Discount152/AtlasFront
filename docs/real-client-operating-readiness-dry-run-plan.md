@@ -2,7 +2,7 @@
 
 **Phase 3 Lane G — planning only.** How to verify AtlasFront’s **documented** real-client operating workflow is ready **before** an authorized client fork starts — **without** fake clients, fake forks, or filled records in main.
 
-Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`gated-work-registry.md`](gated-work-registry.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
+Related: [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`gated-work-registry.md`](gated-work-registry.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
 
 Sprint 087 — **plan the dry-run**; Sprint 088 (default) may **run** a docs-only readiness review using this plan. Guardrails: [`gated-work-registry.md`](gated-work-registry.md) — relevant items only.
 
@@ -220,9 +220,9 @@ If mismatch found → recommend **Sprint 088 source/docs repair**, not real-clie
 
 ---
 
-## 12. Readiness Dry-Run Execution Structure (Future — Sprint 088)
+## 12. Readiness Dry-Run Execution Structure (Sprint 088 — complete)
 
-**Sprint 087 plans; Sprint 088 runs** (docs-only, no fake records).
+**Sprint 087 planned; Sprint 088 executed** (docs-only, no fake records). Results: [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md).
 
 | Step | Action |
 | ---- | ------ |
@@ -231,7 +231,7 @@ If mismatch found → recommend **Sprint 088 source/docs repair**, not real-clie
 | 3 | Run blocker model §6 on any Gap |
 | 4 | Spot-check §7–§11 themes |
 | 5 | `pnpm lint` / `typecheck` / `build` on **AtlasFront main** (baseline health) |
-| 6 | Write findings to [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md) successor or Sprint 088 report — **no** filled CLIENT-* in main |
+| 6 | Write findings to [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) — **no** filled CLIENT-* in main |
 
 **Pass:** No **Gap** blockers without documented repair path; no source/docs mismatch on contact/gated features.
 
@@ -241,7 +241,7 @@ If mismatch found → recommend **Sprint 088 source/docs repair**, not real-clie
 
 ## 13. Phase 3 Lane Completion Review
 
-| Lane | Status (Sprint 087) |
+| Lane | Status (Sprint 088) |
 | ---- | ------------------- |
 | A — Maintenance request workflow | **Done** (081) |
 | B — Maintenance sprint template / reporting | **Done** (082) |
@@ -249,7 +249,7 @@ If mismatch found → recommend **Sprint 088 source/docs repair**, not real-clie
 | D — Future-phase tracking | **Done** (084) |
 | E — Fork upkeep / upstream strategy | **Done** (085) |
 | F — Framework candidate capture | **Done** (086) |
-| G — Real-client operating readiness dry-run | **Planning complete** (087) — execution review = Sprint 088 default |
+| G — Real-client operating readiness | **Complete** (087–088) — review report |
 
 **Phase 3 docs layer:** Complete for planning. **Operational proof** still requires **authorized real client fork** (business decision).
 

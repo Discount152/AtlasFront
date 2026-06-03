@@ -104,7 +104,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Client fork upkeep / upstream update strategy polish | done | [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md) | Planning-only | Sprint 085 |
 | Framework candidate capture polish | done | [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md) | Lane F | Sprint 086 |
 | Real-client operating readiness dry-run planning | done | [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md) | Lane G | Sprint 087 |
-| Real-client operating readiness review | planned | **Recommended Sprint 088** — docs-only §5 walk | No fake records | Sprint 088 candidate |
+| Real-client operating readiness review | done | [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) — Ready with minor follow-up | No fake records | Sprint 088 |
+| Real-client engagement preflight packet polish | planned | **Recommended Sprint 089** | Before real engagement | Sprint 089 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

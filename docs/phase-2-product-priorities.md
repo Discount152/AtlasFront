@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 088 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md).
+**Sprint 089 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -260,7 +260,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Client fork upkeep / upstream update strategy polish** | 1 | **Done (Sprint 085)** — strategy doc + §34 |
 | **Framework candidate capture polish** | 1 | **Done (Sprint 086)** — capture workflow doc |
 | **Real-client operating readiness dry-run planning** | 1 | **Done (Sprint 087)** — dry-run plan doc |
-| **Real-client operating readiness review** | 1 | **Recommended Sprint 088** — docs-only checklist walk |
+| **Real-client operating readiness review** | 1 | **Done (Sprint 088)** — Ready with minor follow-up |
+| **Real-client engagement preflight packet polish** | 1 | **Recommended Sprint 089** |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -335,4 +336,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 087. See [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md) for Sprint 088 recommendation.*
+*Phase 2 product priorities version: Sprint 088. See [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) for Sprint 089 recommendation.*
