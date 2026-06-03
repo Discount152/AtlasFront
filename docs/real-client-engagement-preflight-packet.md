@@ -1,8 +1,8 @@
 # Real Client Engagement Preflight Packet
 
-Reusable checklist used **immediately before** formal real-client discovery/intake begins — after AtlasFront workflow readiness is confirmed, and **before** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) / [`client-intake-packet.md`](client-intake-packet.md).
+Reusable checklist used **immediately before** formal real-client discovery/intake begins — after product gate + **[authorized start readiness](authorized-real-client-start-readiness-packet.md) Go**, and **before** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) / [`client-intake-packet.md`](client-intake-packet.md).
 
-Related: [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`gated-work-registry.md`](gated-work-registry.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`gated-work-registry.md`](gated-work-registry.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 Sprint 089 — **template only** in AtlasFront main. **Do not** store filled preflight rows, client names, or private notes in this repo.
 
@@ -43,7 +43,7 @@ The preflight packet is **not**:
 | **Operating path (meta)** | [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) + [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) | Is the full intake→maintenance doc chain coherent? (Sprint 088 — **Ready with minor follow-up**) |
 | **Engagement preflight (this doc)** | This packet | Is **this** engagement authorized and routed correctly before intake? |
 
-**Order:** Product gate (**Ready** or **Ready With Known Limitations**) → **this preflight** → kickoff + intake.
+**Order:** Product gate (**Ready** or **Ready With Known Limitations**) → [start readiness **Go**](authorized-real-client-start-readiness-packet.md) → **this preflight** → kickoff + intake.
 
 ### Preflight vs intake
 
