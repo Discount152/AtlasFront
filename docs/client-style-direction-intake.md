@@ -20,7 +20,7 @@ Sprint 069 — **intake only**; no visual builder, no fake client, no implementa
 
 **Who completes this:** Client (with developer facilitation). Developer records answers and completes the [internal translation](#13-internal-translation-summary-developer-only) below.
 
-**When:** After basic business/site-goal intake ([`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)), **before** Client Fork Start Gate and fork creation.
+**When:** After preflight + kickoff/intake ([`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md)), **before** proposal/scope if visual decisions matter; **before** Client Fork Start Gate and fork creation.
 
 ---
 

@@ -62,7 +62,7 @@ Key entry docs (the index links the rest in order):
 1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
 1b. [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — verify full operating path (docs-only; **no** fake client)
 1c. [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) — **before intake**; filled copy in private workspace only; **stop** if preflight stop conditions
-2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **stop** if stop conditions hit
+2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-intake-packet.md`](client-intake-packet.md) — primary kickoff + field companion ([`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md)); **stop** if intake stop conditions
 3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — scope review + approval record
 4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — **canonical** stage map + stop/continue table (fork → implementation → preview → QA → launch sign-off → go-live → deploy → post-launch → maintenance)
 

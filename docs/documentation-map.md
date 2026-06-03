@@ -84,7 +84,9 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Pre-fork gate (product) |
 | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | **Before intake** — engagement authorization + placement |
 | [`real-client-engagement-preflight-packet-polish-report.md`](real-client-engagement-preflight-packet-polish-report.md) | Sprint 089 evidence |
-| [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | **Primary** real-client intake + start gate |
+| [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) | Sprint 090 intake stack review |
+| [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | **Primary** kickoff packet (after preflight) |
+| [`client-intake-packet.md`](client-intake-packet.md) | Field-level intake companion |
 | [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) | Sprint 066 evidence |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Ordered workflow |
 | [`client-fork-procedure.md`](client-fork-procedure.md) | Create client copy |

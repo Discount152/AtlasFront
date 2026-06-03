@@ -225,8 +225,9 @@ Do **not** proceed to intake when:
 
 When decision is **Proceed to intake**:
 
-1. Open [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — project-fit + fork start gate fields.
-2. Use [`client-intake-packet.md`](client-intake-packet.md) for field-level tables.
+1. Open [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — primary kickoff packet (summary, discovery, contact, completion criteria).
+2. Use [`client-intake-packet.md`](client-intake-packet.md) for field-level companion tables.
+3. Review stack: [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) (Sprint 090).
 3. Add [`client-style-direction-intake.md`](client-style-direction-intake.md) when style discovery begins.
 4. Store **filled** kickoff summary and intake tables in **private workspace / future fork** only.
 5. Leave AtlasFront main unchanged (templates only).
