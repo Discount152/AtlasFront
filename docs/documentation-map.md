@@ -94,8 +94,9 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) | Post-copy fork validation (after fork start gate) |
 | [`client-fork-dry-run-checklist-polish-report.md`](client-fork-dry-run-checklist-polish-report.md) | Sprint 067 evidence |
 | [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md) | Sprint 094 evidence |
-| [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | Post dry-run sign-off → client implementation planning |
+| [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | Post dry-run → build instructions + sprint planning |
 | [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) | Sprint 068 evidence |
+| [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md) | Sprint 095 evidence |
 | [`client-style-direction-intake.md`](client-style-direction-intake.md) | Client-facing style/design questionnaire + developer translation |
 | [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md) | Sprint 069 evidence |
 | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Client-facing v1 scope (after intake) |

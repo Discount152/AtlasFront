@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 094):** Fork dry-run checklist final review — [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md). Lane G: preflight (089) → approval (092) → fork start gate (093) → dry-run checklist (094). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 095):** Implementation handoff final review — [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md). Lane G through dry-run (094). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -124,8 +124,8 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) |
-| **Outcome** | Fork identity captured; implementation sprint lanes marked (needed now / later / not needed / blocked / future); content, assets, visual differentiation, recipe composition, modules, contact outcome, backoffice/CMS/ecommerce requests classified; launch blockers vs preview limitations; v1 non-goals; per-sprint report-back expectations documented |
+| **Docs** | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md) |
+| **Outcome** | Dry-run Ready (or accepted Needs follow-up); approved scope → build/non-build lists; fork identity; lanes; content/assets/visual/no-clone/contact/gated; Yellow; verification + sprint report handoff — **fork only** |
 
 **During implementation sprints:** log post-approval changes per [`client-change-request-workflow.md`](client-change-request-workflow.md); after each sprint fill [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) in the client fork; after preview rounds log feedback per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md); after QA passes log findings/blockers per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md).
 
