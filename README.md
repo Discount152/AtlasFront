@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 091 — complete.** Real-client proposal/scope final review — [`docs/real-client-proposal-scope-packet-final-review-report.md`](docs/real-client-proposal-scope-packet-final-review-report.md). **Next recommended:** Sprint 092 — Real-Client Approval Sign-Off Packet Final Review. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 092 — complete.** Real-client approval/sign-off final review — [`docs/real-client-approval-signoff-packet-final-review-report.md`](docs/real-client-approval-signoff-packet-final-review-report.md). **Next recommended:** Sprint 093 — Real-Client Fork Start Gate Final Review. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 091 — shipped earlier:** Proposal/scope review — [`docs/real-client-proposal-scope-packet-final-review-report.md`](docs/real-client-proposal-scope-packet-final-review-report.md).
 
 **Sprint 090 — shipped earlier:** Intake stack review — [`docs/real-client-engagement-intake-packet-final-review-report.md`](docs/real-client-engagement-intake-packet-final-review-report.md).
 

@@ -2,9 +2,9 @@
 
 Record how the client responded to [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) **before** fork work and implementation.
 
-Related: [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md).
+Related: [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md), [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`gated-work-registry.md`](gated-work-registry.md).
 
-Sprint 071 — workflow; Sprint 091 — aligned with proposal completion §17–§17c. **Not** legal contract, pricing, or fake approval in main.
+Sprint 071 — workflow; Sprint 091 — proposal handoff; Sprint 092 — approval stack final review. **Not** legal contract, pricing, SLA, or fake approval in main.
 
 ---
 
@@ -22,7 +22,92 @@ Sprint 071 — workflow; Sprint 091 — aligned with proposal completion §17–
 
 **Handoff from proposal:** [`client-proposal-scope-summary-template.md` §17c](client-proposal-scope-summary-template.md#17c-handoff-to-approval--sign-off) → this workflow → `CLIENT-SCOPE-APPROVAL.md` in **client fork only**.
 
-**Not launch approval:** Sprint 071 covers **scope approval before fork/implementation** only. Final **launch sign-off** and **go-live decision** belong to [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) (`CLIENT-LAUNCH-SIGNOFF.md`, `CLIENT-GO-LIVE-DECISION.md` in the client fork). **Do not treat scope approval as permission to launch.**
+**Not launch approval:** This workflow covers **scope approval before fork/implementation** only. **Do not treat scope approval as permission to launch.**
+
+### Approval stack role
+
+| Doc | Role |
+| --- | ---- |
+| Proposal/scope | Agreed v1 scope candidate — [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) |
+| **This workflow** | Client **accepts** that scope — `CLIENT-SCOPE-APPROVAL.md` |
+| Fork start gate | Readiness to **create** fork — [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) |
+| Implementation handoff | Build plan **after** fork + dry-run — [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
+| Launch sign-off | **Public go-live** approval — [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) |
+
+### Boundaries
+
+| vs | Rule |
+| -- | ---- |
+| **Proposal/scope** | Proposal describes work; approval **confirms acceptance** — do not rewrite scope here; return to proposal if scope changes |
+| **Implementation handoff** | Approval is not build instructions — handoff after fork dry-run |
+| **Launch sign-off** | `CLIENT-SCOPE-APPROVAL.md` ≠ `CLIENT-LAUNCH-SIGNOFF.md` ≠ `CLIENT-GO-LIVE-DECISION.md` |
+
+```txt
+Same framework quality system.
+Different client visual identity.
+```
+
+### Record types (client fork / private PM only)
+
+| File | When | Proves |
+| ---- | ---- | ------ |
+| `CLIENT-SCOPE-SUMMARY.md` (or equivalent) | Before approval | Proposed v1 scope |
+| **`CLIENT-SCOPE-APPROVAL.md`** | After this workflow | **Scope accepted** — may start fork when gate passes |
+| `CLIENT-LAUNCH-SIGNOFF.md` | After QA/preview | Launch **candidate** approved for public |
+| `CLIENT-GO-LIVE-DECISION.md` | Before deploy | Ready to publish **now** |
+
+---
+
+## 1b. Proposal → approval confirmation
+
+Transfer from proposal [§17c](client-proposal-scope-summary-template.md#17c-handoff-to-approval--sign-off) into §3 sign-off record:
+
+| Confirm in approval | Proposal source |
+| ------------------- | --------------- |
+| Proposal version / date | Scope summary header |
+| Included pages, modules, recipe (internal) | §1e, §3, §5, §6 |
+| Excluded / deferred / gated | §1f, §10, §13, §14, §1g |
+| Assumptions / dependencies | §1c |
+| Missing inputs / Yellow | §1d, §1h |
+| Contact outcome (1 / 2 / 3) | §9 |
+| Content / asset responsibilities | §7–§8 |
+| No-clone / style | §4 |
+
+Client must acknowledge **not-included** items as clearly as included items.
+
+---
+
+## 1c. Gated-work acknowledgment at approval
+
+Per [`gated-work-registry.md`](gated-work-registry.md) — record how each gated signal is handled:
+
+| Gated request | v1 approval treatment |
+| ------------- | ------------------- |
+| | Excluded / Future phase / Separate discovery / Separate scope if authorized |
+
+Approval does **not** add gated work to v1 without explicit revised proposal/scope.
+
+---
+
+## 1d. Contact outcome approval
+
+| Outcome | Client approves | Build implication |
+| ------- | --------------- | ----------------- |
+| **1 — Stub honest** | Preview/limitation OK | Not silent public “form works” |
+| **2 — Alternate path** | Primary phone/email/social/external | May launch when path clear |
+| **3 — Provider required** | Separate provider scope acknowledged | Blocks public launch until fork provider sprint |
+
+AtlasFront main: **501** stub by default — not provider-backed delivery.
+
+---
+
+## 1e. Missing inputs at approval
+
+| Item | Blocks approval? | Yellow OK to proceed? | Deferred to future phase? |
+| ---- | ---------------- | --------------------- | ------------------------- |
+| | | | |
+
+Yellow at scope approval still needs tracking through build/launch if still true.
 
 ---
 
@@ -62,13 +147,17 @@ Record status in the [sign-off record](#3-sign-off-record-template) below.
 - **Approval status:** (from status table §2)
 
 ## Confirmed scope
+- **Approved v1 site goal / primary CTA:**
 - **Approved pages / site structure:** (plain language)
 - **Approved sections / features:**
-- **Approved style direction:**
-- **Approved contact behavior:** (client words)
+- **Approved homepage direction / recipe (internal):** serviceBusiness | studioPortfolio | localBusiness | productBrand | landingPage | personalBrand
+- **Approved style direction / no-clone:** (summary — not logo-swap clone)
+- **Approved contact outcome:** 1 | 2 | 3 — (client words)
 - **Content responsibilities:** (summary)
 - **Asset responsibilities:** (summary)
+- **Assumptions / dependencies acknowledged:** (from proposal §1c)
 - **V1 non-goals acknowledged:** Yes / No — list:
+- **Excluded / deferred / gated acknowledged:** (list — proposal §1f, §1g)
 - **Future-phase requests acknowledged:** (list)
 
 ## Limitations and blockers
@@ -309,7 +398,73 @@ Historical evidence in `docs/client-kickoffs/` is frozen — not a template to c
 
 ---
 
-## 16. Implementation Start Gate
+## 16. Approval complete — ready for fork start gate
+
+Record §3 sign-off when:
+
+| Criterion | Done? |
+| --------- | ----- |
+| Proposal complete per proposal §17 | |
+| Status **Approved to proceed** or **Approved with accepted limitations** | |
+| Included + excluded scope confirmed in sign-off | |
+| Assumptions / dependencies in sign-off | |
+| Contact outcome in sign-off | |
+| Gated work routed in sign-off | |
+| No-clone / style confirmed | |
+| Missing inputs classified (§1e) | |
+| §11 limitations written if “with limitations” | |
+| `CLIENT-SCOPE-APPROVAL.md` in **client fork / private PM** only | |
+
+**Then:** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) Client Fork Start Gate → [`client-fork-procedure.md`](client-fork-procedure.md).
+
+---
+
+## 16b. Stop before fork start gate
+
+Do **not** authorize fork when:
+
+| Condition | Action |
+| --------- | ------ |
+| Proposal not complete | Return to proposal §17 |
+| No scope approval recorded | Complete §3 |
+| Status not approved (§2) | Resolve or return per §8 |
+| Included/excluded unclear | Revise proposal |
+| Contact unresolved | §1d + contact gate |
+| Gated work in v1 without authorization | §1c + proposal |
+| Clone/copy unresolved | Style intake |
+| Filled approval in AtlasFront main | §15 — private only |
+| Pricing/legal/SLA needed first | Outside repo |
+
+---
+
+## 16c. Handoff to fork start gate
+
+Pass to kickoff **Client Fork Start Gate** table + [`client-fork-procedure.md`](client-fork-procedure.md) Pre-Fork Checklist:
+
+| Handoff | Source |
+| ------- | ------ |
+| `CLIENT-SCOPE-APPROVAL.md` | §3 |
+| Approved scope summary reference | Proposal version in sign-off |
+| Contact outcome | §1d |
+| Accepted limitations | §11 |
+| Open change requests | §12 |
+| Fork authorized: Yes | §3 footer |
+
+---
+
+## 16d. Handoff to implementation handoff (later)
+
+**Not** at approval time. After:
+
+```txt
+approval → fork → client-fork-dry-run-checklist (sign-off) → client-implementation-handoff-template
+```
+
+Approval authorizes **fork and build within scope** — not launch, not deploy.
+
+---
+
+## 17. Implementation Start Gate
 
 Implementation in the **client fork** may begin only when:
 
@@ -328,7 +483,7 @@ If any fail → stop; use §2 status table and §8 return rules.
 
 ---
 
-## 17. Stop Conditions
+## 18. Stop Conditions (fork or implement)
 
 **Do not fork or implement** when:
 
@@ -350,14 +505,15 @@ If any fail → stop; use §2 status table and §8 return rules.
 ## Workflow Placement
 
 ```txt
-kickoff + style intake
-  → proposal/scope summary
-  → client approval/sign-off (this doc)
+preflight → kickoff/intake → style direction
+  → proposal/scope (CLIENT-SCOPE-SUMMARY in private area)
+  → approval/sign-off (CLIENT-SCOPE-APPROVAL — this doc)
   → fork start gate → fork → dry-run → implementation handoff → build
+  → … preview → QA → CLIENT-LAUNCH-SIGNOFF → CLIENT-GO-LIVE-DECISION → deploy
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 ---
 
-*Client approval and sign-off workflow version: Sprint 071.*
+*Client approval and sign-off workflow version: Sprint 092. Evidence: [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md).*

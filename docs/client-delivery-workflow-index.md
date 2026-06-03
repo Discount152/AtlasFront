@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 091):** Proposal/scope final review — [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md). Intake (090), preflight (089). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 092):** Approval/sign-off final review — [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md). Proposal (091), intake (090), preflight (089). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -98,8 +98,8 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md) |
-| **Outcome** | Approval status recorded; limitations and change requests logged; sign-off in **client fork** (not AtlasFront main); proceed only if status allows |
+| **Docs** | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) (§16 complete), [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md) |
+| **Outcome** | `CLIENT-SCOPE-APPROVAL.md` in **client fork**; included/excluded/gated/contact/no-clone confirmed; **not** launch approval |
 
 **Not in this stage:** legal contract, pricing, fake approval record, or fork implementation.
 

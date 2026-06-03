@@ -65,7 +65,8 @@ Complete **in AtlasFront main** before creating a client copy:
 | 5 | `pnpm typecheck` passes |
 | 6 | `pnpm build` passes |
 | 7 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) passed (**Ready** or **Ready With Known Limitations**) |
-| 8 | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) completed — **Client Fork Start Gate** + kickoff summary; stop conditions cleared |
+| 8 | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) complete; [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — **`CLIENT-SCOPE-APPROVAL.md`** in client fork (not main) |
+| 8b | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **Client Fork Start Gate** + kickoff summary; stop conditions cleared |
 | 9 | [`client-intake-packet.md`](client-intake-packet.md) reviewed |
 | 10 | Contact delivery expectations clarified — record Outcome **1 / 2 / 3** via [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) (501 stub OK for preview; provider **not** required until Outcome 3 at launch) — [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
 | 11 | Legal copy responsibility clarified (client/legal replaces placeholders) |
