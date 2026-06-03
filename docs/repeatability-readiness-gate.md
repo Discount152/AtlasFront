@@ -109,7 +109,8 @@ This includes:
 | Phase 2 repeatability closure review | Phase 2 docs/workflow layer complete enough to close | **Ready (Phase 2 closed)** | [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Sprint 079 |
 | Phase 3 maintenance systems planning | Post-launch operating model + gated-work registry | **Ready (Phase 3 planning)** | [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`gated-work-registry.md`](gated-work-registry.md) | Sprint 080 |
 | Maintenance request workflow refinement | MNT intake, classify, route, CR boundary | **Ready** | [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), post-launch doc §14–§31 | Sprint 081 |
-| Maintenance sprint template / reporting polish | Plan §27a–§27b; report §12e | **Ready** | [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | Sprint 082 — recommends Sprint 083 known-limitation polish |
+| Maintenance sprint template / reporting polish | Plan §27a–§27b; report §12e | **Ready** | [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | Sprint 082 |
+| Known limitation follow-up tracking | §32 lifecycle; reference-first | **Ready** | [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Sprint 083 — recommends Sprint 084 future-phase polish |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

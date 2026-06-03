@@ -2,7 +2,7 @@
 
 Final **launch approval** and **go-live decision** after QA, preview feedback, and launch blockers are resolved or Yellow-accepted — before public deploy.
 
-Related: [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §32, [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`first-deploy-checklist.md`](first-deploy-checklist.md), [`deployment-runbook.md`](deployment-runbook.md), [`client-launch-signoff-go-live-decision-polish-report.md`](client-launch-signoff-go-live-decision-polish-report.md).
 
 Sprint 076 — **decision layer only**; links to checklists/logs. No deploy, no fake records, no legal/pricing fields.
 
@@ -21,6 +21,8 @@ Sprint 076 — **decision layer only**; links to checklists/logs. No deploy, no 
 - **Do not merge** these records.
 - **Do not** store launch approval inside `CLIENT-SCOPE-APPROVAL.md`.
 - **Scope approval is not permission to launch.**
+
+**After go-live:** Yellow acceptances and open limitations → handoff §9 snapshot, then **§32** known limitation follow-up (MNT/CR/future phase as needed).
 
 AtlasFront `docs/` = blank templates + workflow only. **Filled records stay in the client fork or private client area** — not AtlasFront main.
 

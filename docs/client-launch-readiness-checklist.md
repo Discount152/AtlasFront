@@ -36,7 +36,7 @@ Complete [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) (+ [`c
 | Outcome | Meaning | When |
 | ------- | ------- | ---- |
 | **Green** | Ready to launch publicly | All P0/P1 blockers resolved; Yellow acceptances documented in `CLIENT-LAUNCH-BLOCKERS.md` |
-| **Yellow** | Launch only with **written acceptance** of documented limitations | e.g. no contact delivery yet, gallery placeholders, analytics deferred — see triage workflow §9 |
+| **Yellow** | Launch only with **written acceptance** of documented limitations | e.g. no contact delivery yet, gallery placeholders — triage workflow §9; **after launch** track in post-launch **§32** |
 | **Red** | **Do not launch** | Unresolved P0/P1 launch blocker in fork log |
 
 Record outcome and date in the sign-off section below.

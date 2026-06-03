@@ -2,7 +2,7 @@
 
 Classify, track, resolve, **Yellow-accept**, or defer **QA findings** and **launch blockers** before public launch — without hiding unsafe or incomplete client work.
 
-Related: [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`qa-checklist.md`](qa-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-qa-launch-blocker-triage-workflow-polish-report.md`](client-qa-launch-blocker-triage-workflow-polish-report.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §32 (post-launch known limitation lifecycle), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`qa-checklist.md`](qa-checklist.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`client-qa-launch-blocker-triage-workflow-polish-report.md`](client-qa-launch-blocker-triage-workflow-polish-report.md).
 
 Sprint 075 — **workflow only**; no fake QA findings, launch blockers, pricing, legal terms, or automated QA/blocker tooling.
 
@@ -22,6 +22,7 @@ Sprint 075 — **workflow only**; no fake QA findings, launch blockers, pricing,
 - Not every QA finding blocks launch; not every preview comment is a QA finding.
 - Not every launch blocker is a new feature request.
 - Launch blockers must be **fixed**, **deferred from launch scope**, or **explicitly Yellow-accepted** before public launch.
+- **Yellow-accepted** items copy to post-launch handoff §9 and are tracked after launch per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) **§32** (reference-first; LB/QA refs).
 - **Filled QA/blocker logs live in the client fork** — not AtlasFront main.
 
 **Not:** Commercial contract amendments, repricing, or legal sign-off (outside these docs).

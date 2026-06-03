@@ -259,9 +259,9 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 ## 16. Sprint 081 Recommendation
 
-**Lane B (shipped Sprint 082):** Plan §27a–§27b + expanded §12e — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md).
+**Lane C (shipped Sprint 083):** Known limitation follow-up §32 — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md).
 
-**Default next:** `AtlasFront Sprint 083 — Known Limitation Follow-Up Tracking Polish` (Lane C).
+**Default next:** `AtlasFront Sprint 084 — Future-Phase Request Tracking Polish` (Lane D).
 
 ---
 
@@ -271,4 +271,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–B refined (081–082). Next: Lane C Sprint 083 (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–C refined (081–083). Next: Lane D Sprint 084 (default).*

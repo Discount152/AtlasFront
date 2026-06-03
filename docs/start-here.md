@@ -73,7 +73,7 @@ Workflow polish reference: [`manual-workflow-polish-report.md`](manual-workflow-
 **After go-live** — not a new delivery project; use Phase 3 operating model.
 
 1. [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) — lanes, classification, fork upkeep (planning)
-2. [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — handoff + MNT workflow (§14–§30); plan §27a **before** sprint; report via template §12e **after**
+2. [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — handoff §9 snapshot; **§32** known limitations; MNT §14–§30; plan §27a / report §12e
 3. [`client-change-request-workflow.md`](client-change-request-workflow.md) — if scope changes (not routine tweaks)
 4. [`gated-work-registry.md`](gated-work-registry.md) — what not to auto-start (automation, CMS, provider, etc.)
 
@@ -162,4 +162,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 082 — maintenance sprint plan/reporting polish (Lane B). Behavior unchanged in Core.*
+*Sprint 083 — known limitation follow-up §32 (Lane C). Behavior unchanged in Core.*

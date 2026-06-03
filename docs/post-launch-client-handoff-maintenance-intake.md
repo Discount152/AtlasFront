@@ -2,9 +2,9 @@
 
 After go-live: record **what launched**, what **limitations and future work** remain, and how **ongoing updates** are submitted — without scope drift or fake support contracts.
 
-Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
-Sprint 077 — handoff + intake; Sprint 081 — request workflow (Lane A); Sprint 082 — maintenance sprint plan/reporting (Lane B). No maintenance work, deploy, pricing, legal, or SLA language in these docs.
+Sprint 077 — handoff + intake; Sprint 081 — request workflow; Sprint 082 — maintenance sprint plan/report; Sprint 083 — known limitation follow-up §32. No maintenance work, deploy, pricing, legal, or SLA language in these docs.
 
 ---
 
@@ -46,10 +46,10 @@ Optional per request: `docs/maintenance-requests/MNT-###.md`.
 
 | Label | Meaning |
 | ----- | ------- |
-| **Yellow accepted at launch** | Known limitation **explicitly accepted** as acceptable for public launch (written; often in blocker log + launch sign-off) |
-| **Needs post-launch update** | **Planned follow-up work** after handoff — may fix a Yellow item or be separate improvement |
+| **Yellow accepted at launch** | Known limitation **explicitly accepted** for launch (written; often in `CLIENT-LAUNCH-BLOCKERS.md` + launch sign-off) |
+| **Needs post-launch update** | **Planned follow-up** after handoff — may address a Yellow item or be separate improvement |
 
-A Yellow item **may** also generate a maintenance request (`MNT-###`), but the labels are **not identical**.
+These labels are **not identical**. Full lifecycle (statuses, routing to MNT/CR/future phase, closeout): **§32 Known Limitation Follow-Up Tracking**.
 
 ---
 
@@ -202,17 +202,19 @@ Record: differences from starter; brand visible; key copy/asset/section choices;
 
 ---
 
-## 9. Known Limitations At Launch
+## 9. Known Limitations At Launch (snapshot)
 
-Classify each:
+**One-time launch snapshot** in `CLIENT-POST-LAUNCH-HANDOFF.md` — copy rows from launch sign-off / blocker log. **After launch**, track and route items in **§32** (not only this table).
+
+Classify each row at handoff:
 
 ```txt
 Yellow accepted at launch | Post-launch follow-up needed | Future phase | Not included | Resolved before launch
 ```
 
-Fields: limitation, why it launched, who accepted, follow-up owner, target date if known, visitor impact.
+Minimum snapshot fields: limitation, why it launched, who accepted, follow-up owner, visitor impact. Use **reference-first** IDs (handoff row, LB/QA ref) — no required `KL-###` format in Sprint 083.
 
-Examples: temp favicon, partial gallery, pending OG, Outcome 2 contact path, deferred polish, client/external legal review later — **no legal contract language**.
+Examples: temp favicon, partial gallery, pending OG, Outcome 2 contact path — **no legal contract language**.
 
 ---
 
@@ -447,27 +449,15 @@ Do **not** imply CMS/ecommerce/provider exists because the site is live.
 
 ## 24. Yellow Acceptance Follow-Up
 
-A **Yellow at launch** item may become:
+**Canonical lifecycle:** **§32 Known Limitation Follow-Up Tracking** — routing, statuses, MNT/CR/future phase, closeout.
 
-| Outcome | Action |
-| ------- | ------ |
-| Normal maintenance MNT | Planned fix in fork |
-| Future-phase row | Handoff §10 |
-| Known limitation (unchanged) | Document if client defers |
-| Rejected / not included | Client chooses not to address |
-
-Capture in MNT when relevant:
-
-- Original Yellow description,
-- Launch record reference (`CLIENT-LAUNCH-SIGNOFF.md` / blocker log),
-- Follow-up decision and owner,
-- Target maintenance sprint if known.
-
-Closing a Yellow item should update handoff §9 and optionally QA log.
+Yellow items from launch are copied into the handoff §9 snapshot, then managed in the §32 register after go-live.
 
 ---
 
 ## 25. Bug / Regression Handling
+
+A **bug or regression** may create a **known limitation**, go directly to **urgent `MNT-###`**, or behave like a **launch/blocker-style** issue by impact — **not every bug was Yellow-accepted at launch**. Do not mash Yellow, blocker, bug, and MNT language; use §32 when the item becomes a tracked limitation.
 
 For **Bug/regression report** type, record:
 
@@ -549,8 +539,12 @@ Copy into the **client fork** (or private PM) **before** the maintenance sprint.
 - **Affected pages/routes/modules:**
 - **Expected files/areas:** (content, config, public assets, components)
 - **Required client inputs:** (copy, assets, approvals — or “pending: …”)
-- **Known limitations affected:** (Yellow / handoff §9 references)
-- **Future-phase items affected:** (handoff §10 — log only; not in scope unless CR)
+- **Known limitations addressed this sprint:** (§32 refs — resolved / in progress)
+- **Known limitations still open after sprint:** (§32 refs)
+- **Yellow acceptances being followed up:** (handoff §9 / LB ref)
+- **Client input needed for limitations:** (pending list)
+- **Future-phase conversion (if any):** (handoff §10 row — not in scope unless CR)
+- **Related limitation → MNT links:** (MNT-### per §32)
 - **Verification plan:** lint / typecheck / build + manual route/content checks (§12e)
 - **Commit/push expectation:** fork commits; push when client/process allows
 - **Report-back expectation:** §12e after sprint (maintenance-only path if small scope)
@@ -653,12 +647,162 @@ Never commit filled client post-launch or maintenance details to AtlasFront main
 
 ---
 
+## 32. Known Limitation Follow-Up Tracking
+
+**Canonical lifecycle** for limitations after launch. **Snapshot at launch:** handoff §9. **Maintenance work:** §14–§30. **No `KL-###` required** — use reference-first tracking (handoff row, LB/QA ref, `MNT-###`, `CR-###`, handoff §10 row, framework candidate note).
+
+### Purpose — known limitation
+
+A **known limitation** is a documented issue, incomplete item, accepted gap, deferred improvement, or client-visible constraint **known at launch or discovered after launch**.
+
+It is **not** automatically: a bug, launch blocker, change request, emergency, future phase, support obligation, priced estimate, or legal/SLA commitment.
+
+### Yellow acceptance
+
+**Yellow accepted at launch** means:
+
+- the limitation was known,
+- it was **explicitly accepted** for launch or continued operation,
+- it is documented (sign-off + blocker log),
+- follow-up risk is understood,
+- it may still need tracking after launch.
+
+```txt
+Yellow accepted at launch ≠ resolved.
+Yellow accepted at launch ≠ ignored forever.
+Yellow accepted at launch ≠ automatically urgent.
+Yellow may → tracked limitation, MNT-###, future-phase row, or accepted-as-is.
+```
+
+### Vs launch blocker
+
+| Concept | Meaning |
+| ------- | ------- |
+| **Launch blocker** | Blocks launch unless fixed or **Yellow-accepted** — [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md) |
+| **Known limitation** | Documented **after** a launch decision; may remain open post-launch |
+
+A blocker becomes a tracked limitation when **Yellow-accepted**. A limitation can **become blocking again** if context changes (e.g. contact path breaks).
+
+### Vs bug / regression
+
+See §25. Bugs may spawn urgent MNT or a new limitation row — not every bug was Yellow at launch.
+
+### Known limitation register (client fork)
+
+Maintain in `CLIENT-POST-LAUNCH-HANDOFF.md` (§9 table) and/or a living **§32 register** section in the fork. **Not** in AtlasFront main.
+
+```markdown
+| Ref | Source record | Description | Page/route/module | Category | Status | Owner | Client input? | Visitor impact | Launch/post-launch impact | Related MNT | Related CR | Future-phase ref | Framework candidate | Decision | Target follow-up | Closed date |
+| --- | ------------- | ----------- | ----------------- | -------- | ------ | ----- | ------------- | --------------- | ------------------------- | ----------- | ---------- | ---------------- | ------------------- | -------- | ---------------- | ----------- |
+```
+
+**Ref examples:** Handoff §9 row 2 · LB-003 · QA-2024-06-01-contact · (no new KL-### unless later proven necessary)
+
+No pricing, legal contract, SLA, or response-time columns.
+
+### Categories and routing
+
+| Category | Typical route |
+| -------- | ------------- |
+| Content limitation | MNT or accepted-as-is |
+| Asset/visual limitation | MNT; client assets |
+| Contact limitation | MNT if same outcome; **CR** if outcome changes |
+| Gallery/media limitation | MNT / future phase (lightbox/CMS) |
+| Technical/route limitation | MNT urgent or normal |
+| Accessibility/usability limitation | MNT; urgent if primary flow |
+| No-clone/brand identity limitation | MNT / style clarification |
+| Provider/service limitation | Future phase / discovery / **CR** |
+| Future-phase limitation | Handoff §10 — not current scope |
+| Framework/Core candidate | Backlog only — not silent Core |
+| Not included / accepted as-is | Close with reason |
+
+### Statuses — what happens next
+
+| Status | Next action |
+| ------ | ----------- |
+| **Known / accepted** | Track; decide follow-up priority |
+| **Client input needed** | List owner; block MNT until input or explicit pending plan |
+| **Converted to MNT** | Open `MNT-###`; link ref |
+| **In maintenance sprint** | Plan §27a; report §12e |
+| **Resolved** | Verify; update §9/§32; optional QA note |
+| **Deferred to future phase** | Handoff §10 row |
+| **Converted to CR** | [`client-change-request-workflow.md`](client-change-request-workflow.md) |
+| **Accepted as-is** | Close when no further follow-up planned |
+| **Rejected / not an issue** | Document reason |
+| **Blocked** | Resolve blocker (access, gate, discovery) |
+| **Closed** | Archive |
+
+### Follow-up priority (not SLA)
+
+| Priority | Meaning |
+| -------- | ------- |
+| Follow up before next public update | High visibility |
+| Follow up in next maintenance sprint | Normal queue |
+| Track as known limitation | Monitor only |
+| Defer to future phase | Not current work |
+| Accepted as-is | No planned work |
+| Closed | Done |
+
+Urgent public impact → use maintenance **Urgent live fix** (§19) via `MNT-###`, not a separate SLA.
+
+### → MNT-### (when)
+
+Convert when: work is planned; routine maintenance scope; area known; client input available or tracked; verification definable.
+
+**Do not** convert when: accepted-as-is; future phase; scope change (**CR**); needs discovery; gated platform without CR; too vague to plan.
+
+### → CR (when)
+
+When fixing would: add page/route/module; change contact outcome; add provider/CMS/admin/ecommerce/booking/portal; change visual direction or site goal; require Core in main; promote future-phase item to current work.
+
+### → Future phase (when)
+
+e.g. lightbox, CMS, ecommerce, booking, provider contact, major pages, motion, client self-editing — log handoff §10; not approved now.
+
+### Client input and owners
+
+**Client input examples:** missing photo, hours, phone/email, copy approval, external legal review of placeholders, logo, provider decision.
+
+| Owner label | Note |
+| ----------- | ---- |
+| Client | Supplies copy/assets/approval |
+| Developer/build side | Implementation |
+| External provider | DNS, email vendor, etc. |
+| Future discovery | Not ready to plan |
+| Not assigned | Triage first |
+
+Owner = workflow tracking — **not** legal obligation or SLA.
+
+### Closeout — when to close
+
+**Close** when: resolved and verified; MNT completed; CR owns remainder; deferred to future phase and recorded; accepted-as-is with no planned follow-up; rejected with reason.
+
+**Do not close** when: client input missing; verification missing; owner unclear; public impact undocumented; gated work undecided.
+
+### Stop conditions (limitations)
+
+Pause before advancing a limitation when: pricing/legal/SLA outside docs; gated provider/CMS/ecommerce/booking without authorization; credentials/assets missing; Core change without framework sprint; item is scope change; too vague; private data would land in AtlasFront main.
+
+### Doc ownership (avoid duplication)
+
+| Surface | Owns |
+| ------- | ---- |
+| Handoff §9 | Launch snapshot |
+| **§32** | Post-launch lifecycle |
+| §14–§30 | `MNT-###` workflow |
+| Change request doc | Scope changes |
+| Handoff §10 | Future-phase table |
+| §27a / §12e | Sprint plan and report |
+
+---
+
 ## 31. Phase 3 Workflow Placement
 
 ```txt
 Phase 2 (closed): intake → … → launch → deploy → handoff
 Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
   → CLIENT-MAINTENANCE-REQUESTS.md / MNT-### (ongoing)
+  → §32 known limitation register (ongoing)
   → classify → plan (§27a) → maintenance sprint OR → CR OR → future phase
   → report via implementation sprint template §12e
 ```
@@ -669,7 +813,7 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Pre-launch canonical path (steps 1–12) |
 | This doc | Post-launch handoff + **maintenance request workflow** |
 
-**Lane B (Sprint 082):** maintenance sprint plan §27a–§27b + expanded report §12e — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md). **Default next:** Sprint 083 known-limitation follow-up polish.
+**Lane C (Sprint 083):** known limitation follow-up §32 — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md). **Default next:** Sprint 084 future-phase tracking polish.
 
 ---
 
@@ -687,4 +831,4 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 ---
 
-*Post-launch handoff and maintenance intake version: Sprint 082 — maintenance sprint plan §27a–§27b + reporting handoff §28.*
+*Post-launch handoff and maintenance intake version: Sprint 083 — §32 known limitation follow-up tracking (reference-first; no KL-###).*
