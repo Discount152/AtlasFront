@@ -26,7 +26,7 @@ Sprint 072 — **workflow only**; no pricing, legal terms, automation, or fake c
 
 **Not:** Commercial contract amendments or repricing (outside these docs).
 
-**After launch:** Routine updates use **`CLIENT-MAINTENANCE-REQUESTS.md`** / **`MNT-###`** per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §14–§30 (classify §17; CR boundary §21). Scope-changing asks → **this** workflow (`CR-###`). When converting: set MNT status **Converted to change request** and link **CR-###**.
+**After launch:** Routine updates use **`MNT-###`** per post-launch §14–§30. **Known limitations** that need scope change → **this** workflow (`CR-###`) per post-launch **§32** (not silent MNT). When converting: MNT **Converted to change request** + **CR-###**; update §32 register status.
 
 ---
 

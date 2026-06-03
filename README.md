@@ -13,9 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 082 — complete.** Maintenance sprint plan/reporting polish (Lane B) — [`docs/maintenance-sprint-template-reporting-polish-report.md`](docs/maintenance-sprint-template-reporting-polish-report.md); plan §27a–§27b and report §12e in existing docs. **Next recommended:** Sprint 083 — Known Limitation Follow-Up Tracking Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 083 — complete.** Known limitation follow-up tracking (Lane C) — [`docs/known-limitation-follow-up-tracking-polish-report.md`](docs/known-limitation-follow-up-tracking-polish-report.md); canonical lifecycle in post-launch **§32** (reference-first; no KL-###). **Next recommended:** Sprint 084 — Future-Phase Request Tracking Polish. Entry: [`docs/start-here.md`](docs/start-here.md).
 
-**Sprint 081 — shipped earlier:** Maintenance request workflow — [`docs/maintenance-request-workflow-refinement-report.md`](docs/maintenance-request-workflow-refinement-report.md).
+**Sprint 082 — shipped earlier:** Maintenance sprint plan/reporting — [`docs/maintenance-sprint-template-reporting-polish-report.md`](docs/maintenance-sprint-template-reporting-polish-report.md).
 
 **Sprint 080 — shipped earlier:** Phase 3 planning + [`docs/gated-work-registry.md`](docs/gated-work-registry.md).
 

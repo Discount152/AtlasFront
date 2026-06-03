@@ -246,7 +246,7 @@ Per [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff
 
 ## 12e. Maintenance Sprint Report (post-launch maintenance sprints only)
 
-Per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §27–§28 (plan §27a **before** work; this section **after** work).
+Per [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §27–§28, **§32** (plan §27a **before** work; this section **after** work).
 
 ### Maintenance-only report path
 
@@ -289,11 +289,17 @@ You do **not** need to paste every launch-era section (§7–§12d, §13–§17)
 - **Metadata/SEO touched?** Yes / No
 - **Assets/images touched?** Yes / No
 
-### Known limitations / Yellow
+### Known limitations / Yellow (§32)
 
-| Limitation | Launch ref | Resolved? | Still open? | → Future phase? |
-| ---------- | ---------- | --------- | ----------- | --------------- |
-| | | | | |
+Align with post-launch **§32** register. Use **reference-first** refs (handoff row, LB/QA) — not required `KL-###`.
+
+| Ref | Description | Status after sprint | Resolved? | Still open? | → MNT | → CR | → Future phase | Accepted as-is | Client input pending |
+| --- | ------------- | ------------------- | --------- | ----------- | ----- | ---- | -------------- | -------------- | ---------------------- |
+| | | | | | | | | | |
+
+**Summary counts (optional):** Resolved __ | Still open __ | Converted to MNT __ | Converted to CR __ | Deferred to future phase __ | Accepted as-is __
+
+**Yellow follow-up:** List Yellow items addressed or still open; link launch sign-off / LB log.
 
 ### Client input
 
@@ -581,4 +587,4 @@ handoff → implementation sprint(s) → this report → … → launch → post
 
 ---
 
-*Client implementation sprint report template version: Sprint 082 (§12e maintenance sprint report expanded).*
+*Client implementation sprint report template version: Sprint 083 (§12e known limitation / Yellow reporting aligned to §32).*

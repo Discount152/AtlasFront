@@ -114,6 +114,7 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`gated-work-registry.md`](gated-work-registry.md) | Canonical gated-work / guardrails (replaces prompt boilerplate) |
 | [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md) | Sprint 081 Lane A evidence |
 | [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | Sprint 082 Lane B evidence |
+| [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Sprint 083 Lane C evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |
