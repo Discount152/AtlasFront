@@ -393,7 +393,7 @@ Copy from kickoff summary + [`client-intake-packet.md`](client-intake-packet.md)
 | Launch constraints | Launch / Deployment |
 | Missing inputs / Yellow assumptions | Kickoff summary blockers |
 
-Then run style intake if not complete → proposal → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) → fork start gate.
+Then run style intake if not complete → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) (§1b–1h, complete per §17) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) → fork start gate.
 
 ---
 

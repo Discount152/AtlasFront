@@ -2,9 +2,9 @@
 
 Record how the client responded to [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) **before** fork work and implementation.
 
-Related: [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md).
+Related: [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md).
 
-Sprint 071 — **workflow only**; not legal contract, not pricing, not a fake approval.
+Sprint 071 — workflow; Sprint 091 — aligned with proposal completion §17–§17c. **Not** legal contract, pricing, or fake approval in main.
 
 ---
 
@@ -18,7 +18,9 @@ Sprint 071 — **workflow only**; not legal contract, not pricing, not a fake ap
 
 **Developer use:** Permission to proceed **only within** the approved scope; everything else needs revision, re-approval, or a separate phase.
 
-**When:** After the client has reviewed the proposal/scope summary; **before** Client Fork Start Gate and [`client-fork-procedure.md`](client-fork-procedure.md).
+**When:** After proposal is **complete for approval** per [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md#17-proposal-complete--ready-for-approval) and client has reviewed sections 2–16; **before** Client Fork Start Gate and [`client-fork-procedure.md`](client-fork-procedure.md).
+
+**Handoff from proposal:** [`client-proposal-scope-summary-template.md` §17c](client-proposal-scope-summary-template.md#17c-handoff-to-approval--sign-off) → this workflow → `CLIENT-SCOPE-APPROVAL.md` in **client fork only**.
 
 **Not launch approval:** Sprint 071 covers **scope approval before fork/implementation** only. Final **launch sign-off** and **go-live decision** belong to [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md) (`CLIENT-LAUNCH-SIGNOFF.md`, `CLIENT-GO-LIVE-DECISION.md` in the client fork). **Do not treat scope approval as permission to launch.**
 

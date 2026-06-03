@@ -2,9 +2,9 @@
 
 Turn completed **business intake** + **style direction** into a **client-facing scope summary** the client can read and approve **before** fork work and implementation.
 
-Related: [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).
+Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`gated-work-registry.md`](gated-work-registry.md), [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md).
 
-Sprint 070 — **template only**; not a contract, not pricing, not a fake proposal.
+Sprint 070 — template; Sprint 091 — proposal/scope stack final review. **Template only** in AtlasFront main — not a contract, not pricing, not a fake proposal.
 
 ---
 
@@ -20,7 +20,139 @@ Sprint 070 — **template only**; not a contract, not pricing, not a fake propos
 
 **When to use:** After intake is **complete for proposal** per [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md#intake-complete--ready-for-proposalscope) and [`client-style-direction-intake.md`](client-style-direction-intake.md) (when style matters); **before** Client Fork Start Gate and [`client-fork-procedure.md`](client-fork-procedure.md). Handoff fields: kickoff [Handoff to proposal / scope](real-client-kickoff-packet.md#handoff-to-proposal--scope).
 
-**This is not:** A legal contract, statement of work with pricing, or guarantee of launch date without blockers resolved.
+**This is not:** A legal contract, statement of work with pricing, SLA, or guarantee of launch date without blockers resolved.
+
+### Proposal stack role
+
+| Doc | Role |
+| --- | ---- |
+| Preflight + kickoff + intake | Raw discovery — [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md) |
+| Style direction | Look, tone, no-clone — [`client-style-direction-intake.md`](client-style-direction-intake.md) |
+| **This template** | **Agreed v1 scope** — included / not-included / assumptions |
+| Approval / sign-off | Client accepts scope — [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) |
+| Implementation handoff | Build plan **after** fork + dry-run — [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
+
+**Filled** scope summaries and `CLIENT-SCOPE-APPROVAL.md` → **private workspace / client fork only** — not AtlasFront main.
+
+### Boundaries
+
+| vs | Rule |
+| -- | ---- |
+| **Intake** | Intake supplies discovery; this doc **agrees** v1 scope |
+| **Approval** | Proposal describes work; approval confirms client accepted it |
+| **Implementation handoff** | Not the build plan — handoff after approved scope + fork readiness |
+| **Fork** | Fork follows approval + start gate — not when drafting proposal |
+
+```txt
+Same framework quality system.
+Different client visual identity.
+```
+
+---
+
+## 1b. Intake → proposal handoff
+
+Copy from kickoff [Handoff to proposal / scope](real-client-kickoff-packet.md#handoff-to-proposal--scope) and intake tables:
+
+| Source | Into proposal sections |
+| ------ | ---------------------- |
+| Business goal, CTA, audience | §2 Project Overview |
+| Pages / modules (discovery) | §3, §5, §6 appendix |
+| Style / no-clone | §4 |
+| Content / asset ownership | §7, §8 |
+| Contact outcome | §9 |
+| Gated-work flags | §10, §13, §14 |
+| Non-goals from kickoff | §13 |
+| Missing inputs | §1c below |
+
+---
+
+## 1c. Assumptions and dependencies
+
+Record plain-language assumptions (not legal contract terms):
+
+| Assumption | Owner / dependency |
+| ---------- | ------------------ |
+| Client provides logo and brand assets by agreed date | Client |
+| Client approves final copy before public launch | Client |
+| Contact Outcome 2 — phone/email/social is primary path | Client accepts limitation |
+| No provider-backed form email unless Outcome 3 separately scoped | AtlasFront main = 501 stub |
+| Placeholder/Yellow assets allowed only if written in §1d | Mutual |
+| Privacy/terms supplied or reviewed by client/legal — not authored by AtlasFront | Client / counsel |
+| Domain, DNS, hosting accounts client-owned unless agreed | Client |
+| Private workspace / fork location available | Developer |
+| Recipe adoption is **manual** in client fork | Developer |
+
+---
+
+## 1d. Missing inputs and open questions
+
+| Missing item | Blocks proposal? | Yellow assumption OK? | Resolve before approval? | Future phase? |
+| ------------ | ---------------- | --------------------- | ------------------------ | ------------- |
+| | Yes / No | Yes / No | Yes / No | Yes / No |
+| | | | | |
+
+**Examples:** missing copy, logo, gallery images, unclear contact path, unresolved gated-work expectation, unclear service list, style direction incomplete.
+
+---
+
+## 1e. Included v1 scope (summary checklist)
+
+Use §3–§6 for detail. Minimum **included** list:
+
+| Included | Detail |
+| -------- | ------ |
+| Primary recipe (internal appendix) | |
+| Pages/routes in v1 | |
+| Feature modules in v1 | services, gallery, faq, testimonials, team, contact |
+| Content responsibilities | §7 |
+| Asset responsibilities | §8 |
+| Contact outcome (1 / 2 / 3) | §9 |
+| Preview vs launch expectations | §11–§12 |
+| High-level verification | lint/typecheck/build in fork; launch checklist before go-live |
+
+---
+
+## 1f. Not-included / excluded / deferred
+
+| Item | Classification |
+| ---- | -------------- |
+| | **Not in v1** / **Future phase** / **Separate discovery** / **Gated — see registry** |
+
+**Not included ≠ bad idea** — means not part of **this approved** v1 scope. See §10, §13, §14.
+
+---
+
+## 1g. Gated-work routing
+
+If intake flagged gated work, route per [`gated-work-registry.md`](gated-work-registry.md):
+
+| Signal | Typical v1 proposal treatment |
+| ------ | ----------------------------- |
+| Provider form email | Outcome 3 + separate scope — or exclude from v1 |
+| CMS / admin | Future phase or separate discovery |
+| Ecommerce / payments | Future phase or V1 reconciliation doc (private) |
+| Booking / portal | Future phase |
+| Automation / builder / CLI / extraction | Excluded / gated |
+| Road Repave | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — not routine |
+
+Gated signal does not always end the project — it must be **visible** in §10, §13, §14.
+
+---
+
+## 1h. Yellow assumptions (known limitations at scope time)
+
+Track honest limitations **accepted at approval** — not resolved by approval alone:
+
+| Yellow assumption | Preview OK? | Launch OK if still true? | Owner to clear |
+| ----------------- | ----------- | ------------------------ | -------------- |
+| Alternate contact path (Outcome 2) | | | |
+| Partial gallery | | | |
+| Temporary favicon / OG | | | |
+| Pending client legal copy | | | |
+| Other: | | | |
+
+Post-launch tracking: post-launch doc §32 pattern — do not duplicate full §33 here.
 
 ---
 
@@ -305,7 +437,7 @@ These may be possible **later** as a separate phase — not “never.”
 | Request | When | Notes |
 | ------- | ---- | ----- |
 | | Future phase | |
-| | Needs discovery / estimate | |
+| | Needs separate discovery (no pricing in this doc) | |
 | | After v1 launch | |
 | | Depends on provider choice | |
 
@@ -347,7 +479,67 @@ The build team will:
 
 ---
 
-## 17. Approval / Sign-Off Meaning
+## 17. Proposal complete — ready for approval
+
+Complete sections **2–16**, **1b–1h**, and appendix §6 before opening approval. Minimum:
+
+| Criterion | Done? |
+| --------- | ----- |
+| v1 site goal and primary CTA clear | |
+| Included pages/modules listed (§3, §5, §6) | |
+| Excluded / deferred / gated work listed (§10, §13, §14, §1f) | |
+| Contact outcome decided (§9) | |
+| Content and asset responsibilities clear (§7–§8) | |
+| No-clone / style summarized (§4) | |
+| Assumptions and dependencies listed (§1c) | |
+| Missing inputs resolved or flagged (§1d) | |
+| Yellow assumptions explicit if any (§1h) | |
+
+**Then:** [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — not fork until approved.
+
+---
+
+## 17b. Stop before approval
+
+Do **not** request scope approval until:
+
+| Condition | Action |
+| --------- | ------ |
+| v1 goal unclear | Return to kickoff |
+| Included/excluded scope unclear | Revise §1e–§1f, §3–§5 |
+| Contact expectation unresolved | §9 + contact gate |
+| Gated work in v1 without explicit authorization | Re-scope §10 |
+| Clone/copy of another site unresolved | Revise §4 |
+| Private record placement not confirmed | Preflight / private workspace |
+| Missing inputs make scope unreliable | §1d — block or Yellow |
+| Pricing/legal/SLA required before work | Business process outside this repo |
+| Filled proposal in AtlasFront main | Use private workspace only |
+
+---
+
+## 17c. Handoff to approval / sign-off
+
+Transfer to [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) sign-off record (`CLIENT-SCOPE-APPROVAL.md` in **client fork**):
+
+| Handoff field | Proposal source |
+| ------------- | --------------- |
+| Proposal version / date | This document header |
+| Included scope | §1e, §3, §5 |
+| Not-included / deferred | §1f, §13, §14 |
+| Assumptions | §1c |
+| Dependencies | §1c |
+| Contact outcome | §9 appendix |
+| Gated-work decisions | §1g, §10 |
+| Content / asset responsibilities | §7–§8 |
+| No-clone / style summary | §4 |
+| Missing inputs / Yellow | §1d, §1h |
+| Launch blockers (if known) | §12 |
+
+Statuses: **Approved to proceed**, **Approved with accepted limitations**, or route per approval workflow §2.
+
+---
+
+## 18. Approval / Sign-Off Meaning
 
 **After the client reviews this summary**, record the outcome per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md). **After approval**, post-approval edits use [`client-change-request-workflow.md`](client-change-request-workflow.md) (status, limitations, change requests, sign-off record in the **client fork** — not AtlasFront main).
 
@@ -383,9 +575,9 @@ If scope changes materially after approval, **update this summary** and re-appro
 
 ---
 
-## 18. Internal Implementation Summary (Developer Only)
+## 19. Internal Implementation Summary (Developer Only)
 
-After client approval, copy into kickoff notes and [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md):
+**After client approval and fork dry-run** — not at proposal draft. Copy into [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md):
 
 ```markdown
 ## Scope approved — internal summary
@@ -415,9 +607,9 @@ After client approval, copy into kickoff notes and [`client-implementation-hando
 
 ---
 
-## 19. Stop Conditions
+## 20. Stop Conditions (before client fork)
 
-**Do not start the client fork** until:
+**Do not start the client fork** until proposal **approved** per §17c and:
 
 | Condition | Action |
 | --------- | ------ |
@@ -436,23 +628,21 @@ After client approval, copy into kickoff notes and [`client-implementation-hando
 
 ## Fillable Client Document (Copy For Delivery)
 
-Save as `CLIENT-SCOPE-SUMMARY.md` in client notes or send as PDF/email body derived from sections 2–17 (omit §6, §18).
+Save as `CLIENT-SCOPE-SUMMARY.md` in **private client workspace / fork** — send client sections 2–16 (omit developer §1b–1h appendix detail if simplifying; always omit §19).
 
 ---
 
 ## Workflow Placement
 
 ```txt
-real-client-kickoff-packet (business goals)
-  → client-style-direction-intake
+engagement preflight → kickoff + intake → style direction
   → client-proposal-scope-summary-template (this doc)
-  → client-approval-signoff-workflow (record status + sign-off)
-  → Client Fork Start Gate
-  → client-fork-procedure → dry-run → implementation handoff
+  → client-approval-signoff-workflow (CLIENT-SCOPE-APPROVAL in fork)
+  → Client Fork Start Gate → fork → dry-run → implementation handoff → build
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 ---
 
-*Client proposal / scope summary template version: Sprint 070.*
+*Client proposal / scope summary template version: Sprint 091. Evidence: [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md).*

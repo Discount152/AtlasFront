@@ -96,7 +96,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) | Sprint 068 evidence |
 | [`client-style-direction-intake.md`](client-style-direction-intake.md) | Client-facing style/design questionnaire + developer translation |
 | [`client-style-direction-intake-polish-report.md`](client-style-direction-intake-polish-report.md) | Sprint 069 evidence |
-| [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Client-facing v1 scope + approval |
+| [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Client-facing v1 scope (after intake) |
+| [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md) | Sprint 091 evidence |
 | [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md) | Sprint 070 evidence |
 | [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) | Post-scope approval statuses, sign-off, change requests |
 | [`client-approval-signoff-workflow-polish-report.md`](client-approval-signoff-workflow-polish-report.md) | Sprint 071 evidence |
