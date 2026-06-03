@@ -27,7 +27,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md). Post-launch entry: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
-- **Real client workflow** documented **end-to-end** (Sprints 066–077): intake → style direction → proposal/scope → scope approval → fork start gate → dry-run → implementation handoff → sprint report → preview feedback → QA/blocker triage → launch readiness → launch sign-off → go-live decision → deploy → post-launch handoff → maintenance/update intake. Canonical ordered path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md)
+- **Real client workflow** documented **end-to-end** (066–077 polish + 087–096 Lane G reviews + Sprint 096 whole-system polish): readiness → **preflight** → intake → style → proposal → approval → fork start → dry-run → implementation handoff → sprint report → preview → QA → launch → sign-off → deploy → post-launch → maintenance → known limitations → future-phase → fork upkeep → framework candidates. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — evidence: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md)
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -66,7 +66,7 @@ Key entry docs (the index links the rest in order):
 3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — scope review + approval record
 4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — **canonical** stage map + stop/continue table (fork → implementation → preview → QA → launch sign-off → go-live → deploy → post-launch → maintenance)
 
-Workflow polish reference: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md).
+Workflow polish references: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) (059); [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) (096 whole-system).
 
 **Do not** default to HI Seas unless explicitly reauthorized.
 
