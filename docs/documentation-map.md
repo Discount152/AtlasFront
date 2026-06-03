@@ -98,6 +98,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-change-request-workflow-polish-report.md`](client-change-request-workflow-polish-report.md) | Sprint 072 evidence |
 | [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) | Per-sprint report after client implementation work |
 | [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md) | Sprint 073 evidence |
+| [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) | Post-preview feedback collection, classification, routing |
+| [`client-preview-feedback-workflow-polish-report.md`](client-preview-feedback-workflow-polish-report.md) | Sprint 074 evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |

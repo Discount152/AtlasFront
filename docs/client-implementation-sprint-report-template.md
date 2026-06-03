@@ -2,7 +2,7 @@
 
 Fill **after each client-specific implementation sprint** in the **client fork** — so the next sprint (human, planning, or engineering) can continue without guessing.
 
-Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 Sprint 073 — **blank template only**; no fake sprint report, no automated reporting.
 
@@ -197,6 +197,20 @@ Per [`client-change-request-workflow.md`](client-change-request-workflow.md):
 
 ---
 
+## 12b. Preview Feedback Status
+
+Per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md):
+
+| PF ID | Summary | Classification | Status this sprint |
+| ----- | ------- | -------------- | ------------------ |
+| | | | New / Accepted / QA / CR / Blocker / Deferred / Rejected / Resolved |
+
+**Counts:** New __ | Accepted into sprint __ | → CR __ | → QA __ | → Launch blocker __ | Deferred __ | Rejected __ | Resolved __
+
+**Preview round:** Date/version __ | Feedback logged before next sprint? Yes / No
+
+---
+
 ## 13. Preview Limitations / Launch Blockers
 
 | Type | Description | Owner | Client input? | Blocks further impl? |
@@ -278,6 +292,7 @@ Confirm for this sprint:
 - [ ] Work stayed inside approved v1 scope  
 - [ ] No silent CMS/store/admin/booking/provider in Core  
 - [ ] No unlogged change requests  
+- [ ] Preview feedback from last round logged and routed  
 - [ ] No AtlasFront main edits for client work  
 - [ ] No real client private data committed to AtlasFront main  
 - [ ] Future-only items not implemented without authorization  
@@ -325,6 +340,7 @@ Use [`sprint-decision-checklist.md`](sprint-decision-checklist.md) before Core w
 | --------- | ------ |
 | Unresolved scope change | [`client-change-request-workflow.md`](client-change-request-workflow.md) |
 | Unlogged change request | Log first |
+| Unlogged preview feedback | [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) |
 | Contact → Outcome 3 without plan | Contact gate |
 | CMS/store/booking without authorization | Re-scope |
 | High no-clone risk near launch | Visual + asset plan |
@@ -375,6 +391,9 @@ Use sections 3–20 above. Title format:
 ## 10. Change Request Status
 (paste §12)
 
+## 10b. Preview Feedback Status
+(paste §12b)
+
 ## 11. Preview Limitations / Launch Blockers
 (paste §13)
 
@@ -408,11 +427,11 @@ Use sections 3–20 above. Title format:
 ## Workflow Placement
 
 ```txt
-handoff → implementation sprint(s) → this report → next sprint decision
+handoff → implementation sprint(s) → this report → local preview → preview feedback → next sprint decision
 ```
 
 **Master map:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 ---
 
-*Client implementation sprint report template version: Sprint 073.*
+*Client implementation sprint report template version: Sprint 074 (§12b preview feedback).*

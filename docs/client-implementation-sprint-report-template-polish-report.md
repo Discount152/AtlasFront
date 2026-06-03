@@ -59,10 +59,10 @@ Blank template in AtlasFront; `docs/sprint-reports/SPRINT-###.md` in client fork
 
 ## Recommended Sprint 074
 
-**Path B (default):** `AtlasFront Sprint 074 — Client Preview Feedback Workflow Polish`
+**Delivered Sprint 074:** [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md).
 
-Collect/classify client preview feedback → change requests → QA → launch blockers. Docs-only.
+**Next (default):** Sprint 075 — Client QA And Launch Blocker Triage Workflow Polish.
 
 ---
 
-*Sprint 073 complete.*
+*Sprint 073 complete. Preview feedback workflow: Sprint 074.*

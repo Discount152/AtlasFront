@@ -42,6 +42,7 @@ Make clear:
 | 6 | Assets / visual | — | [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md); visual QA if tokens changed |
 | 7 | Contact decision | Outcome 3 without provider | Outcome documented ([`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md)) |
 | 8 | Local preview | Build fails / wrong repo | [`local-preview-checklist.md`](local-preview-checklist.md) pass |
+| 8b | Preview feedback | Feedback not logged/classified | [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md) — route to fix / CR / QA / blocker |
 | 9 | Launch readiness | **Red** launch gate | Green/Yellow with written limits |
 | 10 | Deploy | — | [`deployment-runbook.md`](deployment-runbook.md) |
 
@@ -109,7 +110,7 @@ Make clear:
 | **Docs** | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-implementation-handoff-template-polish-report.md`](client-implementation-handoff-template-polish-report.md) |
 | **Outcome** | Fork identity captured; implementation sprint lanes marked (needed now / later / not needed / blocked / future); content, assets, visual differentiation, recipe composition, modules, contact outcome, backoffice/CMS/ecommerce requests classified; launch blockers vs preview limitations; v1 non-goals; per-sprint report-back expectations documented |
 
-**During implementation sprints:** log post-approval changes per [`client-change-request-workflow.md`](client-change-request-workflow.md); after each sprint fill [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) in the client fork.
+**During implementation sprints:** log post-approval changes per [`client-change-request-workflow.md`](client-change-request-workflow.md); after each sprint fill [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) in the client fork; after preview rounds log feedback per [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md).
 
 **Not in this stage:** provider implementation, fake client work, or AtlasFront main edits.
 
