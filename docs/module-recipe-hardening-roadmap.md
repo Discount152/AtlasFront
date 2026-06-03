@@ -18,7 +18,7 @@ Related: [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md),
 | **Recommended Sprint 104** | `AtlasFront Sprint 104 — Team And Services Module UI Hardening` (**done** — [`team-services-module-hardening-implementation-report.md`](team-services-module-hardening-implementation-report.md)) |
 | **Recommended Sprint 105** | `AtlasFront Sprint 105 — Contact Module Boundary Hardening` (**done** — [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md)) |
 | **Recommended Sprint 106** | `AtlasFront Sprint 106 — Testimonials And FAQ UI Hardening` (**done** — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md)) |
-| **Recommended Sprint 107** | `AtlasFront Sprint 107 — Module And Recipe Hardening Review` |
+| **Recommended Sprint 107** | `AtlasFront Sprint 107 — Module And Recipe Hardening Review` (**done** — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md)) |
 | **Workflow-doc polish** | **Stopped** |
 | **Gated items** | Unchanged — [`gated-work-registry.md`](gated-work-registry.md) |
 
@@ -45,14 +45,14 @@ A module or recipe is **client-ready baseline** when it is:
 
 | Module | Purpose | Source files | Content / data | Routes | Maturity (audit) | Limitations | Hardening opportunities |
 | ------ | ------- | ------------ | -------------- | ------ | ---------------- | ------------- | ------------------------ |
-| **services** | Service list + detail | `types/service.types.ts`, `data/get-services.ts`, `data/get-service-by-slug.ts` | `content/services/services.content.ts`, `content/pages/services.content.ts` | `/services`, `/services/[slug]`, sitemap, `/` sample | **Level 3** | No `ServiceCard`; list/detail UI in routes | Extract `ServiceCard`; optional extended fields; empty-state helper |
-| **gallery** | Visual grid | `types/`, `data/get-gallery-items.ts`, `components/gallery-card.tsx`, `gallery-grid.tsx` | `content/gallery/gallery.content.ts` | `/gallery` | **Level 2** | Starter items omit `image`; no lightbox/filter/upload | Reference image pattern; a11y/alt enforcement; launch-state docs sync; optional `featured` filtering doc |
-| **faq** | Q&A list | `types/faq.types.ts`, `data/get-faqs.ts` | `content/faqs/faqs.content.ts` | `/faq` | **Level 3** | Accordion in route only | Optional `FaqList` / accordion component when second surface needed |
-| **testimonials** | Social proof | `types/`, `data/get-testimonials.ts` | `content/testimonials/`, `content/pages/testimonials.content.ts` | `/testimonials` | **Level 3** | Card grid in route; no `TestimonialCard` | Extract card component; optional rating/date fields |
-| **team** | People grid | `types/`, `data/get-team-members.ts` | `content/team/`, `content/pages/team.content.ts` | `/team` | **Level 3** | No `photoSrc` on type; cards in route | Add optional `photoSrc` + alt; `TeamMemberCard`; align with asset pack |
-| **contact** | Lead capture | `types/`, `data/get-contact-page-content.ts`, `components/contact-form.tsx` | `content/pages/contact.content.ts` | `/contact`, `POST /api/contact` | **Level 2** | **501** stub; studio block in route | Boundary hardening (outcomes, copy, tests); provider **gated** |
+| **services** | Service list + detail | `ServiceCard`, `ServicesList`, getters | `content/services/`, `content/pages/services.content.ts` | `/services`, `/services/[slug]`, sitemap | **Level 2** | Detail layout in route | Optional detail shell if reuse appears |
+| **gallery** | Visual grid | `GalleryCard`, `GalleryGrid`, `gallery-readiness`, getters | `content/gallery/gallery.content.ts` | `/gallery` | **Level 2** | Starter items omit `image`; no lightbox/upload | Add images in fork; defer lightbox |
+| **faq** | Q&A list | `FaqAccordionItem`, `FaqList`, getters | `content/faqs/faqs.content.ts` | `/faq` | **Level 2** | Recipe previews inline | Wire `FaqList` into recipes only if needed |
+| **testimonials** | Social proof | `TestimonialCard`, `TestimonialsGrid`, readiness, getters | `content/testimonials/`, pages content | `/testimonials` | **Level 2** | Starter unverified; recipe previews inline | `verified: true` for real quotes |
+| **team** | People grid | `TeamMemberCard`, `TeamGrid`, `team-readiness`, getters | `content/team/`, pages content | `/team` | **Level 2** | Starter photo-less | Add `photo` when assets exist |
+| **contact** | Lead capture | Form, studio panel, delivery notice, boundary libs | `content/pages/contact.content.ts` | `/contact`, `POST /api/contact` | **Level 2** | **501** stub; provider gated | Provider in client fork when Outcome 3 |
 
-**Framework vs starter:** Modules are **framework-owned** under `src/features/`. List/card/accordion markup in `src/app/*/page.tsx` is **starter/reference composition** until extracted into feature components.
+**Framework vs starter:** Modules are **framework-owned** under `src/features/`. Routes compose feature components; recipe homepage previews may still use inline markup until wired.
 
 ---
 
@@ -60,12 +60,12 @@ A module or recipe is **client-ready baseline** when it is:
 
 | Module | Classification | Rationale |
 | ------ | -------------- | --------- |
-| services | **Client-ready baseline** (data); **needs hardening** (UI) | Getters/types/slugs stable; route-owned cards duplicate across list/detail/home |
-| gallery | **Needs hardening before serious client use** | Only visual module with components; starter has **zero** real images — placeholders are honest but weak for portfolio-led clients |
-| faq | **Client-ready baseline** | Simple model; route pattern sufficient for v1 |
-| testimonials | **Client-ready baseline** (data); **needs hardening** (UI) | Same route-duplication pattern as team/services |
-| team | **Needs hardening before serious client use** | No photo support on type — common client expectation |
-| contact | **Client-ready baseline** (honesty); **needs hardening** (boundary) | Form + 501 correct; provider delivery **gated**; route still mixes `siteConfig` studio block |
+| services | **Client-ready baseline** | List UI extracted; detail layout remains in route |
+| gallery | **Client-ready baseline** (honest starter) | Components + readiness; starter has **zero** real images — placeholders honest |
+| faq | **Client-ready baseline** | `FaqList` on `/faq`; recipe previews optional wire |
+| testimonials | **Client-ready baseline** (honest demo) | Grid + `verified` readiness; replace starter fiction for launch |
+| team | **Client-ready baseline** (honest starter) | Optional `photo` + readiness; starter photo-less by design |
+| contact | **Client-ready baseline** (honesty) | Boundary hardened; provider **gated** |
 
 ---
 
@@ -163,9 +163,10 @@ A module or recipe is **client-ready baseline** when it is:
 | Gallery lightbox/upload | Not shipped | No code | **Aligned** |
 | Recipes | Manual adoption; previews at `/recipes` | Six components + routes | **Aligned** |
 | Runtime validation helpers | Not yet | Manual TS/preview | **Aligned** |
-| Module maturity levels | Sprint 062 sync | Structure unchanged at `4c9b16b` | Pointer to this roadmap; full re-audit deferred to post-hardening |
+| Module maturity levels | Sprint 107 re-sync | All six modules Level 2 UI at `004be49` | **Aligned** — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) |
+| Recipe preview vs module routes | Docs note inline previews | `faqPreview` / `testimonialsPreview` not using feature lists | **Known gap** — optional wire only |
 
-**No Sprint 102 “source/docs reality repair” sprint required** unless implementation discovers drift.
+**No further source/docs reality repair sprint required** unless new implementation introduces drift.
 
 ---
 
@@ -193,7 +194,7 @@ A module or recipe is **client-ready baseline** when it is:
 | **104** | **Team And Services Module UI Hardening** | `photoSrc?`, `TeamMemberCard`, `ServiceCard`; reduce route duplication |
 | **105** | **Contact Module Boundary Hardening** | Route/module boundary, outcome copy, verification — **no** provider |
 | **106** | **Testimonials And FAQ UI Hardening** | **Done** — `TestimonialCard`, `TestimonialsGrid`, `FaqAccordionItem`, `FaqList` |
-| **107+** | **Module/recipe hardening review** | Re-run maturity audit; update public usage matrix |
+| **107** | **Module/recipe hardening review** | **Done** — maturity audit + matrix re-sync |
 
 **Do not** schedule micro polish-only sprints. Group by module family where safe.
 
@@ -207,14 +208,13 @@ Do not start without explicit selection: Road Repave execution, HI Seas rebuild,
 
 ## 13. Next sprint recommendation
 
-```txt
-AtlasFront Sprint 102 — Gallery Module Hardening Implementation
-```
+**Hardening chain (102–107) is complete.** Select next work via [`sprint-decision-checklist.md`](sprint-decision-checklist.md):
 
-**Why first:** Bounded, non-gated, highest visual-impact gap (zero starter images), supports `studioPortfolio` and `/gallery`, and docs/workflows already exist — implementation can improve the product baseline without touching provider/CMS/recipe registry.
-
-**What Sprint 102 does not start:** Provider delivery, lightbox, upload, CMS, recipe engine, admin, real-client work, workflow-doc polish.
+- **Real client intake** when authorized (workflow OS)
+- **Contact provider** when Outcome 3 required (gated, client-fork)
+- **Optional:** recipe preview wiring to `FaqList` / `TestimonialsGrid`
+- **Gated:** Stage D, CMS, admin, ecommerce, Road Repave — [`gated-work-registry.md`](gated-work-registry.md)
 
 ---
 
-*Sprint 101 roadmap. Module hardening chain (102–106) done. Next: Sprint 107 hardening review.*
+*Sprint 101 roadmap. Hardening chain 102–107 complete. No mandatory product sprint until user selection.*

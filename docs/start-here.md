@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product/code direction:** Sprint 106 testimonials/FAQ UI shipped — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md). P0–P2 module hardening chain complete (102–106). **Next:** Sprint 107 hardening review. Real-client go/no-go **deferred**.
+- **Product/code direction:** Sprint 107 hardening review complete — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md). Module/recipe hardening chain **closed** (102–107). **Next:** user-selected work (real client, gated provider, optional recipe wiring). Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 106 — testimonials/FAQ UI hardening. Workflow-doc polish stopped. Next: Sprint 107 hardening review. Real-client go/no-go deferred.*
+*Sprint 107 — hardening review. Chain 102–107 closed. Workflow-doc polish stopped. Select next sprint via backlog/gates. Real-client go/no-go deferred.*

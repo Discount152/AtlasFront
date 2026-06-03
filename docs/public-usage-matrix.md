@@ -96,6 +96,10 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `TeamGrid` | team | Feature-Owned | Yes, feature-owned | props | Readiness note via `showReadinessNote` |
 | `ServiceCard` | services | Feature-Owned | Yes, feature-owned | props | List card with link + detail CTA |
 | `ServicesList` | services | Feature-Owned | Yes, feature-owned | props | Grid wrapper + empty state |
+| `FaqAccordionItem` | faq | Feature-Owned | Yes, feature-owned | props | Native details/summary accordion row |
+| `FaqList` | faq | Feature-Owned | Yes, feature-owned | props | Stacked accordion + empty state |
+| `TestimonialCard` | testimonials | Feature-Owned | Yes, feature-owned | props | Demo/verified badge; optional rating/date |
+| `TestimonialsGrid` | testimonials | Feature-Owned | Yes, feature-owned | props | Readiness note via `showReadinessNote` |
 | `ContactForm` | contact | Feature-Owned | Yes, feature-owned | props | Content-driven 501 message; no fake success |
 | `ContactStudioPanel` | contact | Feature-Owned | Yes, feature-owned | props | mailto/tel studio block; config injected at route |
 | `ContactDeliveryNotice` | contact | Feature-Owned | Yes, feature-owned | props | Honest Outcome 1 boundary on `/contact` |
