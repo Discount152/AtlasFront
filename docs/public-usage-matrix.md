@@ -84,7 +84,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `src/app/robots.ts` | App convention | Evolving Core | Yes | route convention + config | |
 | `POST /api/contact` | App API | Evolving Core (contract) | Use carefully | route convention | **501 stub** — see [`contact-provider-contract.md`](contact-provider-contract.md) |
 | **services** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3; `getServices()`, `getServiceBySlug()` |
-| **gallery** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2; optional `image`; no upload/lightbox |
+| **gallery** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 2; optional `image`; readiness helper (`gallery-readiness.ts`); no upload/lightbox/CMS |
 | **faq** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
 | **testimonials** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |
 | **team** module | Feature | Feature-Owned | Yes, feature-owned | feature content/helper | Level 3 |

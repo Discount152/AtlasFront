@@ -23,7 +23,16 @@ export default function GalleryPage() {
         description={galleryPageContent.intro}
       />
 
-      <GalleryGrid items={items} />
+      <p className="max-w-2xl text-sm text-muted-foreground">
+        {galleryPageContent.readinessIntro}
+      </p>
+
+      <section aria-labelledby="gallery-grid-heading">
+        <h2 id="gallery-grid-heading" className="sr-only">
+          Gallery items
+        </h2>
+        <GalleryGrid items={items} showReadinessNote />
+      </section>
 
       <div className="flex flex-col flex-wrap gap-3 sm:flex-row">
         <Button
