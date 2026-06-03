@@ -43,6 +43,10 @@ Framework process docs—**not implementation work**.
 
 Future module-specific boundary cleanups from [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) must be **green-lit individually**—not automatic.
 
+### Framework candidate intake (Sprint 086)
+
+Signals from client forks and maintenance → [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md). **Capture** in fork report or private PM first; **promote** to this backlog only after review — no private client PII in main rows. Statuses: Captured → evidence → backlog → checklist → planned sprint. **Not** automatic Core work.
+
 ---
 
 ## Now
@@ -98,7 +102,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Known limitation follow-up tracking polish | done | §32 lifecycle — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Reference-first; no KL-### | Sprint 083 |
 | Future-phase request tracking polish | done | §33 lifecycle — [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md) | Reference-first; no FP-### | Sprint 084 |
 | Client fork upkeep / upstream update strategy polish | done | [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md) | Planning-only | Sprint 085 |
-| Framework candidate capture polish | planned | **Recommended Sprint 086** — Lane F | — | Sprint 086 candidate |
+| Framework candidate capture polish | done | [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md) | Lane F | Sprint 086 |
+| Real-client operating readiness dry-run planning | planned | **Recommended Sprint 087** — Lane G planning | No fake fork | Sprint 087 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

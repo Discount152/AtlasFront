@@ -16,6 +16,19 @@ Road Repave: check [`road-repave-decision-gate.md`](road-repave-decision-gate.md
 
 Phase 3 maintenance sprints: see [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) — no fake `MNT-###` in main, no automation by default.
 
+**Framework candidates from maintenance/fork work:** capture per [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) — backlog row does **not** green-light implementation without this checklist.
+
+---
+
+## Framework candidate rule (from maintenance / fork)
+
+Before planning a **framework sprint** prompted by a maintenance or fork signal:
+
+1. Confirm candidate is in [`framework-backlog.md`](framework-backlog.md) (or add after review).
+2. Confirm **not** client-specific-only ([`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) §7).
+3. Check **gated** category — [`gated-work-registry.md`](gated-work-registry.md); repave gate if architecture-adjacent.
+4. **Do not** implement in Core during client-fork maintenance sprints.
+
 ---
 
 ## Source-of-truth rule (before new docs)

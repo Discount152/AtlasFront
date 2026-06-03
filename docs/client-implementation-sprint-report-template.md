@@ -353,9 +353,11 @@ pnpm build
 
 ### Framework / Core candidates
 
-| Candidate | Related MNT | Repeated need? | Recorded in backlog? | Implemented in Core? |
-| --------- | ----------- | -------------- | -------------------- | -------------------- |
-| | | | No — candidate only | **No** unless separate framework sprint |
+Align with [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md). Capture in **fork** first; promote to main backlog only after review (no private client PII in main).
+
+| Candidate reference | Source signal | Category | Evidence (1 / 2+ forks / repeated MNT) | Status | Related MNT/CR/§32/§33 | Recorded in backlog? | Gated? | Implemented in Core? |
+| ------------------- | ------------- | -------- | ---------------------------------------- | ------ | ---------------------- | -------------------- | ------ | -------------------- |
+| | | | | Captured / Watchlist / Ready… | | No — candidate only | Y/N | **No** unless separate framework sprint |
 
 One MNT does **not** automatically become Core work.
 

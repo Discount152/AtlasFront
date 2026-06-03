@@ -112,7 +112,8 @@ This includes:
 | Maintenance sprint template / reporting polish | Plan §27a–§27b; report §12e | **Ready** | [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | Sprint 082 |
 | Known limitation follow-up tracking | §32 lifecycle; reference-first | **Ready** | [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Sprint 083 |
 | Future-phase request tracking | §33 lifecycle; reference-first | **Ready** | [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md) | Sprint 084 |
-| Client fork upkeep / upstream strategy | Strategy doc + §34 | **Ready** | [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md) | Sprint 085 — recommends Sprint 086 framework candidates |
+| Client fork upkeep / upstream strategy | Strategy doc + §34 | **Ready** | [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md) | Sprint 085 |
+| Framework candidate capture | Capture workflow + §35 | **Ready** | [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md) | Sprint 086 — recommends Sprint 087 dry-run planning |
 | Road Repave Audit plan exists | Post-fork foundation hardening placement | **Ready (plan only)** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit not executed |
 | Customization map exists | File → need mapping | **Ready** | [`customization-map.md`](customization-map.md) | — |
 | Assets/media docs exist | Gallery, favicon, OG | **Ready** | [`assets-and-media.md`](assets-and-media.md) | — |

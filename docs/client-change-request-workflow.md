@@ -247,7 +247,7 @@ May inform long-term [`framework-backlog.md`](framework-backlog.md) — not auto
 If a change suggests **reusable** AtlasFront improvement:
 
 1. Implement in **client fork** only for this client unless authorized.  
-2. Log candidate in sprint report → [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md).  
+2. Log candidate per [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) → [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md).  
 3. Do **not** silently patch AtlasFront main from client fork.  
 
 Examples: recurring section variant, intake field, gallery friction, contact provider pattern, admin pattern.

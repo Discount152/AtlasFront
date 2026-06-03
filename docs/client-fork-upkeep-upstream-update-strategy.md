@@ -251,21 +251,9 @@ Upstream-only doc/template sync with **no** `src/` change may use a lightweight 
 
 ## 13. Framework / Core Candidate Integration
 
-Fork upkeep and upstream attempts may signal **AtlasFront** candidates:
+**Canonical capture:** [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md).
 
-- Same manual fix in **2+ forks**
-- Same conflict pattern repeatedly
-- Same customization-protection mistake
-- Same maintenance doc gap
-- Same client request class
-
-| Rule | Detail |
-| ---- | ------ |
-| One fork pain | Fork-only fix or doc note |
-| Repeated signal | [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) |
-| Not automatic Core | Framework sprint in main when authorized |
-
-Do **not** smuggle client-specific hacks into AtlasFront main via “upstream sync.”
+Fork upkeep and upstream attempts may signal candidates: repeated conflict, manual port pain, override risk, verification gap, drift. **One fork pain** → fork-only fix. **Repeated signal** → capture workflow → backlog → sprint checklist. **Not** automatic Core.
 
 ---
 

@@ -74,9 +74,10 @@ Workflow polish reference: [`manual-workflow-polish-report.md`](manual-workflow-
 
 1. [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) — lanes, classification
 2. [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — fork upkeep / upstream ports (Lane E)
-3. [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — §32 limitations; §33 future-phase; §34 upstream; MNT §14–§30; plan §27a / report §12e
-4. [`client-change-request-workflow.md`](client-change-request-workflow.md) — if scope changes (not routine tweaks)
-5. [`gated-work-registry.md`](gated-work-registry.md) — what not to auto-start (automation, CMS, provider, etc.)
+3. [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) — reusable signals → backlog (Lane F)
+4. [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — §32–§35; MNT §14–§30; plan §27a / report §12e
+5. [`client-change-request-workflow.md`](client-change-request-workflow.md) — if scope changes (not routine tweaks)
+6. [`gated-work-registry.md`](gated-work-registry.md) — what not to auto-start (automation, CMS, provider, etc.)
 
 Work in **client fork**; do not add filled maintenance records to AtlasFront main.
 
@@ -163,4 +164,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 085 — client fork upkeep / upstream strategy (Lane E). Behavior unchanged in Core.*
+*Sprint 086 — framework candidate capture (Lane F). Behavior unchanged in Core.*
