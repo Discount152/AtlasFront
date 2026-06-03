@@ -1014,7 +1014,9 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 **Lane E (Sprint 085):** fork upkeep / upstream — [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md).
 
-**Lane F (Sprint 086):** framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md). **Default next:** Sprint 087 real-client operating dry-run planning (Lane G).
+**Lane F (Sprint 086):** framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
+
+**Lane G (Sprint 087):** operating readiness dry-run plan — [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md). **Default next:** Sprint 088 readiness review (docs-only).
 
 ---
 

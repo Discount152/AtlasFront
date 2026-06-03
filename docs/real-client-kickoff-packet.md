@@ -10,7 +10,7 @@ Sprint 046 — kickoff packet; Sprint 066 — intake readiness polish (contact/v
 
 ## Purpose
 
-**Prerequisite for real clients:** Pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (AtlasFront workflow ready — not per-client content).
+**Prerequisites for real clients:** Pass [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (AtlasFront product ready). Before fork: operating path per [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — **no** fake client simulation; filled records only in client fork.
 
 This packet answers: **“Should we take this project, and what do we need before forking AtlasFront?”**
 

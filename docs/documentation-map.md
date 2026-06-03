@@ -120,6 +120,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-fork-upkeep-upstream-update-strategy-polish-report.md`](client-fork-upkeep-upstream-update-strategy-polish-report.md) | Sprint 085 Lane E evidence |
 | [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) | Lane F — candidate capture / routing |
 | [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md) | Sprint 086 Lane F evidence |
+| [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) | Lane G — operating readiness plan |
+| [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md) | Sprint 087 Lane G evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |

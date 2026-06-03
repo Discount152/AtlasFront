@@ -4,13 +4,13 @@
 
 **Also see:** [`start-here.md`](start-here.md) (global entry) · [`documentation-map.md`](documentation-map.md)
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`project-direction.md`](project-direction.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`framework-backlog.md`](framework-backlog.md).
+Related: [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`project-direction.md`](project-direction.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`framework-backlog.md`](framework-backlog.md).
 
 Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 086):** Framework candidate capture + Phase 3 post-launch lanes (§32–§35). Pre-launch = this index; post-launch = [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md). HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 087):** Real-client operating readiness dry-run **plan** — [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md). Pre-launch = this index; post-launch = post-launch doc. Phase 3 lanes A–G documented. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -349,4 +349,4 @@ Future automation is justified **only after repeated friction** across **2+ real
 
 ---
 
-*Client delivery workflow index version: Sprint 086 — framework candidate capture.*
+*Client delivery workflow index version: Sprint 087 — operating readiness dry-run plan.*

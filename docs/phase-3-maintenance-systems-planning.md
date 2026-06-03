@@ -212,7 +212,7 @@ Do **not** start all lanes at once. Suggested order after this planning sprint:
 | **D — Future-phase request tracking** | Tables, discovery triggers | Docs-only |
 | **E — Client fork upkeep / upstream update strategy** | Merge policy, conflict reporting | Docs-only |
 | **F — Framework candidate capture** | Backlog hygiene from maintenance | Docs + backlog |
-| **G — Real-client operating readiness dry-run** | Second client or full launch proof | Authorized real fork only |
+| **G — Real-client operating readiness dry-run** | Planning + docs-only review — [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) | No fake fork; real client = business authorization |
 
 ---
 
@@ -254,7 +254,9 @@ Use:
 
 Planning docs and registry exist; operational lanes are defined; Sprint 077 maintenance intake remains the execution entry. No Phase 3 planning repair sprint required.
 
-**Not choosing yet:** Lane G real-client dry-run (requires business authorization, not default 081).
+**Lane G planning (Sprint 087):** Operating readiness dry-run plan — no fake client simulation.
+
+**Real client execution:** Still requires business authorization — not automatic after Lane G planning.
 
 ---
 
@@ -266,7 +268,9 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane F (shipped Sprint 086):** Framework candidate capture — [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
 
-**Default next:** `AtlasFront Sprint 087 — Real-Client Operating Readiness Dry-Run Planning` (Lane G planning).
+**Lane G (shipped Sprint 087):** Real-client operating readiness dry-run **plan** — [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md).
+
+**Default next:** `AtlasFront Sprint 088 — Real-Client Operating Readiness Review` (docs-only walk of §5 checklist — still no fake records).
 
 ---
 
@@ -276,4 +280,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–F refined (081–086). Next: Lane G Sprint 087 dry-run planning (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–G planning complete (081–087). Next: Sprint 088 readiness review (default).*

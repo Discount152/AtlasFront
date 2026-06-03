@@ -2,7 +2,7 @@
 
 Determines whether AtlasFront is **ready to start a first real client fork** using the current **manual** workflow — before any client copy is created.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md).
+Related: [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md).
 
 Sprint 047 — **evidence-based gate**; does not create a client fork or replace the kickoff packet.
 
@@ -20,6 +20,8 @@ Make clear:
 - This **does not** replace [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — run kickoff **after** this gate says proceed.
 - Client work happens in a **separate client copy** — AtlasFront main stays the product.
 - Assessment is based on **documented workflow + dry-run evidence**, not a hypothetical client site in main.
+
+**Operating path (Sprint 087):** Full intake→maintenance checklist without fake clients — [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md). Distinct from this **product** gate.
 
 ---
 

@@ -236,7 +236,7 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 
 ## Recommended Next Sprint
 
-**Sprint 087 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md).
+**Sprint 088 candidate — select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)** — **not automatic**. Sprint report: [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md).
 
 | Candidate | Lane | Notes |
 | --------- | ---- | ----- |
@@ -259,7 +259,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Future-phase request tracking polish** | 1 | **Done (Sprint 084)** — post-launch §33 |
 | **Client fork upkeep / upstream update strategy polish** | 1 | **Done (Sprint 085)** — strategy doc + §34 |
 | **Framework candidate capture polish** | 1 | **Done (Sprint 086)** — capture workflow doc |
-| **Real-client operating readiness dry-run planning** | 1 | **Recommended Sprint 087** — Lane G planning |
+| **Real-client operating readiness dry-run planning** | 1 | **Done (Sprint 087)** — dry-run plan doc |
+| **Real-client operating readiness review** | 1 | **Recommended Sprint 088** — docs-only checklist walk |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -334,4 +335,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 086. See [`framework-candidate-capture-polish-report.md`](framework-candidate-capture-polish-report.md) for Sprint 087 recommendation.*
+*Phase 2 product priorities version: Sprint 087. See [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md) for Sprint 088 recommendation.*
