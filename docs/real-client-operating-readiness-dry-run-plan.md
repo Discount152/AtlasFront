@@ -104,7 +104,8 @@ Use for **docs-only review** (Sprint 088 default). Mark each row: **Pass** | **G
 
 | Stage | Canonical doc(s) | Expected record (fork/private) | Stop if | Next handoff |
 | ----- | ---------------- | ------------------------------ | ------- | ------------ |
-| Readiness gate | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Gate outcome noted in PM | **Not Ready** | Kickoff |
+| Readiness gate | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Gate outcome noted in PM | **Not Ready** | Engagement preflight |
+| Engagement preflight | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | Private preflight table | Stop / no authorization | Kickoff |
 | Intake / kickoff | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md) | Kickoff summary | Stop conditions | Style direction |
 | Style direction | [`client-style-direction-intake.md`](client-style-direction-intake.md) | Intake summary | Goals unknown | Proposal |
 | Proposal / scope | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Client-facing scope | Incomplete intake | Approval |
@@ -249,7 +250,7 @@ If mismatch found → recommend **Sprint 088 source/docs repair**, not real-clie
 | D — Future-phase tracking | **Done** (084) |
 | E — Fork upkeep / upstream strategy | **Done** (085) |
 | F — Framework candidate capture | **Done** (086) |
-| G — Real-client operating readiness | **Complete** (087–088) — review report |
+| G — Real-client operating readiness | **Complete** (087–089) — review + engagement preflight packet |
 
 **Phase 3 docs layer:** Complete for planning. **Operational proof** still requires **authorized real client fork** (business decision).
 
