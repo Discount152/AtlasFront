@@ -1,10 +1,10 @@
 # Client Fork Dry-Run Checklist
 
-Post-intake checklist for **creating and validating a real client fork** immediately after [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — **without** performing this sprint in AtlasFront main and **without** a fake client.
+Validates a **real client fork after copy** — after scope approval and [fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval), before [implementation handoff](client-implementation-handoff-template.md).
 
-Related: [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md), [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`gated-work-registry.md`](gated-work-registry.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
-Sprint 067 — dry-run checklist; Sprint 093 — aligned with fork start gate. **Documentation only** — not a generator, not HI Seas work.
+Sprint 067 — checklist; Sprint 094 — final review. **Template only** — Sprint 094 does **not** run a real fork dry-run or create fake records.
 
 **Historical validation evidence (fictional scenarios):** [`dry-runs/first-real-client-fork-dry-run.md`](dry-runs/first-real-client-fork-dry-run.md), [`dry-runs/recipe-adoption-dry-run.md`](dry-runs/recipe-adoption-dry-run.md). Do **not** copy fake business names into a real fork.
 
@@ -23,22 +23,43 @@ After **scope approval** and **[fork start gate](client-fork-procedure.md#client
 | After sign-off | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
 | Public launch | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) |
 
-**Not:** fork start gate (runs **before** copy); not implementation handoff (runs **after** this sign-off).
+**Not:** fork start gate (before copy); fork procedure (how to copy); implementation (after dry-run sign-off); launch/deploy; pricing/legal/SLA.
+
+### Boundaries
+
+| vs | Rule |
+| -- | ---- |
+| **Fork procedure** | Procedure creates copy; this checklist **verifies** it |
+| **Implementation handoff** | Not build instructions — only after dry-run **Ready for implementation handoff** |
+| **AtlasFront main** | Commands and edits run in **client fork** only during a real dry-run |
+
+```txt
+Same framework quality system.
+Different client visual identity.
+```
+
+Filled dry-run sign-off → **client fork** `docs/` or private PM — **not** AtlasFront main.
 
 ---
 
-## 0. Handoff from fork start gate
+## 0. Handoff from fork start gate + required inputs
 
-Confirm passed [`client-fork-procedure.md` fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval):
+Confirm passed [`client-fork-procedure.md` fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval) and fork copy exists:
 
-| Handoff field | Recorded |
-| ------------- | -------- |
-| `CLIENT-SCOPE-APPROVAL.md` reference | |
-| Private fork path | |
-| Approved recipe, routes, modules | |
-| Contact outcome 1/2/3 | |
+| Required input | Recorded |
+| -------------- | -------- |
+| Client fork / private repo path | |
+| Branch (if any) | |
+| `CLIENT-SCOPE-APPROVAL.md` + proposal/scope reference | |
+| Fork start gate: pass | |
+| Private record folder in fork | e.g. `docs/CLIENT-*` |
+| Approved recipe + pages/modules | |
+| Contact outcome 1 / 2 / 3 | |
 | Gated-work routing | |
-| Yellow / missing inputs | |
+| No-clone / style summary | |
+| Content/asset readiness notes | |
+| Missing inputs / Yellow | |
+| AtlasFront source commit at copy time | |
 
 ---
 
@@ -65,42 +86,50 @@ Also: [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.m
 
 ---
 
-## 2. Fork / Copy Setup
+## 2. Repo / workspace setup (in client fork)
 
-Follow [`client-fork-procedure.md`](client-fork-procedure.md) — manual only.
+Follow [`client-fork-procedure.md`](client-fork-procedure.md) — manual only. **You are in the client fork**, not AtlasFront main.
 
 | Check | OK |
 | ----- | -- |
-| Client copy path is **sibling** to AtlasFront (not inside `AtlasFront/`) | |
-| AtlasFront **main** working tree still clean (no client edits in main) | |
-| Copy method chosen (clone **or** robocopy + `git init`) | |
-| `git remote -v` — AtlasFront origin **removed** or replaced with client remote | |
-| Starting AtlasFront commit recorded (e.g. `8940439` at copy time) | |
-| Kickoff summary copied into client project notes | |
-| HI Seas fork **not** used unless explicitly reauthorized | |
+| Working directory is **client fork** path (not `Frameworks/AtlasFront/`) | |
+| Client copy is **sibling** to AtlasFront | |
+| AtlasFront **main** still clean — `git status` in main shows no client work | |
+| `git remote -v` — client remote (not accidental AtlasFront product remote) | |
+| Branch / working tree state documented | |
+| `CLIENT-SCOPE-APPROVAL` + scope summary findable in fork `docs/` | |
+| No filled client records committed to AtlasFront main | |
+| HI Seas fork **not** used unless reauthorized | |
 
 ---
 
-## 3. Post-Copy Verification
+## 3. Command / build checks (client fork only)
 
-Run **inside the client copy only** — scripts from `package.json`:
+Run **inside the client copy** — from `package.json` scripts:
 
 ```bash
+git status
 pnpm install
 pnpm lint
 pnpm typecheck
 pnpm build
 ```
 
+Optional local preview (manual):
+
+```bash
+pnpm dev
+```
+
 | Check | OK |
 | ----- | -- |
-| All four commands pass | |
-| Route count noted from build output (baseline ~**27** routes on uncustomized copy; changes if routes added/removed) | |
-| `rg -i "hi-seas-lures|/examples/hi-seas-lures|conditional-site-chrome|Hsl[A-Z]" src` — **no matches** | |
-| Removed-test guardrail search (project verification set) — **no matches** in client copy | |
-| No accidental edits committed to AtlasFront main | |
+| `git status` — expected changes only in fork | |
+| `pnpm install` / `lint` / `typecheck` / `build` pass | |
+| Route count noted (~**27** on uncustomized copy; varies after route changes) | |
+| HI Seas / removed-test guardrail in `src/` — **no matches** | |
+| No client work committed to AtlasFront main | |
 
-**Stop** if baseline fails — fix copy/install before customization.
+**Stop** if baseline fails — classify as **Blocked** or **Needs follow-up** (§13); do not open implementation handoff until resolved or accepted.
 
 ---
 
@@ -177,15 +206,58 @@ Record overall state: **Local Client Preview** vs **Public Launch Candidate**.
 
 ---
 
-## 8. Contact Outcome Check
+## 8. Contact outcome check
 
-| Outcome | Verified |
-| ------- | -------- |
-| **1 — Stub honest** | Form shows 501 message; not marketed as sending mail at launch |
-| **2 — Alternate path** | Mailto/tel/social/external primary; form honest or de-emphasized |
-| **3 — Provider required** | Provider sprint **not** started until gate + criteria; blocks launch until done |
+Matches approved scope — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
 
-Valid POST → **501** `CONTACT_DELIVERY_NOT_CONFIGURED` is **correct** for Outcomes 1 and 2 when honest.
+| Outcome | Verified in fork |
+| ------- | ---------------- |
+| **1 — Stub honest** | 501 visible; not silent “form works” at launch |
+| **2 — Alternate path** | Primary path documented |
+| **3 — Provider required** | **Not** implementation-ready until provider sprint scoped in fork |
+
+Valid POST → **501** `CONTACT_DELIVERY_NOT_CONFIGURED` is correct for Outcomes 1 and 2 when honest.
+
+**Stop** if Outcome 3 required but not approved — return to proposal/approval.
+
+---
+
+## 8b. Gated-work check
+
+Per [`gated-work-registry.md`](gated-work-registry.md) — same decisions as approval:
+
+| Signal | Still excluded / deferred / separate scope? | OK |
+| ------ | --------------------------------------------- | -- |
+| CMS / admin / ecommerce / booking / portal | | |
+| Provider contact (if not Outcome 3 scope) | | |
+| Automation / builder / CLI / extraction | | |
+
+**Stop** if gated work appears as normal v1 implementation tasks.
+
+---
+
+## 8c. No-clone / visual differentiation check
+
+| Check | OK |
+| ----- | -- |
+| Fork does not read as logo/name swap only | |
+| Style direction documented in fork notes | |
+| No unresolved “copy competitor site” requirement | |
+| Visual differentiation plan exists for implementation handoff | |
+
+---
+
+## 8d. Starter / reference content leakage check
+
+| Check | OK |
+| ----- | -- |
+| No Queen of Spades / tattoo-test / retired client strings in `src/` | |
+| No HI Seas / `Hsl*` / `/examples/hi-seas-lures` artifacts in `src/` | |
+| Starter business name not presented as final client brand | |
+| Framework “module roadmap” / demo copy flagged temporary if still visible | |
+| Gallery placeholders not mistaken as final client photography | |
+
+Preview placeholders may remain; document in sign-off. Launch rules: launch checklists later.
 
 ---
 
@@ -231,9 +303,23 @@ Invoke-WebRequest -Uri "http://localhost:3000/api/contact" -Method POST -Body '{
 
 ---
 
-## 11. Client Fork Sign-Off Template
+## 11. Dry-run result model
 
-Copy into client repo `docs/` or project notes when dry-run phase is complete:
+Record one status in sign-off (§12):
+
+| Status | Meaning | Next step |
+| ------ | ------- | --------- |
+| **Ready for implementation handoff** | Baseline + scope checks pass; blockers known | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) |
+| **Needs follow-up before implementation** | Minor gaps with owner + date | Fix in fork; re-run affected checks |
+| **Blocked** | lint/build/route/contact/gated failure | Fix before handoff |
+| **Not ready — return to fork start gate** | Placement/records/gate issue | [`client-fork-procedure.md`](client-fork-procedure.md#client-fork-start-gate-after-scope-approval) |
+| **Not ready — return to approval/scope** | Scope drift or missing approval | Proposal + approval workflow |
+
+---
+
+## 12. Client Fork Dry-Run Sign-Off Template
+
+Copy into **client fork** `docs/` only — not AtlasFront main:
 
 ```markdown
 ## Client Fork Dry-Run Sign-Off
@@ -243,6 +329,7 @@ Copy into client repo `docs/` or project notes when dry-run phase is complete:
 - **Fork path / repo:**
 - **AtlasFront source commit:**
 - **Performed by:**
+- **Dry-run result:** (Ready for implementation handoff | Needs follow-up | Blocked | Not ready — …)
 
 ### Scope
 - **Selected recipe:**
@@ -254,7 +341,8 @@ Copy into client repo `docs/` or project notes when dry-run phase is complete:
 
 ### Verification
 - [ ] Intake + start gate complete
-- [ ] Post-copy: install, lint, typecheck, build pass
+- [ ] Post-copy: git status, install, lint, typecheck, build pass
+- [ ] Gated-work / no-clone / starter-leakage checks (§8b–8d)
 - [ ] Customization order steps 1–8 addressed (or deferred with owner)
 - [ ] Route smoke completed
 - [ ] Local preview checklist completed
@@ -273,28 +361,48 @@ Copy into client repo `docs/` or project notes when dry-run phase is complete:
 
 ---
 
-## 12. Failure / Stop Conditions
-
-**Stop and fix before continuing** if:
+## 13. Stop conditions (before implementation handoff)
 
 | Condition | Action |
 | --------- | ------ |
-| Intake / start gate incomplete | Return to [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) |
-| Lint / typecheck / build fails | Fix baseline — do not patch around in content only |
-| HI Seas / removed-test strings in `src/` | Remove artifacts; do not ship |
-| Starter copy would pass as client-final | Replace or document temporary |
-| Contact Outcome 3 chosen but provider not planned | Schedule implementation sprint; do not launch |
-| Scope creep (ecommerce, CMS, admin, booking) | Re-scope; update non-goals |
-| Changes only in AtlasFront main | Move work to client copy |
-| Route smoke fails on in-scope routes | Fix before stakeholder sign-off |
+| Working in AtlasFront main by mistake | Switch to client fork |
+| Fork path / private workspace unclear | Fork start gate |
+| No `CLIENT-SCOPE-APPROVAL` or scope summary | Approval workflow |
+| lint / typecheck / build fails unclassified | **Blocked** |
+| Route smoke fails on in-scope routes | Fix or **Needs follow-up** |
+| Contact outcome unresolved | Contact gate |
+| Outcome 3 without provider plan | Re-scope |
+| Gated work in v1 without authorization | Proposal revision |
+| No-clone / style unresolved | Style intake |
+| Private records only in main | Move to fork |
+| Retired test-client artifacts in `src/` | Remove |
+| Implementation started before dry-run sign-off | Pause; complete dry-run |
 
 ---
 
-## Handoff After Sign-Off
+## 14. Handoff to implementation handoff
 
-When dry-run sign-off is complete and blockers are known:
+When dry-run result is **Ready for implementation handoff** (or **Needs follow-up** with documented owners):
 
-1. Complete [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) (identity, sprint lanes, content/asset/visual plans, no-clone check, contact outcome, v1 non-goals, report-back rules)
+Transfer to [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md):
+
+| Handoff field | Source |
+| ------------- | ------ |
+| Dry-run result + date | §12 sign-off |
+| Fork path / branch | §0, §12 |
+| Approved scope refs | `CLIENT-SCOPE-APPROVAL`, proposal |
+| Command check results | §3 |
+| Route smoke results | §10 |
+| Contact outcome | §8 |
+| Gated-work decisions | §8b |
+| No-clone / style summary | §8c |
+| Content / asset readiness | §6–§7 |
+| Yellow / missing inputs | §0, §12 |
+| Known blockers / follow-ups | §12 Readiness |
+
+Then:
+
+1. Complete implementation handoff template in **fork only**
 2. Plan **one** client-specific implementation sprint lane at a time in the **fork only**
 3. Do **not** auto-start contact provider, ecommerce, or Road Repave
 4. Feed reusable friction to [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
@@ -303,4 +411,4 @@ When dry-run sign-off is complete and blockers are known:
 
 ---
 
-*Client fork dry-run checklist version: Sprint 085 — post-launch upkeep pointer.*
+*Client fork dry-run checklist version: Sprint 094. Evidence: [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md).*

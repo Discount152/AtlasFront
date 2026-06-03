@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 093):** Fork start gate final review — [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md). Approval (092) through preflight (089). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 094):** Fork dry-run checklist final review — [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md). Lane G: preflight (089) → approval (092) → fork start gate (093) → dry-run checklist (094). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 

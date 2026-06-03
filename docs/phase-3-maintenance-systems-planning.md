@@ -270,7 +270,7 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 **Lane G (complete Sprint 087–088):** Operating readiness plan + review — [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Decision: **Ready with minor follow-up** (docs layer).
 
-**Default next:** `AtlasFront Sprint 094 — Real-Client Fork Dry-Run Checklist Final Review` (fork start gate done Sprint 093).
+**Default next:** `AtlasFront Sprint 095 — Real-Client Implementation Handoff Final Review` (fork dry-run checklist done Sprint 094).
 
 ---
 
@@ -280,4 +280,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–G complete at docs layer (081–093). Next: Sprint 094 fork dry-run final review (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–G complete at docs layer (081–094). Next: Sprint 095 implementation handoff final review (default).*

@@ -192,7 +192,8 @@ Pass to [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md):
 | Approved scope ref | `CLIENT-SCOPE-APPROVAL` |
 | Recipe, routes, modules, contact outcome | Kickoff + approval |
 | Yellow / missing inputs | Above table |
-| Expected checks | install, lint, typecheck, build, route smoke |
+| Expected checks | `git status`, install, lint, typecheck, build; optional `pnpm dev`; route smoke per [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md) §3, §10 |
+| Dry-run result model | §11 — Ready / Needs follow-up / Blocked / Not ready |
 
 ### Handoff to implementation (later)
 
