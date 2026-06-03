@@ -145,15 +145,19 @@ Rules:
 
 ## 7. Future-Phase Request Tracking
 
-Track in `CLIENT-POST-LAUNCH-HANDOFF.md` §10 and/or maintenance log — **not** as committed v1 scope.
+**Canonical post-launch lifecycle:** [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) **§33** (Sprint 084). **Launch snapshot:** handoff §10 — not the full lifecycle.
 
-Examples: CMS, admin, ecommerce, booking, provider-backed contact, extra pages, gallery lightbox, motion, client portal, automation.
+Track in client fork — **not** as committed v1 scope unless **CR** or explicit authorization. Reference-first IDs (no required `FP-###`).
 
 | Rule | Detail |
 | ---- | ------ |
 | Future phase ≠ included now | Client must not assume approval |
-| May need discovery | Separate meeting/sprint before estimate |
-| May become roadmap candidate | Feed [`framework-backlog.md`](framework-backlog.md) when repeated |
+| Vs MNT | Do not ship deferred/gated work as silent maintenance — §22 / §33 |
+| Vs CR | Many promotions → `CR-###`; some → new phase/re-intake |
+| Gated work | [`gated-work-registry.md`](gated-work-registry.md) §4 — reference only |
+| Framework candidate | Client §33 row ≠ automatic Core — backlog when repeated |
+
+Evidence: [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md).
 
 ---
 
@@ -259,9 +263,9 @@ Planning docs and registry exist; operational lanes are defined; Sprint 077 main
 
 ## 16. Sprint 081 Recommendation
 
-**Lane C (shipped Sprint 083):** Known limitation follow-up §32 — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md).
+**Lane D (shipped Sprint 084):** Future-phase request tracking §33 — [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md).
 
-**Default next:** `AtlasFront Sprint 084 — Future-Phase Request Tracking Polish` (Lane D).
+**Default next:** `AtlasFront Sprint 085 — Client Fork Upkeep / Upstream Update Strategy Polish` (Lane E).
 
 ---
 
@@ -271,4 +275,4 @@ Docs-only sprint; `pnpm lint`, `typecheck`, `build` run on unchanged source base
 
 ---
 
-*Phase 3 maintenance systems planning — Sprint 080. Lanes A–C refined (081–083). Next: Lane D Sprint 084 (default).*
+*Phase 3 maintenance systems planning — Sprint 080. Lanes A–D refined (081–084). Next: Lane E Sprint 085 (default).*

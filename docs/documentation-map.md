@@ -115,6 +115,7 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md) | Sprint 081 Lane A evidence |
 | [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | Sprint 082 Lane B evidence |
 | [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Sprint 083 Lane C evidence |
+| [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md) | Sprint 084 Lane D evidence |
 | [`client-intake-packet.md`](client-intake-packet.md) | Intake tables |
 | [`client-site-setup.md`](client-site-setup.md) | Post-fork setup |
 | [`customization-map.md`](customization-map.md) | What to edit |

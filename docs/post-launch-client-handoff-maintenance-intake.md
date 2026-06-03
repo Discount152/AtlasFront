@@ -2,9 +2,9 @@
 
 After go-live: record **what launched**, what **limitations and future work** remain, and how **ongoing updates** are submitted — without scope drift or fake support contracts.
 
-Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md), [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
-Sprint 077 — handoff + intake; Sprint 081 — request workflow; Sprint 082 — maintenance sprint plan/report; Sprint 083 — known limitation follow-up §32. No maintenance work, deploy, pricing, legal, or SLA language in these docs.
+Sprint 077 — handoff + intake; Sprint 081 — request workflow; Sprint 082 — maintenance sprint plan/report; Sprint 083 — known limitation §32; Sprint 084 — future-phase §33. No maintenance work, deploy, pricing, legal, or SLA language in these docs.
 
 ---
 
@@ -218,15 +218,20 @@ Examples: temp favicon, partial gallery, pending OG, Outcome 2 contact path — 
 
 ---
 
-## 10. Future-Phase Items
+## 10. Future-Phase Items (launch snapshot)
 
-Table deferred work (not in v1 now):
+**One-time / launch handoff snapshot** in `CLIENT-POST-LAUNCH-HANDOFF.md` — copy rows from proposal §14, scope non-goals, QA “future phase” deferrals, and launch sign-off acknowledgments. **After launch**, track and route items in **§33** (not only this table).
 
-CMS, admin, ecommerce, booking, portal, provider form, gallery lightbox, blog, motion, extra pages, automation, etc.
+Examples deferred at launch: CMS, admin, ecommerce, booking, portal, provider form, gallery lightbox, blog, motion, extra pages, automation.
 
-Classify: **Future phase** | **Needs discovery** | **Needs approval** | **Needs provider decision** | **Framework/Core candidate** | **Not included**.
+Minimum snapshot fields: request summary, why deferred, blocks launch? (Y/N), who acknowledged. Use **reference-first** IDs (handoff §10 row, LB/QA ref, proposal line) — **no required `FP-###`** in Sprint 084.
 
-Future phase ≠ included now.
+```txt
+Future phase at launch ≠ approved for current work.
+Future phase at launch ≠ forgotten after handoff.
+```
+
+**Canonical post-launch lifecycle:** **§33 Future-Phase Request Tracking**.
 
 ---
 
@@ -314,7 +319,7 @@ Copy into the log or `MNT-###` file:
 - **Owner:**
 - **Related Yellow acceptance:** (ID or handoff §9 reference)
 - **Related change request:** CR-### if converted
-- **Related future-phase item:** (handoff §10 row)
+- **Related future-phase item:** (§33 / handoff §10 row ref)
 - **Related maintenance sprint:** SPRINT-### or report filename
 - **Date resolved / deferred / rejected:**
 ```
@@ -333,7 +338,7 @@ Copy into the log or `MNT-###` file:
 | **Bug/regression report** | Urgent if live-critical (§20); else normal | Capture expected/actual; verify after fix (§24) |
 | **QA follow-up** | Link `CLIENT-QA-FINDINGS.md` | May be urgent if launch-related regression |
 | **Yellow acceptance follow-up** | Planned MNT; may close Yellow (§23) | Reference launch sign-off / handoff §9 |
-| **Future-phase request** | Future-phase table (§22); **not** current maintenance unless CR | Discovery before commitment |
+| **Future-phase request** | **§33** register (from handoff §10 snapshot); **not** current maintenance unless reclassified or **CR** | Log in §33; discovery before commitment — see §22 |
 | **Scope expansion** | **→ Change request** (§21) | Do not implement as silent MNT |
 | **Provider/service change** | Future phase / discovery / **→ CR** | Provider not in Core by default — registry §4 |
 | **Framework/Core candidate** | Log; backlog via sprint checklist | Client fix stays in fork unless framework sprint authorized |
@@ -352,7 +357,7 @@ Copy into the log or `MNT-###` file:
 | **Accepted for urgent fix** | Live issue; triage first | Implement/verify before normal queue |
 | **Accepted for later maintenance sprint** | Valid; not this sprint | Keep in log; plan next sprint |
 | **Converted to change request** | Scope changed | Open CR-###; close or link MNT |
-| **Deferred to future phase** | Post-v1 / gated platform | Handoff §10; not current work |
+| **Deferred to future phase** | Post-v1 / gated platform | Open or update **§33** register (handoff §10 or source ref); not current work |
 | **Rejected / not included** | Out of scope or declined | Record reason |
 | **Needs separate discovery** | Too large/unclear | Pause; discovery meeting |
 | **Client input needed** | Blocked on assets/copy/approval | List in sprint report §12e |
@@ -419,15 +424,19 @@ Log the conversion: MNT status **Converted to change request** + new **CR-###**.
 
 ## 22. Maintenance Request Vs Future-Phase Request
 
-**Future-phase examples** (not current maintenance unless CR + approval):
+**Boundary only** — full post-launch lifecycle: **§33**.
 
-CMS/admin/backoffice, ecommerce, booking, client portal, provider-backed contact, advanced gallery (lightbox/upload), blog/news, major new page groups, motion systems, new integrations, client self-editing.
+**MNT** handles **approved** post-launch maintenance/update work inside existing scope. **Future-phase** captures work that is **not** current maintenance scope.
 
 | Rule | Detail |
 | ---- | ------ |
-| Future phase ≠ approved now | Log in handoff §10; do not start build |
-| May need discovery | Status **Needs separate discovery** |
-| Operation-critical ask | If client insists on launch-critical gated work → CR + explicit authorization, not silent MNT |
+| Do not call it MNT if | Discovery unclear, gated platform (CMS/admin/ecommerce/booking/portal/provider), new features/modules/pages, or major scope expansion |
+| Future phase ≠ approved now | Snapshot in handoff §10; ongoing tracking in **§33** |
+| Wrong bucket | If routine maintenance was misfiled as future-phase → **Reclassified as MNT** in §33 with note — do not silently ship gated/future work as maintenance |
+| May need discovery | §33 status **Needs discovery** |
+| Operation-critical gated ask | **CR** + explicit authorization — not silent MNT |
+
+**Future-phase examples** (not current maintenance unless reclassified or **CR** + approval): CMS/admin/backoffice, ecommerce, booking, client portal, provider-backed contact, advanced gallery, blog/news, major new page groups, motion, new integrations, client self-editing.
 
 ---
 
@@ -543,7 +552,12 @@ Copy into the **client fork** (or private PM) **before** the maintenance sprint.
 - **Known limitations still open after sprint:** (§32 refs)
 - **Yellow acceptances being followed up:** (handoff §9 / LB ref)
 - **Client input needed for limitations:** (pending list)
-- **Future-phase conversion (if any):** (handoff §10 row — not in scope unless CR)
+- **Future-phase items addressed this sprint:** (§33 refs — promoted / reclassified / closed)
+- **Future-phase items still open:** (§33 refs)
+- **Future-phase items converted to CR:** (CR-### per §33)
+- **Future-phase items reclassified as MNT:** (MNT-### — miscategorized only)
+- **Client input needed for future-phase items:** (pending list)
+- **Framework/Core candidate logged:** (backlog note — not silent Core)
 - **Related limitation → MNT links:** (MNT-### per §32)
 - **Verification plan:** lint / typecheck / build + manual route/content checks (§12e)
 - **Commit/push expectation:** fork commits; push when client/process allows
@@ -609,7 +623,7 @@ Reporting must support **MNT / CR / future-phase** boundaries (see template §12
 | ------- | ------------ |
 | MNT completed as maintenance | MNT ID → **Resolved** / **Closed** |
 | MNT converted to CR | MNT → **Converted to change request** + **CR-###** |
-| MNT deferred to future phase | Status + handoff §10 row updated |
+| MNT deferred to future phase | Status + **§33** register updated (handoff §10 ref) |
 | MNT rejected / not included | Reason in log |
 | Framework/Core candidate | Logged in §12e — **not** implemented in Core unless authorized |
 
@@ -725,7 +739,7 @@ No pricing, legal contract, SLA, or response-time columns.
 | **Converted to MNT** | Open `MNT-###`; link ref |
 | **In maintenance sprint** | Plan §27a; report §12e |
 | **Resolved** | Verify; update §9/§32; optional QA note |
-| **Deferred to future phase** | Handoff §10 row |
+| **Deferred to future phase** | Open or update **§33** register (handoff §10 row or limitation ref) |
 | **Converted to CR** | [`client-change-request-workflow.md`](client-change-request-workflow.md) |
 | **Accepted as-is** | Close when no further follow-up planned |
 | **Rejected / not an issue** | Document reason |
@@ -757,7 +771,7 @@ When fixing would: add page/route/module; change contact outcome; add provider/C
 
 ### → Future phase (when)
 
-e.g. lightbox, CMS, ecommerce, booking, provider contact, major pages, motion, client self-editing — log handoff §10; not approved now.
+e.g. lightbox, CMS, ecommerce, booking, provider contact, major pages, motion, client self-editing — open or update **§33** register (handoff §10 row or limitation ref); not approved now. A known limitation **can** become a future-phase item; the two are **not** identical.
 
 ### Client input and owners
 
@@ -791,7 +805,151 @@ Pause before advancing a limitation when: pricing/legal/SLA outside docs; gated 
 | **§32** | Post-launch lifecycle |
 | §14–§30 | `MNT-###` workflow |
 | Change request doc | Scope changes |
-| Handoff §10 | Future-phase table |
+| Handoff §10 | Launch snapshot of deferred items |
+| **§33** | Post-launch future-phase lifecycle |
+| §27a / §12e | Sprint plan and report |
+
+---
+
+## 33. Future-Phase Request Tracking
+
+**Canonical lifecycle** for future-phase requests after launch. **Snapshot at launch:** handoff §10. **Maintenance work:** §14–§30 (`MNT-###`). **Scope changes:** [`client-change-request-workflow.md`](client-change-request-workflow.md) (`CR-###`). **No `FP-###` required** — use reference-first tracking (handoff §10 row, §32 ref, `MNT-###`, `CR-###`, LB/QA ref, framework backlog note).
+
+### Purpose — future-phase request
+
+A **future-phase request** is client or team-identified work **acknowledged as not in current v1/maintenance scope** — deferred capability, gated platform, later phase, or “not now” improvement.
+
+It is **not** automatically: routine maintenance (`MNT-###`), a change request (`CR-###`), a known limitation (§32), a launch blocker, framework/Core work in main, a priced estimate, or legal/SLA commitment.
+
+### Vs maintenance request (MNT)
+
+| Concept | Meaning |
+| ------- | ------- |
+| **MNT** | Approved post-launch update/fix **within** existing scope |
+| **Future-phase** | **Not** current maintenance — log in §33; do not implement as silent MNT |
+
+**Reclassified as MNT** only when the item was **miscategorized** (actually small content/asset/contact-with-same-outcome maintenance). Future-phase work must **not** silently ship as maintenance.
+
+### Vs change request (CR)
+
+| Outcome | When |
+| ------- | ---- |
+| **Converted to CR** | Client wants the deferred item in **current** scope-changing work |
+| **New phase / re-intake** | Site goal changes materially — not a normal CR alone |
+| **Deferred / tracked** | Still not current work — stay in §33 |
+| **Rejected / not included** | Declined with reason |
+
+Many promotions become **`CR-###`**; some need **new phase / intake** instead.
+
+### Vs known limitation (§32)
+
+| Concept | Meaning |
+| ------- | ------- |
+| **Known limitation** | Documented gap accepted or tracked post-launch (§32) |
+| **Future-phase** | Deferred **capability or phase** — may originate from a limitation route |
+
+When §32 status is **Deferred to future phase**, open or update the **§33** register using the handoff §10 row or limitation reference as source.
+
+### Vs launch blocker / QA issue
+
+Pre-launch: QA triage may defer to future-phase table — [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md). After launch, **blockers are resolved or Yellow/limitation tracked**; new “future” asks from clients log in **§33**, not as open launch blockers.
+
+### Vs framework / Core candidate
+
+| Concept | Meaning |
+| ------- | ------- |
+| **Future-phase item** | **This client’s** possible later work (client fork / handoff) |
+| **Framework/Core candidate** | Reusable **AtlasFront** improvement signal — [`framework-backlog.md`](framework-backlog.md) via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) |
+
+**One client request does not automatically become Core.** Repeated need across clients may be recorded for backlog/governance review (see §26). A row may be **both** §33 (client deferral) and a backlog **candidate note** — not the same as approving a framework sprint.
+
+### Vs gated work
+
+Gated lanes (CMS, ecommerce, booking, provider, automation, extraction, etc.) are **not** in Core by default — see [`gated-work-registry.md`](gated-work-registry.md) §4.
+
+If a future-phase item involves gated work (provider, CMS/admin, ecommerce, booking, automation, extraction, generator/CLI, etc.), **stop** and route through the **gated-work registry** before planning — do not treat as routine MNT.
+
+### Vs new phase / project
+
+When the ask changes **primary site goal**, adds a new product line, or replatforms the engagement → **new phase / re-intake** (not only §33 deferral or a small CR). Document in §33 with decision **New phase / re-intake** and pause maintenance scope creep.
+
+### Future-phase register (client fork)
+
+Maintain in `CLIENT-POST-LAUNCH-HANDOFF.md` (§10 snapshot) and/or a living **§33 register** in the fork. **Not** in AtlasFront main.
+
+```markdown
+| Future-phase ID or reference | Source record | Description | Page/route/module | Category | Status | Owner | Client input? | Discovery needed? | Related MNT | Related CR | Related limitation (§32) | Framework/Core candidate | Gated registry ref | Decision | Target phase/sprint | Closed/deferred/promoted date |
+| ---------------------------- | ------------- | ----------- | ----------------- | -------- | ------ | ----- | ------------- | ----------------- | ----------- | ---------- | ------------------------ | ------------------------ | ------------------ | -------- | ------------------- | ------------------------------ |
+```
+
+**Ref examples:** Handoff §10 row 1 · LB-005 · Proposal §14 line 3 · §32 ref row 4 · (no new `FP-###` unless later proven necessary)
+
+No pricing, legal contract, SLA, or response-time columns.
+
+### Categories (examples)
+
+| Category | Typical route |
+| -------- | ------------- |
+| CMS / admin / backoffice | §33 + gated registry; **CR** if in current scope |
+| Ecommerce / booking / portal | §33 + gated registry |
+| Provider-backed contact | §33 / **CR** / provider sprint (gated) |
+| Gallery advanced (lightbox, upload) | §33 or MNT if in-scope polish only |
+| Extra pages / major modules | **CR** or new phase |
+| Motion / integrations / automation | §33 + gated registry |
+| Client self-editing | §33 — not silent v1 |
+| Framework/Core candidate | Backlog note only |
+| Not included / rejected | Close with reason |
+
+### Canonical statuses
+
+| Status | Meaning |
+| ------ | ------- |
+| **Captured** | Logged in §33; not yet triaged |
+| **Needs discovery** | Size/impact unknown — pause commitment |
+| **Needs client decision / approval** | Client must choose defer vs promote vs reject |
+| **Deferred / tracked** | Acknowledged; not current work |
+| **Converted to CR** | Promoted to scope-changing work — link `CR-###` |
+| **Reclassified as MNT** | Was miscategorized; actually routine maintenance — link `MNT-###` |
+| **Framework/Core candidate** | Logged for AtlasFront backlog review — not client build now |
+| **Not included** | Out of agreement / v1 non-goals |
+| **Rejected** | Declined with reason |
+| **Closed** | No further tracking needed (archived) |
+
+**Converted to CR** = future item entering **active** scope-changing work. **Reclassified as MNT** = wrong bucket only — not a license to ship gated/future work as maintenance.
+
+### Routing summary
+
+```txt
+Incoming ask → MNT (§17) if routine approved maintenance
+            → CR if scope change now
+            → §33 if deferred / gated / later phase
+            → §32 if documented limitation (may later → §33)
+            → Reject / not included with reason
+```
+
+### Client input and owners
+
+Same owner labels as §32 (client, developer/build, external provider, future discovery, not assigned). Owner = workflow tracking — **not** legal obligation or SLA.
+
+### Closeout — when to close
+
+**Close** when: rejected/not included with reason; promoted to CR and CR owns remainder; reclassified to MNT and completed; accepted deferral with no planned follow-up; merged into new phase/intake record.
+
+**Do not close** when: gated work undecided; discovery incomplete; client decision pending; promotion to CR started but CR open.
+
+### Stop conditions
+
+Pause before advancing when: item needs **gated-work registry** §4 review; pricing/legal/SLA outside docs; scope is really **CR** or **new phase** disguised as deferral; credentials/assets missing for any promoted work; Core change in main without framework sprint; private client data would land in AtlasFront main; would implement gated platform as silent MNT.
+
+### Doc ownership (with §32)
+
+| Surface | Owns |
+| ------- | ---- |
+| Handoff §10 | Launch snapshot |
+| **§33** | Post-launch future-phase lifecycle |
+| §32 | Known limitations (may route → §33) |
+| §14–§30 | `MNT-###` |
+| Change request doc | `CR-###` |
 | §27a / §12e | Sprint plan and report |
 
 ---
@@ -803,7 +961,8 @@ Phase 2 (closed): intake → … → launch → deploy → handoff
 Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
   → CLIENT-MAINTENANCE-REQUESTS.md / MNT-### (ongoing)
   → §32 known limitation register (ongoing)
-  → classify → plan (§27a) → maintenance sprint OR → CR OR → future phase
+  → §33 future-phase register (ongoing)
+  → classify → plan (§27a) → maintenance sprint OR → CR OR → §33 deferral
   → report via implementation sprint template §12e
 ```
 
@@ -813,7 +972,9 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Pre-launch canonical path (steps 1–12) |
 | This doc | Post-launch handoff + **maintenance request workflow** |
 
-**Lane C (Sprint 083):** known limitation follow-up §32 — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md). **Default next:** Sprint 084 future-phase tracking polish.
+**Lane C (Sprint 083):** known limitation §32 — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md).
+
+**Lane D (Sprint 084):** future-phase §33 — [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md). **Default next:** Sprint 085 client fork upkeep / upstream strategy (Lane E).
 
 ---
 
@@ -831,4 +992,4 @@ Phase 3 (operating): CLIENT-POST-LAUNCH-HANDOFF.md (once)
 
 ---
 
-*Post-launch handoff and maintenance intake version: Sprint 083 — §32 known limitation follow-up tracking (reference-first; no KL-###).*
+*Post-launch handoff and maintenance intake version: Sprint 084 — §33 future-phase tracking (reference-first; no FP-###). §32 limitations; §10 launch snapshot.*
