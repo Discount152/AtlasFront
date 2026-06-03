@@ -69,7 +69,9 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Visual QA checklist | Docs | Guidance / safety | Yes, in client forks | [`visual-qa-checklist.md`](visual-qa-checklist.md) | Post token/visual change review; not runtime API |
 | Token change safety gate | Docs | Guidance / safety | Yes, in client forks | [`token-change-safety-gate.md`](token-change-safety-gate.md) | Before/after token edits; not runtime API |
 | Theme token audit | Docs | Documentation | Reference | [`theme-token-audit.md`](theme-token-audit.md) | Token surface snapshot |
-| Homepage recipe adoption guide | Docs | Workflow guidance | Yes, in client forks | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Manual recipe selection/adoption; not runtime API |
+| Homepage recipe adoption guide | Docs | Workflow guidance | Yes, in client forks | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Manual recipe selection/adoption; no-clone minimum variation (Sprint 103); not runtime API |
+| Homepage recipe variation metadata | Source (`recipe-variation.ts`) | Reference metadata | Yes, read in forks | import from `@/components/recipes/homepage/recipe-variation` | Section order + anti-patterns; not a registry or switcher |
+| `/recipes` preview index | App route | Reference/discovery | No — comparison only | direct URL | No-clone + variation requirements surfaced in UI |
 | Recipe content contract audit | Docs | Guidance / contract | Yes, in client forks | [`recipe-content-contract-audit.md`](recipe-content-contract-audit.md) | Per-recipe content shape reference; not runtime API |
 | Recipe/content validation strategy | Docs | Guidance / strategy | Yes, in client forks | [`recipe-validation-strategy.md`](recipe-validation-strategy.md) | Manual TypeScript/preview/local QA gates; not runtime API |
 | Asset starter pack | Docs | Guidance / checklist | Yes, in client forks | [`asset-starter-pack.md`](asset-starter-pack.md) | Client asset intake; not runtime API |

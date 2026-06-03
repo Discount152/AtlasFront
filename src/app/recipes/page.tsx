@@ -10,7 +10,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Homepage Recipe Previews",
   description:
-    "Browse AtlasFront homepage recipe previews and choose a manual client-fork starting point.",
+    "Browse AtlasFront homepage recipe previews, compare rhythms, and plan manual client-fork adoption with no-clone guardrails.",
   pathname: "/recipes",
 });
 
@@ -23,8 +23,15 @@ export default function RecipesIndexPage() {
     manualNote,
     configNote,
     frameworkNote,
+    noCloneRule,
+    noCloneTitle,
+    noCloneBody,
+    variationTitle,
+    variationRequirements,
     comparisonTitle,
     comparisonSummary,
+    differentiationTitle,
+    differentiationSummary,
     guidanceTitle,
     guidanceDocs,
     recipes,
@@ -33,6 +40,21 @@ export default function RecipesIndexPage() {
   return (
     <Container className="space-y-12 py-12 sm:py-16">
       <PageHeroSection eyebrow={eyebrow} title={title} description={intro} />
+
+      <section className="space-y-4" aria-labelledby="recipes-no-clone-heading">
+        <h2
+          id="recipes-no-clone-heading"
+          className="text-2xl font-semibold tracking-tight text-foreground"
+        >
+          {noCloneTitle}
+        </h2>
+        <Card className="space-y-3 border-dashed">
+          <p className="text-sm font-medium text-foreground">{noCloneRule}</p>
+          <p className="text-sm leading-relaxed text-muted-foreground">
+            {noCloneBody}
+          </p>
+        </Card>
+      </section>
 
       <section className="space-y-4" aria-labelledby="recipes-manual-note">
         <h2 id="recipes-manual-note" className="sr-only">
@@ -51,13 +73,32 @@ export default function RecipesIndexPage() {
         </Card>
       </section>
 
-      <section className="space-y-6" aria-labelledby="recipes-grid-heading">
+      <section className="space-y-4" aria-labelledby="recipes-variation-heading">
         <h2
-          id="recipes-grid-heading"
+          id="recipes-variation-heading"
           className="text-2xl font-semibold tracking-tight text-foreground"
         >
-          Available recipes
+          {variationTitle}
         </h2>
+        <ul className="list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+          {variationRequirements.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-6" aria-labelledby="recipes-grid-heading">
+        <div className="space-y-2">
+          <h2
+            id="recipes-grid-heading"
+            className="text-2xl font-semibold tracking-tight text-foreground"
+          >
+            Available recipes
+          </h2>
+          <p className="max-w-3xl text-sm text-muted-foreground">
+            {differentiationSummary}
+          </p>
+        </div>
         <ul className="grid gap-6 md:grid-cols-2">
           {recipes.map((recipe) => (
             <li key={recipe.id}>
@@ -88,8 +129,30 @@ export default function RecipesIndexPage() {
                   </div>
                   <div>
                     <dt className="font-medium text-foreground">
-                      Adoption note
+                      Section rhythm
                     </dt>
+                    <dd className="text-muted-foreground">
+                      {recipe.sectionOrderSummary}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Differentiation
+                    </dt>
+                    <dd className="text-muted-foreground">
+                      {recipe.differentiationNote}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">
+                      Avoid (no-clone)
+                    </dt>
+                    <dd className="text-muted-foreground">
+                      {recipe.noCloneWarning}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground">Adoption</dt>
                     <dd className="text-muted-foreground">
                       {recipe.adoptionNote}
                     </dd>
@@ -120,6 +183,23 @@ export default function RecipesIndexPage() {
         </Card>
       </section>
 
+      <section
+        className="space-y-4"
+        aria-labelledby="recipes-differentiation-heading"
+      >
+        <h2
+          id="recipes-differentiation-heading"
+          className="text-2xl font-semibold tracking-tight text-foreground"
+        >
+          {differentiationTitle}
+        </h2>
+        <Card>
+          <p className="text-sm leading-relaxed text-muted-foreground">
+            {differentiationSummary}
+          </p>
+        </Card>
+      </section>
+
       <section className="space-y-4" aria-labelledby="recipes-guidance-heading">
         <h2
           id="recipes-guidance-heading"
@@ -140,7 +220,10 @@ export default function RecipesIndexPage() {
         </ul>
         <p className="text-sm text-muted-foreground">
           Docs are repository files — not rendered in-app. See also{" "}
-          <Link href="/" className="text-foreground underline underline-offset-4">
+          <Link
+            href="/"
+            className="text-foreground underline underline-offset-4"
+          >
             /
           </Link>{" "}
           for the framework/reference homepage.

@@ -1,10 +1,10 @@
 import type { ServiceBusinessHomeContent } from "@/components/recipes/homepage/service-business-homepage.types";
 
-/** Generic starter copy for the serviceBusiness homepage recipe — replace in client forks.
- *  Omit optional keys (valueProps, servicesPreview, process, testimonialsPreview, cta) to hide sections. */
+/** Recipe: serviceBusiness — rhythm: services → process → trust (see recipe-variation.ts).
+ *  Generic starter only — not a client site. Omit optional keys to hide sections. */
 export const serviceBusinessHomeContent = {
   hero: {
-    eyebrow: "Local service business",
+    eyebrow: "Service-led homepage",
     title: "Professional service you can trust, delivered with care.",
     subtitle:
       "A clear homepage rhythm for detailers, trades, salons, consultants, studios, and other local service providers.",

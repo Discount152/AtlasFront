@@ -1,8 +1,7 @@
 import type { LandingPageHomeContent } from "@/components/recipes/homepage/landing-page-homepage.types";
 
-/** Generic starter copy for the landingPage homepage recipe — replace in client forks.
- *  Omit optional keys (problem, solution, benefits, proofPreview, faqPreview, cta) to hide sections.
- *  Not marketing automation — no analytics, A/B testing, or provider delivery. */
+/** Recipe: landingPage — rhythm: problem → offer → proof → single CTA (recipe-variation.ts).
+ *  One-offer conversion only — not funnel tooling. Generic starter. Omit optional keys to hide sections. */
 export const landingPageHomeContent = {
   hero: {
     eyebrow: "Landing page homepage",

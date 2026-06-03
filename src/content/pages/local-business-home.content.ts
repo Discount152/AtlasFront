@@ -1,7 +1,7 @@
 import type { LocalBusinessHomeContent } from "@/components/recipes/homepage/local-business-homepage.types";
 
-/** Generic starter copy for the localBusiness homepage recipe — replace in client forks.
- *  Omit optional keys (quickInfo, offerings, trustPoints, visitProcess, reviewsPreview, locationCta) to hide sections. */
+/** Recipe: localBusiness — rhythm: visit info → offerings → location CTA (recipe-variation.ts).
+ *  Generic starter only — fill quickInfo with real address/hours. Omit optional keys to hide sections. */
 export const localBusinessHomeContent = {
   hero: {
     eyebrow: "Local business homepage",

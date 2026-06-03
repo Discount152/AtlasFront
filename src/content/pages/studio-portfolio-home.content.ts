@@ -1,7 +1,7 @@
 import type { StudioPortfolioHomeContent } from "@/components/recipes/homepage/studio-portfolio-homepage.types";
 
-/** Generic starter copy for the studioPortfolio homepage recipe — replace in client forks.
- *  Omit optional keys (featuredWork, specialties, studioIntro, process, testimonialsPreview, cta) to hide sections. */
+/** Recipe: studioPortfolio — rhythm: featured work → specialties → studio story (recipe-variation.ts).
+ *  Generic starter only — wire /gallery for real proof. Omit optional keys to hide sections. */
 export const studioPortfolioHomeContent = {
   hero: {
     eyebrow: "Visual studio homepage",
