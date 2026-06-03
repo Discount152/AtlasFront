@@ -106,7 +106,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Real-client operating readiness dry-run planning | done | [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) — [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md) | Lane G | Sprint 087 |
 | Real-client operating readiness review | done | [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md) — Ready with minor follow-up | No fake records | Sprint 088 |
 | Real-client engagement preflight packet polish | done | [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | Before real engagement | Sprint 089 |
-| Real-client engagement intake packet final review | planned | **Recommended Sprint 090** | After preflight | Sprint 090 candidate |
+| Real-client engagement intake packet final review | done | [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) | After preflight | Sprint 090 |
+| Real-client proposal scope packet final review | planned | **Recommended Sprint 091** | After intake stack | Sprint 091 candidate |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |

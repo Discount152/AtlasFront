@@ -13,9 +13,11 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 089 — complete.** Real-client engagement preflight packet — [`docs/real-client-engagement-preflight-packet.md`](docs/real-client-engagement-preflight-packet.md). **Next recommended:** Sprint 090 — Real-Client Engagement Intake Packet Final Review. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 090 — complete.** Real-client intake stack final review — [`docs/real-client-engagement-intake-packet-final-review-report.md`](docs/real-client-engagement-intake-packet-final-review-report.md). **Next recommended:** Sprint 091 — Real-Client Proposal Scope Packet Final Review. Entry: [`docs/start-here.md`](docs/start-here.md).
 
-**Sprint 088 — shipped earlier:** Operating readiness review — [`docs/real-client-operating-readiness-review-report.md`](docs/real-client-operating-readiness-review-report.md); **Ready with minor follow-up** at docs layer.
+**Sprint 089 — shipped earlier:** Engagement preflight — [`docs/real-client-engagement-preflight-packet.md`](docs/real-client-engagement-preflight-packet.md).
+
+**Sprint 088 — shipped earlier:** Operating readiness review — [`docs/real-client-operating-readiness-review-report.md`](docs/real-client-operating-readiness-review-report.md).
 
 **Sprint 087 — shipped earlier:** Operating readiness plan — [`docs/real-client-operating-readiness-dry-run-plan.md`](docs/real-client-operating-readiness-dry-run-plan.md).
 

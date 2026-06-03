@@ -10,7 +10,7 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 089):** Engagement **preflight packet** — [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md). Operating readiness review (088): [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
+**Current status (Sprint 090):** Intake stack final review — [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md). Preflight (089): [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md). Pre-launch = this index; post-launch = post-launch doc. HI Seas **frozen**. Road Repave **gated**. Live routing: [`start-here.md`](start-here.md).
 
 ---
 
@@ -73,8 +73,8 @@ Make clear:
 
 | Item | Detail |
 | ---- | ------ |
-| **Docs** | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) (**primary intake** — start gate, contact 1/2/3, visual/gallery, non-goals), [`client-intake-packet.md`](client-intake-packet.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) |
-| **Outcome** | Kickoff summary drafted; fork start gate satisfied; stop conditions cleared |
+| **Docs** | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) (**primary**), [`client-intake-packet.md`](client-intake-packet.md) (field companion), [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md) |
+| **Outcome** | Kickoff summary + intake tables in **private** workspace; intake complete for proposal; gated/contact/no-clone captured |
 
 ### Stage 0b — Client Style Direction Intake
 

@@ -18,7 +18,7 @@ Sprint 070 — **template only**; not a contract, not pricing, not a fake propos
 
 **Not for the client:** Recipe/module gate jargon — keep that in the [internal appendix](#6-recipe--module-translation-appendix-developer-only) below.
 
-**When to use:** After [`client-style-direction-intake.md`](client-style-direction-intake.md) and kickoff fields are drafted; **before** Client Fork Start Gate and [`client-fork-procedure.md`](client-fork-procedure.md).
+**When to use:** After intake is **complete for proposal** per [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md#intake-complete--ready-for-proposalscope) and [`client-style-direction-intake.md`](client-style-direction-intake.md) (when style matters); **before** Client Fork Start Gate and [`client-fork-procedure.md`](client-fork-procedure.md). Handoff fields: kickoff [Handoff to proposal / scope](real-client-kickoff-packet.md#handoff-to-proposal--scope).
 
 **This is not:** A legal contract, statement of work with pricing, or guarantee of launch date without blockers resolved.
 

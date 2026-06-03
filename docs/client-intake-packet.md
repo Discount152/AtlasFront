@@ -4,7 +4,7 @@ Minimum project intake needed **before starting a real AtlasFront client fork**.
 
 **Before intake:** [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) — authorization, private workspace, screening (filled copy in private area only). **Primary intake doc (Sprint 066):** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — start gate, contact/visual/gallery, non-goals, handoff summary. **Style/design (client-facing):** [`client-style-direction-intake.md`](client-style-direction-intake.md). **Scope + approval + changes:** [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`client-change-request-workflow.md`](client-change-request-workflow.md) (post-approval). This packet adds field-level tables; use with kickoff chain.
 
-Related: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`deployment-runbook.md`](deployment-runbook.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
+Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md), [`client-site-setup.md`](client-site-setup.md), [`customization-map.md`](customization-map.md), [`assets-and-media.md`](assets-and-media.md), [`contact-provider-contract.md`](contact-provider-contract.md), [`deployment-runbook.md`](deployment-runbook.md), [`framework-vs-starter.md`](framework-vs-starter.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md).
 
 Sprint 026 — process documentation only; **no client fork performed**.
 
@@ -12,22 +12,38 @@ Sprint 026 — process documentation only; **no client fork performed**.
 
 ## Purpose
 
-This packet lists the information a developer or delivery team should collect **before** copying AtlasFront into a client-specific repository and customizing content, config, and assets.
+**Companion to** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) — field-level intake tables. The kickoff packet is the **primary** decision packet (summary, recipe/module discovery, contact, gated flags); **this doc** adds detailed capture tables and internal AtlasFront mapping notes.
+
+Collect after preflight **Proceed to intake** ([`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md)). Store **filled** rows in private workspace / future client fork — **not** AtlasFront main.
 
 This is **not**:
 
 - A contract or statement of work
-- Legal advice
-- A design brief replacement
-- A promise that AtlasFront will implement contact delivery, CMS, or other deferred systems
+- Legal advice or pricing estimates
+- SLA or support commitments
+- A design brief replacement (use [`client-style-direction-intake.md`](client-style-direction-intake.md))
+- A proposal/scope doc (use [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md))
+- Implementation instructions (use [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) after approval + fork)
+- A promise that every requested module or gated feature ships in v1
 
 This **is**:
 
-- The minimum intake to reduce ambiguity before fork work
-- A shared checklist for client, developer, and reviewer roles
+- Field-level intake before fork work
+- Recipe/page/module **discovery** (final inclusion → proposal/scope)
+- Content, asset, contact, and deployment capture
 - A boundary guide so client customization does not hide framework changes
 
 Use with [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) before public launch.
+
+### Intake boundaries
+
+| vs | Rule |
+| -- | ---- |
+| **Preflight** | Authorization and placement already confirmed |
+| **Kickoff packet** | Kickoff owns summary + start gate; this doc expands tables |
+| **Style direction** | Look/tone/references/no-clone — parallel or after core intake |
+| **Proposal/scope** | Intake feeds proposal; proposal agrees v1 |
+| **Fork** | Fork only after approval — not during intake |
 
 ---
 
@@ -79,9 +95,17 @@ See [`assets-and-media.md`](assets-and-media.md).
 
 ---
 
+## Homepage recipe discovery (internal mapping)
+
+Likely recipe from kickoff — confirm one of: `serviceBusiness`, `studioPortfolio`, `localBusiness`, `productBrand`, `landingPage`, `personalBrand`. Preview: `/recipes` in AtlasFront main. **Discovery only** — client does not need recipe names; explain outcomes in plain language in proposal.
+
+See kickoff [Homepage Recipe Selection](real-client-kickoff-packet.md#homepage-recipe-selection) and [`client-homepage-recipes.md`](client-homepage-recipes.md).
+
+---
+
 ## Site Scope
 
-For each route/module, record launch intent:
+For each route/module, record launch intent. Core modules: `services`, `gallery`, `faq`, `testimonials`, `team`, `contact` — see [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md). **Including a module in intake does not promise v1 delivery** — proposal/scope decides.
 
 | Route / module | Needed for launch | Needed later | Not needed | Unsure | Notes |
 | -------------- | ----------------- | ------------ | ---------- | ------ | ----- |
@@ -132,7 +156,9 @@ Client-specific authored copy belongs in **`src/content/`** (see [`customization
 
 ## Contact Delivery Decision
 
-AtlasFront ships a contact form UI and `POST /api/contact` **contract stub**. Valid submissions currently return **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — **no email or CRM delivery** unless a separate provider sprint is completed.
+Record primary outcome: **1** stub honest / **2** alternate path / **3** provider required — [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
+
+AtlasFront ships a contact form UI and `POST /api/contact` **contract stub**. Valid submissions currently return **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — **no email or CRM delivery** in main unless Outcome **3** is scoped in the **client fork**.
 
 | Question | Options / notes | Owner | Status |
 | -------- | --------------- | ----- | ------ |
@@ -234,9 +260,41 @@ See [`framework-vs-starter.md`](framework-vs-starter.md), [`implementation-rules
 
 ---
 
+## Gated-work screening (intake)
+
+Flag in private notes if client requests — see [`gated-work-registry.md`](gated-work-registry.md):
+
+| Request | Flag |
+| ------- | ---- |
+| Provider-backed form email | Outcome 3 / provider sprint |
+| CMS / admin | Gated — not routine v1 |
+| Ecommerce / payments | Scope reconciliation or defer |
+| Booking / portal | Gated discovery |
+| Automation / builder / CLI / extraction | Gated |
+
+---
+
+## No-clone / differentiation
+
+Capture in kickoff + [`client-style-direction-intake.md`](client-style-direction-intake.md): brand personality, inspiration (not copy), anti-copy list, distinct value. **Same framework quality; different visual identity.**
+
+---
+
+## Stop conditions (before proposal/scope)
+
+Align with kickoff — stop if: authorization unclear, no private workspace, site goal unknown, contact conflict, gated work as routine build, clone unresolved, or filled records would go to main.
+
+---
+
+## Handoff to proposal / scope
+
+When [kickoff intake complete](real-client-kickoff-packet.md#intake-complete--ready-for-proposalscope), transfer field tables into [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md). Complete style intake if needed → approval workflow → fork start gate.
+
+---
+
 ## Intake Completion Checklist
 
-Summary gate before starting fork customization:
+Summary gate **before proposal/scope** (fork requires additional approval + start gate):
 
 | Area | Ready | Missing | Client decision needed | Developer decision needed | Deferred |
 | ---- | ----- | ------- | ---------------------- | ------------------------- | -------- |
@@ -250,10 +308,12 @@ Summary gate before starting fork customization:
 | Deployment plan | | | | | |
 | Framework boundaries understood | | | | | |
 
-**Minimum to start fork:** Client identity, site scope, deployment target draft, contact decision (accept 501 or schedule provider sprint), legal ownership acknowledged, framework boundary rules accepted.
+**Minimum to move to proposal/scope:** Client identity, site goal/CTA, site scope drafted, contact outcome documented, gated flags noted, content/asset ownership known, no-clone/style path scheduled.
+
+**Minimum to start fork customization:** Approved scope per [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), kickoff start gate, deployment target draft, legal ownership acknowledged, framework boundaries accepted.
 
 **Minimum for public launch:** See [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 ---
 
-*Client intake packet version: Sprint 026.*
+*Client intake packet version: Sprint 090 (intake stack final review). Evidence: [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md).*

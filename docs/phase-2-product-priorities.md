@@ -262,7 +262,8 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Real-client operating readiness dry-run planning** | 1 | **Done (Sprint 087)** — dry-run plan doc |
 | **Real-client operating readiness review** | 1 | **Done (Sprint 088)** — Ready with minor follow-up |
 | **Real-client engagement preflight packet polish** | 1 | **Done (Sprint 089)** — [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) |
-| **Real-client engagement intake packet final review** | 1 | **Recommended Sprint 090** |
+| **Real-client engagement intake packet final review** | 1 | **Done (Sprint 090)** — [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) |
+| **Real-client proposal scope packet final review** | 1 | **Recommended Sprint 091** |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
 | **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
@@ -337,4 +338,4 @@ From the clean baseline:
 
 ---
 
-*Phase 2 product priorities version: Sprint 089. See [`real-client-engagement-preflight-packet-polish-report.md`](real-client-engagement-preflight-packet-polish-report.md) for Sprint 090 recommendation.*
+*Phase 2 product priorities version: Sprint 090. See [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md) for Sprint 091 recommendation.*

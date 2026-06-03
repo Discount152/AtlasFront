@@ -2,9 +2,9 @@
 
 Use **before** starting a **real** AtlasFront client fork — when a business has committed to a site and you are about to copy AtlasFront into a client-specific workspace.
 
-Related: [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-intake-packet.md`](client-intake-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md).
+Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workflow.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-intake-packet.md`](client-intake-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md).
 
-Sprint 046 — kickoff packet; Sprint 066 — intake readiness polish (contact/visual/gallery/recipe wired). **Not** a fake client, not a generator, not contact implementation.
+Sprint 046 — kickoff packet; Sprint 066 — intake readiness polish; Sprint 090 — intake stack final review. **Not** a fake client, not a generator, not contact implementation.
 
 ---
 
@@ -22,6 +22,31 @@ Make clear:
 - This packet does **not** replace [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) — it runs **before** fork work; launch checklist runs **before** public go-live.
 - For field-level intake tables, also use [`client-intake-packet.md`](client-intake-packet.md).
 
+### Doc ownership (intake stack)
+
+| Doc | Role |
+| --- | ---- |
+| [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) | Authorization + private workspace + screening **before** kickoff |
+| **This packet** | **Primary** kickoff decision packet — goals, recipe/module discovery, contact, assets, summary |
+| [`client-intake-packet.md`](client-intake-packet.md) | **Field-level companion** — detailed tables; does not replace this packet |
+| [`client-style-direction-intake.md`](client-style-direction-intake.md) | Look, tone, references, no-clone (client-facing questions) |
+| [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Agreed v1 scope **after** intake + style |
+| [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | Build plan **after** approval + fork + dry-run |
+
+**Filled** kickoff summaries and intake tables → **private workspace / future client fork only** — not AtlasFront main ([`gated-work-registry.md`](gated-work-registry.md) §2).
+
+### Intake boundaries
+
+| Boundary | Rule |
+| -------- | ---- |
+| **vs preflight** | Preflight = engagement safe to start; kickoff = collect project details |
+| **vs style direction** | Intake = business/site goals, pages, modules, content/asset ownership; style = feel, references, no-clone design |
+| **vs proposal/scope** | Intake = raw discovery; proposal = agreed v1 scope (no pricing/legal/SLA in docs) |
+| **vs implementation handoff** | Intake is not build instructions; handoff after approved scope + fork dry-run |
+| **vs fork** | Intake does **not** create a client fork — fork follows approval + start gate |
+
+Recipe/module tables here are **discovery and mapping** — final inclusion is decided in proposal/scope, not promised during intake.
+
 ### Reader path (real client)
 
 1. [`start-here.md`](start-here.md) / [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — workflow context
@@ -31,7 +56,7 @@ Make clear:
 4. [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) — client-facing scope summary
 5. [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — record approval status + sign-off before fork
 6. [`client-fork-procedure.md`](client-fork-procedure.md) — create client copy (only after start gate + scope approval)
-4. Recipe → contact → assets → preview → QA → launch → deploy (see [Handoff](#handoff-to-client-fork-procedure))
+7. Recipe → contact → assets → preview → QA → launch → deploy (see [Handoff](#handoff-to-client-fork-procedure))
 
 ---
 
@@ -68,7 +93,7 @@ Confirm these are known or explicitly deferred with a named owner:
 - [ ] **Site purpose** known (why the site exists)
 - [ ] **Rough page needs** known (which routes/modules matter)
 - [ ] **Launch timeline** known (draft vs hard deadline)
-- [ ] **Budget / scope** aligned (what is in v1 vs later)
+- [ ] **v1 scope boundary** aligned (what is in first version vs later — no pricing numbers in docs)
 - [ ] **Domain / hosting expectations** known (who buys domain, which host)
 - [ ] **Who supplies copy and assets** known
 - [ ] **Whether contact form must work at launch** known (or alternate path accepted)
@@ -209,14 +234,30 @@ Connect to [`visual-launch-readiness-workflow.md`](visual-launch-readiness-workf
 
 ---
 
-### Visual Direction
+### No-clone / visual differentiation
+
+```txt
+Same framework quality system.
+Different client visual identity.
+```
+
+| Question | Notes |
+| -------- | ----- |
+| Brand personality in one sentence | What should feel distinct |
+| Sites they like (and why) | Inspiration — not copying |
+| What must **not** be copied | Competitors, starter look, prior client |
+| Existing brand assets? | Logo, colors, fonts |
+| What makes this business/site distinct | For proposal + style intake |
+
+Full client-facing style questions: [`client-style-direction-intake.md`](client-style-direction-intake.md). **Do not** treat intake as a logo/name swap of the starter.
+
+### Visual Direction (developer notes)
 
 | Question | Notes |
 | -------- | ----- |
 | Preferred aesthetic | Calm, bold, minimal, warm, etc. |
 | Brand colors | Hex or references |
 | Font preferences | Or stay on semantic tokens |
-| Sites they like / dislike | Positioning only — no copying |
 | Accessibility concerns | Contrast, motion, readability |
 
 **Workflow:** [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-preset-strategy.md`](visual-preset-strategy.md) (strategy only — no runtime preset switcher).
@@ -296,6 +337,66 @@ Mark **future scoped** — not “impossible forever.”
 
 ---
 
+## Gated-work flags during intake
+
+If the client requests any of the following, **flag** in kickoff summary and route per [`gated-work-registry.md`](gated-work-registry.md) — do not treat as routine public-site v1 without discovery:
+
+| Signal | Typical route |
+| ------ | ------------- |
+| Form must email at launch | Contact Outcome **3** + provider scope |
+| CMS / admin / backoffice | Future-phase / private discovery |
+| Ecommerce / cart / payments | V1 scope reconciliation or defer |
+| Booking / client portal | Gated discovery |
+| Automation / visual builder | Gated — not default workflow |
+| Generator / CLI / package extraction | Gated |
+| Road Repave / major architecture | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) |
+
+Gated signal does **not** always end the project — it prevents accidental routine routing.
+
+---
+
+## Intake complete — ready for proposal/scope
+
+Move to [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) when:
+
+| Criterion | Status |
+| --------- | ------ |
+| Business / site goal and primary CTA known | |
+| Rough pages and feature modules discovered | |
+| Likely homepage recipe identified (developer-confirmed) | |
+| Content and asset ownership known | |
+| Contact outcome (1 / 2 / 3) documented | |
+| Gated-work requests flagged | |
+| No-clone / style direction started or scheduled | |
+| Private record placement confirmed | |
+| Missing critical inputs listed (may be Yellow/deferred) | |
+
+**Not required yet:** fork creation, implementation handoff, filled `CLIENT-SCOPE-APPROVAL.md` (comes after proposal + approval workflow).
+
+---
+
+## Handoff to proposal / scope
+
+Copy from kickoff summary + [`client-intake-packet.md`](client-intake-packet.md) into [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md):
+
+| Handoff field | Source |
+| ------------- | ------ |
+| Business / site goal, audience, primary CTA | Kickoff — Site Goal |
+| Likely recipe + rationale | Kickoff — Recipe Selection |
+| Requested pages / modules | Kickoff tables + intake Site Scope |
+| Included / not-included features | Non-goals + module table |
+| Content responsibilities | Content ownership tables |
+| Asset readiness | Asset readiness + intake Asset Inputs |
+| Contact outcome + notes | Contact Delivery section |
+| Gated-work flags | Gated-work flags + non-goals |
+| No-clone / style notes | No-clone section + style intake |
+| Launch constraints | Launch / Deployment |
+| Missing inputs / Yellow assumptions | Kickoff summary blockers |
+
+Then run style intake if not complete → proposal → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) → fork start gate.
+
+---
+
 ## Kickoff Decision Summary
 
 Copy into the client fork report or project notes:
@@ -331,21 +432,36 @@ Copy into the client fork report or project notes:
 
 ## Stop Conditions
 
-**Stop — do not start the client fork** until resolved or explicitly accepted as launch blockers:
+### Stop before proposal/scope
 
-**Continue** to [`client-fork-procedure.md`](client-fork-procedure.md) only when [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) allows (**Ready** or **Ready With Known Limitations**) **and** the table below is clear.
+Do **not** open proposal/scope until:
 
 | Condition | Why it blocks |
 | --------- | ------------- |
+| Preflight not **Proceed to intake** | Authorization or placement missing |
+| Client identity or authorization unclear | Cannot collect private details |
+| Private workspace / fork location unknown | Records would land in wrong repo |
+| Site goal or primary CTA unknown | Cannot define scope |
+| Contact expectation conflicts with provider boundaries | Misleading launch risk |
+| Gated work treated as routine v1 site | Needs discovery first |
+| Clone/copy request unresolved | No-clone violation |
+| Filled intake would be stored in AtlasFront main | Registry §2 violation |
+
+### Stop before client fork
+
+**Continue** to [`client-fork-procedure.md`](client-fork-procedure.md) only when product gate allows, **proposal approved**, start gate clear, and:
+
+| Condition | Why it blocks fork |
+| --------- | ------------------ |
 | No decision maker | No one can approve copy, design, or launch |
 | No clear site goal | Recipe and IA cannot be chosen |
 | No agreement on **contact delivery** | Risk of misleading form or lost leads |
 | Missing **launch-critical assets** without written deferral | Broken brand trust at go-live |
-| **Legal / privacy** uncertainty for public launch | Compliance risk |
-| **Unrealistic scope** (custom app, ecommerce, CMS, booking in v1) | Wrong product fit — re-scope or defer |
-| Unclear ownership of **domain / DNS / provider credentials** | Deploy and contact sprints stall |
+| **Legal / privacy** ownership unknown for public launch | Compliance risk |
+| **Unrealistic scope** in approved v1 without re-scope | Wrong product fit |
+| Unclear **domain / DNS / provider credentials** | Deploy and contact sprints stall |
 
-Validation dry runs may proceed with fictional scenarios; **real client kickoff** should not.
+Validation dry runs may proceed with fictional scenarios; **real client kickoff** should not use fake filled records in main.
 
 ---
 
@@ -375,4 +491,4 @@ After kickoff summary is drafted, follow docs **in this order**:
 
 ---
 
-*Real client kickoff packet version: Sprint 070 (proposal scope link). Evidence: [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md), [`client-proposal-scope-summary-polish-report.md`](client-proposal-scope-summary-polish-report.md).*
+*Real client kickoff packet version: Sprint 090 (intake stack boundaries, proposal handoff). Evidence: [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md), [`real-client-intake-packet-readiness-polish-report.md`](real-client-intake-packet-readiness-polish-report.md).*
