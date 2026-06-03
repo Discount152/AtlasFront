@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 079 — complete.** Phase 2 repeatability closure review — [`docs/phase-2-repeatability-closure-review.md`](docs/phase-2-repeatability-closure-review.md). **Phase 2 closed** at the documentation/workflow layer (Sprints 066–078). Road Repave remains gated. **Next recommended:** Sprint 080 — Phase 3 Maintenance Systems Planning. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 080 — complete.** Phase 3 maintenance systems planning — [`docs/phase-3-maintenance-systems-planning.md`](docs/phase-3-maintenance-systems-planning.md). Gated-work registry — [`docs/gated-work-registry.md`](docs/gated-work-registry.md). **Phase 3 open** (planning layer). **Next recommended:** Sprint 081 — Maintenance Request Workflow Refinement. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 079 — shipped earlier:** Phase 2 closure — [`docs/phase-2-repeatability-closure-review.md`](docs/phase-2-repeatability-closure-review.md). Commit `b1366c2` on `main`.
 
 **Sprint 078 — shipped earlier:** Client workflow end-to-end navigation audit — [`docs/client-workflow-end-to-end-navigation-audit-report.md`](docs/client-workflow-end-to-end-navigation-audit-report.md).
 
