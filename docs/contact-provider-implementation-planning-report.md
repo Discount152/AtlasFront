@@ -115,10 +115,10 @@ Confirm:
 
 ## 8. Commit
 
-- **Commit created:** (see post-commit hash below)
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `4fb2dc4`
 - **Commit message:** `docs(contact): plan provider implementation boundary`
-- **Pushed to main:** (filled after push)
+- **Pushed to main:** Yes (`16a6089..4fb2dc4`)
 
 ## 9. Remaining Caveats / Follow-Up
 
