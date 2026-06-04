@@ -1,10 +1,10 @@
 # Visual Builder Architecture Planning
 
-**Sprint 110 — planning only.** Technical architecture for the Phase 1 self-service platform. **No implementation** in this sprint.
+**Sprint 110 — planning.** **Sprint 112 — minimal scaffold implemented** (not full builder): [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md). Demo route `/platform/schema-demo`. Still **no** editor, DnD, persistence, or auth.
 
 Related: [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md), [`feature-module-contract.md`](feature-module-contract.md), [`recipe-variation.ts`](../src/components/recipes/homepage/recipe-variation.ts) (no-clone metadata — evolve, do not delete blindly).
 
-**Baseline code:** tag `framework-era-final` (`e433858`) — static composition, no runtime schema.
+**Baseline code:** tag `framework-era-final` (`e433858`) — static composition remains alongside new `src/platform/` scaffold.
 
 ---
 

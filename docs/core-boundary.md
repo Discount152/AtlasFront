@@ -31,6 +31,8 @@ Sprint 017 added [`module-governance.md`](module-governance.md), [`sprint-decisi
 
 Sprint 018 decoupled `SiteHeader` / `SiteFooter` from direct `@/config/` imports—root `layout.tsx` injects nav/footer/site props. See layout stability in [`core-api.md`](core-api.md) §4.
 
+Sprint 112 added **`src/platform/`** — schema types, render registry, and `SchemaPageRenderer` for future self-service publishing. Platform code **reuses** Core section components (`HeroSection`, `PageHeroSection`, etc.); it does not replace Core or starter static routes. Evidence: [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md).
+
 ---
 
 ## 2. AtlasFront Core
