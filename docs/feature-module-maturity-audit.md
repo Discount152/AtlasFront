@@ -16,6 +16,8 @@ Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync
 
 **Testimonials / FAQ UI (Sprint 106):** `TestimonialCard`, `TestimonialsGrid`, `FaqList` — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md).
 
+**Contact provider planning (Sprint 108):** Delivery deferred; main stays 501 — [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md).
+
 ---
 
 ## 1. Purpose

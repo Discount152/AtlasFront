@@ -208,11 +208,10 @@ Do not start without explicit selection: Road Repave execution, HI Seas rebuild,
 
 ## 13. Next sprint recommendation
 
-**Hardening chain (102–107) is complete.** Select next work via [`sprint-decision-checklist.md`](sprint-decision-checklist.md):
+**Hardening chain (102–107) is complete.** Sprint 108 contact provider **planning** done — [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md). **Recommended Sprint 109:** recipe preview component parity. Other selections via [`sprint-decision-checklist.md`](sprint-decision-checklist.md):
 
 - **Real client intake** when authorized (workflow OS)
-- **Contact provider** when Outcome 3 required (gated, client-fork)
-- **Optional:** recipe preview wiring to `FaqList` / `TestimonialsGrid`
+- **Contact provider implementation** when Outcome 3 required (gated, **client fork**)
 - **Gated:** Stage D, CMS, admin, ecommerce, Road Repave — [`gated-work-registry.md`](gated-work-registry.md)
 
 ---
