@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 110 — platform pivot + builder architecture (docs). Tag framework-era-final. Next: Sprint 112 schema scaffold. Real-client go/no-go deferred.*
+*Sprint 112 — schema/registry scaffold (`src/platform/`, `/platform/schema-demo`). Sprint 110 pivot docs + tag framework-era-final. Next: Sprint 113 multi-section expansion. Real-client go/no-go deferred.*
