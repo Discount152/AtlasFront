@@ -31,7 +31,11 @@ export function SchemaDefaultsDemoSummary() {
             <span className="text-muted-foreground">({entry.id})</span>
             <span className="block">{entry.description}</span>
             <span className="block text-muted-foreground/80">
-              {entry.page.sections.length} sections · {entry.category}
+              {entry.page.sections.length} sections
+              {entry.page.layout?.zones?.length
+                ? ` · ${entry.page.layout.zones.length} layout zone(s)`
+                : " · flat layout (implicit main zone)"}{" "}
+              · {entry.category}
             </span>
           </li>
         ))}

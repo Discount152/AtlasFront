@@ -69,7 +69,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `SchemaPreviewShell` | Platform preview chrome | Evolving platform scaffold | No | wraps `SchemaPageRenderer` on schema demo | Read-only site frame — not builder or publish layout |
 | `auditPlatformModuleAlignment` | Platform alignment | Evolving platform scaffold | No | `platform-module-alignment.ts` | Dev check — render vs builder vs default section types |
 | `BuilderPanelModel` / `createBuilderPanelModel` | Platform builder panel model | Evolving platform scaffold | No | `src/platform/builder/panel/` | Read-only grouping from metadata on schema demo — not inputs, state, or save |
-| Layout zone / container schema | Platform layout foundation | **Planned** (Sprint 122) | No | not in `src/` yet | Sprint 121 cutline — essential before editor/DnD; see `platform-foundation-cutline-layout-direction-review.md` |
+| Layout zone / container schema | Platform layout foundation | Evolving platform scaffold | No | `src/platform/schema/layout-schema.ts`, `layout-helpers.ts` | Optional `page.layout`; implicit main zone when absent; not DnD or layout engine |
+| `getPageLayoutZones` / `getOrderedPageSections` | Platform layout helpers | Evolving platform scaffold | No | `layout-helpers.ts` | Compatibility bridge from flat sections to zone traversal |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
