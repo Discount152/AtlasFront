@@ -143,7 +143,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Layout-aware schema rendering refinement | done | [`layout-aware-schema-rendering-refinement-report.md`](layout-aware-schema-rendering-refinement-report.md) | `schema-layout-shell`, `layout-integrity`, demo summary | Sprint 123 |
 | Layout placement rules and constraints scaffold | done | [`layout-placement-rules-constraints-scaffold-report.md`](layout-placement-rules-constraints-scaffold-report.md) | `layout-placement-rules.ts`, placement audit | Sprint 124 |
 | Layout constraint defaults and responsive rules scaffold | done | [`layout-constraint-defaults-responsive-rules-scaffold-report.md`](layout-constraint-defaults-responsive-rules-scaffold-report.md) | `layout-responsive-rules.ts`, responsive audit | Sprint 125 |
-| Platform layout foundation review | planned | **Recommended Sprint 126** | Docs-only: enough foundation before editor-shell planning | Sprint 126 candidate |
+| Platform layout foundation review | done | [`platform-layout-foundation-review-report.md`](platform-layout-foundation-review-report.md) | Layout 122–125 ready for editor-shell planning | Sprint 126 |
+| Editor shell architecture planning | planned | **Recommended Sprint 127** | Docs-only: routes, panes, boundaries — no editor UI | Sprint 127 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
