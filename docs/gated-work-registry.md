@@ -6,11 +6,13 @@ Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md
 
 Sprint 080 — consolidates repeated “Do Not Recommend Automatically” boilerplate from sprint prompts.
 
+**Platform pivot (Sprint 110):** Product direction is now a **self-service visual builder** — see [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md). Framework era frozen at tag **`framework-era-final`**. §4–5 below are **reclassified**; do not treat “visual builder” as forbidden for platform sprints.
+
 ---
 
 ## Purpose
 
-This registry is the **single source of truth** for default guardrails and future-only work. It does **not** mean gated work is forbidden forever — most items are **deferred until evidence, scope, or explicit authorization**.
+This registry is the **single source of truth** for default guardrails and **default deferrals**. It does **not** mean work is forbidden forever — items are **deferred until evidence, scope, or explicit authorization**, or **authorized** under Sprint 110 platform lanes.
 
 ---
 
@@ -43,7 +45,7 @@ Unless the sprint **explicitly** scopes the work:
 | Docs-only sprints | No `src/` edits unless sprint type allows source inspection only |
 | No silent scope expansion | Non-goals must be stated; gated lanes need explicit authorization |
 | No deployment unless scoped | Deploy/maintenance sprints only when user authorizes |
-| AtlasFront = product | Starter `/` is reference; client customization in forks |
+| AtlasFront = product | Platform is the product; starter `/` and tag `framework-era-final` are reference until schema platform ships |
 | No-clone discipline | Same framework quality; different client visual identity |
 | Honest limitations | Do not imply features exist when source/docs say stub/future |
 
@@ -75,42 +77,59 @@ Use honest limitation language; client/legal owns production copy.
 
 ---
 
-## 4. Future Roadmap Lanes
+## 4. Authorized platform lanes (Sprint 110+)
 
-Do not implement or auto-recommend without separate discovery + authorization:
+**Auto-recommend only when sprint scope explicitly includes platform work.** Architecture: [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md).
 
-| Lane | Examples |
-| ---- | -------- |
-| **CMS / admin / backoffice** | Content admin, media pipeline, uploads |
-| **Ecommerce** | Cart, checkout, Stripe, catalog commerce (static product display ≠ ecommerce) |
-| **Booking / portal** | Appointments, accounts, client portals |
-| **Contact provider** | Resend/SendGrid/SMTP wiring in main (501 stub until scoped) |
-| **Gallery advanced** | Lightbox, filter, upload pipeline |
-| **Motion / interactive** | Animation libraries, heavy interactive sections |
-| **Visual builder** | Wix-style editor, drag-and-drop section composition |
-| **Maintenance automation** | Automated intake, ticketing, update bots |
+| Lane | Scope |
+| ---- | ----- |
+| **Visual builder / editor** | Schema-driven editor, module library, layout engine |
+| **Drag-and-drop composition** | Section reorder, zones, ghost previews — constrained engine |
+| **Onboarding wizard** | Industry category, variants, guided content |
+| **Runtime template / style selection** | User-facing preset/variant pickers (validated) |
+| **Schema persistence** | Draft / preview / publish, autosave |
+| **Render + builder module registry** | Pair modules; single render path |
+| **AI-assisted copy** | Wizard/editor assist — user remains in control |
 
 ---
 
-## 5. Decision-Gated Architecture Work
+## 5. Product packs & deferred lanes
 
-Requires evidence, [`road-repave-decision-gate.md`](road-repave-decision-gate.md) when applicable, and usually explicit user authorization:
+Do **not** smuggle into core builder without explicit pack scope:
 
-| Item | Decision doc |
-| ---- | ------------ |
-| **Road Repave Audit execution** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md) |
+| Pack / lane | Examples | Phase hint |
+| ----------- | -------- | ---------- |
+| **Admin / CMS pack** | Media pipeline, non-dev editing at scale | Post–core builder MVP |
+| **Commerce pack** | Cart, checkout, payments (static product display ≠ commerce) | Pack |
+| **Booking / portal pack** | Appointments, accounts, client portals | Pack |
+| **Agency workspace** | Multi-client B2B dashboard | Phase 2 |
+| **Franchise / BI** | Operator analytics, territories | Phase 3 |
+| **Contact provider** | Resend/SMTP/etc. — tenant/fork; main 501 until policy changes | Outcome 3 / fork |
+| **Gallery advanced** | Lightbox, filter, upload (upload may move earlier for editor) | Prioritize with media sprint |
+| **Motion / interactive** | Heavy animation libraries | Deferred |
+| **Maintenance automation** | Auto ticketing bots | Deferred |
+| **Framework-era-only** | More manual recipes, workflow-doc polish, fake-client simulation | **Stop** |
+
+---
+
+## 6. Decision-gated infrastructure (unchanged default)
+
+Still requires evidence, [`road-repave-decision-gate.md`](road-repave-decision-gate.md) when applicable, and explicit authorization:
+
+| Item | Notes |
+| ---- | ----- |
+| **Road Repave Audit execution** | Still gated — not required for platform pivot |
 | **Package extraction** | Repave + multi-fork evidence |
 | **Generator / CLI** | Repave + documented manual pain |
-| **Runtime validation helpers** | Repave + validation strategy |
-| **Config-selected recipe switching** | Repave + repeated fork friction |
-| **Static visual preset token files** | Repave + manual preset evidence |
-| **Visual preset runtime switching** | Repave + preset strategy |
+| **Runtime validation helpers** | May align with schema validation — separate sprint |
+
+**Reclassified (platform, not repave-blocked):** config-selected homepage composition, visual preset runtime application — implement via **schema + registry**, not legacy manual recipe copy.
 
 Do **not** create `docs/phase-2-road-repave-audit.md` unless executing an authorized repave sprint.
 
 ---
 
-## 6. Retired / Test-Client Safeguards
+## 7. Retired / Test-Client Safeguards
 
 | Item | Rule |
 | ---- | ---- |
@@ -124,7 +143,7 @@ Historical kickoff/evidence docs under `docs/client-kickoffs/` are **allowed** a
 
 ---
 
-## 7. Automation Gates
+## 8. Automation Gates
 
 Do not build without repeated friction evidence (typically **2+ real client forks**) and explicit sprint scope:
 
@@ -137,7 +156,7 @@ Do not build without repeated friction evidence (typically **2+ real client fork
 
 ---
 
-## 8. Phase 3 / Maintenance-Specific Gates
+## 9. Phase 3 / Maintenance-Specific Gates
 
 Phase 3 **plans** maintenance; it does not auto-start:
 
@@ -150,7 +169,7 @@ See [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-plan
 
 ---
 
-## 9. Road Repave — Canonical Decision Place
+## 10. Road Repave — Canonical Decision Place
 
 **Do not** repeat full Road Repave boilerplate in every sprint prompt.
 
@@ -161,7 +180,7 @@ When relevant (architecture, extraction, CLI, config switching, major doc drift 
 
 ---
 
-## 10. Quick Reference For Prompt Authors
+## 11. Quick Reference For Prompt Authors
 
 **Minimum sprint prompt guardrail block (preferred):**
 
@@ -178,4 +197,4 @@ Relevant gated items for this sprint:
 
 ---
 
-*Gated work registry version: Sprint 080.*
+*Gated work registry version: Sprint 080; platform pivot reclassification: Sprint 110.*

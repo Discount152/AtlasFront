@@ -1,6 +1,6 @@
 # AtlasFront
 
-AtlasFront is a reusable **Next.js framework/library** for premium service-business websites—not a demo site product. It layers opinionated architecture, semantic theming, and TypeScript-first content so client projects start fast without becoming one-off chaos.
+AtlasFront is evolving into a **self-service website platform** (“Make it Disney”) for non-technical small businesses, built on a reusable Next.js component foundation. The **framework delivery era** is frozen at git tag **`framework-era-final`**; active development follows [`docs/atlasfront-strategic-platform-direction.md`](docs/atlasfront-strategic-platform-direction.md).
 
 ## Start here (docs)
 
@@ -13,7 +13,7 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 109 — complete.** Recipe preview FAQ/testimonial parity — [`docs/recipe-preview-feature-component-parity-report.md`](docs/recipe-preview-feature-component-parity-report.md). **Next recommended:** Sprint 110 — Product Code Next Milestone Decision. Real-client go/no-go **deferred**. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 110 — complete.** Strategic pivot + visual builder architecture (docs) — [`docs/strategic-roadmap-realignment-and-architecture-report.md`](docs/strategic-roadmap-realignment-and-architecture-report.md). Tag **`framework-era-final`** = pre-pivot snapshot. **Next recommended:** Sprint 112 — Page schema and render registry scaffold. Entry: [`docs/start-here.md`](docs/start-here.md).
 
 **Sprint 104 — shipped earlier:** Team and services module UI hardening — [`docs/team-services-module-hardening-implementation-report.md`](docs/team-services-module-hardening-implementation-report.md).
 
