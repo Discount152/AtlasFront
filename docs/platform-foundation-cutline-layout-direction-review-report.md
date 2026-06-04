@@ -107,10 +107,10 @@ Confirm:
 
 ## 11. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `30ef481`
 - **Commit message:** `docs(platform): decide foundation cutline and layout direction`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 12. Remaining Caveats / Follow-Up
 
