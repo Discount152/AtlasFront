@@ -97,10 +97,10 @@ All guardrails held. Schema-demo unchanged. Contact **501** preserved.
 
 ## 10. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `2fb9bf1`
 - **Commit message:** `feat(platform): scaffold read-only section selection`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 11. Remaining Caveats / Follow-Up
 
