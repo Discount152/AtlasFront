@@ -136,7 +136,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Schema demo navigation and page preview scaffold | done | [`schema-demo-navigation-page-preview-scaffold-report.md`](schema-demo-navigation-page-preview-scaffold-report.md) | `?page=` read-only preview | Sprint 117 |
 | Schema preview shell and site chrome scaffold | done | [`schema-preview-shell-site-chrome-scaffold-report.md`](schema-preview-shell-site-chrome-scaffold-report.md) | `SchemaPreviewShell` on schema demo | Sprint 118 |
 | Schema preview module controls metadata review | done | [`schema-preview-module-controls-metadata-review-report.md`](schema-preview-module-controls-metadata-review-report.md) | Registry/parser/metadata/defaults aligned | Sprint 119 |
-| Read-only builder panel model scaffold | planned | **Recommended Sprint 120** | Non-editable control grouping from metadata | Sprint 120 candidate |
+| Read-only builder panel model scaffold | done | [`read-only-builder-panel-model-scaffold-report.md`](read-only-builder-panel-model-scaffold-report.md) | `src/platform/builder/panel/*` on schema demo | Sprint 120 |
+| Read-only section selection model scaffold | planned | **Recommended Sprint 121** | Highlight selected section for panel (read-only) | Sprint 121 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

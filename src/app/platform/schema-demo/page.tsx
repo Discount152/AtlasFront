@@ -1,5 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { BuilderMetadataDemoSummary } from "@/platform/builder/builder-metadata-demo-summary";
+import { BuilderPagePanelModels } from "@/platform/builder/panel/builder-page-panel-models";
 import { listPairedPlatformModuleTypes } from "@/platform/builder/platform-module-pairing";
 import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
 import { SchemaPreviewShell } from "@/platform/rendering/schema-preview-shell";
@@ -37,15 +38,15 @@ export default async function PlatformSchemaDemoPage({
       <Container className="py-12 sm:py-16">
         <header className="max-w-3xl space-y-4 rounded-xl border border-dashed border-border bg-surface-muted/60 p-6">
           <p className="text-sm font-medium uppercase tracking-wide text-primary">
-            Platform scaffold — Sprint 118
+            Platform scaffold — Sprint 120
           </p>
           <h1 className="text-2xl font-semibold text-foreground">
-            Schema preview shell demo
+            Schema preview + builder panel model demo
           </h1>
           <p className="text-sm leading-relaxed text-muted-foreground">
-            Developer reference for seed data, builder metadata, and site
-            collection helpers. The framed preview below is the read-only site
-            chrome — not the visual editor or a customer launch surface.
+            Developer reference: site seed preview, read-only builder panel models
+            from metadata, and alignment helpers. The framed area below is not the
+            visual editor or a customer launch surface.
           </p>
           <p className="text-xs text-muted-foreground">
             Paired render + builder types:{" "}
@@ -59,6 +60,17 @@ export default async function PlatformSchemaDemoPage({
               <SiteSchemaDemoSummary />
               <SchemaDefaultsDemoSummary />
               <BuilderMetadataDemoSummary />
+            </div>
+          </details>
+          <details className="rounded-lg border border-border bg-background text-sm" open>
+            <summary className="cursor-pointer px-4 py-3 font-medium text-foreground">
+              Builder panel model — selected page sections
+            </summary>
+            <div className="border-t border-border px-4 py-4">
+              <BuilderPagePanelModels
+                page={preview.page}
+                pageTitle={preview.page.title}
+              />
             </div>
           </details>
         </header>
