@@ -1,10 +1,17 @@
 import type { ReactNode } from "react";
+import { Container } from "@/components/layout/container";
 import { HeroSection } from "@/components/sections/hero-section";
+import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
 import { PageHeroSection } from "@/components/sections/page-hero-section";
+import { RecipeFaqPreviewSection } from "@/components/recipes/homepage/recipe-faq-preview-section";
+import { RecipeTestimonialsPreviewSection } from "@/components/recipes/homepage/recipe-testimonials-preview-section";
 import type { PageSectionSchema } from "@/platform/schema/page-schema";
 import {
+  parseFaqPreviewSectionProps,
   parseHeroSectionProps,
+  parseMarketingCtaSectionProps,
   parsePageHeroSectionProps,
+  parseTestimonialsPreviewSectionProps,
 } from "@/platform/registry/parse-section-props";
 
 export type RenderModuleDefinition = {
@@ -31,7 +38,8 @@ const heroModule: RenderModuleDefinition = {
   type: "hero",
   displayName: "Hero band",
   category: "Sections",
-  description: "Full-width homepage-style hero using Core HeroSection.",
+  description:
+    "Full-width homepage-style hero using Core HeroSection. Variant on hero is stored-only (Core band tone is fixed).",
   render(section) {
     const props = parseHeroSectionProps(section.props);
     if (!props) {
@@ -45,23 +53,87 @@ const pageHeroModule: RenderModuleDefinition = {
   type: "page-hero",
   displayName: "Page hero",
   category: "Sections",
-  description: "Inner-page header using Core PageHeroSection.",
+  description: "Inner-page header using Core PageHeroSection inside Container.",
   render(section) {
     const props = parsePageHeroSectionProps(section.props);
     if (!props) {
       return invalidPropsMessage(section.type, section.id);
     }
-    return <PageHeroSection {...props} />;
+    return (
+      <Container className="py-8 sm:py-10">
+        <PageHeroSection {...props} />
+      </Container>
+    );
+  },
+};
+
+const marketingCtaModule: RenderModuleDefinition = {
+  type: "marketing-cta",
+  displayName: "Marketing CTA",
+  category: "Sections",
+  description:
+    "CTA band using Core MarketingCtaSection. Variant `stack` or `row` maps to layout.",
+  render(section) {
+    const props = parseMarketingCtaSectionProps(section.props, section.variant);
+    if (!props) {
+      return invalidPropsMessage(section.type, section.id);
+    }
+    return (
+      <Container>
+        <MarketingCtaSection {...props} />
+      </Container>
+    );
+  },
+};
+
+const faqPreviewModule: RenderModuleDefinition = {
+  type: "faq-preview",
+  displayName: "FAQ preview",
+  category: "Features",
+  description: "FAQ preview band using recipe FaqList wrapper.",
+  render(section) {
+    const props = parseFaqPreviewSectionProps(section.props);
+    if (!props) {
+      return invalidPropsMessage(section.type, section.id);
+    }
+    return (
+      <RecipeFaqPreviewSection
+        {...props}
+        sectionId={`schema-${section.id}`}
+      />
+    );
+  },
+};
+
+const testimonialsPreviewModule: RenderModuleDefinition = {
+  type: "testimonials-preview",
+  displayName: "Testimonials preview",
+  category: "Features",
+  description: "Testimonials preview using recipe TestimonialsGrid wrapper.",
+  render(section) {
+    const props = parseTestimonialsPreviewSectionProps(section.props);
+    if (!props) {
+      return invalidPropsMessage(section.type, section.id);
+    }
+    return (
+      <RecipeTestimonialsPreviewSection
+        {...props}
+        sectionId={`schema-${section.id}`}
+      />
+    );
   },
 };
 
 const RENDER_MODULES: readonly RenderModuleDefinition[] = [
   heroModule,
   pageHeroModule,
+  marketingCtaModule,
+  faqPreviewModule,
+  testimonialsPreviewModule,
 ];
 
 const registryByType = new Map(
-  RENDER_MODULES.map((module) => [module.type, module]),
+  RENDER_MODULES.map((definition) => [definition.type, definition]),
 );
 
 export function getRenderModule(
