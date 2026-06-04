@@ -254,10 +254,13 @@ Honest copy in shell chrome must continue to state read-only / static seed / no 
 
 Read-only left layout tree — [`read-only-editor-layout-tree-scaffold-report.md`](read-only-editor-layout-tree-scaffold-report.md).
 
-### Recommended: Sprint 131 — Editor Shell Section Selection Planning
+### Sprint 131 — shipped (planning)
 
-- Plan `?section=` + tree-driven selection + panel highlight (read-only)
-- **Out of scope:** preview click, editable controls, DnD, persistence
+Section selection — [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md).
+
+### Recommended: Sprint 132 — Read-Only Editor Section Selection Scaffold
+
+- Implement `?section=`, tree section links, panel highlight (read-only)
 
 ### Not recommended unless planning blocked
 
@@ -273,7 +276,8 @@ Read-only left layout tree — [`read-only-editor-layout-tree-scaffold-report.md
 Sprint 128: /platform/editor shell (top, preview, right panel)
 Sprint 129: this planning doc
 Sprint 130: left read-only page + layout tree (shipped)
-Sprint 131 (likely): section selection planning, then ?section= + panel highlight
+Sprint 131: section selection planning (shipped)
+Sprint 132: ?section= + panel highlight implementation
 Later: preview interaction → editable panels → persistence → DnD → publish
 ```
 
