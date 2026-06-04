@@ -127,7 +127,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Module and recipe hardening review | done | [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) | Maturity audit + matrix sync | Sprint 107 |
 | Contact provider implementation planning | done | [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Ownership B+A; main stays 501 | Sprint 108 |
 | Recipe preview feature component parity | done | [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md) | FaqList + TestimonialsGrid in recipes | Sprint 109 |
-| Product code next milestone decision | planned | **Recommended Sprint 110** | Select next lane after hardening + parity | Sprint 110 candidate |
+| Strategic roadmap realignment + builder architecture | done | [`strategic-roadmap-realignment-and-architecture-report.md`](strategic-roadmap-realignment-and-architecture-report.md) | Platform pivot; tag framework-era-final | Sprint 110 |
+| Page schema and render registry scaffold | planned | **Recommended Sprint 112** | First platform code slice | Sprint 112 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -181,7 +182,7 @@ After Now items or when a **client launch** forces priority.
 | Real contact delivery | deferred | Production need | Provider selection + adapter implementation | First client requires email |
 | Gallery client assets in content | deferred | Starter omits `image` by design | Client supplies files | Fork with `public/images/gallery/` |
 | Services `ServiceCard` component | deferred | Route UI sufficient today | Second consumer need | Homepage or embed reuse |
-| FAQ / testimonials shared components | done | Sprint 106 | Recipe previews still inline | Wire previews if second consumer needed |
+| FAQ / testimonials shared components | done | Sprint 106 | Recipe previews wired Sprint 109 | — |
 | Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
 | Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
 | Favicon/OG asset baseline in starter | deferred | Guidance docs exist Sprint 037 | Client supplies files | Client fork launch |

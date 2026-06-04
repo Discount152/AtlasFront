@@ -54,6 +54,10 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md) | Sprint 108 — provider delivery planning (no implementation) |
 | [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Sprint 108 — planning evidence |
 | [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md) | Sprint 109 — recipe preview uses shared FAQ/testimonial components |
+| [`framework-era-snapshot.md`](framework-era-snapshot.md) | Git tag `framework-era-final` — pre-pivot framework era |
+| [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md) | Sprint 110 — company phases, Layer 1/2, stop/continue |
+| [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md) | Sprint 110 — schema, registry, layout engine, persistence |
+| [`strategic-roadmap-realignment-and-architecture-report.md`](strategic-roadmap-realignment-and-architecture-report.md) | Sprint 110 — combined report |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
