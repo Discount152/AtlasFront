@@ -3,7 +3,12 @@ import {
   countPageLayoutZones,
   getPageLayoutZones,
 } from "@/platform/schema/layout-helpers";
-import { getPageLayoutSummary } from "@/platform/schema/layout-integrity";
+import { getPageLayoutFullAudit } from "@/platform/schema/layout-placement-audit";
+import {
+  canPlaceSectionInContainer,
+  getAllowedSectionTypesForContainer,
+  getPrimaryPlacementRuleForContainer,
+} from "@/platform/schema/layout-placement-rules";
 import type { PageSchema } from "@/platform/schema/page-schema";
 
 export type PageLayoutDemoSummaryProps = {
@@ -11,12 +16,13 @@ export type PageLayoutDemoSummaryProps = {
   pageTitle: string;
 };
 
-/** Read-only layout structure + integrity reference — not a layout editor. */
+/** Read-only layout structure, integrity, and placement rules — not a layout editor. */
 export function PageLayoutDemoSummary({
   page,
   pageTitle,
 }: PageLayoutDemoSummaryProps) {
-  const summary = getPageLayoutSummary(page);
+  const audit = getPageLayoutFullAudit(page);
+  const { structure, placement } = audit;
   const zones = getPageLayoutZones(page);
   const sectionById = new Map(
     page.sections.map((section) => [section.id, section]),
@@ -35,35 +41,45 @@ export function PageLayoutDemoSummary({
       </h3>
       <p className="mt-1 text-muted-foreground">
         &quot;{pageTitle}&quot; —{" "}
-        {summary.usesExplicitLayout
+        {structure.usesExplicitLayout
           ? "explicit layout zones in schema"
           : "flat sections[] with implicit main zone"}
-        . Metadata and read-only wrappers only — no drag-and-drop, editing, or
-        layout engine.
+        . Placement rules are read-only constraints for future DnD — not editing
+        or move/reorder behavior.
       </p>
       <p
         className="mt-2 rounded-md border border-border/80 bg-background px-3 py-2 text-[10px]"
         role="status"
       >
-        Integrity:{" "}
-        {summary.isHealthy ? (
+        Structure:{" "}
+        {structure.isHealthy ? (
           <span className="text-foreground">healthy</span>
         ) : (
           <span className="text-primary">
-            {summary.issues.length} issue
-            {summary.issues.length === 1 ? "" : "s"} (rendering still proceeds)
+            {structure.issues.length} structural issue
+            {structure.issues.length === 1 ? "" : "s"}
           </span>
         )}
         {" · "}
-        {summary.zoneCount} zone{summary.zoneCount === 1 ? "" : "s"},{" "}
-        {summary.containerCount} container
-        {summary.containerCount === 1 ? "" : "s"},{" "}
+        Placement:{" "}
+        {placement.isPlacementValid ? (
+          <span className="text-foreground">valid</span>
+        ) : (
+          <span className="text-primary">
+            {placement.issues.length} placement warning
+            {placement.issues.length === 1 ? "" : "s"}
+          </span>
+        )}
+        {" · "}
+        {structure.zoneCount} zone{structure.zoneCount === 1 ? "" : "s"},{" "}
+        {structure.containerCount} container
+        {structure.containerCount === 1 ? "" : "s"},{" "}
         {page.sections.length} flat section
-        {page.sections.length === 1 ? "" : "s"}.
+        {page.sections.length === 1 ? "" : "s"} (rendering always proceeds).
       </p>
-      {summary.warnings.length > 0 ? (
+      {audit.warnings.length > 0 ? (
         <ul className="mt-2 space-y-1 rounded-md border border-dashed border-primary/40 bg-background px-3 py-2">
-          {summary.warnings.map((warning) => (
+          {audit.warnings.map((warning) => (
             <li key={warning} className="text-[10px] text-muted-foreground">
               {warning}
             </li>
@@ -93,11 +109,35 @@ export function PageLayoutDemoSummary({
             </p>
             <ul className="mt-2 space-y-2 pl-2">
               {zone.containers.map((container) => {
+                const rule = getPrimaryPlacementRuleForContainer(zone, container);
+                const allowedTypes = getAllowedSectionTypesForContainer(
+                  zone,
+                  container,
+                );
                 const resolved = container.sectionIds.map((id) => ({
                   id,
-                  found: sectionById.has(id),
+                  section: sectionById.get(id),
                 }));
-                const missing = resolved.filter((entry) => !entry.found);
+                const missing = resolved.filter((entry) => !entry.section);
+                const placementChecks = resolved.flatMap((entry) => {
+                  if (!entry.section) {
+                    return [];
+                  }
+                  return [
+                    {
+                      id: entry.id,
+                      type: entry.section.type,
+                      check: canPlaceSectionInContainer(
+                        zone,
+                        container,
+                        entry.section.type,
+                      ),
+                    },
+                  ];
+                });
+                const invalidPlacement = placementChecks.filter(
+                  (entry) => !entry.check.allowed,
+                );
 
                 return (
                   <li key={container.id}>
@@ -109,16 +149,30 @@ export function PageLayoutDemoSummary({
                     </p>
                     <p className="font-mono text-[10px] text-muted-foreground">
                       {container.id}
-                      {container.settings?.columns
-                        ? ` · columns ${container.settings.columns}`
-                        : ""}
-                      {container.settings?.gap
-                        ? ` · gap ${container.settings.gap}`
-                        : ""}
-                      {container.settings?.stackOnMobile !== undefined
-                        ? ` · stackOnMobile ${String(container.settings.stackOnMobile)}`
-                        : ""}
+                      {rule
+                        ? ` · rule ${rule.id}`
+                        : " · no placement rule"}
                     </p>
+                    {rule ? (
+                      <p className="mt-1 text-[10px] text-muted-foreground">
+                        Allowed section types:{" "}
+                        {allowedTypes.length > 0
+                          ? allowedTypes.join(", ")
+                          : container.type === "freeform-placeholder"
+                            ? "(none — reserved)"
+                            : "(see rule)"}
+                        {" · "}
+                        Future flags: reorder=
+                        {String(rule.allowReorder ?? false)}, moveIn=
+                        {String(rule.allowMoveIn ?? false)}, moveOut=
+                        {String(rule.allowMoveOut ?? false)}
+                      </p>
+                    ) : null}
+                    {container.type === "freeform-placeholder" ? (
+                      <p className="mt-1 text-[10px] text-muted-foreground">
+                        Reserved — not active freeform canvas or DnD.
+                      </p>
+                    ) : null}
                     <p className="mt-1 text-muted-foreground">
                       Section ids ({container.sectionIds.length}):{" "}
                       {container.sectionIds.length > 0
@@ -131,6 +185,17 @@ export function PageLayoutDemoSummary({
                         {missing.map((entry) => entry.id).join(", ")}
                       </p>
                     ) : null}
+                    {invalidPlacement.length > 0 ? (
+                      <p className="mt-1 text-[10px] text-primary">
+                        Placement-invalid:{" "}
+                        {invalidPlacement
+                          .map(
+                            (entry) =>
+                              `${entry.id} (${entry.type}: ${entry.check.reason ?? "not allowed"})`,
+                          )
+                          .join("; ")}
+                      </p>
+                    ) : null}
                   </li>
                 );
               })}
@@ -139,18 +204,12 @@ export function PageLayoutDemoSummary({
         ))}
       </ul>
       <p className="mt-2 text-[10px] text-muted-foreground">
-        Renderer uses zone → container → section traversal with{" "}
-        <code className="rounded bg-background px-1">data-layout-zone-id</code>{" "}
-        and{" "}
-        <code className="rounded bg-background px-1">
-          data-layout-container-id
-        </code>{" "}
-        attributes. Builder panel order follows flat{" "}
-        <code className="rounded bg-background px-1">page.sections[]</code>, not
-        layout container order.
+        Renderer uses zone → container → section traversal. Builder panel order
+        follows flat{" "}
+        <code className="rounded bg-background px-1">page.sections[]</code>.
       </p>
       <p className="mt-1 text-[10px] text-muted-foreground">
-        Totals (resolved): {countPageLayoutZones(page)} zone
+        Totals: {countPageLayoutZones(page)} zone
         {countPageLayoutZones(page) === 1 ? "" : "s"},{" "}
         {countPageLayoutContainers(page)} container
         {countPageLayoutContainers(page) === 1 ? "" : "s"}.

@@ -109,7 +109,7 @@ export function auditPageLayoutStructure(
   };
 }
 
-/** Alias for demo summaries — same as {@link auditPageLayoutStructure}. */
+/** Structural layout summary only — see {@link getPageLayoutFullAudit} for placement rules. */
 export function getPageLayoutSummary(
   page: PageSchema,
 ): PageLayoutIntegrityReport {
