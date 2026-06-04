@@ -22,6 +22,9 @@ export type BuilderFieldDefinition = {
   path: string;
   label: string;
   type: BuilderFieldType;
+  /**
+   * Documentary until a future editor validates — runtime truth is prop parsers.
+   */
   required?: boolean;
   helpText?: string;
   options?: readonly BuilderFieldOption[];

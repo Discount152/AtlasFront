@@ -1,6 +1,6 @@
-import { listPairedPlatformModuleTypes } from "@/platform/builder/platform-module-pairing";
 import { getBuilderMetadataForSectionType } from "@/platform/builder/builder-metadata-registry";
 import type { BuilderFieldDefinition } from "@/platform/builder/builder-metadata";
+import { auditPlatformModuleAlignment } from "@/platform/builder/platform-module-alignment";
 
 function countFields(fields: readonly BuilderFieldDefinition[]): number {
   return fields.reduce((total, field) => {
@@ -11,7 +11,8 @@ function countFields(fields: readonly BuilderFieldDefinition[]): number {
 
 /** Dev-only summary of builder metadata — no editing controls. */
 export function BuilderMetadataDemoSummary() {
-  const types = listPairedPlatformModuleTypes();
+  const alignment = auditPlatformModuleAlignment();
+  const types = alignment.pairedTypes;
 
   return (
     <section
@@ -25,8 +26,19 @@ export function BuilderMetadataDemoSummary() {
         Builder metadata (dev read-only)
       </h2>
       <p className="text-sm text-muted-foreground">
-        Sprint 114 scaffold — field definitions for future editor UI. Not a form
-        engine, not drag-and-drop, not persistence.
+        Field definitions for a future editor UI — not editable controls today.
+        Runtime validation uses prop parsers;{" "}
+        <code className="text-foreground">required</code> flags are documentary
+        only.
+      </p>
+      <p
+        className="text-xs text-muted-foreground"
+        role="status"
+      >
+        Registry alignment (Sprint 119):{" "}
+        {alignment.isAligned
+          ? "render registry, builder metadata, and page/site defaults agree."
+          : `${alignment.registryIssues.length + alignment.defaultSectionIssues.length} issue(s) — see platform-module-alignment.ts.`}
       </p>
       <ul className="space-y-3 text-sm">
         {types.map((type) => {

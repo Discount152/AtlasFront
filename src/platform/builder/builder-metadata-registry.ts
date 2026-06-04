@@ -111,7 +111,8 @@ const marketingCtaMetadata: BuilderModuleMetadata = {
       path: "props.secondaryCtaHref",
       label: "Secondary button link",
       type: "url",
-      helpText: "Optional second action.",
+      helpText:
+        "Optional. When set, provide a secondary label too — parser drops the button if label is missing.",
     },
   ],
   sectionFields: [
@@ -124,7 +125,19 @@ const marketingCtaMetadata: BuilderModuleMetadata = {
         { label: "Side by side", value: "row" },
         { label: "Stacked", value: "stack" },
       ],
-      helpText: "Controls MarketingCtaSection layout (row vs stack).",
+      helpText:
+        "Applied at render time (row vs stack). Prefer this over props.layout when both are set.",
+    },
+    {
+      path: "props.layout",
+      label: "Layout (props)",
+      type: "select",
+      options: [
+        { label: "Side by side", value: "row" },
+        { label: "Stacked", value: "stack" },
+      ],
+      helpText:
+        "Optional props-level layout; variant on the section takes precedence when both are set.",
     },
   ],
 };
