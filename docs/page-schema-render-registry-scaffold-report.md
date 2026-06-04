@@ -127,10 +127,10 @@ Confirm:
 
 ## 10. Commit
 
-- **Commit created:** *(filled after commit)*
-- **Commit hash:** *(filled after commit)*
+- **Commit created:** Yes
+- **Commit hash:** `d977674`
 - **Commit message:** `feat(platform): scaffold page schema render registry`
-- **Pushed to main:** *(filled after push)*
+- **Pushed to main:** Yes (`d46a762..d977674`)
 
 ## 11. Remaining Caveats / Follow-Up
 
