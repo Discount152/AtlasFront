@@ -93,10 +93,10 @@ All guardrails held. Flat `sections[]` preserved. Contact **501** unchanged.
 
 ## 10. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `2519767`
 - **Commit message:** `feat(platform): refine layout-aware schema rendering`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 11. Remaining Caveats / Follow-Up
 
