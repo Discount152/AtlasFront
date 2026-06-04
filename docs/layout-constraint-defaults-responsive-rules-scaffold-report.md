@@ -89,10 +89,10 @@ All guardrails held. Placement, flat sections, rendering preserved. Contact **50
 
 ## 10. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `4ce3eae`
 - **Commit message:** `feat(platform): scaffold responsive layout rules`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 11. Remaining Caveats / Follow-Up
 
