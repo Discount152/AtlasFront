@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 120:** read-only builder panel model derived from metadata on `/platform/schema-demo` (no inputs/save). **Next:** Sprint 121 read-only section selection model. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 121:** foundation cutline — layout zones next, section selection deferred ([`platform-foundation-cutline-layout-direction-review.md`](platform-foundation-cutline-layout-direction-review.md)). **Next:** Sprint 122 layout zone schema scaffold. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 120 — read-only builder panel model complete. Next: Sprint 121 section selection (read-only). Real-client go/no-go deferred.*
+*Sprint 121 — foundation cutline complete. Next: Sprint 122 layout zone schema. Section selection deferred. Real-client go/no-go deferred.*

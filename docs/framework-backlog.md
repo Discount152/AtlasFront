@@ -137,7 +137,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Schema preview shell and site chrome scaffold | done | [`schema-preview-shell-site-chrome-scaffold-report.md`](schema-preview-shell-site-chrome-scaffold-report.md) | `SchemaPreviewShell` on schema demo | Sprint 118 |
 | Schema preview module controls metadata review | done | [`schema-preview-module-controls-metadata-review-report.md`](schema-preview-module-controls-metadata-review-report.md) | Registry/parser/metadata/defaults aligned | Sprint 119 |
 | Read-only builder panel model scaffold | done | [`read-only-builder-panel-model-scaffold-report.md`](read-only-builder-panel-model-scaffold-report.md) | `src/platform/builder/panel/*` on schema demo | Sprint 120 |
-| Read-only section selection model scaffold | planned | **Recommended Sprint 121** | Highlight selected section for panel (read-only) | Sprint 121 candidate |
+| Platform foundation cutline and layout direction review | done | [`platform-foundation-cutline-layout-direction-review-report.md`](platform-foundation-cutline-layout-direction-review-report.md) | Replaced section-selection plan; layout zones next | Sprint 121 |
+| Read-only section selection model scaffold | deferred | After editor shell + layout schema | Demo polish — not next | Deferred from Sprint 121 |
+| Layout zone schema scaffold | planned | **Recommended Sprint 122** | Typed zones/containers; no DnD yet | Sprint 122 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

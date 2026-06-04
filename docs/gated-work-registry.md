@@ -8,6 +8,8 @@ Sprint 080 — consolidates repeated “Do Not Recommend Automatically” boiler
 
 **Platform pivot (Sprint 110):** Product direction is now a **self-service visual builder** — see [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md). Framework era frozen at tag **`framework-era-final`**. §4–5 below are **reclassified**; do not treat “visual builder” as forbidden for platform sprints.
 
+**Sprint 121 cutline (planning):** Implementation order is **layout zone schema → editor/DnD** — not schema-demo section-selection polish. See [`platform-foundation-cutline-layout-direction-review.md`](platform-foundation-cutline-layout-direction-review.md).
+
 ---
 
 ## Purpose
