@@ -40,8 +40,8 @@ export function SchemaPreviewShell({
               </p>
             ) : null}
             <p className="text-xs text-muted-foreground">
-              Static seed data only. No editor, persistence, route generation, or
-              publishing.
+              Read-only preview of schema-rendered pages from site seed data. No
+              editor controls, persistence, generated routes, or publishing.
             </p>
           </div>
 

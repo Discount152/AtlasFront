@@ -7,7 +7,7 @@ export const presentationSectionFields: readonly BuilderFieldDefinition[] = [
     label: "Section appearance",
     type: "group",
     helpText:
-      "Spacing and tone wrappers around rendered output. Not visual-preset switching.",
+      "Matches SchemaSectionShell spacing/tone options. Metadata only — not live style editing in this demo.",
     fields: [
       {
         path: "presentation.spacing",

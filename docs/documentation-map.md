@@ -65,6 +65,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`site-schema-page-collection-scaffold-report.md`](site-schema-page-collection-scaffold-report.md) | Sprint 116 — SiteSchema page collection seeds |
 | [`schema-demo-navigation-page-preview-scaffold-report.md`](schema-demo-navigation-page-preview-scaffold-report.md) | Sprint 117 — `?page=` read-only schema demo preview |
 | [`schema-preview-shell-site-chrome-scaffold-report.md`](schema-preview-shell-site-chrome-scaffold-report.md) | Sprint 118 — read-only `SchemaPreviewShell` chrome |
+| [`schema-preview-module-controls-metadata-review-report.md`](schema-preview-module-controls-metadata-review-report.md) | Sprint 119 — registry/parser/metadata/defaults alignment review |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
