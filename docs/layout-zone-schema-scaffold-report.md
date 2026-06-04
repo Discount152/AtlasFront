@@ -101,10 +101,10 @@ All sprint guardrails held. Flat `sections[]` preserved. Contact **501** unchang
 
 ## 10. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `97b5f5b`
 - **Commit message:** `feat(platform): scaffold layout zone schema`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 11. Remaining Caveats / Follow-Up
 
