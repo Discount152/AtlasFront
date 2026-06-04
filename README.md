@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 119 — complete.** Schema preview metadata alignment review — [`docs/schema-preview-module-controls-metadata-review-report.md`](docs/schema-preview-module-controls-metadata-review-report.md). **Next recommended:** Sprint 120 — Read-only builder panel model scaffold. Demo: `/platform/schema-demo`. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 120 — complete.** Read-only builder panel model from metadata — [`docs/read-only-builder-panel-model-scaffold-report.md`](docs/read-only-builder-panel-model-scaffold-report.md). Demo: `/platform/schema-demo` (panel models in header details). **Next recommended:** Sprint 121 — Read-only section selection model scaffold. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 119 — shipped earlier:** Schema preview metadata alignment — [`docs/schema-preview-module-controls-metadata-review-report.md`](docs/schema-preview-module-controls-metadata-review-report.md).
 
 **Sprint 118 — shipped earlier:** Schema preview shell — [`docs/schema-preview-shell-site-chrome-scaffold-report.md`](docs/schema-preview-shell-site-chrome-scaffold-report.md).
 

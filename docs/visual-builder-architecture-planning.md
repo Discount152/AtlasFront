@@ -1,6 +1,6 @@
 # Visual Builder Architecture Planning
 
-**Sprint 110 — planning.** **Sprint 112–119 — scaffold + alignment** (not full builder): render registry, schema renderer, builder metadata, page/site defaults, read-only demo preview + shell (112–118); metadata/registry alignment review (119) — [`schema-preview-module-controls-metadata-review-report.md`](schema-preview-module-controls-metadata-review-report.md). **Next:** read-only builder panel model (120). Still **no** editable editor UI, DnD, persistence, generated site routes, or auth.
+**Sprint 110 — planning.** **Sprint 112–120 — scaffold + alignment + panel model** (not full builder): render registry, schema renderer, builder metadata, page/site defaults, read-only demo preview + shell (112–118); metadata/registry alignment review (119); read-only panel model from metadata (120) — [`read-only-builder-panel-model-scaffold-report.md`](read-only-builder-panel-model-scaffold-report.md). **Next:** read-only section selection (121). Still **no** editable editor UI, DnD, persistence, generated site routes, or auth.
 
 Related: [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md), [`feature-module-contract.md`](feature-module-contract.md), [`recipe-variation.ts`](../src/components/recipes/homepage/recipe-variation.ts) (no-clone metadata — evolve, do not delete blindly).
 
