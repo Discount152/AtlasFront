@@ -58,6 +58,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `SchemaPageRenderer` | Platform rendering | Evolving platform scaffold | No — internal/platform path | pass `PageSchema` | Renders via registry; not editor preview |
 | Render registry (`hero`, `page-hero`, `marketing-cta`, `faq-preview`, `testimonials-preview`) | Platform registry | Evolving platform scaffold | No — extend in platform sprints | register in `render-registry.tsx` | Maps schema `type` to Core/feature sections |
 | `SectionPresentation` / `SchemaSectionShell` | Platform rendering | Evolving platform scaffold | No | `presentation` on `PageSectionSchema` | Spacing/tone wrapper only — not layout engine |
+| `BuilderModuleMetadata` / builder registry | Platform builder metadata | Evolving platform scaffold | No | `src/platform/builder/` | Field/control metadata for future editor — not form engine or UI |
+| `getPlatformModuleDescriptor` | Platform pairing | Evolving platform scaffold | No | shared section `type` | Joins render + builder metadata — no runtime editor |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering; robots noindex; excluded from sitemap; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |

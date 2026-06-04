@@ -130,7 +130,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Strategic roadmap realignment + builder architecture | done | [`strategic-roadmap-realignment-and-architecture-report.md`](strategic-roadmap-realignment-and-architecture-report.md) | Platform pivot; tag framework-era-final | Sprint 110 |
 | Page schema and render registry scaffold | done | [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md) | `src/platform/*`, `/platform/schema-demo` | Sprint 112 |
 | Multi-section schema rendering expansion | done | [`multi-section-schema-rendering-expansion-report.md`](multi-section-schema-rendering-expansion-report.md) | Five registry types + presentation shell | Sprint 113 |
-| Builder module metadata scaffold | planned | **Recommended Sprint 114** | Builder-side metadata without editor UI | Sprint 114 candidate |
+| Builder module metadata scaffold | done | [`builder-module-metadata-scaffold-report.md`](builder-module-metadata-scaffold-report.md) | `src/platform/builder/*` paired to render registry | Sprint 114 |
+| Schema defaults and builder seed data scaffold | planned | **Recommended Sprint 115** | Default PageSchema patterns from metadata | Sprint 115 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
