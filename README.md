@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 112 — complete.** Page schema + render registry scaffold — [`docs/page-schema-render-registry-scaffold-report.md`](docs/page-schema-render-registry-scaffold-report.md). Demo: `/platform/schema-demo`. **Next recommended:** Sprint 113 — Multi-section schema rendering expansion. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 113 — complete.** Multi-section schema rendering — [`docs/multi-section-schema-rendering-expansion-report.md`](docs/multi-section-schema-rendering-expansion-report.md). Demo: `/platform/schema-demo`. **Next recommended:** Sprint 114 — Builder module metadata scaffold. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 112 — shipped earlier:** Page schema + render registry scaffold — [`docs/page-schema-render-registry-scaffold-report.md`](docs/page-schema-render-registry-scaffold-report.md).
 
 **Sprint 110 — shipped earlier:** Strategic pivot + visual builder architecture (docs) — [`docs/strategic-roadmap-realignment-and-architecture-report.md`](docs/strategic-roadmap-realignment-and-architecture-report.md). Tag **`framework-era-final`** = pre-pivot snapshot.
 

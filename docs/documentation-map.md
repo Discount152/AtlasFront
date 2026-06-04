@@ -59,6 +59,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md) | Sprint 110 — schema, registry, layout engine, persistence |
 | [`strategic-roadmap-realignment-and-architecture-report.md`](strategic-roadmap-realignment-and-architecture-report.md) | Sprint 110 — combined report |
 | [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md) | Sprint 112 — schema types, registry, renderer, demo route |
+| [`multi-section-schema-rendering-expansion-report.md`](multi-section-schema-rendering-expansion-report.md) | Sprint 113 — expanded registry, presentation metadata, demo page |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

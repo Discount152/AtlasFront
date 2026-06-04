@@ -1,5 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { getRenderModule } from "@/platform/registry/render-registry";
+import { SchemaSectionShell } from "@/platform/rendering/schema-section-shell";
 import { UnsupportedSection } from "@/platform/rendering/unsupported-section";
 import type { PageSchema } from "@/platform/schema/page-schema";
 
@@ -9,7 +10,7 @@ export type SchemaPageRendererProps = {
 
 /**
  * Renders a PageSchema through the platform render registry.
- * Editor and published routes will reuse this path later — not implemented in Sprint 112.
+ * Editor and published routes will reuse this path later — not implemented in Sprint 112+.
  */
 export function SchemaPageRenderer({ page }: SchemaPageRendererProps) {
   return (
@@ -18,12 +19,24 @@ export function SchemaPageRenderer({ page }: SchemaPageRendererProps) {
         const renderModule = getRenderModule(section.type);
         if (!renderModule) {
           return (
-            <Container key={section.id} className="py-6">
-              <UnsupportedSection sectionId={section.id} type={section.type} />
-            </Container>
+            <SchemaSectionShell
+              key={section.id}
+              presentation={section.presentation}
+            >
+              <Container className="py-6">
+                <UnsupportedSection sectionId={section.id} type={section.type} />
+              </Container>
+            </SchemaSectionShell>
           );
         }
-        return <div key={section.id}>{renderModule.render(section)}</div>;
+        return (
+          <SchemaSectionShell
+            key={section.id}
+            presentation={section.presentation}
+          >
+            {renderModule.render(section)}
+          </SchemaSectionShell>
+        );
       })}
     </div>
   );
