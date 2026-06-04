@@ -16,6 +16,8 @@ Sprint 080 — consolidates repeated “Do Not Recommend Automatically” boiler
 
 **Sprint 126 layout foundation review:** Layout stack complete for **editor-shell planning** — see [`platform-layout-foundation-review.md`](platform-layout-foundation-review.md). Defer schema-demo polish and layout source unless critical; no editor shell implementation until planning (Sprint 127+).
 
+**Sprint 127 editor shell planning:** Product editor at `/platform/editor` (Sprint 128 scaffold); [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md). Schema-demo is not the product editor. No auth/DB/DnD in shell scaffold.
+
 ---
 
 ## Purpose
