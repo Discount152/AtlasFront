@@ -91,10 +91,10 @@ All sprint guardrails held.
 
 ## 10. Commit
 
-- **Commit created:** *(after commit)*
-- **Commit hash:** *(after commit)*
+- **Commit created:** Yes
+- **Commit hash:** `f157734`
 - **Commit message:** `feat(platform): scaffold schema demo page preview`
-- **Pushed to main:** *(after push)*
+- **Pushed to main:** Yes (`fa15ad2..f157734`)
 
 ## 11. Remaining Caveats / Follow-Up
 
