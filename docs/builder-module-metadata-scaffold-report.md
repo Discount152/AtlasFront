@@ -121,10 +121,10 @@ Confirm:
 
 ## 10. Commit
 
-- **Commit created:** *(after commit)*
-- **Commit hash:** *(after commit)*
+- **Commit created:** Yes
+- **Commit hash:** `0874848`
 - **Commit message:** `feat(platform): scaffold builder module metadata`
-- **Pushed to main:** *(after push)*
+- **Pushed to main:** Yes (`865e8a4..0874848`)
 
 ## 11. Remaining Caveats / Follow-Up
 
