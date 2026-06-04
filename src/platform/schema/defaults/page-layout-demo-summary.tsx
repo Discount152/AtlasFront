@@ -9,6 +9,10 @@ import {
   getAllowedSectionTypesForContainer,
   getPrimaryPlacementRuleForContainer,
 } from "@/platform/schema/layout-placement-rules";
+import {
+  getResponsiveDefaultsForContainer,
+  getResponsiveRuleForContainer,
+} from "@/platform/schema/layout-responsive-rules";
 import type { PageSchema } from "@/platform/schema/page-schema";
 
 export type PageLayoutDemoSummaryProps = {
@@ -16,13 +20,13 @@ export type PageLayoutDemoSummaryProps = {
   pageTitle: string;
 };
 
-/** Read-only layout structure, integrity, and placement rules — not a layout editor. */
+/** Read-only layout structure, placement, and responsive constraints — not a layout editor. */
 export function PageLayoutDemoSummary({
   page,
   pageTitle,
 }: PageLayoutDemoSummaryProps) {
   const audit = getPageLayoutFullAudit(page);
-  const { structure, placement } = audit;
+  const { structure, placement, responsive } = audit;
   const zones = getPageLayoutZones(page);
   const sectionById = new Map(
     page.sections.map((section) => [section.id, section]),
@@ -44,8 +48,8 @@ export function PageLayoutDemoSummary({
         {structure.usesExplicitLayout
           ? "explicit layout zones in schema"
           : "flat sections[] with implicit main zone"}
-        . Placement rules are read-only constraints for future DnD — not editing
-        or move/reorder behavior.
+        . Placement = what can go where; responsive = how containers behave per
+        breakpoint (metadata only). Not editing, DnD, or a layout engine.
       </p>
       <p
         className="mt-2 rounded-md border border-border/80 bg-background px-3 py-2 text-[10px]"
@@ -68,6 +72,16 @@ export function PageLayoutDemoSummary({
           <span className="text-primary">
             {placement.issues.length} placement warning
             {placement.issues.length === 1 ? "" : "s"}
+          </span>
+        )}
+        {" · "}
+        Responsive:{" "}
+        {responsive.isResponsiveValid ? (
+          <span className="text-foreground">valid</span>
+        ) : (
+          <span className="text-primary">
+            {responsive.issues.length} responsive warning
+            {responsive.issues.length === 1 ? "" : "s"}
           </span>
         )}
         {" · "}
@@ -110,6 +124,9 @@ export function PageLayoutDemoSummary({
             <ul className="mt-2 space-y-2 pl-2">
               {zone.containers.map((container) => {
                 const rule = getPrimaryPlacementRuleForContainer(zone, container);
+                const responsiveRule = getResponsiveRuleForContainer(container);
+                const responsiveDefaults =
+                  getResponsiveDefaultsForContainer(container);
                 const allowedTypes = getAllowedSectionTypesForContainer(
                   zone,
                   container,
@@ -168,9 +185,26 @@ export function PageLayoutDemoSummary({
                         {String(rule.allowMoveOut ?? false)}
                       </p>
                     ) : null}
+                    {responsiveRule ? (
+                      <p className="mt-1 text-[10px] text-muted-foreground">
+                        Responsive rule: {responsiveRule.id}
+                        {responsiveDefaults.length > 0
+                          ? ` — ${responsiveDefaults
+                              .map(
+                                (behavior) =>
+                                  `${behavior.breakpoint}: cols=${behavior.columns ?? 1}, stack=${String(behavior.stack ?? true)}, gap=${behavior.gap ?? "normal"}`,
+                              )
+                              .join("; ")}`
+                          : ""}
+                      </p>
+                    ) : (
+                      <p className="mt-1 text-[10px] text-primary">
+                        No responsive rule for container type.
+                      </p>
+                    )}
                     {container.type === "freeform-placeholder" ? (
                       <p className="mt-1 text-[10px] text-muted-foreground">
-                        Reserved — not active freeform canvas or DnD.
+                        Reserved — not active freeform canvas or responsive editor.
                       </p>
                     ) : null}
                     <p className="mt-1 text-muted-foreground">

@@ -12,6 +12,8 @@ Sprint 080 — consolidates repeated “Do Not Recommend Automatically” boiler
 
 **Sprint 124 placement rules:** Typed constraints in `layout-placement-rules.ts` — future DnD must obey; no drag runtime in main yet.
 
+**Sprint 125 responsive rules:** Breakpoint defaults in `layout-responsive-rules.ts` — future editor applies CSS later; not responsive editor UI yet.
+
 ---
 
 ## Purpose

@@ -8,6 +8,10 @@ import {
   getAllowedSectionTypesForContainer,
   getPrimaryPlacementRuleForContainer,
 } from "@/platform/schema/layout-placement-rules";
+import {
+  auditPageLayoutResponsive,
+  type PageLayoutResponsiveReport,
+} from "@/platform/schema/layout-responsive-audit";
 import type { PageSchema } from "@/platform/schema/page-schema";
 
 export type PageLayoutPlacementIssue =
@@ -49,6 +53,7 @@ export type PageLayoutPlacementReport = {
 export type PageLayoutFullAuditReport = {
   structure: PageLayoutIntegrityReport;
   placement: PageLayoutPlacementReport;
+  responsive: PageLayoutResponsiveReport;
   warnings: readonly string[];
   isHealthy: boolean;
 };
@@ -139,20 +144,31 @@ export function auditPageLayoutPlacement(
   };
 }
 
-/** Structure + placement audits for dev/demo summaries. */
+/** Structure + placement + responsive audits for dev/demo summaries. */
 export function getPageLayoutFullAudit(
   page: PageSchema,
 ): PageLayoutFullAuditReport {
   const structure = auditPageLayoutStructure(page);
   const placement = auditPageLayoutPlacement(page);
-  const warnings = [...structure.warnings, ...placement.warnings];
+  const responsive = auditPageLayoutResponsive(page);
+  const warnings = [
+    ...structure.warnings,
+    ...placement.warnings,
+    ...responsive.warnings,
+  ];
 
   return {
     structure,
     placement,
+    responsive,
     warnings,
-    isHealthy: structure.isHealthy && placement.isPlacementValid,
+    isHealthy:
+      structure.isHealthy &&
+      placement.isPlacementValid &&
+      responsive.isResponsiveValid,
   };
 }
+
+export { auditPageLayoutResponsive };
 
 export { getAllowedSectionTypesForContainer, getPrimaryPlacementRuleForContainer };

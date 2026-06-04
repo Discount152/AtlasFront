@@ -39,15 +39,15 @@ export default async function PlatformSchemaDemoPage({
       <Container className="py-12 sm:py-16">
         <header className="max-w-3xl space-y-4 rounded-xl border border-dashed border-border bg-surface-muted/60 p-6">
           <p className="text-sm font-medium uppercase tracking-wide text-primary">
-            Platform scaffold — Sprint 124
+            Platform scaffold — Sprint 125
           </p>
           <h1 className="text-2xl font-semibold text-foreground">
-            Schema preview + layout placement rules demo
+            Schema preview + layout constraints demo
           </h1>
           <p className="text-sm leading-relaxed text-muted-foreground">
-            Developer reference: layout zones, placement rule constraints (read-only),
-            integrity audit, and builder panel models. The framed preview is not the
-            visual editor, drag-and-drop, or a customer launch surface.
+            Developer reference: layout zones, placement rules, responsive breakpoint
+            defaults (read-only), and combined layout audit. Not the visual editor,
+            drag-and-drop, or a customer launch surface.
           </p>
           <p className="text-xs text-muted-foreground">
             Paired render + builder types:{" "}
