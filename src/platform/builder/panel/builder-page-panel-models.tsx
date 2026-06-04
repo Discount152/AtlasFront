@@ -31,8 +31,9 @@ export function BuilderPagePanelModels({
         </h3>
         <p className="text-xs text-muted-foreground">
           Derived from builder metadata for each section on &quot;{pageTitle}
-          &quot;. Shows future control groupings only — no editing, save,
-          drag-and-drop, or persistence.
+          &quot; in flat <code className="rounded bg-surface-muted px-1 font-mono text-[10px]">page.sections[]</code> order
+          (not layout container order). Shows future control groupings only —
+          no editing, save, drag-and-drop, or persistence.
         </p>
       </header>
       <div className="space-y-3">

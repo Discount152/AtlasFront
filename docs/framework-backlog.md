@@ -140,7 +140,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Platform foundation cutline and layout direction review | done | [`platform-foundation-cutline-layout-direction-review-report.md`](platform-foundation-cutline-layout-direction-review-report.md) | Replaced section-selection plan; layout zones next | Sprint 121 |
 | Read-only section selection model scaffold | deferred | After editor shell + layout schema | Demo polish — not next | Deferred from Sprint 121 |
 | Layout zone schema scaffold | done | [`layout-zone-schema-scaffold-report.md`](layout-zone-schema-scaffold-report.md) | `layout-schema.ts`, implicit main zone, renderer traversal | Sprint 122 |
-| Layout-aware schema rendering refinement | planned | **Recommended Sprint 123** | Read-only zone reflection / minimal layout metadata in preview | Sprint 123 candidate |
+| Layout-aware schema rendering refinement | done | [`layout-aware-schema-rendering-refinement-report.md`](layout-aware-schema-rendering-refinement-report.md) | `schema-layout-shell`, `layout-integrity`, demo summary | Sprint 123 |
+| Layout placement rules and constraints scaffold | planned | **Recommended Sprint 124** | Allowed children / zone constraints before DnD | Sprint 124 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

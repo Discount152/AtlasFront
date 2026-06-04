@@ -2,8 +2,8 @@ import {
   countPageLayoutContainers,
   countPageLayoutZones,
   getPageLayoutZones,
-  pageUsesExplicitLayout,
 } from "@/platform/schema/layout-helpers";
+import { getPageLayoutSummary } from "@/platform/schema/layout-integrity";
 import type { PageSchema } from "@/platform/schema/page-schema";
 
 export type PageLayoutDemoSummaryProps = {
@@ -11,13 +11,16 @@ export type PageLayoutDemoSummaryProps = {
   pageTitle: string;
 };
 
-/** Read-only layout structure reference — not a layout editor. */
+/** Read-only layout structure + integrity reference — not a layout editor. */
 export function PageLayoutDemoSummary({
   page,
   pageTitle,
 }: PageLayoutDemoSummaryProps) {
-  const explicit = pageUsesExplicitLayout(page);
+  const summary = getPageLayoutSummary(page);
   const zones = getPageLayoutZones(page);
+  const sectionById = new Map(
+    page.sections.map((section) => [section.id, section]),
+  );
 
   return (
     <section
@@ -32,14 +35,47 @@ export function PageLayoutDemoSummary({
       </h3>
       <p className="mt-1 text-muted-foreground">
         &quot;{pageTitle}&quot; —{" "}
-        {explicit
+        {summary.usesExplicitLayout
           ? "explicit layout zones in schema"
           : "flat sections[] with implicit main zone"}
-        . Metadata only; no drag-and-drop or layout engine.
+        . Metadata and read-only wrappers only — no drag-and-drop, editing, or
+        layout engine.
       </p>
-      <ul className="mt-2 space-y-2">
+      <p
+        className="mt-2 rounded-md border border-border/80 bg-background px-3 py-2 text-[10px]"
+        role="status"
+      >
+        Integrity:{" "}
+        {summary.isHealthy ? (
+          <span className="text-foreground">healthy</span>
+        ) : (
+          <span className="text-primary">
+            {summary.issues.length} issue
+            {summary.issues.length === 1 ? "" : "s"} (rendering still proceeds)
+          </span>
+        )}
+        {" · "}
+        {summary.zoneCount} zone{summary.zoneCount === 1 ? "" : "s"},{" "}
+        {summary.containerCount} container
+        {summary.containerCount === 1 ? "" : "s"},{" "}
+        {page.sections.length} flat section
+        {page.sections.length === 1 ? "" : "s"}.
+      </p>
+      {summary.warnings.length > 0 ? (
+        <ul className="mt-2 space-y-1 rounded-md border border-dashed border-primary/40 bg-background px-3 py-2">
+          {summary.warnings.map((warning) => (
+            <li key={warning} className="text-[10px] text-muted-foreground">
+              {warning}
+            </li>
+          ))}
+        </ul>
+      ) : null}
+      <ul className="mt-3 space-y-2">
         {zones.map((zone) => (
-          <li key={zone.id} className="rounded-md border border-border/80 bg-background px-3 py-2">
+          <li
+            key={zone.id}
+            className="rounded-md border border-border/80 bg-background px-3 py-2"
+          >
             <p className="font-medium text-foreground">
               {zone.label}{" "}
               <span className="font-normal text-muted-foreground">
@@ -47,32 +83,77 @@ export function PageLayoutDemoSummary({
               </span>
             </p>
             <p className="font-mono text-[10px] text-muted-foreground">
-              {zone.id} · {zone.containers.length} container
-              {zone.containers.length === 1 ? "" : "s"}
+              {zone.id}
+              {zone.settings?.maxWidth
+                ? ` · maxWidth ${zone.settings.maxWidth}`
+                : ""}
+              {zone.settings?.spacing
+                ? ` · spacing ${zone.settings.spacing}`
+                : ""}
             </p>
-            <ul className="mt-1 space-y-1 pl-2">
-              {zone.containers.map((container) => (
-                <li
-                  key={container.id}
-                  className="text-muted-foreground"
-                >
-                  {container.label ?? container.id} — {container.type} —{" "}
-                  {container.sectionIds.length} section id
-                  {container.sectionIds.length === 1 ? "" : "s"}:{" "}
-                  {container.sectionIds.join(", ")}
-                </li>
-              ))}
+            <ul className="mt-2 space-y-2 pl-2">
+              {zone.containers.map((container) => {
+                const resolved = container.sectionIds.map((id) => ({
+                  id,
+                  found: sectionById.has(id),
+                }));
+                const missing = resolved.filter((entry) => !entry.found);
+
+                return (
+                  <li key={container.id}>
+                    <p className="text-foreground">
+                      {container.label ?? container.id}{" "}
+                      <span className="text-muted-foreground">
+                        — {container.type}
+                      </span>
+                    </p>
+                    <p className="font-mono text-[10px] text-muted-foreground">
+                      {container.id}
+                      {container.settings?.columns
+                        ? ` · columns ${container.settings.columns}`
+                        : ""}
+                      {container.settings?.gap
+                        ? ` · gap ${container.settings.gap}`
+                        : ""}
+                      {container.settings?.stackOnMobile !== undefined
+                        ? ` · stackOnMobile ${String(container.settings.stackOnMobile)}`
+                        : ""}
+                    </p>
+                    <p className="mt-1 text-muted-foreground">
+                      Section ids ({container.sectionIds.length}):{" "}
+                      {container.sectionIds.length > 0
+                        ? container.sectionIds.join(", ")
+                        : "(none)"}
+                    </p>
+                    {missing.length > 0 ? (
+                      <p className="mt-1 text-[10px] text-primary">
+                        Missing from page.sections:{" "}
+                        {missing.map((entry) => entry.id).join(", ")}
+                      </p>
+                    ) : null}
+                  </li>
+                );
+              })}
             </ul>
           </li>
         ))}
       </ul>
       <p className="mt-2 text-[10px] text-muted-foreground">
-        Totals: {countPageLayoutZones(page)} zone
+        Renderer uses zone → container → section traversal with{" "}
+        <code className="rounded bg-background px-1">data-layout-zone-id</code>{" "}
+        and{" "}
+        <code className="rounded bg-background px-1">
+          data-layout-container-id
+        </code>{" "}
+        attributes. Builder panel order follows flat{" "}
+        <code className="rounded bg-background px-1">page.sections[]</code>, not
+        layout container order.
+      </p>
+      <p className="mt-1 text-[10px] text-muted-foreground">
+        Totals (resolved): {countPageLayoutZones(page)} zone
         {countPageLayoutZones(page) === 1 ? "" : "s"},{" "}
         {countPageLayoutContainers(page)} container
-        {countPageLayoutContainers(page) === 1 ? "" : "s"},{" "}
-        {page.sections.length} flat section
-        {page.sections.length === 1 ? "" : "s"}.
+        {countPageLayoutContainers(page) === 1 ? "" : "s"}.
       </p>
     </section>
   );
