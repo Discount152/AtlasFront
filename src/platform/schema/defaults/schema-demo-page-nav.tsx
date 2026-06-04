@@ -15,14 +15,10 @@ export function SchemaDemoPageNav({ site, selectedPageId }: SchemaDemoPageNavPro
   const pages = listSitePageSummaries(site);
 
   return (
-    <nav
-      className="space-y-2 rounded-lg border border-border bg-background px-4 py-3"
-      aria-label="Schema demo page preview"
-    >
-      <p className="text-xs font-medium text-foreground">Preview pages (read-only)</p>
+    <nav className="space-y-2" aria-label="Schema demo page preview">
+      <p className="text-xs font-medium text-foreground">Site pages</p>
       <p className="text-xs text-muted-foreground">
-        Uses query param <code className="text-foreground">?page=</code> with seed page
-        ids only. Not the builder, not persistence, not live site routes.
+        Query param <code className="text-foreground">?page=</code> — seed page ids only.
       </p>
       <ul className="flex flex-wrap gap-2">
         {pages.map((page) => {
