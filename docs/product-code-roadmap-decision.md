@@ -138,4 +138,4 @@ See Sprint 100 report §4 — README, start-here, documentation-map, backlog, ph
 
 ---
 
-*Sprint 100 — product/code roadmap decision. Path B hardening chain **complete** (Sprints 101–107) — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md).*
+*Sprint 100 — product/code roadmap decision. Path B hardening **complete** (101–107). Path A provider **planning complete** (108) — [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md); implementation deferred; main stays 501.*

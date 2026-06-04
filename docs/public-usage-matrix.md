@@ -119,7 +119,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `ContactPageModel` type | contact | Feature-Owned | Yes, feature-owned | types | Explicit; content `satisfies` — see [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) |
 | Contact provider selection criteria | Docs | Guidance / decision | Yes, in client forks | [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) | How to choose provider; not runtime API |
 | Contact delivery launch decision gate | Docs | Guidance / decision | Yes, in client forks | [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | When stub vs alternate path vs implementation required |
-| Real contact delivery | — | Future-Only | No, future-only | not implemented | See [`contact-provider-contract.md`](contact-provider-contract.md) |
+| Real contact delivery | — | Future-Only | No, future-only | not implemented | Planning: [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md); contract: [`contact-provider-contract.md`](contact-provider-contract.md); main still **501** |
 | CMS / admin / auth | — | Future-Only | No, future-only | not implemented | |
 | Ecommerce / booking / dashboard | — | Future-Only | No, future-only | not implemented | |
 | Package extraction / npm packages | — | Future-Only | No, future-only | not implemented | |

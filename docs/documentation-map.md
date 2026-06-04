@@ -51,6 +51,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md) | Sprint 105 — contact boundary (501 preserved) |
 | [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md) | Sprint 106 — testimonials + FAQ UI components |
 | [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) | Sprint 107 — post-hardening maturity/matrix review |
+| [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md) | Sprint 108 — provider delivery planning (no implementation) |
+| [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Sprint 108 — planning evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

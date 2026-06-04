@@ -38,6 +38,7 @@ AtlasFront ships a contact form and API route that **validate** submissions but 
 | **This gate** — Outcomes 1 / 2 / 3 | This file |
 | Provider choice (Outcome 3 only) | [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md) |
 | Sprint 105 implementation evidence | [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md) |
+| Sprint 108 provider implementation planning | [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md) |
 | Sprint 063 alignment evidence | [`contact-launch-boundary-polish-report.md`](contact-launch-boundary-polish-report.md) |
 
 ---
