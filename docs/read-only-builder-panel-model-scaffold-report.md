@@ -140,10 +140,10 @@ Confirm:
 
 ## 11. Commit
 
-- **Commit created:** (filled after commit)
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `a555242`
 - **Commit message:** `feat(platform): scaffold read-only builder panel model`
-- **Pushed to main:** (filled after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 12. Remaining Caveats / Follow-Up
 
