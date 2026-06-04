@@ -103,10 +103,10 @@ All sprint guardrails held. No `src/` implementation. Contact **501** unchanged.
 
 ## 12. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `b77447b`
 - **Commit message:** `docs(platform): review layout foundation readiness`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 13. Remaining Caveats / Follow-Up
 
