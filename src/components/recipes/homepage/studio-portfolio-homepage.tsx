@@ -7,6 +7,7 @@ import { MarketingCtaSection } from "@/components/sections/marketing-cta-section
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { RecipeTestimonialsPreviewSection } from "@/components/recipes/homepage/recipe-testimonials-preview-section";
 import { cn } from "@/lib/cn";
 import type {
   StudioPortfolioCtaSection,
@@ -266,34 +267,13 @@ export function StudioPortfolioHomepage({
       ) : null}
 
       {hasTestimonialsPreviewSection(testimonialsPreview) ? (
-        <Section spacing="lg" tone="default">
-          <Container className="space-y-10">
-            <div className="max-w-2xl space-y-3">
-              <h2 className="text-3xl font-semibold tracking-tight text-foreground">
-                {testimonialsPreview.title}
-              </h2>
-              {testimonialsPreview.description ? (
-                <p className="text-base text-muted-foreground">
-                  {testimonialsPreview.description}
-                </p>
-              ) : null}
-            </div>
-            <ul className="grid gap-6 md:grid-cols-2">
-              {testimonialsPreview.items.map((item, index) => (
-                <li key={`${item.attribution}-${index}`}>
-                  <Card className="h-full">
-                    <blockquote className="text-sm leading-relaxed text-muted-foreground">
-                      &ldquo;{item.quote}&rdquo;
-                    </blockquote>
-                    <p className="mt-4 text-sm font-medium text-foreground">
-                      {item.attribution}
-                    </p>
-                  </Card>
-                </li>
-              ))}
-            </ul>
-          </Container>
-        </Section>
+        <RecipeTestimonialsPreviewSection
+          title={testimonialsPreview.title}
+          description={testimonialsPreview.description}
+          items={testimonialsPreview.items}
+          idPrefix="studio-portfolio-preview"
+          sectionId="studio-portfolio-testimonials-preview"
+        />
       ) : null}
 
       {hasCtaSection(cta) ? (

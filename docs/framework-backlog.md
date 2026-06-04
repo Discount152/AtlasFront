@@ -126,7 +126,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Testimonials and FAQ UI hardening | done | [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md) | Card + accordion components | Sprint 106 |
 | Module and recipe hardening review | done | [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) | Maturity audit + matrix sync | Sprint 107 |
 | Contact provider implementation planning | done | [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Ownership B+A; main stays 501 | Sprint 108 |
-| Recipe preview feature component parity | planned | **Recommended Sprint 109** | Wire previews to FaqList/TestimonialsGrid | Sprint 109 candidate |
+| Recipe preview feature component parity | done | [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md) | FaqList + TestimonialsGrid in recipes | Sprint 109 |
+| Product code next milestone decision | planned | **Recommended Sprint 110** | Select next lane after hardening + parity | Sprint 110 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
