@@ -65,6 +65,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `SiteSchema` / `SiteNavigationItem` / `SiteMetadata` | Platform site schema | Evolving platform scaffold | No | `site-schema.ts` | Multi-page collection — not tenants or publish |
 | `SiteSchemaDefault` / site defaults | Platform site seeds | Evolving platform scaffold | No | `src/platform/schema/defaults/` | Groups page defaults — nav hrefs are seed hints only |
 | `listSiteSchemaDefaults` / `getSiteSchemaDefault` | Platform site seeds | Evolving platform scaffold | No | e.g. `basic-business-site` | Static site lookup — not persistence |
+| `resolveSchemaDemoPagePreview` / `?page=` demo nav | Platform demo preview | Evolving platform scaffold | No | `/platform/schema-demo?page=…` | Read-only seed page ids — not site route generation |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering; robots noindex; excluded from sitemap; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |

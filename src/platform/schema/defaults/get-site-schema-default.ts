@@ -1,4 +1,4 @@
-import { createSectionDefault } from "@/platform/schema/defaults/create-section-defaults";
+import { resolveSchemaDemoPagePreview } from "@/platform/schema/defaults/schema-demo-page-preview";
 import { getSiteHomePage } from "@/platform/schema/defaults/site-page-collection";
 import type { SiteSchemaDefault } from "@/platform/schema/defaults/site-schema-default";
 import { SITE_SCHEMA_DEFAULTS } from "@/platform/schema/defaults/site-schema-defaults";
@@ -21,13 +21,6 @@ export function getSiteSchemaDefault(
 
 /** Default site used on `/platform/schema-demo` (Sprint 116). */
 export const SCHEMA_DEMO_SITE_DEFAULT_ID = "basic-business-site";
-
-const FALLBACK_DEMO_SECTION = createSectionDefault({
-  id: "unknown-fallback-demo",
-  type: "future-module-not-registered",
-  presentation: { spacing: "compact", tone: "default" },
-  props: {},
-});
 
 export type SchemaDemoRenderSite = {
   siteDefault: SiteSchemaDefault;
@@ -59,9 +52,5 @@ export function getSchemaDemoRenderSite(): SchemaDemoRenderSite {
  * Not wizard selection — static dev scaffold only.
  */
 export function getSchemaDemoRenderPage(): PageSchema {
-  const { homePage } = getSchemaDemoRenderSite();
-  return {
-    ...homePage,
-    sections: [...homePage.sections, FALLBACK_DEMO_SECTION],
-  };
+  return resolveSchemaDemoPagePreview().page;
 }

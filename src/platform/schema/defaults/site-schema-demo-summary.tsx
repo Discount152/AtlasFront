@@ -23,9 +23,9 @@ export function SiteSchemaDemoSummary() {
       <p className="text-xs text-muted-foreground">
         Demo site seed:{" "}
         <code className="text-foreground">{SCHEMA_DEMO_SITE_DEFAULT_ID}</code>.
-        Renders home page{" "}
-        <code className="text-foreground">{site.homePageId}</code> below. Nav
-        hrefs are seed hints only — not generated app routes.
+        Default preview is home (<code className="text-foreground">{site.homePageId}</code>
+        ). Use preview links above for other seed pages. Site nav hrefs remain
+        illustrative only — not generated app routes.
       </p>
       <p className="text-xs font-medium text-foreground">{siteDefault.label}</p>
       <p className="text-xs text-muted-foreground">{siteDefault.description}</p>
