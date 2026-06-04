@@ -60,6 +60,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `SectionPresentation` / `SchemaSectionShell` | Platform rendering | Evolving platform scaffold | No | `presentation` on `PageSectionSchema` | Spacing/tone wrapper only — not layout engine |
 | `BuilderModuleMetadata` / builder registry | Platform builder metadata | Evolving platform scaffold | No | `src/platform/builder/` | Field/control metadata for future editor — not form engine or UI |
 | `getPlatformModuleDescriptor` | Platform pairing | Evolving platform scaffold | No | shared section `type` | Joins render + builder metadata — no runtime editor |
+| `PageSchemaDefault` / page defaults | Platform schema seeds | Evolving platform scaffold | No | `src/platform/schema/defaults/` | Static wizard seeds — not persistence or recipe switching |
+| `listPageSchemaDefaults` / `getPageSchemaDefault` | Platform schema seeds | Evolving platform scaffold | No | default `id` string | Lookup static seeds only |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering; robots noindex; excluded from sitemap; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |

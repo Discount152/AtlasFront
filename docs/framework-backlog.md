@@ -131,7 +131,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Page schema and render registry scaffold | done | [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md) | `src/platform/*`, `/platform/schema-demo` | Sprint 112 |
 | Multi-section schema rendering expansion | done | [`multi-section-schema-rendering-expansion-report.md`](multi-section-schema-rendering-expansion-report.md) | Five registry types + presentation shell | Sprint 113 |
 | Builder module metadata scaffold | done | [`builder-module-metadata-scaffold-report.md`](builder-module-metadata-scaffold-report.md) | `src/platform/builder/*` paired to render registry | Sprint 114 |
-| Schema defaults and builder seed data scaffold | planned | **Recommended Sprint 115** | Default PageSchema patterns from metadata | Sprint 115 candidate |
+| Schema defaults and builder seed data scaffold | done | [`schema-defaults-builder-seed-data-scaffold-report.md`](schema-defaults-builder-seed-data-scaffold-report.md) | `basic-business-home`, `lead-generation-home` | Sprint 115 |
+| Site schema and page collection scaffold | planned | **Recommended Sprint 116** | `SiteSchema` multi-page grouping | Sprint 116 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
