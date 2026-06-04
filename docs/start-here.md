@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product/code direction:** Sprint 108 contact provider planning complete — [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md). **501 preserved**; provider delivery **not implemented**. **Next:** Sprint 109 recipe preview component parity (recommended). Real-client go/no-go **deferred**.
+- **Product/code direction:** Sprint 109 recipe preview parity shipped — [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md). Recipe previews use shared `FaqList` / `TestimonialsGrid`. **Next:** Sprint 110 product code milestone decision. Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 108 — contact provider planning. 501 preserved. Next: Sprint 109 recipe preview parity (recommended). Real-client go/no-go deferred.*
+*Sprint 109 — recipe preview parity. Next: Sprint 110 milestone decision. Real-client go/no-go deferred.*

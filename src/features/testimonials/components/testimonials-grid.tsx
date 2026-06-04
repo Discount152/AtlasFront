@@ -1,4 +1,7 @@
-import { TestimonialCard } from "@/features/testimonials/components/testimonial-card";
+import {
+  TestimonialCard,
+  type TestimonialCardFooterMode,
+} from "@/features/testimonials/components/testimonial-card";
 import {
   getTestimonialReadinessNote,
   summarizeTestimonialReadiness,
@@ -9,12 +12,14 @@ import { cn } from "@/lib/cn";
 export type TestimonialsGridProps = {
   testimonials: readonly Testimonial[];
   showReadinessNote?: boolean;
+  cardFooterMode?: TestimonialCardFooterMode;
   className?: string;
 };
 
 export function TestimonialsGrid({
   testimonials,
   showReadinessNote = false,
+  cardFooterMode = "full",
   className,
 }: TestimonialsGridProps) {
   const readiness = summarizeTestimonialReadiness(testimonials);
@@ -43,7 +48,10 @@ export function TestimonialsGrid({
       <ul className="grid gap-6 md:grid-cols-2">
         {testimonials.map((item) => (
           <li key={item.id}>
-            <TestimonialCard testimonial={item} />
+            <TestimonialCard
+              testimonial={item}
+              footerMode={cardFooterMode}
+            />
           </li>
         ))}
       </ul>

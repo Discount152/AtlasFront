@@ -53,6 +53,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) | Sprint 107 — post-hardening maturity/matrix review |
 | [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md) | Sprint 108 — provider delivery planning (no implementation) |
 | [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Sprint 108 — planning evidence |
+| [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md) | Sprint 109 — recipe preview uses shared FAQ/testimonial components |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

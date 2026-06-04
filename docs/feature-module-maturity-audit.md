@@ -125,8 +125,8 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | **Reusable now** | Types, getter, `FaqList` / `FaqAccordionItem` |
 | **Starter/reference-owned** | CTA section wiring; readiness intro in page content |
 | **Maturity** | **Level 2** — accordion extracted (Sprint 106); getters adapter-ready |
-| **Gaps** | Recipe `faqPreview` uses inline markup, not `FaqList` |
-| **Recommended next** | Wire `FaqList` into recipe previews only if parity required |
+| **Gaps** | None for module routes; recipe previews wired Sprint 109 |
+| **Recommended next** | Extend `Faq` fields only when client needs |
 
 ---
 
@@ -146,8 +146,8 @@ Reuses the model from [`feature-module-contract.md`](feature-module-contract.md)
 | **Reusable now** | Types, getter, card/grid, readiness helpers |
 | **Starter/reference-owned** | Page disclaimer; demo quotes without `verified: true` |
 | **Maturity** | **Level 2** — grid UI extracted (Sprint 106); getters adapter-ready |
-| **Gaps** | Recipe testimonial previews inline; starter fiction not verified |
-| **Recommended next** | Set `verified: true` when publishing; optional recipe preview wiring |
+| **Gaps** | Starter fiction not verified |
+| **Recommended next** | Set `verified: true` when publishing real quotes |
 
 ---
 
@@ -259,7 +259,7 @@ Routes import page content for metadata/heroes + feature helpers for records. Ex
 4. ~~**Services — `ServiceCard` + list**~~ — **Done** Sprint 104.
 5. ~~**Team — photo + card**~~ — **Done** Sprint 104 (optional `photo`; starter photo-less).
 6. ~~**FAQ / testimonials — shared list components**~~ — **Done** Sprint 106.
-7. **Recipe previews — wire `FaqList` / `TestimonialsGrid`** — Only if homepage previews need parity with module routes.
+7. ~~**Recipe previews — wire `FaqList` / `TestimonialsGrid`**~~ — **Done** Sprint 109.
 8. **Services — detail layout component** — Only if second consumer beyond `/services/[slug]`.
 
 ### Later

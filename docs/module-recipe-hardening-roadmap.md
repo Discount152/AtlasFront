@@ -47,8 +47,8 @@ A module or recipe is **client-ready baseline** when it is:
 | ------ | ------- | ------------ | -------------- | ------ | ---------------- | ------------- | ------------------------ |
 | **services** | Service list + detail | `ServiceCard`, `ServicesList`, getters | `content/services/`, `content/pages/services.content.ts` | `/services`, `/services/[slug]`, sitemap | **Level 2** | Detail layout in route | Optional detail shell if reuse appears |
 | **gallery** | Visual grid | `GalleryCard`, `GalleryGrid`, `gallery-readiness`, getters | `content/gallery/gallery.content.ts` | `/gallery` | **Level 2** | Starter items omit `image`; no lightbox/upload | Add images in fork; defer lightbox |
-| **faq** | Q&A list | `FaqAccordionItem`, `FaqList`, getters | `content/faqs/faqs.content.ts` | `/faq` | **Level 2** | Recipe previews inline | Wire `FaqList` into recipes only if needed |
-| **testimonials** | Social proof | `TestimonialCard`, `TestimonialsGrid`, readiness, getters | `content/testimonials/`, pages content | `/testimonials` | **Level 2** | Starter unverified; recipe previews inline | `verified: true` for real quotes |
+| **faq** | Q&A list | `FaqAccordionItem`, `FaqList`, getters | `content/faqs/faqs.content.ts` | `/faq`, recipe `faqPreview` | **Level 2** | — | — |
+| **testimonials** | Social proof | `TestimonialCard`, `TestimonialsGrid`, readiness, getters | `content/testimonials/`, pages content | `/testimonials`, recipe previews | **Level 2** | Starter unverified | `verified: true` for real quotes |
 | **team** | People grid | `TeamMemberCard`, `TeamGrid`, `team-readiness`, getters | `content/team/`, pages content | `/team` | **Level 2** | Starter photo-less | Add `photo` when assets exist |
 | **contact** | Lead capture | Form, studio panel, delivery notice, boundary libs | `content/pages/contact.content.ts` | `/contact`, `POST /api/contact` | **Level 2** | **501** stub; provider gated | Provider in client fork when Outcome 3 |
 

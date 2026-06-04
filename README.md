@@ -13,7 +13,7 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 108 — complete.** Contact provider implementation planning — [`docs/contact-provider-implementation-planning-report.md`](docs/contact-provider-implementation-planning-report.md). **501 stub preserved**; delivery remains fork/gated. **Next recommended:** Sprint 109 — Recipe Preview Feature Component Parity. Real-client go/no-go **deferred**. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 109 — complete.** Recipe preview FAQ/testimonial parity — [`docs/recipe-preview-feature-component-parity-report.md`](docs/recipe-preview-feature-component-parity-report.md). **Next recommended:** Sprint 110 — Product Code Next Milestone Decision. Real-client go/no-go **deferred**. Entry: [`docs/start-here.md`](docs/start-here.md).
 
 **Sprint 104 — shipped earlier:** Team and services module UI hardening — [`docs/team-services-module-hardening-implementation-report.md`](docs/team-services-module-hardening-implementation-report.md).
 

@@ -16,7 +16,7 @@ Related: [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.
 | **Source vs docs drift** | **Repaired** — maturity audit and roadmap inventory tables updated |
 | **Public usage matrix** | **Synced** — FAQ/testimonials component rows added |
 | **501 contact stub** | **Aligned** — unchanged, honest |
-| **Recipe previews** | **Known gap** — inline FAQ/testimonial markup; defer until second consumer |
+| **Recipe previews** | **Resolved Sprint 109** — `RecipeFaqPreviewSection` / `RecipeTestimonialsPreviewSection` use shared feature components |
 
 ---
 

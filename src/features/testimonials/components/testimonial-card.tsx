@@ -4,8 +4,12 @@ import { cn } from "@/lib/cn";
 import { testimonialIsVerified } from "@/features/testimonials/lib/testimonial-readiness";
 import type { Testimonial } from "@/features/testimonials/types/testimonial.types";
 
+export type TestimonialCardFooterMode = "full" | "attribution";
+
 export type TestimonialCardProps = {
   testimonial: Testimonial;
+  /** Recipe previews use a single attribution line instead of name/role/company. */
+  footerMode?: TestimonialCardFooterMode;
   className?: string;
 };
 
@@ -33,7 +37,11 @@ function RatingStars({ rating }: { rating: number }) {
   );
 }
 
-export function TestimonialCard({ testimonial, className }: TestimonialCardProps) {
+export function TestimonialCard({
+  testimonial,
+  footerMode = "full",
+  className,
+}: TestimonialCardProps) {
   const verified = testimonialIsVerified(testimonial);
 
   return (
@@ -60,18 +68,24 @@ export function TestimonialCard({ testimonial, className }: TestimonialCardProps
         “{testimonial.quote}”
       </blockquote>
       <footer className="mt-auto space-y-2 border-t border-border pt-4 text-sm text-muted-foreground">
-        <p className="font-medium text-foreground">{testimonial.name}</p>
-        <p>{testimonial.role}</p>
-        <p>
-          <span className="text-muted-foreground">Source: </span>
-          {testimonial.company}
-        </p>
-        {testimonial.location ? (
-          <p>
-            <span className="text-muted-foreground">Location: </span>
-            {testimonial.location}
-          </p>
-        ) : null}
+        {footerMode === "attribution" ? (
+          <p className="font-medium text-foreground">{testimonial.name}</p>
+        ) : (
+          <>
+            <p className="font-medium text-foreground">{testimonial.name}</p>
+            <p>{testimonial.role}</p>
+            <p>
+              <span className="text-muted-foreground">Source: </span>
+              {testimonial.company}
+            </p>
+            {testimonial.location ? (
+              <p>
+                <span className="text-muted-foreground">Location: </span>
+                {testimonial.location}
+              </p>
+            ) : null}
+          </>
+        )}
       </footer>
     </Card>
   );

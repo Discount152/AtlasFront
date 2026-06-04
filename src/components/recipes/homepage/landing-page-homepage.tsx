@@ -5,6 +5,7 @@ import { MarketingCtaSection } from "@/components/sections/marketing-cta-section
 import { PrinciplesSection } from "@/components/sections/principles-section";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { RecipeFaqPreviewSection } from "@/components/recipes/homepage/recipe-faq-preview-section";
 import { cn } from "@/lib/cn";
 import type {
   LandingPageBenefitsSection,
@@ -161,41 +162,14 @@ export function LandingPageHomepage({
       ) : null}
 
       {hasFaqPreviewSection(faqPreview) ? (
-        <Section spacing="lg" tone="muted">
-          <Container className="space-y-10">
-            <div className="max-w-2xl space-y-3">
-              <h2 className="text-3xl font-semibold tracking-tight text-foreground">
-                {faqPreview.title}
-              </h2>
-              {faqPreview.description ? (
-                <p className="text-base text-muted-foreground">
-                  {faqPreview.description}
-                </p>
-              ) : null}
-            </div>
-            <ul className="grid gap-6 md:grid-cols-2">
-              {faqPreview.items.map((item) => (
-                <li key={item.question}>
-                  <Card className="h-full space-y-3">
-                    <h3 className="text-base font-semibold text-foreground">
-                      {item.question}
-                    </h3>
-                    <p className="text-sm leading-relaxed text-muted-foreground">
-                      {item.answer}
-                    </p>
-                  </Card>
-                </li>
-              ))}
-            </ul>
-            {faqPreview.viewAllHref && faqPreview.viewAllLabel ? (
-              <div>
-                <Button href={faqPreview.viewAllHref} variant="secondary">
-                  {faqPreview.viewAllLabel}
-                </Button>
-              </div>
-            ) : null}
-          </Container>
-        </Section>
+        <RecipeFaqPreviewSection
+          title={faqPreview.title}
+          description={faqPreview.description}
+          items={faqPreview.items}
+          viewAllHref={faqPreview.viewAllHref}
+          viewAllLabel={faqPreview.viewAllLabel}
+          sectionId="landing-page-faq-preview"
+        />
       ) : null}
 
       {hasCtaSection(cta) ? (
