@@ -90,10 +90,10 @@ All guardrails held. Flat `sections[]` and layout rendering preserved. Contact *
 
 ## 10. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `f794bab`
 - **Commit message:** `feat(platform): scaffold layout placement rules`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 11. Remaining Caveats / Follow-Up
 
