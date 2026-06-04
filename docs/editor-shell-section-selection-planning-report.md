@@ -86,10 +86,10 @@ All guardrails held. No source changes. `/platform/editor` and schema-demo prese
 
 ## 8. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `a356c36`
 - **Commit message:** `docs(platform): plan editor shell section selection`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 9. Remaining Caveats / Follow-Up
 
