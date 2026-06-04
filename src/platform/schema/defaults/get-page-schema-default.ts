@@ -1,6 +1,6 @@
-import { createSectionDefault } from "@/platform/schema/defaults/create-section-defaults";
 import type { PageSchemaDefault } from "@/platform/schema/defaults/page-schema-default";
 import { PAGE_SCHEMA_DEFAULTS } from "@/platform/schema/defaults/page-schema-defaults";
+import { getSchemaDemoRenderPage as getDemoRenderPageFromSite } from "@/platform/schema/defaults/get-site-schema-default";
 import type { PageSchema } from "@/platform/schema/page-schema";
 
 const defaultsById = new Map(
@@ -15,27 +15,13 @@ export function getPageSchemaDefault(id: string): PageSchemaDefault | undefined 
   return defaultsById.get(id);
 }
 
-/** Default page rendered on `/platform/schema-demo` (Sprint 115). */
+/** Page template id for the demo site home (composed from site default). */
 export const SCHEMA_DEMO_DEFAULT_ID = "basic-business-home";
 
-const FALLBACK_DEMO_SECTION = createSectionDefault({
-  id: "unknown-fallback-demo",
-  type: "future-module-not-registered",
-  presentation: { spacing: "compact", tone: "default" },
-  props: {},
-});
-
 /**
- * Demo render page: primary default plus one unsupported section for fallback UI.
- * Not a wizard selection — static dev scaffold only.
+ * Demo render page: site home page plus unsupported section for fallback UI.
+ * @see getSchemaDemoRenderSite for the full site collection.
  */
 export function getSchemaDemoRenderPage(): PageSchema {
-  const entry = getPageSchemaDefault(SCHEMA_DEMO_DEFAULT_ID);
-  if (!entry) {
-    throw new Error(`Missing schema default: ${SCHEMA_DEMO_DEFAULT_ID}`);
-  }
-  return {
-    ...entry.page,
-    sections: [...entry.page.sections, FALLBACK_DEMO_SECTION],
-  };
+  return getDemoRenderPageFromSite();
 }

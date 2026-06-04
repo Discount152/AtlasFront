@@ -1,6 +1,6 @@
 # Visual Builder Architecture Planning
 
-**Sprint 110 — planning.** **Sprint 112–115 — scaffold implemented** (not full builder): render registry + schema renderer (112–113), builder metadata (114), static page schema defaults (115) — [`schema-defaults-builder-seed-data-scaffold-report.md`](schema-defaults-builder-seed-data-scaffold-report.md). Demo on `/platform/schema-demo`. Still **no** wizard UI, editor UI, DnD, persistence, or auth.
+**Sprint 110 — planning.** **Sprint 112–116 — scaffold implemented** (not full builder): render registry + schema renderer (112–113), builder metadata (114), page defaults (115), `SiteSchema` page collections (116) — [`site-schema-page-collection-scaffold-report.md`](site-schema-page-collection-scaffold-report.md). Demo on `/platform/schema-demo`. Still **no** wizard UI, editor UI, DnD, persistence, route generation, or auth.
 
 Related: [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`contact-provider-implementation-planning.md`](contact-provider-implementation-planning.md), [`feature-module-contract.md`](feature-module-contract.md), [`recipe-variation.ts`](../src/components/recipes/homepage/recipe-variation.ts) (no-clone metadata — evolve, do not delete blindly).
 

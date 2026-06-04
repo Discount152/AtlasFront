@@ -62,6 +62,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`multi-section-schema-rendering-expansion-report.md`](multi-section-schema-rendering-expansion-report.md) | Sprint 113 — expanded registry, presentation metadata, demo page |
 | [`builder-module-metadata-scaffold-report.md`](builder-module-metadata-scaffold-report.md) | Sprint 114 — builder field metadata paired to render types |
 | [`schema-defaults-builder-seed-data-scaffold-report.md`](schema-defaults-builder-seed-data-scaffold-report.md) | Sprint 115 — static PageSchema default seeds |
+| [`site-schema-page-collection-scaffold-report.md`](site-schema-page-collection-scaffold-report.md) | Sprint 116 — SiteSchema page collection seeds |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
