@@ -4,6 +4,10 @@ import type {
   LayoutContainerSchema,
   LayoutZoneSchema,
 } from "@/platform/schema/layout-schema";
+import {
+  formatResponsiveBreakpointHint,
+  getResponsiveRuleForContainer,
+} from "@/platform/schema/layout-responsive-rules";
 
 const layoutGapClasses = {
   compact: "gap-4",
@@ -98,6 +102,9 @@ export function SchemaLayoutContainerShell({
   container,
   children,
 }: SchemaLayoutContainerShellProps) {
+  const responsiveRule = getResponsiveRuleForContainer(container);
+  const breakpointHint = formatResponsiveBreakpointHint(container);
+
   return (
     <div
       className={cn(
@@ -112,6 +119,8 @@ export function SchemaLayoutContainerShell({
       data-layout-stack-on-mobile={
         container.settings?.stackOnMobile ?? undefined
       }
+      data-responsive-rule-id={responsiveRule?.id}
+      data-responsive-breakpoint-hints={breakpointHint}
     >
       {children}
     </div>
