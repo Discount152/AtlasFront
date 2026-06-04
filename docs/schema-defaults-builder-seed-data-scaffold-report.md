@@ -96,10 +96,10 @@ All sprint guardrails held (no editor, wizard UI, DnD, persistence, auth, fake r
 
 ## 10. Commit
 
-- **Commit created:** *(after commit)*
-- **Commit hash:** *(after commit)*
+- **Commit created:** Yes
+- **Commit hash:** `d6c107f`
 - **Commit message:** `feat(platform): scaffold schema defaults seed data`
-- **Pushed to main:** *(after push)*
+- **Pushed to main:** Yes (`cf918a5..d6c107f`)
 
 ## 11. Remaining Caveats / Follow-Up
 
