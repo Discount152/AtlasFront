@@ -77,6 +77,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`platform-layout-foundation-review-report.md`](platform-layout-foundation-review-report.md) | Sprint 126 — layout foundation review evidence |
 | [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md) | Sprint 127 — editor shell boundaries (durable) |
 | [`editor-shell-architecture-planning-report.md`](editor-shell-architecture-planning-report.md) | Sprint 127 — editor shell planning evidence |
+| [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md) | Sprint 128 — `/platform/editor` read-only shell |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

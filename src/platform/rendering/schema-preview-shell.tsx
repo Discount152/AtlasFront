@@ -9,6 +9,10 @@ export type SchemaPreviewShellProps = {
   selectedPageId: string;
   invalidPageMessage?: string;
   children: ReactNode;
+  /** Override page nav links (e.g. `/platform/editor`). */
+  pageNavBasePath?: string;
+  chromeLabel?: string;
+  chromeDescription?: string;
 };
 
 /**
@@ -21,6 +25,9 @@ export function SchemaPreviewShell({
   selectedPageId,
   invalidPageMessage,
   children,
+  pageNavBasePath,
+  chromeLabel = "Schema preview scaffold",
+  chromeDescription = "Read-only preview of schema-rendered pages from site seed data. No editor controls, persistence, generated routes, or publishing.",
 }: SchemaPreviewShellProps) {
   return (
     <div
@@ -31,7 +38,7 @@ export function SchemaPreviewShell({
         <div className="mx-auto max-w-6xl space-y-4 px-4 py-6 sm:px-6 lg:px-8">
           <div className="space-y-2">
             <p className="text-xs font-medium uppercase tracking-wide text-primary">
-              Schema preview scaffold
+              {chromeLabel}
             </p>
             <h2 className="text-2xl font-semibold text-foreground">{site.name}</h2>
             {site.description ? (
@@ -39,10 +46,7 @@ export function SchemaPreviewShell({
                 {site.description}
               </p>
             ) : null}
-            <p className="text-xs text-muted-foreground">
-              Read-only preview of schema-rendered pages from site seed data. No
-              editor controls, persistence, generated routes, or publishing.
-            </p>
+            <p className="text-xs text-muted-foreground">{chromeDescription}</p>
           </div>
 
           {invalidPageMessage ? (
@@ -73,7 +77,11 @@ export function SchemaPreviewShell({
             </p>
           </div>
 
-          <SchemaDemoPageNav site={site} selectedPageId={selectedPageId} />
+          <SchemaDemoPageNav
+            site={site}
+            selectedPageId={selectedPageId}
+            basePath={pageNavBasePath}
+          />
         </div>
       </div>
 

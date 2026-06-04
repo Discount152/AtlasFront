@@ -212,9 +212,13 @@ Future DnD must obey:
 
 ## 12. First safe implementation slice
 
-### Recommended: Sprint 128 — Read-Only Editor Shell Route Scaffold
+### Sprint 128 — shipped
 
-**Scope:**
+Read-only shell at `/platform/editor` — see [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md).
+
+### Recommended: Sprint 129 — Editor Shell Page Selection And Layout Tree Planning
+
+**Former Sprint 128 scope (completed):**
 
 - Add `src/app/platform/editor/page.tsx` → `/platform/editor`
 - Shell layout component(s) under `src/platform/editor/` or `src/components/platform/editor-shell/` — **read-only chrome only**
