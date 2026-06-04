@@ -10,6 +10,8 @@ Sprint 080 — consolidates repeated “Do Not Recommend Automatically” boiler
 
 **Sprint 121 cutline (planning):** Implementation order is **layout zone schema → editor/DnD** — not schema-demo section-selection polish. See [`platform-foundation-cutline-layout-direction-review.md`](platform-foundation-cutline-layout-direction-review.md).
 
+**Sprint 124 placement rules:** Typed constraints in `layout-placement-rules.ts` — future DnD must obey; no drag runtime in main yet.
+
 ---
 
 ## Purpose

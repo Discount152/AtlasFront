@@ -73,6 +73,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `getPageLayoutZones` / `getOrderedPageSections` | Platform layout helpers | Evolving platform scaffold | No | `layout-helpers.ts` | Compatibility bridge from flat sections to zone traversal |
 | `auditPageLayoutStructure` / `getPageLayoutSummary` | Platform layout integrity | Evolving platform scaffold | No | `layout-integrity.ts` | Dev/demo warnings — does not block render |
 | `SchemaLayoutZoneShell` / `SchemaLayoutContainerShell` | Platform layout rendering | Evolving platform scaffold | No | `schema-layout-shell.tsx` | Read-only wrappers + metadata flow hints — not DnD |
+| `LayoutPlacementRule` / `canPlaceSectionInContainer` | Platform placement constraints | Evolving platform scaffold | No | `layout-placement-rules.ts` | Read-only rules for future editor/DnD — no move/reorder |
+| `auditPageLayoutPlacement` / `getPageLayoutFullAudit` | Platform placement audit | Evolving platform scaffold | No | `layout-placement-audit.ts` | Non-blocking placement warnings on schema demo |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |

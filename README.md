@@ -13,7 +13,9 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 123 — complete.** Layout-aware schema rendering refinement — [`docs/layout-aware-schema-rendering-refinement-report.md`](docs/layout-aware-schema-rendering-refinement-report.md). Demo: `/platform/schema-demo`. **Next recommended:** Sprint 124 — Layout placement rules and constraints scaffold. Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 124 — complete.** Layout placement rules scaffold — [`docs/layout-placement-rules-constraints-scaffold-report.md`](docs/layout-placement-rules-constraints-scaffold-report.md). Demo: `/platform/schema-demo`. **Next recommended:** Sprint 125 — Layout constraint defaults and responsive rules scaffold. Entry: [`docs/start-here.md`](docs/start-here.md).
+
+**Sprint 123 — shipped earlier:** Layout-aware rendering — [`docs/layout-aware-schema-rendering-refinement-report.md`](docs/layout-aware-schema-rendering-refinement-report.md).
 
 **Sprint 122 — shipped earlier:** Layout zone schema — [`docs/layout-zone-schema-scaffold-report.md`](docs/layout-zone-schema-scaffold-report.md).
 
