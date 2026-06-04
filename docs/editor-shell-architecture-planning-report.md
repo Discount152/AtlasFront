@@ -95,10 +95,10 @@ Docs-only. No editor source. Contact **501** unchanged. Layout foundation untouc
 
 ## 8. Commit
 
-- **Commit created:** (after push)
-- **Commit hash:** (after push)
+- **Commit created:** Yes
+- **Commit hash:** `73d147c`
 - **Commit message:** `docs(platform): plan editor shell architecture`
-- **Pushed to main:** (after push)
+- **Pushed to main:** Yes (`origin/main`)
 
 ## 9. Remaining Caveats / Follow-Up
 
