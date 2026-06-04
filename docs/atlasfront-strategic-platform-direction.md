@@ -136,4 +136,4 @@ See [`visual-builder-architecture-planning.md`](visual-builder-architecture-plan
 
 ---
 
-*Sprint 110 — strategic platform direction. Architecture detail: visual-builder-architecture-planning.md. Sprint 121 cutline: layout zone schema before editor/demo polish — platform-foundation-cutline-layout-direction-review.md.*
+*Sprint 110 — strategic platform direction. Architecture detail: visual-builder-architecture-planning.md. Sprint 121 cutline: layout zones before demo polish. Sprint 126: layout foundation (122–125) ready for editor-shell planning — platform-layout-foundation-review.md.*

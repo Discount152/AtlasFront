@@ -73,6 +73,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`layout-aware-schema-rendering-refinement-report.md`](layout-aware-schema-rendering-refinement-report.md) | Sprint 123 — layout shells, integrity summary, read-only rendering |
 | [`layout-placement-rules-constraints-scaffold-report.md`](layout-placement-rules-constraints-scaffold-report.md) | Sprint 124 — placement rules and non-blocking placement audit |
 | [`layout-constraint-defaults-responsive-rules-scaffold-report.md`](layout-constraint-defaults-responsive-rules-scaffold-report.md) | Sprint 125 — responsive breakpoint defaults and audit |
+| [`platform-layout-foundation-review.md`](platform-layout-foundation-review.md) | Sprint 126 — layout foundation readiness (durable) |
+| [`platform-layout-foundation-review-report.md`](platform-layout-foundation-review-report.md) | Sprint 126 — layout foundation review evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
