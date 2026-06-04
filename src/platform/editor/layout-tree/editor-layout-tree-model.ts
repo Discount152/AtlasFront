@@ -13,6 +13,8 @@ export type EditorLayoutTreeSectionNode = {
   label: string;
   metadataStatus: "ok" | "missing-metadata";
   warningCount: number;
+  href: string;
+  isSelected: boolean;
 };
 
 export type EditorLayoutTreeContainerNode = {

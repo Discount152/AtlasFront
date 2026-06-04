@@ -5,6 +5,8 @@ import type { PageSchema } from "@/platform/schema/page-schema";
 export type BuilderPagePanelModelsProps = {
   page: PageSchema;
   pageTitle: string;
+  /** Read-only highlight for URL-driven section selection — not editable state. */
+  selectedSectionId?: string | null;
 };
 
 /**
@@ -14,6 +16,7 @@ export type BuilderPagePanelModelsProps = {
 export function BuilderPagePanelModels({
   page,
   pageTitle,
+  selectedSectionId = null,
 }: BuilderPagePanelModelsProps) {
   const panels = getBuilderPanelModelsForPage(page);
 
@@ -45,6 +48,10 @@ export function BuilderPagePanelModels({
                 : `missing-${resolved.sectionId}`
             }
             resolved={resolved}
+            isSelected={
+              selectedSectionId !== null &&
+              resolved.sectionId === selectedSectionId
+            }
           />
         ))}
       </div>

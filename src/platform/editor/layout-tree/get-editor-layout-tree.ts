@@ -6,6 +6,10 @@ import type {
   EditorLayoutTreeSectionNode,
   EditorLayoutTreeZoneNode,
 } from "@/platform/editor/layout-tree/editor-layout-tree-model";
+import {
+  buildEditorPageHref,
+  buildEditorSectionHref,
+} from "@/platform/editor/section-selection/editor-section-selection";
 import { listSitePageSummaries } from "@/platform/schema/defaults/site-page-collection";
 import {
   getPageLayoutZones,
@@ -18,13 +22,6 @@ import type { PageLayoutResponsiveIssue } from "@/platform/schema/layout-respons
 import type { PageSchema } from "@/platform/schema/page-schema";
 import type { SiteSchema } from "@/platform/schema/site-schema";
 
-function buildPageHref(basePath: string, site: SiteSchema, pageId: string): string {
-  if (pageId === site.homePageId) {
-    return basePath;
-  }
-  return `${basePath}?page=${encodeURIComponent(pageId)}`;
-}
-
 function buildPageLinks(
   site: SiteSchema,
   selectedPageId: string,
@@ -35,7 +32,7 @@ function buildPageLinks(
     title: page.title,
     slug: page.slug,
     isSelected: page.id === selectedPageId,
-    href: buildPageHref(basePath, site, page.id),
+    href: buildEditorPageHref(basePath, site, page.id),
   }));
 }
 
@@ -214,7 +211,13 @@ function resolveSectionLabel(sectionType: string): {
   return { label: metadata.label, metadataStatus: "ok" };
 }
 
-function buildZones(page: PageSchema): readonly EditorLayoutTreeZoneNode[] {
+function buildZones(
+  page: PageSchema,
+  site: SiteSchema,
+  selectedPageId: string,
+  selectedSectionId: string | null,
+  basePath: string,
+): readonly EditorLayoutTreeZoneNode[] {
   const audit = getPageLayoutFullAudit(page);
   const structureIssues = audit.structure.issues;
   const placementIssues = audit.placement.issues;
@@ -254,6 +257,13 @@ function buildZones(page: PageSchema): readonly EditorLayoutTreeZoneNode[] {
               structureIssues,
               placementIssues,
             ),
+            href: buildEditorSectionHref(
+              basePath,
+              site,
+              selectedPageId,
+              section.id,
+            ),
+            isSelected: selectedSectionId === section.id,
           };
         },
       ),
@@ -270,8 +280,13 @@ export function getEditorLayoutTree(
   page: PageSchema,
   selectedPageId: string,
   editorBasePath: string,
+  selectedSectionId?: string | null,
 ): EditorLayoutTreeModel {
   const audit = getPageLayoutFullAudit(page);
+  const sectionId =
+    selectedSectionId && selectedSectionId.length > 0
+      ? selectedSectionId
+      : null;
 
   return {
     siteId: site.id,
@@ -285,6 +300,6 @@ export function getEditorLayoutTree(
       audit.responsive.issues.length,
       audit.isHealthy,
     ),
-    zones: buildZones(page),
+    zones: buildZones(page, site, selectedPageId, sectionId, editorBasePath),
   };
 }

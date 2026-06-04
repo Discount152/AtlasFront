@@ -7,31 +7,40 @@ export const metadata = {
   ...buildPageMetadata({
     title: "Editor shell (read-only)",
     description:
-      "Read-only Atlas editor shell with layout tree, static seed preview, and builder panel models.",
+      "Read-only Atlas editor shell with layout tree, section selection, static seed preview, and builder panel models.",
     pathname: "/platform/editor",
   }),
   robots: { index: false, follow: false },
 };
 
 type PlatformEditorPageProps = {
-  searchParams: Promise<{ page?: string | string[] }>;
+  searchParams: Promise<{ page?: string | string[]; section?: string | string[] }>;
 };
+
+function firstQueryParam(
+  value: string | string[] | undefined,
+): string | undefined {
+  if (Array.isArray(value)) {
+    return value[0];
+  }
+  return value;
+}
 
 export default async function PlatformEditorPage({
   searchParams,
 }: PlatformEditorPageProps) {
   const params = await searchParams;
-  const rawPage = params.page;
-  const pageParam = Array.isArray(rawPage) ? rawPage[0] : rawPage;
+  const pageParam = firstQueryParam(params.page);
+  const sectionParam = firstQueryParam(params.section);
 
-  const preview = resolveEditorShellPagePreview(pageParam);
+  const preview = resolveEditorShellPagePreview(pageParam, sectionParam);
 
   return (
     <Container className="py-8 sm:py-12">
       <p className="mb-4 text-xs text-muted-foreground">
         Product workspace scaffold at{" "}
         <code className="rounded bg-surface-muted px-1">/platform/editor</code>{" "}
-        (read-only layout tree, preview, panels).
+        (read-only layout tree, <code>?section=</code> selection, preview, panels).
         For primitive proofs use{" "}
         <a
           href="/platform/schema-demo"

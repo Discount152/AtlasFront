@@ -2,6 +2,7 @@ import { BuilderPagePanelModels } from "@/platform/builder/panel/builder-page-pa
 import { EditorLayoutTree } from "@/platform/editor/layout-tree/editor-layout-tree";
 import { getEditorLayoutTree } from "@/platform/editor/layout-tree/get-editor-layout-tree";
 import type { EditorShellPagePreviewResult } from "@/platform/editor/editor-shell-page-preview";
+import type { EditorSectionSelectionResult } from "@/platform/editor/section-selection/editor-section-selection";
 import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
 import { SchemaPreviewShell } from "@/platform/rendering/schema-preview-shell";
 import type { PageSchema } from "@/platform/schema/page-schema";
@@ -15,15 +16,22 @@ export type ReadOnlyEditorShellProps = {
 
 /**
  * Read-only editor shell — top bar, left layout tree, center preview, right panel.
- * Not the visual editor; no save, publish, DnD, section selection, auth, or persistence.
+ * Not the visual editor; no save, publish, DnD, auth, or persistence.
+ * Section focus is URL-only (<code>?section=</code>) — not editable.
  */
 export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
-  const { site, page, selectedPageId, invalidPageMessage } = preview;
+  const { site, page, selectedPageId, invalidPageMessage, sectionSelection } =
+    preview;
+  const selectedSectionId =
+    sectionSelection.status === "selected"
+      ? sectionSelection.sectionId
+      : null;
   const layoutTree = getEditorLayoutTree(
     site,
     page,
     selectedPageId,
     EDITOR_SHELL_PATH,
+    selectedSectionId,
   );
 
   return (
@@ -62,7 +70,14 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
           aria-label="Builder panel area"
         >
           <div className="sticky top-0 max-h-[70vh] overflow-y-auto p-4">
-            <BuilderPagePanelModels page={page} pageTitle={page.title} />
+            <EditorSelectedSectionContext
+              sectionSelection={sectionSelection}
+            />
+            <BuilderPagePanelModels
+              page={page}
+              pageTitle={page.title}
+              selectedSectionId={selectedSectionId}
+            />
           </div>
         </aside>
       </div>
@@ -74,6 +89,67 @@ type EditorShellTopBarProps = {
   site: SiteSchema;
   page: PageSchema;
 };
+
+type EditorSelectedSectionContextProps = {
+  sectionSelection: EditorSectionSelectionResult;
+};
+
+function EditorSelectedSectionContext({
+  sectionSelection,
+}: EditorSelectedSectionContextProps) {
+  if (sectionSelection.status === "none") {
+    return (
+      <p
+        className="mb-4 rounded-md border border-dashed border-border bg-surface-muted/40 px-3 py-2 text-[10px] text-muted-foreground"
+        role="status"
+      >
+        No section selected. Use layout tree section links with{" "}
+        <code className="text-foreground">?section=</code> — read-only, not
+        editable.
+      </p>
+    );
+  }
+
+  if (sectionSelection.status === "invalid") {
+    return (
+      <p
+        className="mb-4 rounded-md border border-primary/30 bg-primary/5 px-3 py-2 text-[10px] text-foreground"
+        role="status"
+      >
+        {sectionSelection.message}
+      </p>
+    );
+  }
+
+  const placement =
+    sectionSelection.zoneId && sectionSelection.containerId
+      ? `${sectionSelection.zoneId} → ${sectionSelection.containerId}`
+      : "not referenced in layout tree";
+
+  return (
+    <div
+      className="mb-4 rounded-md border border-primary/40 bg-primary/5 px-3 py-2"
+      role="status"
+      aria-live="polite"
+    >
+      <p className="text-[10px] font-medium uppercase tracking-wide text-primary">
+        Selected section (read-only)
+      </p>
+      <p className="mt-1 text-xs text-foreground">
+        {sectionSelection.label}{" "}
+        <span className="font-mono text-muted-foreground">
+          ({sectionSelection.sectionType})
+        </span>
+      </p>
+      <p className="mt-0.5 font-mono text-[10px] text-muted-foreground">
+        id: {sectionSelection.sectionId} · layout: {placement}
+        {sectionSelection.metadataStatus === "missing-metadata"
+          ? " · no builder metadata"
+          : null}
+      </p>
+    </div>
+  );
+}
 
 function EditorShellTopBar({ site, page }: EditorShellTopBarProps) {
   return (

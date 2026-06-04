@@ -149,7 +149,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Editor shell page selection and layout tree planning | done | Sprint 129 | Docs-only: selection + tree boundaries | [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md) |
 | Read-only editor layout tree scaffold | done | Sprint 130 | Left rail: pages + zones/containers/sections | [`read-only-editor-layout-tree-scaffold-report.md`](read-only-editor-layout-tree-scaffold-report.md) |
 | Editor shell section selection planning | done | Sprint 131 | Docs-only: `?section=` + tree + panel highlight plan | [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md) |
-| Read-only editor section selection scaffold | planned | **Recommended Sprint 132** | `?section=`, tree links, panel highlight | Sprint 132 candidate |
+| Read-only editor section selection scaffold | done | Sprint 132 | `?section=`, tree links, panel highlight | [`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md) |
+| Editor shell selection and panel alignment review | planned | **Recommended Sprint 133** | Docs-only cutline after selection scaffold | Sprint 133 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
