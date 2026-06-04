@@ -128,7 +128,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Contact provider implementation planning | done | [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Ownership B+A; main stays 501 | Sprint 108 |
 | Recipe preview feature component parity | done | [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md) | FaqList + TestimonialsGrid in recipes | Sprint 109 |
 | Strategic roadmap realignment + builder architecture | done | [`strategic-roadmap-realignment-and-architecture-report.md`](strategic-roadmap-realignment-and-architecture-report.md) | Platform pivot; tag framework-era-final | Sprint 110 |
-| Page schema and render registry scaffold | planned | **Recommended Sprint 112** | First platform code slice | Sprint 112 candidate |
+| Page schema and render registry scaffold | done | [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md) | `src/platform/*`, `/platform/schema-demo` | Sprint 112 |
+| Multi-section schema rendering expansion | planned | **Recommended Sprint 113** | Register more section types | Sprint 113 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
