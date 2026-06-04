@@ -19,9 +19,10 @@ export function SchemaDefaultsDemoSummary() {
         Page schema defaults (static seeds)
       </h3>
       <p className="text-xs text-muted-foreground">
-        Future wizard/onboarding can load these patterns. Not persisted. Rendered
-        demo uses <code className="text-foreground">{SCHEMA_DEMO_DEFAULT_ID}</code>{" "}
-        plus one unsupported section for fallback UI.
+        Future wizard/onboarding can load these patterns. Not persisted. Demo site
+        home uses page template{" "}
+        <code className="text-foreground">{SCHEMA_DEMO_DEFAULT_ID}</code> inside{" "}
+        <code className="text-foreground">basic-business-site</code>.
       </p>
       <ul className="space-y-2 text-xs">
         {defaults.map((entry) => (

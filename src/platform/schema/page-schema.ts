@@ -23,9 +23,5 @@ export type PageSchema = {
   sections: readonly PageSectionSchema[];
 };
 
-/** Placeholder for future multi-page sites — not used by the Sprint 112 demo. */
-export type SiteSchema = {
-  id: string;
-  name: string;
-  pages: readonly PageSchema[];
-};
+/** @see {@link SiteSchema} in `site-schema.ts` for multi-page site collections. */
+export type { SiteSchema, SiteMetadata, SiteNavigationItem } from "@/platform/schema/site-schema";
