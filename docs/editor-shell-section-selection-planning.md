@@ -15,7 +15,7 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **How does the tree select?** | Section rows become **plain links** preserving `?page=` and adding `?section=` — `aria-current` on selected section. |
 | **What does the right panel do?** | **All panels stay visible**; selected panel gets clear visual + `aria` marking — no filter/hide yet. |
 | **What does preview do?** | **No change in Sprint 132** — defer click/hover/outline; optional read-only outline in a later sprint. |
-| **What is Sprint 132?** | **Read-Only Editor Section Selection Scaffold** — parse `?section=`, tree links, panel highlight, honest invalid messages. |
+| **What is Sprint 132?** | **Shipped** — read-only `?section=` ([`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md)). |
 
 **Sprint 131 does not implement any of the above in source** — planning only.
 
@@ -215,25 +215,13 @@ Optional chrome line (honest, static):
 
 ## 9. Sprint 132 source boundary
 
-### AtlasFront Sprint 132 — Read-Only Editor Section Selection Scaffold
+### Sprint 132 — shipped
 
-**In scope**
+Implementation complete — see [`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md).
 
-- Parse `section` in `platform/editor/page.tsx` `searchParams`
-- Extend `resolveEditorShellPagePreview` or add `resolveEditorShellSectionSelection(page, sectionId?)`
-- Section row `Link`s in `EditorLayoutTree` with combined query string
-- `selectedSectionId` passed as props (server-derived, not client state)
-- Panel highlight styling in `BuilderPagePanelModels` / `BuilderPanelModelSummary`
-- Invalid section message in shell chrome
-- Unit-free; server components only
+### Recommended: Sprint 133 — Editor Shell Selection And Panel Alignment Review
 
-**Out of scope**
-
-- `useState`, preview `onClick`, hover rings
-- Zone/container selection query params
-- Editable inputs, save/publish, DnD, persistence, auth, DB
-- Reordering panels to layout order
-- Slimming `SchemaPreviewShell` page nav (separate cleanup)
+Docs-only review of preview nav overlap, panel order, and preview outline cutline.
 
 ---
 

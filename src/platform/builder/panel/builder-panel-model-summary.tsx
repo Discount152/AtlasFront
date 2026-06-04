@@ -1,24 +1,40 @@
+import { cn } from "@/lib/cn";
 import { BuilderPanelFieldList } from "@/platform/builder/panel/builder-panel-field-list";
 import type { BuilderPanelModelResolved } from "@/platform/builder/panel/builder-panel-model";
 
 export type BuilderPanelModelSummaryProps = {
   resolved: BuilderPanelModelResolved;
+  isSelected?: boolean;
 };
 
 /** Single-section read-only builder panel model — no inputs or save behavior. */
 export function BuilderPanelModelSummary({
   resolved,
+  isSelected = false,
 }: BuilderPanelModelSummaryProps) {
+  const selectedRing = isSelected
+    ? "border-primary ring-2 ring-primary/20"
+    : "";
+
   if (resolved.status === "missing-metadata") {
     return (
       <article
-        className="rounded-lg border border-dashed border-border bg-surface-muted/40 px-4 py-3"
+        className={cn(
+          "rounded-lg border border-dashed border-border bg-surface-muted/40 px-4 py-3",
+          selectedRing,
+        )}
         aria-labelledby={`panel-missing-${resolved.sectionId}`}
+        aria-current={isSelected ? "true" : undefined}
       >
         <h4
           id={`panel-missing-${resolved.sectionId}`}
           className="text-sm font-medium text-foreground"
         >
+          {isSelected ? (
+            <span className="mr-1 text-[10px] font-semibold uppercase text-primary">
+              Selected ·
+            </span>
+          ) : null}
           Section {resolved.sectionId}{" "}
           <span className="font-normal text-muted-foreground">
             ({resolved.sectionType})
@@ -35,11 +51,20 @@ export function BuilderPanelModelSummary({
 
   return (
     <article
-      className="rounded-lg border border-border bg-background px-4 py-3"
+      className={cn(
+        "rounded-lg border border-border bg-background px-4 py-3",
+        selectedRing,
+      )}
       aria-labelledby={`panel-${sectionId}`}
+      aria-current={isSelected ? "true" : undefined}
     >
       <header className="space-y-1 border-b border-border pb-3">
         <h4 id={`panel-${sectionId}`} className="text-sm font-semibold text-foreground">
+          {isSelected ? (
+            <span className="mr-1 text-[10px] font-semibold uppercase text-primary">
+              Selected ·
+            </span>
+          ) : null}
           {model.moduleLabel}{" "}
           <span className="font-normal text-muted-foreground">
             ({model.sectionType})

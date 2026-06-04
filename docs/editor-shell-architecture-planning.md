@@ -228,10 +228,13 @@ Read-only left layout tree on `/platform/editor` — [`read-only-editor-layout-t
 
 Section selection boundaries — [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md).
 
-### Recommended: Sprint 132 — Read-Only Editor Section Selection Scaffold
+### Sprint 132 — shipped
 
-- Parse `?section=`; tree section links; panel highlight; invalid-section messages
-- **No** preview click, DnD, inputs, or client selection state
+Read-only `?section=` selection — [`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md).
+
+### Recommended: Sprint 133 — Editor Shell Selection And Panel Alignment Review
+
+- Docs-only: preview nav overlap, flat vs layout panel order, preview outline cutline
 
 ### Not recommended unless planning blocked
 
@@ -251,10 +254,11 @@ Sprint 128: read-only editor shell route
 Sprint 129: page/section/layout tree planning (docs)
 Sprint 130: read-only left layout tree
 Sprint 131: section selection planning (docs)
-Sprint 132 (next): read-only section selection scaffold
+Sprint 132: read-only section selection scaffold
+Sprint 133 (next): selection and panel alignment review
 Future: preview outline → click selection → editable panels → persistence → DnD → publish
 ```
 
 ---
 
-*Last updated: Sprint 131 — section selection planning; Sprint 132 = selection scaffold.*
+*Last updated: Sprint 132 — section selection scaffold; Sprint 133 = alignment review.*

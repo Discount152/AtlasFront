@@ -1,3 +1,7 @@
+import {
+  resolveEditorSectionSelection,
+  type EditorSectionSelectionResult,
+} from "@/platform/editor/section-selection/editor-section-selection";
 import { getSchemaDemoRenderSite } from "@/platform/schema/defaults/get-site-schema-default";
 import { getSitePageById } from "@/platform/schema/defaults/site-page-collection";
 import type { PageSchema } from "@/platform/schema/page-schema";
@@ -15,6 +19,7 @@ export type EditorShellPagePreviewResult = {
   requestedPageId: string | null;
   resolution: EditorShellPagePreviewResolution;
   invalidPageMessage?: string;
+  sectionSelection: EditorSectionSelectionResult;
 };
 
 /**
@@ -22,17 +27,20 @@ export type EditorShellPagePreviewResult = {
  */
 export function resolveEditorShellPagePreview(
   pageId?: string | null,
+  sectionId?: string | null,
 ): EditorShellPagePreviewResult {
   const { site, homePage } = getSchemaDemoRenderSite();
   const requested = pageId?.trim() || null;
 
   if (!requested) {
+    const page = homePage;
     return {
-      page: homePage,
+      page,
       site,
       selectedPageId: homePage.id,
       requestedPageId: null,
       resolution: "home",
+      sectionSelection: resolveEditorSectionSelection(page, sectionId),
     };
   }
 
@@ -44,15 +52,18 @@ export function resolveEditorShellPagePreview(
       selectedPageId: selected.id,
       requestedPageId: requested,
       resolution: "selected",
+      sectionSelection: resolveEditorSectionSelection(selected, sectionId),
     };
   }
 
+  const page = homePage;
   return {
-    page: homePage,
+    page,
     site,
     selectedPageId: homePage.id,
     requestedPageId: requested,
     resolution: "invalid-fallback-home",
     invalidPageMessage: `Unknown page id "${requested}". Showing the site home page (${homePage.id}).`,
+    sectionSelection: resolveEditorSectionSelection(page, sectionId),
   };
 }

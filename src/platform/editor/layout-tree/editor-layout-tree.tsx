@@ -72,7 +72,7 @@ export function EditorLayoutTree({ tree }: EditorLayoutTreeProps) {
       <header className="space-y-1 border-b border-border pb-3">
         <p className="font-medium text-foreground">Layout tree</p>
         <p className="text-[10px] text-muted-foreground">
-          Read-only · Static seed · No section selection yet
+          Read-only · Static seed · Section links use <code>?section=</code>
         </p>
         <p className="font-medium text-foreground">{tree.siteName}</p>
         <p className="font-mono text-[10px] text-muted-foreground">
@@ -148,26 +148,34 @@ export function EditorLayoutTree({ tree }: EditorLayoutTreeProps) {
                         </li>
                       ) : (
                         container.sections.map((section) => (
-                          <li
-                            key={section.id}
-                            className="rounded bg-surface-muted/40 px-1.5 py-1"
-                          >
-                            <p className="text-foreground">
-                              {section.label}
-                              <WarningBadge
-                                count={section.warningCount}
-                                label="section"
-                              />
-                            </p>
-                            <p className="font-mono text-[10px] text-muted-foreground">
-                              {section.type} · {section.id}
-                              {section.metadataStatus === "missing-metadata" ? (
-                                <span className="text-primary">
-                                  {" "}
-                                  · no builder metadata
-                                </span>
-                              ) : null}
-                            </p>
+                          <li key={section.id}>
+                            <Link
+                              href={section.href}
+                              className={cn(
+                                "block rounded px-1.5 py-1 transition-colors",
+                                section.isSelected
+                                  ? "border border-primary bg-primary/10"
+                                  : "bg-surface-muted/40 hover:bg-surface-muted/70",
+                              )}
+                              aria-current={section.isSelected ? "true" : undefined}
+                            >
+                              <p className="text-foreground">
+                                {section.label}
+                                <WarningBadge
+                                  count={section.warningCount}
+                                  label="section"
+                                />
+                              </p>
+                              <p className="font-mono text-[10px] text-muted-foreground">
+                                {section.type} · {section.id}
+                                {section.metadataStatus === "missing-metadata" ? (
+                                  <span className="text-primary">
+                                    {" "}
+                                    · no builder metadata
+                                  </span>
+                                ) : null}
+                              </p>
+                            </Link>
                           </li>
                         ))
                       )}
