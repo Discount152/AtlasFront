@@ -78,6 +78,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `LayoutResponsiveRule` / `getResponsiveRuleForContainer` | Platform responsive constraints | Evolving platform scaffold | No | `layout-responsive-rules.ts` | Breakpoint defaults per container type — not responsive editor |
 | `auditPageLayoutResponsive` | Platform responsive audit | Evolving platform scaffold | No | `layout-responsive-audit.ts` | Non-blocking responsive warnings |
 | Platform layout foundation (Sprints 122–126) | Platform layout stack | Foundation complete for planning | No | see `platform-layout-foundation-review.md` | Editor/DnD/persistence not shipped; schema-demo is dev scaffold |
+| Editor shell (planned Sprint 128) | Platform product workspace | Planned — not in `src/` yet | No | `/platform/editor` per `editor-shell-architecture-planning.md` | Read-only shell first; not schema-demo |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
