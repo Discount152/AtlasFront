@@ -117,10 +117,10 @@ All sprint guardrails held. No editable controls, wizard, persistence, or route 
 
 ## 9. Commit
 
-- **Commit created:** *(after commit)*
-- **Commit hash:** *(after commit)*
+- **Commit created:** Yes
+- **Commit hash:** `17e52d7`
 - **Commit message:** `fix(platform): align schema preview metadata`
-- **Pushed to main:** *(after push)*
+- **Pushed to main:** Yes (`70d03e8..17e52d7`)
 
 ## 10. Remaining Caveats / Follow-Up
 
