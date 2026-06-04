@@ -7,7 +7,7 @@ export const metadata = {
   ...buildPageMetadata({
     title: "Editor shell (read-only)",
     description:
-      "Read-only Atlas editor shell scaffold with static seed preview and builder panel models.",
+      "Read-only Atlas editor shell with layout tree, static seed preview, and builder panel models.",
     pathname: "/platform/editor",
   }),
   robots: { index: false, follow: false },
@@ -30,7 +30,8 @@ export default async function PlatformEditorPage({
     <Container className="py-8 sm:py-12">
       <p className="mb-4 text-xs text-muted-foreground">
         Product workspace scaffold at{" "}
-        <code className="rounded bg-surface-muted px-1">/platform/editor</code>.
+        <code className="rounded bg-surface-muted px-1">/platform/editor</code>{" "}
+        (read-only layout tree, preview, panels).
         For primitive proofs use{" "}
         <a
           href="/platform/schema-demo"

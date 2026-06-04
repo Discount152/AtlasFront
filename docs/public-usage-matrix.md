@@ -80,7 +80,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Platform layout foundation (Sprints 122–126) | Platform layout stack | Foundation complete for planning | No | see `platform-layout-foundation-review.md` | Editor/DnD/persistence not shipped; schema-demo is dev scaffold |
 | Editor shell (`ReadOnlyEditorShell`) | Platform product workspace | Evolving scaffold | No | `/platform/editor` | Read-only; static seed; not schema-demo |
 | `/platform/editor` | App route | Platform editor scaffold | No | direct URL; `robots` noindex | Not in `sitemap.ts`; no save/publish |
-| Editor selection / layout tree (planned) | Platform editor UX | Planning only (Sprint 129) | No | [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md) | `?page=` today; left tree + `?section=` planned — not implemented |
+| Editor selection / layout tree (planned) | Platform editor UX | Planning (Sprint 129) | No | [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md) | `?page=` today; `?section=` planned — not implemented |
+| `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; no section selection |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |

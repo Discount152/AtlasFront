@@ -13,7 +13,7 @@ Related: [`platform-layout-foundation-review.md`](platform-layout-foundation-rev
 | **How should page selection work next?** | Keep **read-only** `?page=<pageId>` as the source of truth; static seed site only; invalid id → home + honest message (already implemented). |
 | **How should section selection be introduced?** | **After** a read-only layout tree exists; use **tree-driven** selection (links/query) before preview click overlays. Plan `?section=<sectionId>` — do not implement in Sprint 129. |
 | **What is the first layout tree?** | **Read-only** left rail: site pages → selected page’s zones → containers → sections; optional audit warning badges; **no** DnD, handles, or reorder. |
-| **What is Sprint 130?** | **Read-Only Editor Layout Tree Scaffold** — add left region only; no editing, DnD, persistence, or preview interaction. |
+| **What is Sprint 130?** | **Shipped** — read-only left layout tree on `/platform/editor` ([`read-only-editor-layout-tree-scaffold-report.md`](read-only-editor-layout-tree-scaffold-report.md)). |
 | **What stays deferred?** | Client React selection state, preview click/hover outlines, editable panels, bottom audit strip, save/publish, auth, DB. |
 
 **Sprint 129 does not implement any of the above in source** — planning only.
@@ -250,24 +250,14 @@ Honest copy in shell chrome must continue to state read-only / static seed / no 
 
 ## 10. First safe implementation slice
 
-### Recommended: Sprint 130 — Read-Only Editor Layout Tree Scaffold
+### Sprint 130 — shipped
 
-**In scope:**
+Read-only left layout tree — [`read-only-editor-layout-tree-scaffold-report.md`](read-only-editor-layout-tree-scaffold-report.md).
 
-- Add **left read-only rail** to `ReadOnlyEditorShell`
-- Page list from seed site (links to `/platform/editor?page=...`)
-- Layout tree for selected page: zones → containers → sections
-- Reuse `getPageLayoutZones`, `getSectionsForContainer`, `getPageSectionsById`
-- Optional compact audit badges from `getPageLayoutFullAudit`
-- No `useState`, no inputs, no DnD, no `?section=` required yet (may follow in 131)
+### Recommended: Sprint 131 — Editor Shell Section Selection Planning
 
-**Out of scope for 130:**
-
-- Section query param + panel highlight (Sprint 131 candidate)
-- Preview click selection
-- Editable controls, save/publish, auth, DB
-- Bottom audit strip
-- Moving all page nav out of `SchemaPreviewShell` (may partial in 130)
+- Plan `?section=` + tree-driven selection + panel highlight (read-only)
+- **Out of scope:** preview click, editable controls, DnD, persistence
 
 ### Not recommended unless planning blocked
 
@@ -282,11 +272,11 @@ Honest copy in shell chrome must continue to state read-only / static seed / no 
 ```txt
 Sprint 128: /platform/editor shell (top, preview, right panel)
 Sprint 129: this planning doc
-Sprint 130: left read-only page + layout tree
-Sprint 131 (likely): ?section= + panel highlight + tree selection links
+Sprint 130: left read-only page + layout tree (shipped)
+Sprint 131 (likely): section selection planning, then ?section= + panel highlight
 Later: preview interaction → editable panels → persistence → DnD → publish
 ```
 
 ---
 
-*Last updated: Sprint 129 — editor shell page selection and layout tree planning.*
+*Last updated: Sprint 130 — layout tree scaffold shipped; Sprint 131 = section selection planning.*
