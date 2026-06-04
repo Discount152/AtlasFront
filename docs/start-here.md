@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 122:** layout zone schema in `src/platform/schema/` — optional `page.layout`, implicit main zone when absent ([`layout-zone-schema-scaffold-report.md`](layout-zone-schema-scaffold-report.md)). **Next:** Sprint 123 layout-aware rendering refinement. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 123:** layout-aware read-only rendering shells + integrity summary on schema demo ([`layout-aware-schema-rendering-refinement-report.md`](layout-aware-schema-rendering-refinement-report.md)). **Next:** Sprint 124 placement rules scaffold. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 122 — layout zone schema complete. Next: Sprint 123 rendering refinement. Section selection deferred. Real-client go/no-go deferred.*
+*Sprint 123 — layout-aware rendering refinement complete. Next: Sprint 124 placement rules. Section selection deferred. Real-client go/no-go deferred.*
