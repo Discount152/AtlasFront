@@ -145,7 +145,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Layout constraint defaults and responsive rules scaffold | done | [`layout-constraint-defaults-responsive-rules-scaffold-report.md`](layout-constraint-defaults-responsive-rules-scaffold-report.md) | `layout-responsive-rules.ts`, responsive audit | Sprint 125 |
 | Platform layout foundation review | done | [`platform-layout-foundation-review-report.md`](platform-layout-foundation-review-report.md) | Layout 122–125 ready for editor-shell planning | Sprint 126 |
 | Editor shell architecture planning | done | [`editor-shell-architecture-planning-report.md`](editor-shell-architecture-planning-report.md) | `/platform/editor` vs schema-demo; regions + deferrals | Sprint 127 |
-| Read-only editor shell route scaffold | planned | **Recommended Sprint 128** | `/platform/editor` read-only chrome + preview + panels | Sprint 128 candidate |
+| Read-only editor shell route scaffold | done | [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md) | `/platform/editor` read-only shell | Sprint 128 |
+| Editor shell page selection and layout tree planning | planned | **Recommended Sprint 129** | Docs-only: selection + tree before implementation | Sprint 129 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

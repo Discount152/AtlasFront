@@ -3,15 +3,21 @@ import { cn } from "@/lib/cn";
 import type { SiteSchema } from "@/platform/schema/site-schema";
 import { listSitePageSummaries } from "@/platform/schema/defaults/site-page-collection";
 
-const DEMO_PATH = "/platform/schema-demo";
+export const SCHEMA_DEMO_PATH = "/platform/schema-demo";
 
 export type SchemaDemoPageNavProps = {
   site: SiteSchema;
   selectedPageId: string;
+  /** Preview route base — defaults to schema demo. */
+  basePath?: string;
 };
 
 /** Read-only preview links via `?page=` — not generated site routing. */
-export function SchemaDemoPageNav({ site, selectedPageId }: SchemaDemoPageNavProps) {
+export function SchemaDemoPageNav({
+  site,
+  selectedPageId,
+  basePath = SCHEMA_DEMO_PATH,
+}: SchemaDemoPageNavProps) {
   const pages = listSitePageSummaries(site);
 
   return (
@@ -24,8 +30,8 @@ export function SchemaDemoPageNav({ site, selectedPageId }: SchemaDemoPageNavPro
         {pages.map((page) => {
           const isHome = page.id === site.homePageId;
           const href = isHome
-            ? DEMO_PATH
-            : `${DEMO_PATH}?page=${encodeURIComponent(page.id)}`;
+            ? basePath
+            : `${basePath}?page=${encodeURIComponent(page.id)}`;
           const isActive = page.id === selectedPageId;
 
           return (
