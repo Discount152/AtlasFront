@@ -1,7 +1,9 @@
 import { BuilderPagePanelModels } from "@/platform/builder/panel/builder-page-panel-models";
+import { EditorLayoutTree } from "@/platform/editor/layout-tree/editor-layout-tree";
+import { getEditorLayoutTree } from "@/platform/editor/layout-tree/get-editor-layout-tree";
+import type { EditorShellPagePreviewResult } from "@/platform/editor/editor-shell-page-preview";
 import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
 import { SchemaPreviewShell } from "@/platform/rendering/schema-preview-shell";
-import type { EditorShellPagePreviewResult } from "@/platform/editor/editor-shell-page-preview";
 import type { PageSchema } from "@/platform/schema/page-schema";
 import type { SiteSchema } from "@/platform/schema/site-schema";
 
@@ -12,11 +14,17 @@ export type ReadOnlyEditorShellProps = {
 };
 
 /**
- * Read-only editor shell — top bar, center preview, right panel.
- * Not the visual editor; no save, publish, DnD, auth, or persistence.
+ * Read-only editor shell — top bar, left layout tree, center preview, right panel.
+ * Not the visual editor; no save, publish, DnD, section selection, auth, or persistence.
  */
 export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
   const { site, page, selectedPageId, invalidPageMessage } = preview;
+  const layoutTree = getEditorLayoutTree(
+    site,
+    page,
+    selectedPageId,
+    EDITOR_SHELL_PATH,
+  );
 
   return (
     <div
@@ -25,8 +33,17 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
     >
       <EditorShellTopBar site={site} page={page} />
 
-      <div className="flex flex-1 flex-col lg:flex-row">
-        <div className="min-w-0 flex-1 border-b border-border lg:border-b-0 lg:border-r">
+      <div className="flex flex-1 flex-col xl:flex-row">
+        <aside
+          className="w-full shrink-0 border-b border-border bg-surface-muted/20 xl:w-64 xl:border-b-0 xl:border-r 2xl:w-72"
+          aria-label="Layout tree"
+        >
+          <div className="max-h-[50vh] overflow-y-auto p-4 xl:max-h-[70vh] xl:sticky xl:top-0">
+            <EditorLayoutTree tree={layoutTree} />
+          </div>
+        </aside>
+
+        <div className="min-w-0 flex-1 border-b border-border xl:border-b-0 xl:border-r">
           <SchemaPreviewShell
             site={site}
             selectedPage={page}

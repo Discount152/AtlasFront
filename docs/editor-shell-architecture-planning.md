@@ -220,14 +220,15 @@ Read-only shell at `/platform/editor` — [`read-only-editor-shell-route-scaffol
 
 Page selection, section selection, and layout tree boundaries — [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md).
 
-### Recommended: Sprint 130 — Read-Only Editor Layout Tree Scaffold
+### Sprint 130 — shipped
 
-- Add **left read-only rail** to `ReadOnlyEditorShell`: seed page list + zones → containers → sections
-- Reuse `getPageLayoutZones`, `getSectionsForContainer`, optional `getPageLayoutFullAudit` badges
-- Keep `?page=` URL selection; **no** `useState`, DnD, inputs, or `?section=` required yet
-- **No** auth, DB, persistence, preview click selection
+Read-only left layout tree on `/platform/editor` — [`read-only-editor-layout-tree-scaffold-report.md`](read-only-editor-layout-tree-scaffold-report.md).
 
-**Out of scope for 130:** section panel highlight, editable controls, bottom audit strip, autosave, `/app/sites/...` routes.
+### Recommended: Sprint 131 — Editor Shell Section Selection Planning
+
+- Plan `?section=` query param + tree link selection
+- Plan right-panel highlight for selected section (read-only)
+- **No** implementation in planning sprint; **no** preview click selection yet
 
 ### Not recommended unless planning blocked
 
@@ -245,10 +246,11 @@ Sprint 122–125: layout zones, shells, placement + responsive rules, full audit
 Sprint 126–127: foundation + editor shell planning (docs)
 Sprint 128: read-only editor shell route
 Sprint 129: page/section/layout tree planning (docs)
-Sprint 130 (next): read-only left layout tree
+Sprint 130: read-only left layout tree
+Sprint 131 (next): section selection planning
 Future: section highlight → editable panels → persistence → DnD → publish
 ```
 
 ---
 
-*Last updated: Sprint 129 — selection and layout tree planning; Sprint 130 = layout tree scaffold.*
+*Last updated: Sprint 130 — layout tree scaffold shipped; Sprint 131 = section selection planning.*
