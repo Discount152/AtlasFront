@@ -146,7 +146,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Platform layout foundation review | done | [`platform-layout-foundation-review-report.md`](platform-layout-foundation-review-report.md) | Layout 122–125 ready for editor-shell planning | Sprint 126 |
 | Editor shell architecture planning | done | [`editor-shell-architecture-planning-report.md`](editor-shell-architecture-planning-report.md) | `/platform/editor` vs schema-demo; regions + deferrals | Sprint 127 |
 | Read-only editor shell route scaffold | done | [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md) | `/platform/editor` read-only shell | Sprint 128 |
-| Editor shell page selection and layout tree planning | planned | **Recommended Sprint 129** | Docs-only: selection + tree before implementation | Sprint 129 candidate |
+| Editor shell page selection and layout tree planning | done | Sprint 129 | Docs-only: selection + tree boundaries | [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md) |
+| Read-only editor layout tree scaffold | planned | **Recommended Sprint 130** | Left rail: pages + zones/containers/sections | Sprint 130 candidate |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

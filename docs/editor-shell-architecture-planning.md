@@ -214,26 +214,25 @@ Future DnD must obey:
 
 ### Sprint 128 — shipped
 
-Read-only shell at `/platform/editor` — see [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md).
+Read-only shell at `/platform/editor` — [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md).
 
-### Recommended: Sprint 129 — Editor Shell Page Selection And Layout Tree Planning
+### Sprint 129 — shipped (planning)
 
-**Former Sprint 128 scope (completed):**
+Page selection, section selection, and layout tree boundaries — [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md).
 
-- Add `src/app/platform/editor/page.tsx` → `/platform/editor`
-- Shell layout component(s) under `src/platform/editor/` or `src/components/platform/editor-shell/` — **read-only chrome only**
-- Wire static `basic-business-site` (or same resolver pattern as schema-demo)
-- Center: `SchemaPreviewShell` + `SchemaPageRenderer`
-- Right: `BuilderPagePanelModels`
-- Top: honest read-only copy; noindex metadata
-- **No** auth, DB, DnD, inputs, save, publish, new dependencies
+### Recommended: Sprint 130 — Read-Only Editor Layout Tree Scaffold
 
-**Out of scope for 128:** left layout tree, section selection, editable controls, autosave, `/app/sites/...` dynamic routes.
+- Add **left read-only rail** to `ReadOnlyEditorShell`: seed page list + zones → containers → sections
+- Reuse `getPageLayoutZones`, `getSectionsForContainer`, optional `getPageLayoutFullAudit` badges
+- Keep `?page=` URL selection; **no** `useState`, DnD, inputs, or `?section=` required yet
+- **No** auth, DB, persistence, preview click selection
+
+**Out of scope for 130:** section panel highlight, editable controls, bottom audit strip, autosave, `/app/sites/...` routes.
 
 ### Not recommended unless planning blocked
 
-- Editor Shell Architecture Follow-Up — planning is sufficient in this doc
-- Layout Foundation Repair — Sprint 126 found no blocker
+- Editor Shell Selection Planning Follow-Up — Sprint 129 planning is sufficient
+- Read-Only Editor Shell Repair — Sprint 128 route is sound
 - Pause / Business Direction — unchanged
 
 ---
@@ -244,10 +243,12 @@ Read-only shell at `/platform/editor` — see [`read-only-editor-shell-route-sca
 Sprint 112–121: PageSchema, SiteSchema, registry, renderer, builder metadata, seeds, preview shell, panel model
 Sprint 122–125: layout zones, shells, placement + responsive rules, full audit
 Sprint 126–127: foundation + editor shell planning (docs)
-Sprint 128 (next): read-only editor shell route
-Future: selection → editable panels → persistence → DnD → publish
+Sprint 128: read-only editor shell route
+Sprint 129: page/section/layout tree planning (docs)
+Sprint 130 (next): read-only left layout tree
+Future: section highlight → editable panels → persistence → DnD → publish
 ```
 
 ---
 
-*Last updated: Sprint 127 — editor shell architecture planning.*
+*Last updated: Sprint 129 — selection and layout tree planning; Sprint 130 = layout tree scaffold.*
