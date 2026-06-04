@@ -100,10 +100,10 @@ All sprint guardrails held.
 
 ## 10. Commit
 
-- **Commit created:** *(after commit)*
-- **Commit hash:** *(after commit)*
+- **Commit created:** Yes
+- **Commit hash:** `02b5899`
 - **Commit message:** `feat(platform): scaffold site schema page collection`
-- **Pushed to main:** *(after push)*
+- **Pushed to main:** Yes (`184b92b..02b5899`)
 
 ## 11. Remaining Caveats / Follow-Up
 
