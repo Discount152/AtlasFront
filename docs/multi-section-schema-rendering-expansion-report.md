@@ -126,10 +126,10 @@ Confirm:
 
 ## 10. Commit
 
-- **Commit created:** *(after commit)*
-- **Commit hash:** *(after commit)*
+- **Commit created:** Yes
+- **Commit hash:** `27e4a1b`
 - **Commit message:** `feat(platform): expand schema section rendering`
-- **Pushed to main:** *(after push)*
+- **Pushed to main:** Yes (`4c78822..27e4a1b`)
 
 ## 11. Remaining Caveats / Follow-Up
 
