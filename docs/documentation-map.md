@@ -69,6 +69,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`read-only-builder-panel-model-scaffold-report.md`](read-only-builder-panel-model-scaffold-report.md) | Sprint 120 — read-only builder panel model from metadata |
 | [`platform-foundation-cutline-layout-direction-review.md`](platform-foundation-cutline-layout-direction-review.md) | Sprint 121 — foundation cutline; layout direction (durable) |
 | [`platform-foundation-cutline-layout-direction-review-report.md`](platform-foundation-cutline-layout-direction-review-report.md) | Sprint 121 — cutline review evidence |
+| [`layout-zone-schema-scaffold-report.md`](layout-zone-schema-scaffold-report.md) | Sprint 122 — layout zone/container schema + compatibility |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

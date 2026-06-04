@@ -5,6 +5,7 @@ import { listPairedPlatformModuleTypes } from "@/platform/builder/platform-modul
 import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
 import { SchemaPreviewShell } from "@/platform/rendering/schema-preview-shell";
 import { resolveSchemaDemoPagePreview } from "@/platform/schema/defaults/schema-demo-page-preview";
+import { PageLayoutDemoSummary } from "@/platform/schema/defaults/page-layout-demo-summary";
 import { SchemaDefaultsDemoSummary } from "@/platform/schema/defaults/schema-defaults-demo-summary";
 import { SiteSchemaDemoSummary } from "@/platform/schema/defaults/site-schema-demo-summary";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -38,15 +39,15 @@ export default async function PlatformSchemaDemoPage({
       <Container className="py-12 sm:py-16">
         <header className="max-w-3xl space-y-4 rounded-xl border border-dashed border-border bg-surface-muted/60 p-6">
           <p className="text-sm font-medium uppercase tracking-wide text-primary">
-            Platform scaffold — Sprint 120
+            Platform scaffold — Sprint 122
           </p>
           <h1 className="text-2xl font-semibold text-foreground">
-            Schema preview + builder panel model demo
+            Schema preview + layout zones demo
           </h1>
           <p className="text-sm leading-relaxed text-muted-foreground">
-            Developer reference: site seed preview, read-only builder panel models
-            from metadata, and alignment helpers. The framed area below is not the
-            visual editor or a customer launch surface.
+            Developer reference: site seed preview, optional layout zones on pages,
+            read-only builder panel models, and alignment helpers. The framed area
+            below is not the visual editor or a customer launch surface.
           </p>
           <p className="text-xs text-muted-foreground">
             Paired render + builder types:{" "}
@@ -60,6 +61,17 @@ export default async function PlatformSchemaDemoPage({
               <SiteSchemaDemoSummary />
               <SchemaDefaultsDemoSummary />
               <BuilderMetadataDemoSummary />
+            </div>
+          </details>
+          <details className="rounded-lg border border-border bg-background text-sm">
+            <summary className="cursor-pointer px-4 py-3 font-medium text-foreground">
+              Page layout structure (read-only)
+            </summary>
+            <div className="border-t border-border px-4 py-4">
+              <PageLayoutDemoSummary
+                page={preview.page}
+                pageTitle={preview.page.title}
+              />
             </div>
           </details>
           <details className="rounded-lg border border-border bg-background text-sm" open>
