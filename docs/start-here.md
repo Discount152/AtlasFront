@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–152 on `main`:** editable hero/page-hero local draft; Auth.js foundation scaffolded ([`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md)). **Next:** Sprint 153 — auth foundation review and route boundary. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–153 on `main`:** editable hero/page-hero local draft; Auth.js foundation reviewed ([`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md)). **Next:** Sprint 154 — first auth provider planning. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Auth.js route exists; no providers, login UI, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–152 on `main` — Auth.js foundation scaffolded. Next: Sprint 153 provider/route boundary. No save yet.*
+*Sprint 134–153 on `main` — Auth.js foundation reviewed. Next: Sprint 154 first auth provider planning. No save yet.*

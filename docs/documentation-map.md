@@ -115,6 +115,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) | Sprint 151 — Prisma migration environment evidence |
 | [`local-postgres-dev.md`](local-postgres-dev.md) | Local Postgres setup for Prisma migrations |
 | [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) | Sprint 152 — Auth.js foundation scaffold evidence |
+| [`auth-foundation-review-route-boundary.md`](auth-foundation-review-route-boundary.md) | Sprint 153 — auth foundation review and route boundary (durable) |
+| [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) | Sprint 153 — auth foundation review evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
