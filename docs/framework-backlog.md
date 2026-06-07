@@ -166,6 +166,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | First auth provider planning | done | Sprint 154 | Google OAuth chosen; implementation deferred to Sprint 155 | [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) |
 | Google auth provider scaffold | done | Sprint 155 | Google in auth.ts; env placeholders; no login UI/protection | [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) |
 | Google auth runtime verification | done | Sprint 156 | Session/sign-in OK; full OAuth blocked on missing Google env | [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) |
+| Google auth runtime setup repair | done | Sprint 157 | Human Google creds still missing; partial runtime re-verified | [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

@@ -218,6 +218,10 @@ Confirm:
 
 ## 13. Recommended Sprint 157
 
-**AtlasFront Sprint 157 — Google Auth Runtime Setup Repair**
+**AtlasFront Sprint 157 — Google Auth Runtime Setup Repair** — **complete** — see [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md).
 
 **Reason:** Auth.js foundation and Postgres work at runtime; session and sign-in endpoints respond correctly. Full Google OAuth is blocked solely by missing local Google credentials — not by source/config defects. Next sprint should complete human setup (Google Cloud OAuth app + local `.env` vars) and re-verify redirect, callback, and Prisma row creation with a real sign-in.
+
+## 14. Sprint 157 outcome
+
+Sprint 157 re-confirmed blocker: `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET` still missing from local `.env`. **Recommended Sprint 158:** Google Auth Runtime Setup Repair (user completes human setup, then re-verify).

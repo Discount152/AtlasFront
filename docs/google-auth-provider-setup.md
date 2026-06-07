@@ -65,7 +65,15 @@ Ensure `.env` has **all four** variables set to real values (not placeholders):
 | `AUTH_GOOGLE_ID` | Yes — from Google Cloud Console |
 | `AUTH_GOOGLE_SECRET` | Yes — from Google Cloud Console |
 
-Sprint 156 verified: without `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET`, `/api/auth/signin` renders Google but the OAuth redirect cannot complete. See [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md).
+Sprint 156–157 verified: without `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET`, `/api/auth/signin` renders Google but OAuth redirect/callback cannot complete. See [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) and [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md).
+
+**Human checklist (must complete before full sign-in test):**
+
+1. Create OAuth 2.0 Web client in Google Cloud Console
+2. Add redirect URI `http://localhost:3000/api/auth/callback/google`
+3. Copy Client ID → `AUTH_GOOGLE_ID` in local `.env`
+4. Copy Client secret → `AUTH_GOOGLE_SECRET` in local `.env`
+5. Restart dev server and sign in at `/api/auth/signin`
 
 Start the app:
 
