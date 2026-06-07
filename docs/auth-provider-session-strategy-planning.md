@@ -22,7 +22,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Owner-only v1?** | **Yes** — teams/workspaces deferred |
 | **Auth before database?** | **Plan auth direction first**; database adapter wired when storage sprint runs |
 | **Sprint 146 implements anything?** | **No** — planning only |
-| **Recommended Sprint 148** | **Database And Storage Strategy Planning** |
+| **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
+| **Recommended Sprint 149** | **Database Schema Architecture Planning** |
 
 ---
 
@@ -346,9 +347,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 148 — Database And Storage Strategy Planning**
+**Recommended: AtlasFront Sprint 149 — Database Schema Architecture Planning**
 
-Save/load HTTP contract defined in [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md). Storage choice is the next blocker before Auth.js adapter and save handler implementation.
+Storage direction defined in [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md): PostgreSQL + Prisma + `@auth/prisma-adapter`. Next: concrete Prisma models before Auth.js install.
 
 ---
 
@@ -379,8 +380,9 @@ Sprint 144: auth + site ownership (done)
 Sprint 145: site + page draft data model (done)
 Sprint 146: auth provider + session strategy (done)
 Sprint 147: draft save boundary planning (complete — see draft-save-boundary-planning.md)
-Sprint 148: database and storage strategy (recommended next)
-Future:     Auth.js adapter + auth foundation scaffold
+Sprint 148: database and storage strategy (complete — see database-storage-strategy-planning.md)
+Sprint 149: database schema architecture planning (recommended next)
+Future:     Prisma install + Auth.js adapter + auth foundation scaffold
 Future:     save implementation
 ```
 

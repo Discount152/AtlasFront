@@ -22,7 +22,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **ORM/database choice?** | **Deferred** |
 | **Auth provider choice?** | **Planned** — Auth.js direction in [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) |
 | **Sprint 145 implements anything?** | **No** — planning only |
-| **Recommended Sprint 148** | **Database And Storage Strategy Planning** |
+| **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
+| **Recommended Sprint 149** | **Database Schema Architecture Planning** |
 
 ---
 
@@ -407,9 +408,9 @@ Save **contract** is defined here; save **implementation** requires session → 
 
 ## 15. Next sprint decision
 
-**Recommended next sprint (post–Sprint 147): AtlasFront Sprint 148 — Database And Storage Strategy Planning**
+**Recommended next sprint (post–Sprint 148): AtlasFront Sprint 149 — Database Schema Architecture Planning**
 
-Save boundary defined in [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md). Next: storage layer before auth adapter and save implementation.
+Storage direction defined in [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md). Next: concrete Prisma models and Auth.js adapter tables before install.
 
 ---
 
@@ -459,7 +460,8 @@ Sprint 144: auth + site ownership architecture (done)
 Sprint 145: site + page draft data model (this doc)
 Sprint 146: auth provider + session strategy (complete — see auth-provider-session-strategy-planning.md)
 Sprint 147: draft save boundary planning (complete — see draft-save-boundary-planning.md)
-Sprint 148: database and storage strategy (recommended next)
+Sprint 148: database and storage strategy (complete — see database-storage-strategy-planning.md)
+Sprint 149: database schema architecture planning (recommended next)
 Future:    validation architecture, publish
 ```
 
