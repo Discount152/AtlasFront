@@ -383,14 +383,15 @@ Sprint 143:     draft persistence architecture planning (this doc)
 Sprint 144:     auth + site ownership planning (complete — see auth-site-ownership-architecture-planning.md)
 Sprint 145:     site + page draft data model planning (complete — see site-page-draft-data-model-planning.md)
 Sprint 146:     auth provider + session strategy (complete — see auth-provider-session-strategy-planning.md)
-Sprint 147:     draft save boundary planning (recommended next)
+Sprint 147:     draft save boundary planning (complete — see draft-save-boundary-planning.md)
+Sprint 148:     database and storage strategy (recommended next)
 Future:         validation architecture, publish, route generation
 ```
 
 ---
 
-## Recommended next sprint (post–Sprint 146)
+## Recommended next sprint (post–Sprint 147)
 
-**AtlasFront Sprint 147 — Draft Save Boundary Planning**
+**AtlasFront Sprint 148 — Database And Storage Strategy Planning**
 
-Auth provider and session strategy defined in [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md). Next: plan future draft load/save routes and server contracts.
+Save boundary defined in [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md). Next: storage layer for SiteRecord/PageDraftRecord before auth adapter and save handler.

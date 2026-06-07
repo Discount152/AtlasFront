@@ -22,7 +22,7 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **ORM/database choice?** | **Deferred** |
 | **Auth provider choice?** | **Planned** — Auth.js direction in [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) |
 | **Sprint 145 implements anything?** | **No** — planning only |
-| **Recommended Sprint 147** | **Draft Save Boundary Planning** |
+| **Recommended Sprint 148** | **Database And Storage Strategy Planning** |
 
 ---
 
@@ -407,9 +407,9 @@ Save **contract** is defined here; save **implementation** requires session → 
 
 ## 15. Next sprint decision
 
-**Recommended next sprint (post–Sprint 146): AtlasFront Sprint 147 — Draft Save Boundary Planning**
+**Recommended next sprint (post–Sprint 147): AtlasFront Sprint 148 — Database And Storage Strategy Planning**
 
-Auth/session requirements defined in [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md). Next: draft load/save HTTP contract planning.
+Save boundary defined in [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md). Next: storage layer before auth adapter and save implementation.
 
 ---
 
@@ -458,8 +458,8 @@ Sprint 143: draft persistence architecture (done)
 Sprint 144: auth + site ownership architecture (done)
 Sprint 145: site + page draft data model (this doc)
 Sprint 146: auth provider + session strategy (complete — see auth-provider-session-strategy-planning.md)
-Sprint 147: draft save boundary planning (recommended next)
-Future:    database + save boundary implementation
+Sprint 147: draft save boundary planning (complete — see draft-save-boundary-planning.md)
+Sprint 148: database and storage strategy (recommended next)
 Future:    validation architecture, publish
 ```
 

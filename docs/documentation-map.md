@@ -105,6 +105,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`site-page-draft-data-model-planning-report.md`](site-page-draft-data-model-planning-report.md) | Sprint 145 — data model planning evidence |
 | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) | Sprint 146 — auth provider and session strategy (durable) |
 | [`auth-provider-session-strategy-planning-report.md`](auth-provider-session-strategy-planning-report.md) | Sprint 146 — auth/session planning evidence |
+| [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) | Sprint 147 — draft save boundary (durable) |
+| [`draft-save-boundary-planning-report.md`](draft-save-boundary-planning-report.md) | Sprint 147 — save boundary planning evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

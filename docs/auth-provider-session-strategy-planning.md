@@ -22,7 +22,7 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Owner-only v1?** | **Yes** — teams/workspaces deferred |
 | **Auth before database?** | **Plan auth direction first**; database adapter wired when storage sprint runs |
 | **Sprint 146 implements anything?** | **No** — planning only |
-| **Recommended Sprint 147** | **Draft Save Boundary Planning** |
+| **Recommended Sprint 148** | **Database And Storage Strategy Planning** |
 
 ---
 
@@ -346,15 +346,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 147 — Draft Save Boundary Planning**
+**Recommended: AtlasFront Sprint 148 — Database And Storage Strategy Planning**
 
-Auth/session **requirements** are clear: internal `userId`, server session, owner checks, `/app/sites/[siteId]/editor` protected. Save/load HTTP contract can be planned against `session.userId` without installing Auth.js yet.
-
-| Alternative | Why not first |
-| ----------- | ------------- |
-| Auth Provider Selection Follow-Up | Auth.js direction decided — no blocker |
-| Database And Storage Strategy | Can follow save boundary; auth adapter needs DB eventually |
-| Auth Foundation Scaffold | Save contract should be planned before implementation sprawl |
+Save/load HTTP contract defined in [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md). Storage choice is the next blocker before Auth.js adapter and save handler implementation.
 
 ---
 
@@ -368,7 +362,7 @@ Auth/session **requirements** are clear: internal `userId`, server session, owne
 | Sessions (runtime) | Deferred |
 | UserRecord persistence | Deferred |
 | Database / ORM | Deferred |
-| Save API / save button | Deferred → Sprint 147 planning |
+| Save API / save button | Deferred — Sprint 147 planning **complete** |
 | Autosave / publish | Deferred |
 | Teams / workspaces / billing | Deferred |
 | Guest persisted drafts | Deferred |
@@ -383,10 +377,10 @@ Auth/session **requirements** are clear: internal `userId`, server session, owne
 Sprint 143: draft persistence architecture (done)
 Sprint 144: auth + site ownership (done)
 Sprint 145: site + page draft data model (done)
-Sprint 146: auth provider + session strategy (this doc)
-Sprint 147: draft save boundary planning (recommended)
-Future:     database/storage + Auth.js adapter
-Future:     auth foundation scaffold
+Sprint 146: auth provider + session strategy (done)
+Sprint 147: draft save boundary planning (complete — see draft-save-boundary-planning.md)
+Sprint 148: database and storage strategy (recommended next)
+Future:     Auth.js adapter + auth foundation scaffold
 Future:     save implementation
 ```
 
