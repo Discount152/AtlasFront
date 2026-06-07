@@ -12,7 +12,7 @@
 | ---- | ----- |
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
-| **`origin/main` HEAD** | `26b4607` — `docs(platform): finalize Sprint 140 report metadata` (review `8ed2371`) |
+| **`origin/main` HEAD** | `37698a6` — `feat(platform): scaffold editable page hero panel` |
 | **Working tree** | Clean after Sprint 140 push |
 | **Next sprint** | **142 — Editable Text Panels Review And Persistence Cutline** (planned) |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
@@ -301,14 +301,14 @@ URL ?section=
 
 ---
 
-## §12. Sprint 141 — Next (when tasked)
+## §12. Sprint 142 — Next (when tasked)
 
-**Name:** AtlasFront Sprint 141 — Editable Page-Hero Panel Scaffold  
-Apply proven local-draft pattern to `page-hero` (`props.eyebrow`, `props.title`, `props.description`). QA: `/platform/editor?page=<non-home>&section=page-hero-main`. Still no persistence.
+**Name:** AtlasFront Sprint 142 — Editable Text Panels Review And Persistence Cutline  
+Docs-first review of hero + page-hero local draft; persistence cutline vs further expansion.
 
 ---
 
-## §13. Current `/platform/editor` architecture (post–Sprint 139; reviewed Sprint 140)
+## §13. Current `/platform/editor` architecture (post–Sprint 141)
 
 ```txt
 ┌─────────────────────────────────────────────────────────────────┐
@@ -337,7 +337,7 @@ Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 141)* | `feat(platform): scaffold editable page hero panel` |
+| *(Sprint 141)* | `37698a6` — `feat(platform): scaffold editable page hero panel` |
 | `c547cf5` | `docs(platform): add Sprint 140 full summary` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
 | `44cd22f` | `docs(platform): plan first editable panel architecture` |

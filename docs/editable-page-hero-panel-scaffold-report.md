@@ -209,7 +209,7 @@ Test:
 ## 11. Commit
 
 - **Commit created:** Yes (at push time)
-- **Primary commit hash:** *(filled at commit)*
+- **Primary commit hash:** `37698a6`
 - **Commit message:** `feat(platform): scaffold editable page hero panel`
 - **Pushed to main:** Yes
 
