@@ -117,6 +117,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) | Sprint 152 — Auth.js foundation scaffold evidence |
 | [`auth-foundation-review-route-boundary.md`](auth-foundation-review-route-boundary.md) | Sprint 153 — auth foundation review and route boundary (durable) |
 | [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) | Sprint 153 — auth foundation review evidence |
+| [`first-auth-provider-planning.md`](first-auth-provider-planning.md) | Sprint 154 — first auth provider planning (durable) |
+| [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) | Sprint 154 — first auth provider planning evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

@@ -28,7 +28,9 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 151** | **Prisma Migration Environment Setup** — **complete** |
 | **Recommended Sprint 152** | **Auth Foundation Scaffold** — **complete** — see [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) |
 | **Recommended Sprint 153** | **Auth Foundation Review And Route Boundary** — **complete** — see [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) |
-| **Recommended Sprint 154** | **First Auth Provider Planning** |
+| **Recommended Sprint 154** | **First Auth Provider Planning** — **complete** — see [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) |
+| **First provider (Sprint 154)** | **Google OAuth** |
+| **Recommended Sprint 155** | **Google Auth Provider Scaffold** |
 
 ---
 
@@ -334,12 +336,12 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 - Email + OAuth providers fit self-service SaaS
 - Avoids Clerk-style lock-in for core identity mapping
 
-### Not decided in Sprint 146 (implementation details)
+### Decided in Sprint 154
 
-- Exact OAuth providers (Google, etc.)
-- Credentials vs magic link
-- Login/signup page design
-- Session strategy: JWT vs database sessions at launch
+- **First OAuth provider:** Google (Sprint 155 scaffold)
+- **Deferred:** GitHub (second), email magic link, Credentials
+- **Login/signup page:** Auth.js default sign-in temporarily; custom UI later
+- **Session strategy:** Database sessions at launch (Sprint 152)
 
 ### Alternatives if Auth.js blocked
 
@@ -352,9 +354,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 154 — First Auth Provider Planning**
+**Recommended: AtlasFront Sprint 155 — Google Auth Provider Scaffold**
 
-Auth foundation review complete (Sprint 153). Next: choose and plan first real sign-in method before login UI, route protection, or save APIs.
+First provider planning complete (Sprint 154) — Google OAuth selected. Next: add Google to `auth.ts` with env placeholders; no login polish, route protection, or save APIs.
 
 ---
 
@@ -391,8 +393,9 @@ Sprint 150: Prisma schema scaffold (complete — see prisma-schema-scaffold-repo
 Sprint 151: Prisma migration environment setup (complete)
 Sprint 152: Auth foundation scaffold (complete — see auth-foundation-scaffold-report.md)
 Sprint 153: Auth foundation review and route boundary (complete — see auth-foundation-review-route-boundary-report.md)
-Sprint 154: First auth provider planning (recommended next)
-Future:     Provider implementation + login UI
+Sprint 154: First auth provider planning (complete — Google chosen)
+Sprint 155: Google auth provider scaffold (recommended next)
+Future:     Login UI polish + route protection
 Future:     save implementation
 ```
 
