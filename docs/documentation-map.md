@@ -84,6 +84,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md) | Sprint 131 — section selection boundaries (durable) |
 | [`editor-shell-section-selection-planning-report.md`](editor-shell-section-selection-planning-report.md) | Sprint 131 — section selection planning evidence |
 | [`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md) | Sprint 132 — read-only `?section=` on `/platform/editor` |
+| [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) | Sprint 133 — selection/panel alignment review (durable) |
+| [`editor-shell-selection-panel-alignment-review-report.md`](editor-shell-selection-panel-alignment-review-report.md) | Sprint 133 — alignment review evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

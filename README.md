@@ -13,7 +13,7 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 132 — complete.** Read-only `?section=` selection on `/platform/editor` — [`docs/read-only-editor-section-selection-scaffold-report.md`](docs/read-only-editor-section-selection-scaffold-report.md). **Next recommended:** Sprint 133 — Editor shell selection and panel alignment review. **Sprint 130 — shipped earlier:** layout tree — [`docs/read-only-editor-layout-tree-scaffold-report.md`](docs/read-only-editor-layout-tree-scaffold-report.md). Dev proofs: [`/platform/schema-demo`](http://localhost:3000/platform/schema-demo). Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 133 — complete.** Editor selection/panel alignment review — [`docs/editor-shell-selection-panel-alignment-review.md`](docs/editor-shell-selection-panel-alignment-review.md). **Next recommended:** Sprint 134 — Editor chrome navigation cleanup. **Sprint 132 — shipped earlier:** read-only `?section=` — [`docs/read-only-editor-section-selection-scaffold-report.md`](docs/read-only-editor-section-selection-scaffold-report.md). Dev proofs: [`/platform/schema-demo`](http://localhost:3000/platform/schema-demo). Entry: [`docs/start-here.md`](docs/start-here.md).
 
 **Sprint 127 — shipped earlier:** Editor shell architecture — [`docs/editor-shell-architecture-planning.md`](docs/editor-shell-architecture-planning.md).
 
