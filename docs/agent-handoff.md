@@ -12,7 +12,7 @@
 | ---- | ----- |
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
-| **`origin/main` HEAD** | Sprint 139 feature commit on `main` — see §12 |
+| **`origin/main` HEAD** | `86a2fe0` — `docs(platform): finalize Sprint 139 report metadata` (feature `3d60526`) |
 | **Working tree** | Clean after Sprint 139 push |
 | **Next sprint** | **140 — Editable Hero Panel Review And Draft Boundary** (planned) |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
