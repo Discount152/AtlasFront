@@ -248,9 +248,13 @@ Builder panel layout order alignment — [`editor-panel-layout-order-alignment-r
 
 Preview feedback boundaries — [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md).
 
-### Recommended: Sprint 137 — Read-Only Selected Preview Feedback Scaffold
+### Sprint 137 — shipped
 
-- Passive outline/ring + read-only label on selected section via `SchemaSectionShell`; editor-only `selectedSectionId` on `SchemaPageRenderer`
+Passive preview section marker — [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md).
+
+### Recommended: Sprint 138 — First Editable Panel Architecture Planning
+
+- Docs-only cutline for first real editable panel boundary after read-only selection loop complete
 
 ### Not recommended unless planning blocked
 
@@ -275,10 +279,11 @@ Sprint 133: selection and panel alignment review (docs)
 Sprint 134: editor chrome nav cleanup
 Sprint 135: panel layout order alignment
 Sprint 136: preview feedback planning (docs)
-Sprint 137 (next): passive preview outline/label scaffold
+Sprint 137: passive preview outline/label scaffold
+Sprint 138 (next): first editable panel architecture planning
 Future: preview click → editable panels → persistence → DnD → publish
 ```
 
 ---
 
-*Last updated: Sprint 136 — preview feedback planning; Sprint 137 = passive preview scaffold.*
+*Last updated: Sprint 137 — passive preview feedback; Sprint 138 = editable panel planning.*

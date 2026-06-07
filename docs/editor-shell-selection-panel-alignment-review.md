@@ -13,7 +13,7 @@ Related: [`editor-shell-section-selection-planning.md`](editor-shell-section-sel
 | **Is the selection loop healthy?** | **Yes** — URL → resolver → tree → context → panel highlight is coherent; no repair sprint. |
 | **Biggest alignment friction?** | **Duplicate page navigation** — left tree page list + `SchemaPreviewShell` / `SchemaDemoPageNav` on `/platform/editor`. |
 | **Panel order mismatch?** | **Mitigated on editor** — Sprint 135 uses `getOrderedPageSections` via `sectionOrder="layout"`. Schema-demo still shows flat order intentionally. |
-| **Preview selected-section feedback?** | **Planned** — Sprint 136 planning; Sprint 137 passive scaffold — [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md). |
+| **Preview selected-section feedback?** | **Shipped** — Sprint 137 passive scaffold — [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md). |
 | **Sprint 134?** | **Shipped** — [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md). |
 
 **Sprint 133 does not implement source changes** — review only.
@@ -194,16 +194,19 @@ See [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-
 
 See [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md).
 
-### Recommended: Sprint 137 — Read-Only Selected Preview Feedback Scaffold
+### Sprint 137 — shipped
 
-Passive outline/ring + read-only label on selected section in center preview.
+See [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md).
+
+### Recommended: Sprint 138 — First Editable Panel Architecture Planning
+
+Read-only selection loop complete; plan first editable panel boundary.
 
 ---
 
 ## 9. Deferrals
 
 - Preview click / hover selection
-- Selected preview outline / ring (Sprint 137 scaffold)
 - Zone/container selection query params
 - Panel layout-order sort (candidate Sprint 135)
 - Drag-and-drop, move/reorder
@@ -221,7 +224,8 @@ Sprint 133: this review
 Sprint 134: editor chrome nav cleanup (shipped)
 Sprint 135: panel layout order via getOrderedPageSections (shipped)
 Sprint 136: preview feedback planning (shipped)
-Sprint 137 (next): passive preview outline/label scaffold
+Sprint 137: passive preview outline/label scaffold (shipped)
+Sprint 138 (next): first editable panel architecture planning
 Later: preview click → editable panels → persistence → DnD
 ```
 
