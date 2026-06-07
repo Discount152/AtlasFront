@@ -22,7 +22,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Sprint 147 implements?** | **No** — planning only |
 | **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
 | **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
-| **Recommended Sprint 150** | **Prisma Schema Scaffold** |
+| **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
+| **Recommended Sprint 151** | **Prisma Migration Environment Setup** |
 
 ---
 
@@ -314,13 +315,14 @@ Shared: `EditorDraftWorkspace`, `SchemaPageRenderer`, editable panels, selection
 ```txt
 1. Database And Storage Strategy (Sprint 148 — complete)
 2. Database Schema Architecture Planning (Sprint 149 — complete)
-3. Prisma Schema Scaffold (Sprint 150 recommended)
-4. SiteRecord / PageDraftRecord persistence layer
-5. Auth Foundation Scaffold (Auth.js + UserRecord)
-6. Persisted editor route (/app/sites/[siteId]/editor)
-7. Schema validation helpers (minimal)
-8. Save Route Handler implementation
-9. Save UI in authenticated top bar
+3. Prisma Schema Scaffold (Sprint 150 — complete)
+4. Prisma Migration Environment Setup (Sprint 151 recommended)
+5. SiteRecord / PageDraftRecord persistence layer
+6. Auth Foundation Scaffold (Auth.js + UserRecord)
+7. Persisted editor route (/app/sites/[siteId]/editor)
+8. Schema validation helpers (minimal)
+9. Save Route Handler implementation
+10. Save UI in authenticated top bar
 ```
 
 Cannot implement save honestly before **storage + auth + authenticated route**.
@@ -329,9 +331,9 @@ Cannot implement save honestly before **storage + auth + authenticated route**.
 
 ## 15. First future implementation slice
 
-**Recommended: AtlasFront Sprint 150 — Prisma Schema Scaffold**
+**Recommended: AtlasFront Sprint 151 — Prisma Migration Environment Setup**
 
-Schema architecture defined in [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md). Next: install Prisma, add `schema.prisma`, run initial migration — no Auth.js or save wiring yet.
+Prisma schema scaffold complete (Sprint 150). Next: configure Postgres and run initial migration before Auth Foundation.
 
 | Alternative | Why not first |
 | ----------- | ------------- |

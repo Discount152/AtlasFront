@@ -24,7 +24,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Sprint 146 implements anything?** | **No** — planning only |
 | **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
 | **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
-| **Recommended Sprint 150** | **Prisma Schema Scaffold** |
+| **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
+| **Recommended Sprint 151** | **Prisma Migration Environment Setup** |
 
 ---
 
@@ -348,9 +349,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 150 — Prisma Schema Scaffold**
+**Recommended: AtlasFront Sprint 151 — Prisma Migration Environment Setup**
 
-Schema architecture defined in [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md). Next: install Prisma and add `schema.prisma` before Auth.js adapter wiring.
+Prisma schema scaffold complete (Sprint 150). Run initial migration, then Auth.js adapter wiring in Auth Foundation sprint.
 
 ---
 
@@ -383,7 +384,8 @@ Sprint 146: auth provider + session strategy (done)
 Sprint 147: draft save boundary planning (complete — see draft-save-boundary-planning.md)
 Sprint 148: database and storage strategy (complete — see database-storage-strategy-planning.md)
 Sprint 149: database schema architecture planning (complete — see database-schema-architecture-planning.md)
-Sprint 150: Prisma schema scaffold (recommended next)
+Sprint 150: Prisma schema scaffold (complete — see prisma-schema-scaffold-report.md)
+Sprint 151: Prisma migration environment setup (recommended next)
 Future:     Auth.js adapter + auth foundation scaffold
 Future:     save implementation
 ```

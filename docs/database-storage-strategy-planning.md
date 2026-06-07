@@ -20,7 +20,8 @@ Related: [`draft-persistence-architecture-planning.md`](draft-persistence-archit
 | **Normalize sections?** | **No v1** — defer normalization |
 | **Sprint 148 installs anything?** | **No** — planning only |
 | **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
-| **Recommended Sprint 150** | **Prisma Schema Scaffold** |
+| **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
+| **Recommended Sprint 151** | **Prisma Migration Environment Setup** |
 
 ---
 
@@ -270,9 +271,10 @@ Auth scaffold **after** schema is defined — adapter needs table shapes.
 
 | Topic | Status |
 | ----- | ------ |
-| `prisma` / `@prisma/client` install | Deferred |
+| `prisma` / `@prisma/client` install | **Done** (Sprint 150) |
 | `@auth/prisma-adapter` install | Deferred |
-| Migrations / `schema.prisma` | Deferred → Sprint 150 |
+| `schema.prisma` | **Done** (Sprint 150) |
+| Migrations | Deferred — blocked on `DATABASE_URL` / local Postgres |
 | Auth.js install | Deferred |
 | Save API | Deferred |
 | Publish tables | Deferred |
@@ -283,11 +285,11 @@ Auth scaffold **after** schema is defined — adapter needs table shapes.
 
 ---
 
-## Recommended Sprint 150
+## Recommended Sprint 151
 
-**AtlasFront Sprint 150 — Prisma Schema Scaffold**
+**AtlasFront Sprint 151 — Prisma Migration Environment Setup**
 
-Schema architecture is defined in [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md). Next: install Prisma, add `schema.prisma`, run initial migration — no Auth.js or save wiring yet.
+Prisma schema scaffold shipped (Sprint 150). Next: local Postgres + initial migration before Auth Foundation.
 
 ---
 

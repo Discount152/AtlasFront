@@ -26,8 +26,8 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–149 on `main`:** editable hero/page-hero local draft; persistence through database schema architecture planning ([`database-schema-architecture-planning-report.md`](database-schema-architecture-planning-report.md)). **Next:** Sprint 150 — Prisma schema scaffold. Real-client go/no-go **deferred**.
-- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — no save, auth, or database yet.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–150 on `main`:** editable hero/page-hero local draft; Prisma schema scaffold added ([`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md)). **Next:** Sprint 151 — Prisma migration environment setup. Real-client go/no-go **deferred**.
+- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Prisma schema exists; no save, auth wiring, or DB reads/writes in app yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
 - **Six homepage recipes** complete with preview index at `/recipes` (framework reference — adopt in client forks)
@@ -49,6 +49,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 - [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) — save API contract (Sprint 147)
 - [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) — PostgreSQL + Prisma direction (Sprint 148)
 - [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) — Prisma models + relations (Sprint 149)
+- [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) — `prisma/schema.prisma` scaffold (Sprint 150)
 - [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) — draft save model
 - Dev URLs: `/platform/editor`, `/platform/schema-demo`
 
@@ -170,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–149 on `main` — Prisma schema architecture planned. Next: Sprint 150 Prisma scaffold. No save yet.*
+*Sprint 134–150 on `main` — Prisma schema scaffold shipped. Next: Sprint 151 migration env. No save yet.*

@@ -5,101 +5,104 @@
 - **Starting commit:** `e3d9d4d` — `docs(platform): finalize Sprint 148 report metadata`
 - **Working tree clean before changes:** Yes
 - **Pull status:** Up to date with `origin/main`
-- **Source inspected:** `package.json`, `src/app/`, `src/app/platform/editor/page.tsx`, `src/app/platform/schema-demo/page.tsx`, `src/platform/schema/page-schema.ts`, `src/platform/schema/site-schema.ts`, `src/platform/schema/defaults/site-schema-defaults.ts`, `src/platform/schema/defaults/page-schema-defaults.ts`, `src/platform/editor/editing/editor-draft-workspace.tsx`, `src/platform/builder/editable-panel/editable-hero-section-panel.tsx`, `src/platform/builder/editable-panel/editable-page-hero-section-panel.tsx`
-- **Docs inspected:** Sprint 143–148 planning + reports, auth-site-ownership, editable-text-panels cutline, editor-shell architecture, visual-builder architecture, strategic direction, gated-work registry, core-boundary, public-usage matrix, framework backlog, hub docs. **`docs/contributor-handoff.md` absent — not recreated.**
-- **Baseline checks run before edits:** `pnpm lint`, `pnpm typecheck`, `pnpm build` — pass; `/platform/editor` and `/platform/schema-demo` in build output
+- **Source inspected:** `package.json`, `src/app/`, platform editor/schema-demo routes, schema types, editor draft workspace, editable hero/page-hero panels
+- **Docs inspected:** Sprint 148 storage strategy docs and prior persistence/auth/save/data-model docs
+- **Baseline checks run before edits:** `pnpm lint`, `pnpm typecheck`, `pnpm build` — pass
 
 ## 2. Summary Of Planning
 
-- **Answer:** Concrete Prisma schema blueprint — standard Auth.js adapter models (User, Account, Session, VerificationToken) plus **Site** and **PageDraft** app models; `User.id` is canonical `ownerUserId`; JSONB snapshots for `siteSchema` and `pageSchema`; `@@unique([siteId, pageId])`; PublishedSnapshot deferred from v1 migration.
-- **Relations:** User owns Sites (Restrict on delete); Site cascades PageDrafts; PageDraft tracks `updatedByUserId`; `homePageId` on Site column plus inside `siteSchema` JSON.
-- **No source changes** — docs-only planning; no packages, `schema.prisma`, migrations, auth, or save APIs.
+- Sprint 149 completed database schema architecture planning for PostgreSQL + Prisma + Auth.js adapter direction.
+- Planned schema direction covers Auth.js adapter models plus AtlasFront-specific Site and PageDraft records.
+- **No source changes** — docs-only planning; no Prisma install, no Auth.js install, no `schema.prisma`, no migrations, no save routes, and no editor behavior changes.
 
 ## 3. Docs Created
 
 | Doc | Purpose |
 | --- | --- |
-| `docs/database-schema-architecture-planning.md` | Durable Sprint 149 Prisma/PostgreSQL schema architecture planning |
-| `docs/database-schema-architecture-planning-report.md` | Sprint 149 evidence |
+| `docs/database-schema-architecture-planning.md` | Durable database schema architecture plan |
+| `docs/database-schema-architecture-planning-report.md` | Sprint 149 evidence and verification |
 
 ## 4. Docs Updated
 
 | Doc | Why |
 | --- | --- |
-| `README.md`, `docs/start-here.md`, `docs/documentation-map.md`, `docs/framework-backlog.md` | Sprint 149 complete; Sprint 150 pointer |
-| `docs/database-storage-strategy-planning.md` | Schema planning complete; Sprint 150 recommendation |
-| `docs/draft-save-boundary-planning.md` | Schema fit for PUT upsert; Sprint 150 recommendation |
-| `docs/auth-provider-session-strategy-planning.md` | Adapter model alignment; dependency map |
-| `docs/site-page-draft-data-model-planning.md` | Prisma model mapping; Sprint 150 next step |
-| `docs/draft-persistence-architecture-planning.md` | Schema architecture cross-reference |
-| `docs/public-usage-matrix.md` | Database schema architecture row |
-| `docs/core-boundary.md` | Sprint 139–149 platform status alignment |
+| `README.md` | Sprint 149 status and Sprint 150 pointer |
+| `docs/start-here.md` | Status/navigation update |
+| `docs/documentation-map.md` | New planning docs |
+| `docs/framework-backlog.md` | Sprint 149 complete; Sprint 150 pointer |
+| `docs/database-storage-strategy-planning.md` | Schema architecture cross-reference |
+| `docs/draft-save-boundary-planning.md` | Save boundary dependency alignment |
+| `docs/auth-provider-session-strategy-planning.md` | Auth.js/Prisma adapter alignment |
+| `docs/site-page-draft-data-model-planning.md` | Record model alignment |
+| `docs/draft-persistence-architecture-planning.md` | Persistence dependency alignment |
+| `docs/core-boundary.md` | Source/docs reality |
+| `docs/public-usage-matrix.md` | Planning status alignment |
 
 ## 5. Planning Areas Covered
 
 ### Schema Architecture Purpose
 
-Define Prisma schema blueprint before package install; supports future auth, ownership, draft save, and publish — no implementation now.
+- Planned the future database schema before installing Prisma/Auth.js or creating migrations.
 
 ### Auth.js Adapter Models
 
-Standard User/Account/Session/VerificationToken; Auth.js User.id is canonical app user; minimal app-specific User fields.
+- Planned standard Auth.js adapter model direction: User, Account, Session, VerificationToken.
 
 ### Site Model
 
-`id`, `ownerUserId`, `name`, `description`, `homePageId`, `status`, `siteSchema` Json, timestamps; slug/domain deferred.
+- Planned AtlasFront Site model for ownership/lifecycle plus portable site schema shell.
 
 ### PageDraft Model
 
-Full `pageSchema` Json; unique `(siteId, pageId)`; `updatedByUserId`, `lastSavedAt`; no status field v1.
+- Planned PageDraft model for full PageSchema JSON snapshots, keyed by site/page relationship.
 
 ### PublishedSnapshot Boundary
 
-Future shape documented; excluded from first migration.
+- Kept PublishedSnapshot future/deferred until publish architecture.
 
 ### Relations
 
-User → Site → PageDraft; Restrict on User delete; Cascade Site → PageDrafts.
+- Planned User → Site → PageDraft relationship model.
 
 ### Indexes And Unique Constraints
 
-`Site.ownerUserId` index; `PageDraft` unique `(siteId, pageId)`; adapter uniques documented.
+- Planned ownership and page draft lookup constraints, including unique `siteId` + `pageId` concept.
 
 ### JSON Payload Types And Versioning
 
-Prisma Json → JSONB; optional `schemaVersion` later; app-layer validation before write.
+- Planned JSON/JSONB schema payload storage for Site/Page schema snapshots.
 
 ### Enums / Status Fields
 
-`SiteStatus`: `draft`, `archived` only v1; no PageDraft status.
+- Planned minimal lifecycle/status concept without overbuilding publish state.
 
 ### Migration Plan
 
-Future order: install Prisma → schema.prisma → migrate init → generate → later Auth.js → later save API.
+- Planned future Prisma schema/migration sequence without implementing it.
 
 ### Seed / Onboarding Data Creation
 
-Runtime copy from TypeScript defaults; preserve seed page ids; all pages start as drafts.
+- Planned future copy from static defaults into owned Site/PageDraft records.
 
 ### Query Patterns
 
-List sites for user; load site+draft with owner check; upsert on save boundary key.
+- Planned expected user-site-page-draft loading and save lookup patterns.
 
 ### Runtime / Deployment Constraints
 
-Node runtime for DB routes; connection pooler for serverless; Edge avoided.
+- Planned Node runtime / Postgres-compatible future route constraints.
 
 ### Security / Authorization Fit
 
-Owner checks via `Site.ownerUserId`; writer audit; no siteId-only trust.
+- Planned schema support for owner checks and private drafts.
 
 ### First Implementation Dependency
 
-**Sprint 150 — Prisma Schema Scaffold** — install Prisma and add schema file before Auth.js or save wiring.
+- Recommended Prisma Schema Scaffold next.
 
 ### Deferrals
 
-Prisma install, Auth.js, migrations, save API, PublishedSnapshot, autosave, teams, domains — documented.
+- Deferred Prisma install until Sprint 150, Auth.js wiring, save routes, persistence implementation, publish, autosave, teams, billing, domains, CMS/admin/ecommerce, and DnD.
 
 ## 6. Guardrail Confirmation
 
@@ -155,21 +158,15 @@ Confirm:
 
 ## 7. Verification Results
 
-- **git status:** Clean after Sprint 149 doc commit
-- **lint:** pass
-- **typecheck:** pass
-- **build:** pass
-- **build route output:** `/platform/editor`, `/platform/schema-demo` present
-- **removed-test search:** no matches under `src/`
-- **HI Seas/source-artifact search:** no unexpected matches in `src/`
-- **source-boundary search:** planning mentions in docs only; no implementation in `src/` or `package.json`
-- **schema planning search:** documented in new planning doc + hub docs
-- **forbidden implementation search:** no auth/database/ORM/save in `src/` or `package.json`
-- **Prisma file check:** `schema.prisma` absent; `prisma/migrations` absent
-- **schema-demo preservation search:** read-only; no auth/save/editable controls
-- **existing editor behavior preservation search:** selection, panels, scaffolds visible
-- **contributor handoff removal check:** absent as expected
-- **contact/provider search:** 501 preserved; no provider SDK in package.json
+- **git status:** Clean
+- **lint:** Pass
+- **typecheck:** Pass
+- **build:** Pass
+- **build route output:** `/platform/editor` and `/platform/schema-demo` present
+- **source-boundary search:** No Prisma/Auth/save implementation in `src/` or `package.json`
+- **forbidden implementation search:** Pass
+- **Prisma file check:** `schema.prisma` and migrations absent
+- **contact/provider search:** `CONTACT_DELIVERY_NOT_CONFIGURED` / 501 preserved
 
 ## 8. Commit
 
@@ -180,14 +177,15 @@ Confirm:
 
 ## 9. Remaining Caveats / Follow-Up
 
-- Managed Postgres vendor still not chosen.
-- Connection pooler configuration deferred to implementation.
+- engineering did not provide the full sprint report in the required format in chat.
+- Full doc-created/doc-updated details should be verified from git if needed (`git show 0a121c1 --stat`).
+- Follow-up commit `1f4e193` corrected report commit hash metadata only.
+- Managed Postgres vendor still not chosen; connection pooler configuration deferred.
 - PublishedSnapshot needs dedicated publish-architecture sprint before table design.
-- GET load API, conflict 409, and validation warning catalog remain deferred from Sprint 147.
-- `homePageId` dual storage requires app-layer sync discipline on metadata updates.
+- Sprint 150 must avoid Auth.js wiring, save routes, fake records, and editor behavior changes.
 
 ## 10. Recommended Sprint 150
 
 **AtlasFront Sprint 150 — Prisma Schema Scaffold**
 
-Schema architecture is concrete: adapter models, Site, PageDraft, indexes, and migration order are defined. The next safe step is installing Prisma, adding `schema.prisma` per this doc, and running the initial migration — without Auth.js wiring, save routes, or editor behavior changes. Auth Foundation Scaffold should follow once table shapes exist in source.
+**Reason:** Sprint 149 planned the database schema architecture. The next safe implementation slice is to install Prisma, add `schema.prisma` with Auth.js adapter models plus Site and PageDraft, run initial migration, and generate the client without wiring auth, save APIs, or editor persistence.
