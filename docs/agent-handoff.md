@@ -1,8 +1,8 @@
-# AtlasFront — contributor Handoff (Sprint 134 → 139 Complete)
+# AtlasFront — contributor Handoff (Sprint 134 → 140 Complete)
 
 **Audience:** New engineering contributor continuing platform editor work.  
-**Created:** After Sprint 139 push on `origin/main`.  
-**Rule:** Read **§0–§2** before changing anything. Implement **§10 (Sprint 140)** only when explicitly tasked.
+**Created:** After Sprint 140 push on `origin/main`.  
+**Rule:** Read **§0–§2** before changing anything. Implement **§11 (Sprint 141)** only when explicitly tasked.
 
 ---
 
@@ -12,9 +12,9 @@
 | ---- | ----- |
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
-| **`origin/main` HEAD** | `86a2fe0` — `docs(platform): finalize Sprint 139 report metadata` (feature `3d60526`) |
-| **Working tree** | Clean after Sprint 139 push |
-| **Next sprint** | **140 — Editable Hero Panel Review And Draft Boundary** (planned) |
+| **`origin/main` HEAD** | Sprint 140 commit on `main` — see §13 |
+| **Working tree** | Clean after Sprint 140 push |
+| **Next sprint** | **141 — Editable Page-Hero Panel Scaffold** (planned) |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
 | **Contact API** | HTTP **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — do not change |
 
@@ -285,14 +285,29 @@ URL ?section=
 
 ---
 
-## §11. Sprint 140 — Next (when tasked)
+## §11. Sprint 140 — Editable Hero Panel Review And Draft Boundary
 
-**Name:** AtlasFront Sprint 140 — Editable Hero Panel Review And Draft Boundary  
-Review draft island boundaries, copy honesty, and read-only panel purity before `page-hero` or persistence planning.
+**Status:** Shipped on `main` (docs-only).  
+**Commit:** `docs(platform): review editable hero draft boundary`  
+**Docs:** [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md), [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md)
+
+### Review verdict
+
+- Editable hero / local draft boundary is **healthy** — no repair needed.
+- Client state confined to workspace + editable hero panel.
+- Draft reset on page/section navigation is intentional and acceptable.
+- **Recommend Sprint 141:** page-hero editable scaffold (same three text fields).
 
 ---
 
-## §12. Current `/platform/editor` architecture (post–Sprint 139)
+## §12. Sprint 141 — Next (when tasked)
+
+**Name:** AtlasFront Sprint 141 — Editable Page-Hero Panel Scaffold  
+Apply proven local-draft pattern to `page-hero` (`props.eyebrow`, `props.title`, `props.description`). QA: `/platform/editor?page=<non-home>&section=page-hero-main`. Still no persistence.
+
+---
+
+## §13. Current `/platform/editor` architecture (post–Sprint 139; reviewed Sprint 140)
 
 ```txt
 ┌─────────────────────────────────────────────────────────────────┐
@@ -315,13 +330,15 @@ Review draft island boundaries, copy honesty, and read-only panel purity before 
 
 ---
 
-## §13. Git commit chain (Sprint 134 → 139)
+## §13. Git commit chain (Sprint 134 → 140)
 
 Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 139)* | `3d60526` — `feat(platform): scaffold editable hero panel` |
+| *(Sprint 140)* | `docs(platform): review editable hero draft boundary` |
+| `d80f4d6` | `docs(platform): sync contributor handoff HEAD after Sprint 139 push` |
+| `3d60526` | `feat(platform): scaffold editable hero panel` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
 | `44cd22f` | `docs(platform): plan first editable panel architecture` |
 | `07c9e43` | `docs(platform): finalize Sprint 137 report metadata` |
@@ -403,7 +420,8 @@ pnpm lint; pnpm typecheck; pnpm build
 | 137 | (planning doc updated) | [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) |
 | 138 | [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md) | [`first-editable-panel-architecture-planning-report.md`](first-editable-panel-architecture-planning-report.md) |
 | 139 | planning doc §14 | [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) |
-| 140 (next) | — | *(review sprint)* |
+| 140 | [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) | [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md) |
+| 141 (next) | — | page-hero editable scaffold |
 
 **Architecture context:** [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md), [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md)
 
@@ -420,23 +438,23 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ## §18. Work transfer checklist for new contributor
 
-Before starting Sprint 140, confirm:
+Before starting Sprint 141, confirm:
 
 - [ ] engineering workspace root is `F:\Frameworks\AtlasFront`
-- [ ] `git status` clean; on `main` at Sprint 139 commit or newer
+- [ ] `git status` clean; on `main` at Sprint 140 commit or newer
 - [ ] `pnpm lint && pnpm typecheck && pnpm build` pass
-- [ ] Read [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md)
-- [ ] Understand: selection stays URL-driven; client draft is content-only for hero text
+- [ ] Read [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md)
+- [ ] Understand: hero boundary reviewed healthy; page-hero is next safe expansion
 - [ ] Do not commit secrets; push only when sprint asks
 
 **Paste into new contributor first message:**
 
 ```txt
 Continue AtlasFront platform editor work from docs/contributor-handoff.md.
-Workspace: F:\Frameworks\AtlasFront. Sprints 134–139 complete.
-Next: Sprint 140 — Editable Hero Panel Review And Draft Boundary.
+Workspace: F:\Frameworks\AtlasFront. Sprints 134–140 complete.
+Next: Sprint 141 — Editable Page-Hero Panel Scaffold.
 ```
 
 ---
 
-*Last updated: Sprint 139 complete on `origin/main`. Next: Sprint 140.*
+*Last updated: Sprint 140 complete on `origin/main`. Next: Sprint 141.*
