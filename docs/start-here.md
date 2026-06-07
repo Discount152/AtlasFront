@@ -26,8 +26,8 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–159 on `main`:** Google sign-in verified; auth entry UI planned ([`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md)). **Next:** Sprint 160 — `/sign-in` scaffold. Real-client go/no-go **deferred**.
-- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Google sign-in works at `/api/auth/signin`; no custom login UI, route protection, save, or editor DB wiring yet.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–160 on `main`:** minimal `/sign-in` scaffold shipped ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)). **Next:** Sprint 161 — auth entry navigation boundary review. Real-client go/no-go **deferred**.
+- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
 - **Six homepage recipes** complete with preview index at `/recipes` (framework reference — adopt in client forks)

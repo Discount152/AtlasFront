@@ -32,7 +32,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **First provider (Sprint 154)** | **Google OAuth** |
 | **Recommended Sprint 155** | **Google Auth Provider Scaffold** — **complete** — see [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) |
 | **Recommended Sprint 159** | **Auth Entry UI Planning** — **complete** — see [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
-| **Recommended Sprint 160** | **Auth Entry UI Scaffold** |
+| **Recommended Sprint 160** | **Auth Entry UI Scaffold** — **complete** — see [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
+| **Recommended Sprint 161** | **Auth Entry Route Review And Navigation Boundary** |
 
 ---
 
@@ -356,9 +357,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 160 — Auth Entry UI Scaffold**
+**Recommended: AtlasFront Sprint 161 — Auth Entry Route Review And Navigation Boundary**
 
-Auth entry UI planning complete (Sprint 159). Next: branded `/sign-in` route with `signIn("google")`; no route protection, onboarding, or save APIs yet.
+Minimal `/sign-in` scaffold complete (Sprint 160). Next: review where sign-in entry links should appear; no route protection, onboarding, or save APIs yet.
 
 ---
 

@@ -189,3 +189,7 @@ Confirm:
 ## 12. Sprint 159 outcome
 
 Auth entry planned: temporary `/api/auth/signin`; future branded `/sign-in` in Sprint 160. **Recommended Sprint 160:** Auth Entry UI Scaffold.
+
+## 13. Sprint 160 outcome
+
+Minimal `/sign-in` scaffold shipped — see [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md). **`pages.signIn: "/sign-in"`** configured; `/api/auth/signin` redirects to custom page. **Recommended Sprint 161:** Auth Entry Route Review And Navigation Boundary.
