@@ -168,6 +168,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Google auth runtime verification | done | Sprint 156 | Session/sign-in OK; full OAuth blocked on missing Google env | [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) |
 | Google auth runtime setup repair | done | Sprint 157 | Human Google creds still missing; partial runtime re-verified | [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) |
 | Auth provider review and sign-in boundary | done | Sprint 158 | Google sign-in verified; User/Account/Session; no Site/PageDraft | [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md) |
+| Auth entry UI planning | done | Sprint 159 | /sign-in planned; default Auth.js page temporary; no nav links yet | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

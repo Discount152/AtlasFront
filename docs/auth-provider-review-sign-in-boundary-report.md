@@ -182,6 +182,10 @@ Confirm:
 
 ## 11. Recommended Sprint 159
 
-**AtlasFront Sprint 159 — Auth Entry UI Planning**
+**AtlasFront Sprint 159 — Auth Entry UI Planning** — **complete** — see [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md).
 
 **Reason:** Google sign-in works and auth records are created correctly. Before protecting persisted app routes or building site onboarding, plan the user-facing sign-in entry: keep default Auth.js page vs `/sign-in`, branded auth screen, and how sign-in leads into future onboarding — without jumping straight to route protection.
+
+## 12. Sprint 159 outcome
+
+Auth entry planned: temporary `/api/auth/signin`; future branded `/sign-in` in Sprint 160. **Recommended Sprint 160:** Auth Entry UI Scaffold.

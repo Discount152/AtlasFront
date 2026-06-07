@@ -124,6 +124,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) | Sprint 156 — Google auth runtime verification evidence |
 | [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) | Sprint 157 — Google auth runtime setup repair evidence |
 | [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md) | Sprint 158 — Google sign-in verified; auth boundary review |
+| [`auth-entry-ui-planning.md`](auth-entry-ui-planning.md) | Sprint 159 — auth entry UI planning (durable) |
+| [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) | Sprint 159 — auth entry UI planning evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
