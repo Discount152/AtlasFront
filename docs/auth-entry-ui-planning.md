@@ -10,9 +10,9 @@ Related: [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-ar
 
 | Question | Decision |
 | -------- | -------- |
-| **Current entry point** | `/api/auth/signin` — default Auth.js page with Google |
-| **Temporary sign-in** | **Keep default Auth.js page** until branded scaffold ships |
-| **Future product route** | **`/sign-in`** — branded wrapper calling `signIn("google")` |
+| **Current entry point** | **`/sign-in`** — minimal Atlas scaffold (Sprint 160); `/api/auth/signin` redirects here |
+| **Temporary sign-in** | **Minimal `/sign-in`** — not final product branding |
+| **Future product route** | **`/sign-in`** evolves to final branded login; same Auth.js wrapper |
 | **`/account`** | **Deferred** until persisted app shell exists |
 | **Nav sign-in links now** | **No** — not on marketing routes or `/platform/editor` |
 | **Signed-in UX now** | **None** in app chrome |
@@ -62,15 +62,15 @@ Auth entry planning connects verified sign-in → future `/sign-in` → future o
 
 | Surface | Status |
 | ------- | ------ |
-| `/api/auth/signin` | Works — default Auth.js page, Google button |
-| `/sign-in` | **Does not exist** |
+| `/api/auth/signin` | Redirects to `/sign-in` via `pages.signIn` |
+| `/sign-in` | **Exists** — minimal Atlas scaffold (Sprint 160) |
 | `/account` | **Does not exist** |
 | Marketing header sign-in link | **None** |
 | `/platform/editor` sign-in link | **None** |
 | Account menu / signed-in chrome | **None** |
 | Protected app area | **None** |
 
-`auth.ts` exports `signIn` / `signOut` but no app route uses them yet.
+`auth.ts` exports `signIn` / `signOut`; `/sign-in` uses `signIn("google")` server action.
 
 ---
 
@@ -253,4 +253,4 @@ Avoid framework jargon, developer OAuth terminology in user-facing copy, and fak
 
 ---
 
-*Sprint 159 — planning only. No /sign-in, /account, nav links, or route protection implemented.*
+*Sprint 159 — planning only. Sprint 160 shipped minimal `/sign-in` scaffold — see [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md). No `/account`, nav links, or route protection.*
