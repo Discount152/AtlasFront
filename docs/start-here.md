@@ -26,8 +26,8 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–154 on `main`:** editable hero/page-hero local draft; first auth provider planned — **Google OAuth** ([`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md)). **Next:** Sprint 155 — Google auth provider scaffold. Real-client go/no-go **deferred**.
-- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Auth.js route exists; no providers, login UI, save, or editor DB wiring yet.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–155 on `main`:** editable hero/page-hero local draft; **Google OAuth** in `auth.ts` ([`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md)). **Next:** Sprint 156 — Google auth runtime verification. Real-client go/no-go **deferred**.
+- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Google sign-in via default Auth.js page when env configured; no custom login UI, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
 - **Six homepage recipes** complete with preview index at `/recipes` (framework reference — adopt in client forks)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–154 on `main` — Google OAuth chosen as first provider (planning). Next: Sprint 155 provider scaffold. No save yet.*
+*Sprint 134–155 on `main` — Google OAuth in auth.ts. Next: Sprint 156 runtime verification. No save yet.*
