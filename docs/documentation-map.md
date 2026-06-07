@@ -119,6 +119,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) | Sprint 153 — auth foundation review evidence |
 | [`first-auth-provider-planning.md`](first-auth-provider-planning.md) | Sprint 154 — first auth provider planning (durable) |
 | [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) | Sprint 154 — first auth provider planning evidence |
+| [`google-auth-provider-setup.md`](google-auth-provider-setup.md) | Sprint 155 — Google Cloud OAuth setup guide |
+| [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) | Sprint 155 — Google auth provider scaffold evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

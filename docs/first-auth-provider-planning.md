@@ -21,7 +21,8 @@ Related: [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-ar
 | **Login UI for scaffold** | Auth.js **default sign-in page** acceptable temporarily |
 | **Custom login UI** | Later — after provider scaffold proves flow |
 | **Route protection** | Still deferred — `/platform/editor` stays public |
-| **Recommended Sprint 155** | **Google Auth Provider Scaffold** |
+| **Recommended Sprint 155** | **Google Auth Provider Scaffold** — **complete** — see [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) |
+| **Recommended Sprint 156** | **Google Auth Runtime Verification** |
 
 ---
 
@@ -268,9 +269,9 @@ If Google is chosen (this planning doc confirms it), Sprint 155 may:
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 155 — Google Auth Provider Scaffold**
+**Recommended: AtlasFront Sprint 156 — Google Auth Runtime Verification**
 
-Google is selected; Auth.js docs confirm straightforward v5 integration with existing Prisma adapter and database sessions. Implementation scope is clear and bounded.
+Sprint 155 added Google to `auth.ts`. Next: verify sign-in flow with real Google OAuth credentials and Postgres.
 
 ---
 

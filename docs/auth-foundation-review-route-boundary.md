@@ -11,7 +11,7 @@ Related: [`core-boundary.md`](core-boundary.md), [`draft-save-boundary-planning.
 | Question | Decision |
 | -------- | -------- |
 | **Is Auth.js foundation healthy?** | **Yes** — packages, config, route handler, typing, and build pass |
-| **Are providers configured?** | **No** — `providers: []`; sign-in impossible |
+| **Are providers configured?** | **Yes (Sprint 155)** — Google OAuth in `auth.ts`; sign-in when env + Postgres configured |
 | **Is Prisma used outside auth scaffold?** | **No** — singleton imported only by `auth.ts` |
 | **`/platform/editor` role?** | **Public, pre-auth, local-only draft** — unchanged |
 | **`/platform/schema-demo` role?** | **Public dev proof bench** — read-only; no auth/editing |
@@ -187,9 +187,9 @@ Guardrail searches found only documentation/comments mentioning persistence — 
 
 ## 12. Next sprint decision
 
-**Recommended: AtlasFront Sprint 155 — Google Auth Provider Scaffold**
+**Recommended: AtlasFront Sprint 156 — Google Auth Runtime Verification**
 
-Sprint 154 chose **Google OAuth** as first provider. Next: bounded provider scaffold in `auth.ts` — not route protection, save APIs, or persisted editor routes yet.
+Sprint 155 wired Google in `auth.ts`. Next: runtime sign-in verification — not route protection, save APIs, or persisted editor routes yet.
 
 **Not recommended:** Auth Foundation Repair (no defects found), Persisted Editor Route Architecture Planning (can follow provider decision), Auth Route Protection Planning (premature without provider), Pause (no business blocker).
 

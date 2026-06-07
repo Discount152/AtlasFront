@@ -164,6 +164,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Auth foundation scaffold | done | Sprint 152 | next-auth + Prisma adapter; no providers yet | [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) |
 | Auth foundation review and route boundary | done | Sprint 153 | Review confirms healthy scope; no provider/login/middleware | [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) |
 | First auth provider planning | done | Sprint 154 | Google OAuth chosen; implementation deferred to Sprint 155 | [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) |
+| Google auth provider scaffold | done | Sprint 155 | Google in auth.ts; env placeholders; no login UI/protection | [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
