@@ -207,11 +207,11 @@ Confirm:
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `eb96b76`
 - **Commit message:** `feat(platform): scaffold minimal auth entry route`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes
 
 ## 12. Remaining Caveats / Follow-Up
 
