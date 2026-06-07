@@ -1,0 +1,243 @@
+"use client";
+
+import { useCallback, useState } from "react";
+import { EditableHeroSectionPanel } from "@/platform/builder/editable-panel/editable-hero-section-panel";
+import {
+  EDITABLE_DRAFT_RESET_NOTICE,
+  EDITABLE_HERO_PANEL_NOTICE,
+  EDITABLE_NON_HERO_NOTICE,
+  EDITABLE_PREVIEW_CHROME_DESCRIPTION,
+} from "@/platform/builder/editable-panel/editable-panel-copy";
+import { BuilderPanelModelSummary } from "@/platform/builder/panel/builder-panel-model-summary";
+import { getBuilderPanelModelsForPage } from "@/platform/builder/panel/get-builder-panel-model";
+import { updateSectionPropPath } from "@/platform/editor/editing/update-section-prop-path";
+import type { EditorSectionSelectionResult } from "@/platform/editor/section-selection/editor-section-selection";
+import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
+import { SchemaPreviewShell } from "@/platform/rendering/schema-preview-shell";
+import type { PageSchema } from "@/platform/schema/page-schema";
+import type { SiteSchema } from "@/platform/schema/site-schema";
+
+export type EditorDraftWorkspaceProps = {
+  site: SiteSchema;
+  initialPage: PageSchema;
+  selectedPageId: string;
+  invalidPageMessage?: string;
+  sectionSelection: EditorSectionSelectionResult;
+  selectedSectionId: string | null;
+};
+
+const EDITOR_SHELL_PATH = "/platform/editor";
+
+const READ_ONLY_PREVIEW_CHROME_DESCRIPTION =
+  "Read-only render from static site seed. Switch pages in the left layout tree — not here. Same registry path as a future published site; not generated routes or saved drafts.";
+
+function cloneInitialPage(page: PageSchema): PageSchema {
+  return structuredClone(page);
+}
+
+function readHeroTextProp(props: Record<string, unknown>, key: string): string {
+  const value = props[key];
+  return typeof value === "string" ? value : "";
+}
+
+export function EditorDraftWorkspace({
+  site,
+  initialPage,
+  selectedPageId,
+  invalidPageMessage,
+  sectionSelection,
+  selectedSectionId,
+}: EditorDraftWorkspaceProps) {
+  const [draftPage, setDraftPage] = useState(() => cloneInitialPage(initialPage));
+
+  const isEditableHeroSelected =
+    sectionSelection.status === "selected" &&
+    sectionSelection.sectionType === "hero" &&
+    selectedSectionId !== null;
+
+  const previewChromeDescription = isEditableHeroSelected
+    ? `${EDITABLE_PREVIEW_CHROME_DESCRIPTION} ${EDITABLE_DRAFT_RESET_NOTICE}`
+    : READ_ONLY_PREVIEW_CHROME_DESCRIPTION;
+
+  const panels = getBuilderPanelModelsForPage(draftPage, { sectionOrder: "layout" });
+
+  const updateHeroProp = useCallback(
+    (propPath: "props.eyebrow" | "props.title" | "props.description", value: string) => {
+      if (!selectedSectionId) {
+        return;
+      }
+      setDraftPage((current) =>
+        updateSectionPropPath(current, selectedSectionId, propPath, value),
+      );
+    },
+    [selectedSectionId],
+  );
+
+  const selectedHeroSection =
+    isEditableHeroSelected && selectedSectionId
+      ? draftPage.sections.find(
+          (section) => section.id === selectedSectionId && section.type === "hero",
+        )
+      : undefined;
+
+  return (
+    <>
+      <div className="min-w-0 flex-1 border-b border-border xl:border-b-0 xl:border-r">
+        <SchemaPreviewShell
+          site={site}
+          selectedPage={draftPage}
+          selectedPageId={selectedPageId}
+          invalidPageMessage={invalidPageMessage}
+          pageNavBasePath={EDITOR_SHELL_PATH}
+          showPageNav={false}
+          chromeLabel="Editor preview"
+          chromeDescription={previewChromeDescription}
+        >
+          <SchemaPageRenderer
+            page={draftPage}
+            selectedSectionId={selectedSectionId}
+          />
+        </SchemaPreviewShell>
+      </div>
+
+      <aside
+        className="w-full shrink-0 bg-surface-muted/30 lg:w-[min(100%,22rem)] xl:w-80"
+        aria-label="Builder panel area"
+      >
+        <div className="sticky top-0 max-h-[70vh] overflow-y-auto p-4">
+          <EditorDraftSelectedSectionContext sectionSelection={sectionSelection} />
+
+          <section
+            className="space-y-4"
+            aria-labelledby="editor-draft-panel-heading"
+          >
+            <header className="space-y-1">
+              <h3
+                id="editor-draft-panel-heading"
+                className="text-sm font-semibold text-foreground"
+              >
+                Builder panel area
+              </h3>
+              <p className="text-xs text-muted-foreground">
+                {isEditableHeroSelected
+                  ? "Selected hero uses editable scaffold; other sections remain read-only summaries in layout order."
+                  : "Read-only builder panel models in layout zone → container → section order. No save, drag-and-drop, or persistence."}
+              </p>
+            </header>
+
+            <div className="space-y-3">
+              {panels.map((resolved) => {
+                const sectionId = resolved.sectionId;
+                const isSelectedHeroSlot =
+                  isEditableHeroSelected &&
+                  selectedSectionId === sectionId &&
+                  selectedHeroSection;
+
+                if (isSelectedHeroSlot) {
+                  return (
+                    <EditableHeroSectionPanel
+                      key={sectionId}
+                      sectionId={sectionId}
+                      eyebrow={readHeroTextProp(selectedHeroSection.props, "eyebrow")}
+                      title={readHeroTextProp(selectedHeroSection.props, "title")}
+                      description={readHeroTextProp(
+                        selectedHeroSection.props,
+                        "description",
+                      )}
+                      onEyebrowChange={(value) =>
+                        updateHeroProp("props.eyebrow", value)
+                      }
+                      onTitleChange={(value) => updateHeroProp("props.title", value)}
+                      onDescriptionChange={(value) =>
+                        updateHeroProp("props.description", value)
+                      }
+                    />
+                  );
+                }
+
+                return (
+                  <BuilderPanelModelSummary
+                    key={
+                      resolved.status === "ok"
+                        ? resolved.sectionId
+                        : `missing-${resolved.sectionId}`
+                    }
+                    resolved={resolved}
+                    isSelected={
+                      selectedSectionId !== null &&
+                      resolved.sectionId === selectedSectionId
+                    }
+                  />
+                );
+              })}
+            </div>
+          </section>
+        </div>
+      </aside>
+    </>
+  );
+}
+
+type EditorDraftSelectedSectionContextProps = {
+  sectionSelection: EditorSectionSelectionResult;
+};
+
+function EditorDraftSelectedSectionContext({
+  sectionSelection,
+}: EditorDraftSelectedSectionContextProps) {
+  if (sectionSelection.status === "none") {
+    return (
+      <p
+        className="mb-4 rounded-md border border-dashed border-border bg-surface-muted/40 px-3 py-2 text-[10px] text-muted-foreground"
+        role="status"
+      >
+        No section selected. Use layout tree section links with{" "}
+        <code className="text-foreground">?section=</code>.
+      </p>
+    );
+  }
+
+  if (sectionSelection.status === "invalid") {
+    return (
+      <p
+        className="mb-4 rounded-md border border-primary/30 bg-primary/5 px-3 py-2 text-[10px] text-foreground"
+        role="status"
+      >
+        {sectionSelection.message}
+      </p>
+    );
+  }
+
+  const isEditableHero = sectionSelection.sectionType === "hero";
+  const placement =
+    sectionSelection.zoneId && sectionSelection.containerId
+      ? `${sectionSelection.zoneId} → ${sectionSelection.containerId}`
+      : "not referenced in layout tree";
+
+  return (
+    <div
+      className="mb-4 rounded-md border border-primary/40 bg-primary/5 px-3 py-2"
+      role="status"
+      aria-live="polite"
+    >
+      <p className="text-[10px] font-medium uppercase tracking-wide text-primary">
+        Selected section
+      </p>
+      <p className="mt-1 text-xs text-foreground">
+        {sectionSelection.label}{" "}
+        <span className="font-mono text-muted-foreground">
+          ({sectionSelection.sectionType})
+        </span>
+      </p>
+      <p className="mt-0.5 font-mono text-[10px] text-muted-foreground">
+        id: {sectionSelection.sectionId} · layout: {placement}
+        {sectionSelection.metadataStatus === "missing-metadata"
+          ? " · no builder metadata"
+          : null}
+      </p>
+      <p className="mt-2 text-[10px] text-muted-foreground">
+        {isEditableHero ? EDITABLE_HERO_PANEL_NOTICE : EDITABLE_NON_HERO_NOTICE}
+      </p>
+    </div>
+  );
+}
