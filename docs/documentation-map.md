@@ -99,6 +99,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) | Sprint 142 — editable text review + persistence cutline (durable) |
 | [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) | Sprint 143 — draft persistence architecture (durable) |
 | [`draft-persistence-architecture-planning-report.md`](draft-persistence-architecture-planning-report.md) | Sprint 143 — persistence planning evidence |
+| [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) | Sprint 144 — auth and site ownership architecture (durable) |
+| [`auth-site-ownership-architecture-planning-report.md`](auth-site-ownership-architecture-planning-report.md) | Sprint 144 — auth/ownership planning evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

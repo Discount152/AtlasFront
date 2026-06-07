@@ -342,15 +342,16 @@ Client:
 
 ## 14. First persistence implementation slice (recommended)
 
-After this planning doc and **auth/site ownership planning**, the first implementation sprint should be:
+Sprint 144 auth/site ownership planning is **complete** — see [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md).
 
-**AtlasFront Sprint 145 (future) — Page Draft Save Boundary Scaffold** *(not Sprint 144)*
+Recommended sequence after Sprint 144:
 
-Sprint 144 should remain **planning-only**:
+1. **Sprint 145 — Site And Page Draft Data Model Planning** (next)
+2. Auth provider + session implementation (when tasked)
+3. **Page Draft Save Boundary Scaffold** (future implementation)
+4. Save UI, validation architecture, publish (gated)
 
-**AtlasFront Sprint 144 — Auth And Site Ownership Architecture Planning**
-
-Rationale: ownership must be defined before honest save UI, API routes, or storage — avoids fake accounts or anonymous “saved” state.
+Rationale: ownership must be defined before honest save UI, API routes, or storage — Sprint 144 satisfied this planning gate.
 
 ---
 
@@ -360,7 +361,7 @@ Rationale: ownership must be defined before honest save UI, API routes, or stora
 | ---- | ------ |
 | Save button / API implementation | Defer — after auth planning |
 | Autosave | Defer |
-| Auth / accounts / sessions | Defer — Sprint 144 planning |
+| Auth / accounts / sessions | Defer — Sprint 144 planning **complete** |
 | Database / ORM setup | Defer |
 | Publish flow | Defer — gated |
 | Version history / undo | Defer |
@@ -379,15 +380,16 @@ Rationale: ownership must be defined before honest save UI, API routes, or stora
 Sprint 139–141: local client draft + hero/page-hero editable text
 Sprint 142:     persistence cutline review
 Sprint 143:     draft persistence architecture planning (this doc)
-Sprint 144:     auth + site ownership planning (recommended)
-Sprint 145+:    page draft save boundary scaffold (future)
+Sprint 144:     auth + site ownership planning (complete — see auth-site-ownership-architecture-planning.md)
+Sprint 145:     site + page draft data model planning (recommended next)
+Sprint 146+:    page draft save boundary scaffold (future)
 Future:         validation architecture, publish, route generation
 ```
 
 ---
 
-## Recommended Sprint 144
+## Recommended next sprint (post–Sprint 144)
 
-**AtlasFront Sprint 144 — Auth And Site Ownership Architecture Planning**
+**AtlasFront Sprint 145 — Site And Page Draft Data Model Planning**
 
-Persistence architecture is defined, but production draft save cannot be honest without knowing who owns a site and who may write drafts.
+Auth and site ownership architecture is defined in [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md). Next: concrete `SiteRecord` / `PageDraftRecord` shapes before save or auth implementation.
