@@ -442,11 +442,11 @@ See [`draft-persistence-architecture-planning.md`](draft-persistence-architectur
 
 ---
 
-## Recommended Sprint 145
+## Recommended next sprint (post–Sprint 145)
 
-**AtlasFront Sprint 145 — Site And Page Draft Data Model Planning**
+**AtlasFront Sprint 146 — Auth Provider And Session Strategy Planning**
 
-Define concrete `SiteRecord`, `PageDraftRecord`, and relationship specs (fields, keys, API shapes) so auth implementation and save boundary can attach to a stable model.
+Data model defined in [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md). Next: session → `ownerUserId` mapping before save or database implementation.
 
 ---
 
