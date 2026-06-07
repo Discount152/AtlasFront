@@ -20,9 +20,9 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Editor load?** | `SiteRecord` + page index + selected **`PageDraftRecord`** |
 | **Revision v1?** | **`updatedAt` / `lastSavedAt`** — no history |
 | **ORM/database choice?** | **Deferred** |
-| **Auth provider choice?** | **Deferred** — use abstract `ownerUserId` |
+| **Auth provider choice?** | **Planned** — Auth.js direction in [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) |
 | **Sprint 145 implements anything?** | **No** — planning only |
-| **Recommended Sprint 146** | **Auth Provider And Session Strategy Planning** |
+| **Recommended Sprint 147** | **Draft Save Boundary Planning** |
 
 ---
 
@@ -352,7 +352,7 @@ isDirty = !deepEqual(draftPage, lastSavedSnapshot)
 | ------- | -------- |
 | `ownerUserId` | Abstract string — maps to provider subject/id later |
 | `updatedByUserId` | Same |
-| Session format | **Not decided** — Sprint 146 |
+| Session format | **Planned** — Auth.js; see auth-provider-session-strategy-planning.md |
 | Provider (Auth.js, Clerk, etc.) | **Deferred** |
 
 ### Can save be planned without provider?
@@ -407,15 +407,9 @@ Save **contract** is defined here; save **implementation** requires session → 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 146 — Auth Provider And Session Strategy Planning**
+**Recommended next sprint (post–Sprint 146): AtlasFront Sprint 147 — Draft Save Boundary Planning**
 
-The record shapes and save/load contracts are defined. Implementation order requires **session → userId** before save API or database work. Save boundary planning can follow auth strategy.
-
-| Alternative | Why not first |
-| ----------- | ------------- |
-| Draft Save Boundary Planning | Save authz needs session identity |
-| Draft Validation Architecture | Validation can wait until save exists |
-| Data model follow-up | Model is sufficiently concrete |
+Auth/session requirements defined in [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md). Next: draft load/save HTTP contract planning.
 
 ---
 
@@ -423,7 +417,7 @@ The record shapes and save/load contracts are defined. Implementation order requ
 
 | Topic | Status |
 | ----- | ------ |
-| Auth implementation | Deferred → Sprint 146 |
+| Auth implementation | Deferred — Sprint 146 planning **complete** |
 | Database / ORM | Deferred |
 | Save API / save button | Deferred |
 | Autosave | Deferred |
@@ -463,7 +457,8 @@ PageStub { id, title, slug }  // inside siteSchema.pages[] for v1 index
 Sprint 143: draft persistence architecture (done)
 Sprint 144: auth + site ownership architecture (done)
 Sprint 145: site + page draft data model (this doc)
-Sprint 146: auth provider + session strategy (recommended)
+Sprint 146: auth provider + session strategy (complete — see auth-provider-session-strategy-planning.md)
+Sprint 147: draft save boundary planning (recommended next)
 Future:    database + save boundary implementation
 Future:    validation architecture, publish
 ```

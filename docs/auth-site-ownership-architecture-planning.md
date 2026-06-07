@@ -442,11 +442,11 @@ See [`draft-persistence-architecture-planning.md`](draft-persistence-architectur
 
 ---
 
-## Recommended next sprint (post–Sprint 145)
+## Recommended next sprint (post–Sprint 146)
 
-**AtlasFront Sprint 146 — Auth Provider And Session Strategy Planning**
+**AtlasFront Sprint 147 — Draft Save Boundary Planning**
 
-Data model defined in [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md). Next: session → `ownerUserId` mapping before save or database implementation.
+Session strategy and Auth.js direction defined in [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md). Next: draft load/save HTTP contract planning.
 
 ---
 
