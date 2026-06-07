@@ -232,6 +232,10 @@ Confirm:
 
 ## 13. Recommended Sprint 158
 
-**AtlasFront Sprint 158 — Google Auth Runtime Setup Repair**
+**AtlasFront Sprint 158 — Auth Provider Review And Sign-In Boundary** — **complete** — see [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md).
 
 **Reason:** Code and Postgres are healthy; partial runtime checks pass. Full OAuth remains blocked solely because local Google credentials were not configured during Sprint 157. Same human setup step must complete before Auth Provider Review can proceed.
+
+## 14. Post-report verification
+
+Human Google OAuth setup completed after Sprint 157. Google sign-in verified; User/Account/Session rows created; no Site/PageDraft. Documented in Sprint 158 report.

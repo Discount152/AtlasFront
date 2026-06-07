@@ -26,8 +26,8 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–157 on `main`:** Google OAuth in `auth.ts`; full sign-in **blocked** on missing local Google credentials ([`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md)). **Next:** Human setup per [`google-auth-provider-setup.md`](google-auth-provider-setup.md), then Sprint 158 re-verify. Real-client go/no-go **deferred**.
-- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Google sign-in via default Auth.js page when env configured; no custom login UI, route protection, save, or editor DB wiring yet.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–158 on `main`:** Google sign-in **verified** — User/Account/Session via Prisma adapter ([`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md)). **Next:** Sprint 159 — auth entry UI planning. Real-client go/no-go **deferred**.
+- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Google sign-in works at `/api/auth/signin`; no custom login UI, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
 - **Six homepage recipes** complete with preview index at `/recipes` (framework reference — adopt in client forks)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–157 on `main` — add AUTH_GOOGLE_ID/SECRET to .env to unblock OAuth. No save yet.*
+*Sprint 134–158 on `main` — Google sign-in verified. Next: Sprint 159 auth entry UI planning. No save yet.*
