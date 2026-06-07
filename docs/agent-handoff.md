@@ -12,7 +12,7 @@
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
 | **Next sprint** | **144 — Auth And Site Ownership Architecture Planning** (planned) |
-| **`origin/main` HEAD** | `5336aba` — `docs(platform): plan draft persistence architecture` |
+| **`origin/main` HEAD** | `68e46d3` — `docs(platform): finalize Sprint 143 report metadata` (review `5336aba`) |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
 | **Contact API** | HTTP **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — do not change |
 
@@ -335,7 +335,8 @@ Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 143)* | `5336aba` — `docs(platform): plan draft persistence architecture` |
+| `68e46d3` | `docs(platform): finalize Sprint 143 report metadata` |
+| `5336aba` | `docs(platform): plan draft persistence architecture` |
 | `01b213e` | `docs(platform): update Sprint 142 report commit metadata` |
 | `37698a6` | `feat(platform): scaffold editable page hero panel` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
