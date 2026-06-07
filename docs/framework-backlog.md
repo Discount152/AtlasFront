@@ -156,6 +156,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Auth and site ownership architecture planning | done | Sprint 144 | User → site → page draft; owner-only v1 | [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) |
 | Site and page draft data model planning | done | Sprint 145 | SiteRecord + PageDraftRecord shapes | [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md) |
 | Auth provider and session strategy planning | done | Sprint 146 | Auth.js direction; session → ownerUserId | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) |
+| Draft save boundary planning | done | Sprint 147 | PUT draft API contract; dirty state | [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
