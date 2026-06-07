@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 133:** selection/panel alignment review ([`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md)). **Sprint 132:** `?section=` on `/platform/editor`. **Next:** Sprint 134 editor chrome nav cleanup. Schema-demo stays dev-only. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 134–135 on `main`:** editor hides duplicate preview page nav ([`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md)); panel list follows layout order on `/platform/editor` ([`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md)); schema-demo unchanged. **Next:** Sprint 136 — read-only selected preview feedback. Schema-demo stays dev-only. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 133 — alignment review done. Next: Sprint 134 hide duplicate preview page nav on editor. No editing/DnD/persistence. Real-client go/no-go deferred.*
+*Sprint 134–135 on `main` — editor preview nav hidden; panel order matches layout tree; schema-demo unchanged. Next: Sprint 136 read-only selected preview feedback. No editing/DnD/persistence. Real-client go/no-go deferred.*

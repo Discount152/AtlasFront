@@ -13,7 +13,7 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 ## Current status
 
-**Sprint 133 — complete.** Editor selection/panel alignment review — [`docs/editor-shell-selection-panel-alignment-review.md`](docs/editor-shell-selection-panel-alignment-review.md). **Next recommended:** Sprint 134 — Editor chrome navigation cleanup. **Sprint 132 — shipped earlier:** read-only `?section=` — [`docs/read-only-editor-section-selection-scaffold-report.md`](docs/read-only-editor-section-selection-scaffold-report.md). Dev proofs: [`/platform/schema-demo`](http://localhost:3000/platform/schema-demo). Entry: [`docs/start-here.md`](docs/start-here.md).
+**Sprint 135 — complete.** Editor panel layout order alignment — [`docs/editor-panel-layout-order-alignment-report.md`](docs/editor-panel-layout-order-alignment-report.md). **Next recommended:** Sprint 136 — read-only selected preview feedback (outline/label in center preview; no click/DnD/editing). **Sprint 134 — shipped earlier:** editor chrome nav cleanup — [`docs/editor-chrome-navigation-cleanup-report.md`](docs/editor-chrome-navigation-cleanup-report.md). **Sprint 132 — shipped earlier:** read-only `?section=` — [`docs/read-only-editor-section-selection-scaffold-report.md`](docs/read-only-editor-section-selection-scaffold-report.md). Dev proofs: [`/platform/editor`](http://localhost:3000/platform/editor), [`/platform/schema-demo`](http://localhost:3000/platform/schema-demo). Entry: [`docs/start-here.md`](docs/start-here.md).
 
 **Sprint 127 — shipped earlier:** Editor shell architecture — [`docs/editor-shell-architecture-planning.md`](docs/editor-shell-architecture-planning.md).
 
