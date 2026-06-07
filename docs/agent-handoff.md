@@ -1,7 +1,7 @@
-# AtlasFront — contributor Handoff (Sprint 134 → 142 Complete)
+# AtlasFront — contributor Handoff (Sprint 134 → 143 Complete)
 
-**Created:** After Sprint 142 push on `origin/main`.  
-**Rule:** Read **§0–§2** before changing anything. Implement **§12 (Sprint 143)** only when explicitly tasked.
+**Created:** After Sprint 143 push on `origin/main`.  
+**Rule:** Read **§0–§2** before changing anything. Implement **§12 (Sprint 144)** only when explicitly tasked.
 
 ---
 
@@ -11,8 +11,8 @@
 | ---- | ----- |
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
-| **`origin/main` HEAD** | `66d8ab0` — `docs(platform): finalize Sprint 142 report metadata` (review `6807ae2`) |
-| **Next sprint** | **143 — Draft Persistence Architecture Planning** (planned) |
+| **Next sprint** | **144 — Auth And Site Ownership Architecture Planning** (planned) |
+| **`origin/main` HEAD** | Sprint 143 commit on `main` — see §14 |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
 | **Contact API** | HTTP **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — do not change |
 
@@ -299,14 +299,14 @@ URL ?section=
 
 ---
 
-## §12. Sprint 143 — Next (when tasked)
+## §12. Sprint 144 — Next (when tasked)
 
-**Name:** AtlasFront Sprint 143 — Draft Persistence Architecture Planning  
-Docs-only: draft shape, ownership, auth dependency, save boundary, dirty state — no implementation.
+**Name:** AtlasFront Sprint 144 — Auth And Site Ownership Architecture Planning  
+Docs-only: who owns sites, who may save drafts — prerequisite for honest persistence. See [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md).
 
 ---
 
-## §13. Current `/platform/editor` architecture (post–Sprint 141; cutline Sprint 142)
+## §13. Current `/platform/editor` architecture (post–Sprint 141; persistence planned Sprint 143)
 
 ```txt
 ┌─────────────────────────────────────────────────────────────────┐
@@ -329,14 +329,14 @@ Docs-only: draft shape, ownership, auth dependency, save boundary, dirty state �
 
 ---
 
-## §14. Git commit chain (Sprint 134 → 142)
+## §14. Git commit chain (Sprint 134 → 143)
 
 Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 142)* | `docs(platform): review editable text panels persistence cutline` |
-| `1c043e9` | `docs(platform): sync contributor handoff HEAD after Sprint 141 push` |
+| *(Sprint 143)* | `docs(platform): plan draft persistence architecture` |
+| `01b213e` | `docs(platform): update Sprint 142 report commit metadata` |
 | `37698a6` | `feat(platform): scaffold editable page hero panel` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
 | `44cd22f` | `docs(platform): plan first editable panel architecture` |
@@ -422,7 +422,8 @@ pnpm lint; pnpm typecheck; pnpm build
 | 140 | [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) | [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md) |
 | 141 | — | [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) |
 | 142 | [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) | [`editable-text-panels-review-persistence-cutline-report.md`](editable-text-panels-review-persistence-cutline-report.md) |
-| 143 (next) | — | draft persistence architecture planning |
+| 143 | [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) | [`draft-persistence-architecture-planning-report.md`](draft-persistence-architecture-planning-report.md) |
+| 144 (next) | — | auth and site ownership architecture planning |
 
 **Architecture context:** [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md), [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md)
 
@@ -439,22 +440,22 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ## §18. Work transfer checklist for new contributor
 
-Before starting Sprint 143, confirm:
+Before starting Sprint 144, confirm:
 
 - [ ] engineering workspace root is `F:\Frameworks\AtlasFront`
-- [ ] `git status` clean; on `main` at Sprint 142 commit or newer
+- [ ] `git status` clean; on `main` at Sprint 143 commit or newer
 - [ ] `pnpm lint && pnpm typecheck && pnpm build` pass
-- [ ] Read [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md)
-- [ ] Hero + page-hero local draft only; persistence planning next
+- [ ] Read [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md)
+- [ ] No save/auth/database until ownership planned
 
 **Paste into new contributor first message:**
 
 ```txt
 Continue AtlasFront platform editor work from docs/contributor-handoff.md.
-Workspace: F:\Frameworks\AtlasFront. Sprints 134–142 complete.
-Next: Sprint 143 — Draft Persistence Architecture Planning.
+Workspace: F:\Frameworks\AtlasFront. Sprints 134–143 complete.
+Next: Sprint 144 — Auth And Site Ownership Architecture Planning.
 ```
 
 ---
 
-*Last updated: Sprint 142 complete on `origin/main`. Next: Sprint 143.*
+*Last updated: Sprint 143 complete on `origin/main`. Next: Sprint 144.*

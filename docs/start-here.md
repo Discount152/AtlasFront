@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–142 on `main`:** editable hero + page-hero local draft (141); persistence cutline complete ([`editable-text-panels-review-persistence-cutline-report.md`](editable-text-panels-review-persistence-cutline-report.md)). **Next:** Sprint 143 — draft persistence architecture planning. Schema-demo unchanged. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–143 on `main`:** editable hero/page-hero local draft; draft persistence architecture planned ([`draft-persistence-architecture-planning-report.md`](draft-persistence-architecture-planning-report.md)). **Next:** Sprint 144 — auth and site ownership architecture planning. Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 134–142 on `main` — persistence cutline: plan persistence next. Next: Sprint 143 draft persistence planning. No save/persistence yet.*
+*Sprint 134–143 on `main` — draft persistence architecture planned. Next: Sprint 144 auth/site ownership planning. No save yet.*
