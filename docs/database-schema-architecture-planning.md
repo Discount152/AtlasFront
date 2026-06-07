@@ -27,7 +27,8 @@ Related: [`draft-persistence-architecture-planning.md`](draft-persistence-archit
 | **Future DB routes runtime?** | **Node** — not Edge; pooler for serverless |
 | **Sprint 149 installs anything?** | **No** — planning only |
 | **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
-| **Recommended Sprint 151** | **Prisma Migration Environment Setup** |
+| **Recommended Sprint 151** | **Prisma Migration Environment Setup** — **complete** — see [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) |
+| **Recommended Sprint 152** | **Auth Foundation Scaffold** |
 
 ---
 
@@ -458,11 +459,11 @@ Route/load planning is valuable but **blocked on schema existing** for honest da
 
 ---
 
-## Recommended Sprint 151
+## Recommended Sprint 152
 
-**AtlasFront Sprint 151 — Prisma Migration Environment Setup**
+**AtlasFront Sprint 152 — Auth Foundation Scaffold**
 
-`prisma/schema.prisma` exists (Sprint 150). Next: configure local Postgres `DATABASE_URL`, run `prisma migrate dev --name init`, then Auth Foundation Scaffold.
+Initial migration applied (Sprint 151). Next: Auth.js adapter wiring without save routes.
 
 ---
 

@@ -200,6 +200,6 @@ Confirm:
 
 ## 12. Recommended Sprint 151
 
-**AtlasFront Sprint 151 — Prisma Migration Environment Setup**
+**AtlasFront Sprint 151 — Prisma Migration Environment Setup** — **complete** — see [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md).
 
-**Reason:** Schema validates and client generates, but `prisma migrate dev --name init` failed on database authentication. Next safe step is configure local Postgres (or Neon dev branch), set `.env` `DATABASE_URL`, run initial migration, then proceed to Auth Foundation Scaffold.
+Initial migration blocker resolved in Sprint 151.
