@@ -112,6 +112,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) | Sprint 149 — Prisma/PostgreSQL schema architecture (durable) |
 | [`database-schema-architecture-planning-report.md`](database-schema-architecture-planning-report.md) | Sprint 149 — schema architecture planning evidence |
 | [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) | Sprint 150 — Prisma schema scaffold evidence |
+| [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) | Sprint 151 — Prisma migration environment evidence |
+| [`local-postgres-dev.md`](local-postgres-dev.md) | Local Postgres setup for Prisma migrations |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 

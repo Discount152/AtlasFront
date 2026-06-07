@@ -21,7 +21,8 @@ Related: [`draft-persistence-architecture-planning.md`](draft-persistence-archit
 | **Sprint 148 installs anything?** | **No** — planning only |
 | **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
 | **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
-| **Recommended Sprint 151** | **Prisma Migration Environment Setup** |
+| **Recommended Sprint 151** | **Prisma Migration Environment Setup** — **complete** — see [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) |
+| **Recommended Sprint 152** | **Auth Foundation Scaffold** |
 
 ---
 
@@ -274,7 +275,7 @@ Auth scaffold **after** schema is defined — adapter needs table shapes.
 | `prisma` / `@prisma/client` install | **Done** (Sprint 150) |
 | `@auth/prisma-adapter` install | Deferred |
 | `schema.prisma` | **Done** (Sprint 150) |
-| Migrations | Deferred — blocked on `DATABASE_URL` / local Postgres |
+| Migrations | **Done** (Sprint 151) — `prisma/migrations/20260607192550_init` |
 | Auth.js install | Deferred |
 | Save API | Deferred |
 | Publish tables | Deferred |

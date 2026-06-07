@@ -26,8 +26,8 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–150 on `main`:** editable hero/page-hero local draft; Prisma schema scaffold added ([`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md)). **Next:** Sprint 151 — Prisma migration environment setup. Real-client go/no-go **deferred**.
-- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Prisma schema exists; no save, auth wiring, or DB reads/writes in app yet.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–151 on `main`:** editable hero/page-hero local draft; Prisma initial migration applied ([`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md)). **Next:** Sprint 152 — Auth Foundation Scaffold. Real-client go/no-go **deferred**.
+- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — Prisma migration exists; no save, auth wiring, or DB reads/writes in app yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
 - **Six homepage recipes** complete with preview index at `/recipes` (framework reference — adopt in client forks)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–150 on `main` — Prisma schema scaffold shipped. Next: Sprint 151 migration env. No save yet.*
+*Sprint 134–151 on `main` — initial Prisma migration shipped. Next: Sprint 152 Auth Foundation. No save yet.*
