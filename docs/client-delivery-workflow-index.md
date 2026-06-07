@@ -10,7 +10,6 @@ Sprint 046 — navigation index only; does not replace detailed checklists.
 
 **This is the canonical ordered client workflow path.** [`start-here.md`](start-here.md) = entry routing; [`documentation-map.md`](documentation-map.md) = documentation catalog; this index = the ordered chain. The full step list lives here so other docs can link rather than duplicate it.
 
-**Current status (Sprint 100):** Workflow OS closed (097); product/code direction chosen ([`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)) — real-client go/no-go **deferred** until a client is authorized. Start readiness packet (099): [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md). **Polish reports = evidence only.** HI Seas **frozen**. Road Repave **gated**. Entry: [`start-here.md`](start-here.md).
 
 ---
 
@@ -135,11 +134,6 @@ Make clear:
 
 **Not in this stage:** legal contract, pricing, fake approval record, or fork implementation.
 
-**Large client builds (ecommerce, admin, builder, payments):** add a **V1 scope reconciliation** doc before fork — example: [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) (Sprint 049). Separates AtlasFront Core from client-fork implementation lanes.
-
-**Scope creep / feasibility-only:** if the goal is **framework proof** not full product rebuild, **freeze** the fork when proof is sufficient — see [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) and lessons [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md). Do not let phased V1 tables become an automatic agent queue.
-
-**After first real client fork:** partial evidence exists (HI Seas 050–053). **Road Repave Audit execution remains gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — do **not** schedule repave automatically. Placement when authorized: [`road-repave-audit-plan.md`](road-repave-audit-plan.md).
 
 ---
 

@@ -106,7 +106,6 @@ All guardrails confirmed — no auth, DB, save, fake state, agent-handoff recrea
 - **git status:** Clean before Sprint 145 doc edits
 - **lint / typecheck / build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
-- **removed-test / HI Seas search:** No `src/` artifacts
 - **source-boundary / forbidden implementation:** No auth/DB/save in `src/` or `package.json`
 - **data-model planning search:** Documented in new planning doc
 - **schema-demo / editor preservation:** Pass

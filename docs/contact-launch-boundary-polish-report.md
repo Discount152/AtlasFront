@@ -145,7 +145,6 @@ Use **one** primary outcome per client fork; document in kickoff summary and lau
 | Submission storage / admin / analytics | Not in scope |
 | Contact module Level 3 (adapter-ready) | After real delivery pattern exists |
 | Road Repave Audit execution | Gated |
-| HI Seas full rebuild | Frozen |
 
 ---
 
@@ -163,7 +162,6 @@ Use **one** primary outcome per client fork; document in kickoff summary and lau
 
 **Alternatives:** Core docs final alignment; second real client intake (business-gated).
 
-**Do not recommend:** Provider implementation in main without Outcome 3 + real launch need; Road Repave execution; HI Seas rebuild.
 
 ---
 

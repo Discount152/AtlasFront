@@ -6,7 +6,6 @@ Related: [`feature-module-contract.md`](feature-module-contract.md), [`feature-m
 
 Sprint 022 — audit only; **no module refactors** in this sprint.
 
-**Re-verified Sprint 062:** All six modules **Clean** at HEAD (`72d2435`). **Sprint 064:** Gallery optional `image` boundary unchanged — see [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md). No `src/features/catalog`. No HI Seas code in `src/features/`.
 
 ---
 

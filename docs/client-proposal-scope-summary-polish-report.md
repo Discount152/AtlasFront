@@ -66,13 +66,11 @@ Technical terms (recipe, Outcome 1/2/3, modules) stay in appendix / internal sum
 
 ## Why No Fake Client / Proposal / Fork
 
-Sprint 070 defines **how to write** scope for real clients. Historical kickoffs (e.g. HI Seas) remain evidence — not copied as a fake proposal exercise.
 
 ---
 
 ## Future-Only (Unchanged)
 
-Pricing automation, legal contract generation, visual builder, provider/CMS/ecommerce in main, fake proposal, Road Repave, HI Seas rebuild, etc.
 
 ---
 

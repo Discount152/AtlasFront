@@ -139,17 +139,13 @@ Do **not** create `docs/phase-2-road-repave-audit.md` unless executing an author
 
 ---
 
-## 7. Retired / Test-Client Safeguards
+## 7. Retired / Safeguards
 
 | Item | Rule |
 | ---- | ---- |
-| **HI Seas full rebuild** | Frozen — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) |
-| **Queen of Spades / tattoo test** | Retired — no revival |
 | **Fake client build** | No fictional client implementation in main |
 | **Fake launch / post-launch** | No simulated go-live records for training |
-| **`/examples/hi-seas-lures` in main** | Do not add |
-
-Historical kickoff/evidence docs under `docs/client-kickoffs/` are **allowed** as history, not execution queues.
+| **Retired test-client routes in main** | Do not add |
 
 ---
 

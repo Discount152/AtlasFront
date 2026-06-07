@@ -118,8 +118,6 @@ Confirm:
 - **lint:** Pass
 - **typecheck:** Pass
 - **build:** Pass; `○ /platform/schema-demo` present
-- **removed-test search:** Queen of Spades — docs-only references
-- **HI Seas/source-artifact search:** No `src/` matches
 - **pivot/source reality search:** No new DnD/auth/ORM in `package.json` or `src/`
 - **scaffold-specific search:** `presentation`, expanded registry types, `SchemaSectionShell` in source
 - **contact/provider search:** `CONTACT_DELIVERY_NOT_CONFIGURED` unchanged; no provider SDK in `package.json`

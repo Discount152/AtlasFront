@@ -13,7 +13,6 @@ Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client
 - [`client-change-request-workflow.md`](client-change-request-workflow.md) post-launch boundary
 - [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e
 - Contact 501 behavior (source unchanged)
-- Guardrails: Queen of Spades, HI Seas `src/` artifacts
 
 ---
 
@@ -77,8 +76,6 @@ Per registry: automation, provider, CMS/admin/ecommerce, booking, extraction/CLI
 | Check | Result |
 | ----- | ------ |
 | `pnpm lint` / `typecheck` / `build` | Pass (27 routes) |
-| Queen of Spades search | No matches |
-| HI Seas in `src/` | No matches |
 | Source changed | No |
 
 ---

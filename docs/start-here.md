@@ -12,24 +12,26 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 | Fact | Detail |
 | ---- | ------ |
-| **Product** | **AtlasFront** — reusable Next.js framework/library |
+| **Product** | **AtlasFront** — self-service website platform (“Make it Disney”) on a reusable Next.js foundation |
+| **Active direction** | Platform editor + schema-driven builder — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md) |
 | **Not the product** | The starter/reference site at `/` (framework demo vehicle) |
 | **Default workspace** | `Frameworks/AtlasFront` (this repo) |
-| **HI Seas Lures** | **Frozen** feasibility proof in sibling `hi-seas-lures-atlasfront` — **not** active rebuild |
+| **Dev proofs** | [`/platform/editor`](http://localhost:3000/platform/editor), [`/platform/schema-demo`](http://localhost:3000/platform/schema-demo) |
 | **Road Repave Audit** | **Gated** — do not run now — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) |
 | **Stage D automation** | Deferred (config switching, runtime validation, presets, extraction, CLI) |
+
+Historical client-fork evidence (including frozen feasibility work) lives under [`documentation-map.md`](documentation-map.md) → **Evidence / history** — not part of default onboarding.
 
 ---
 
 ## Current Project Status
 
-- **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
-- **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md). Post-launch entry: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)
-- **Six homepage recipes** complete with preview index at `/recipes`
-- **Manual recipe adoption** documented — no config-selected switching yet
-- **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
 - **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–146 on `main`:** editable hero/page-hero local draft; persistence, ownership, data model, and auth/session strategy planned ([`auth-provider-session-strategy-planning-report.md`](auth-provider-session-strategy-planning-report.md)). **Next:** Sprint 147 — draft save boundary planning. Real-client go/no-go **deferred**.
-- **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
+- **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — no save, auth, or database yet.
+- **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
+- **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
+- **Six homepage recipes** complete with preview index at `/recipes` (framework reference — adopt in client forks)
+- **Real client workflow** documented end-to-end — OS closed (097). Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Deferred** until business authorizes a new client.
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
 - **Build health:** `pnpm lint`, `typecheck`, `build` expected to pass on `main`
@@ -38,13 +40,21 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 ## Start Here By Task
 
+### I am working on the platform editor
+
+- [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md) — product direction
+- [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md) — builder architecture
+- [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md) — editor shell routes and regions
+- [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) — latest persistence/auth planning chain
+- [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) — draft save model
+- Dev URLs: `/platform/editor`, `/platform/schema-demo`
+
 ### I am reviewing project direction
 
+- [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md)
 - [`project-direction.md`](project-direction.md)
 - [`framework-roadmap.md`](framework-roadmap.md)
-- [`phase-2-product-priorities.md`](phase-2-product-priorities.md)
 - [`framework-backlog.md`](framework-backlog.md)
-- [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) — default work after HI Seas freeze
 
 ### I am planning the next sprint
 
@@ -56,31 +66,29 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 
 ### I am starting a client project
 
-**Canonical ordered path:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — follow its execution-order table (steps 1–12) with stop/continue conditions. The full chain runs: intake → style direction → proposal/scope → scope approval → fork start gate → dry-run → implementation handoff → sprint report → preview feedback → QA/blocker triage → launch readiness → launch sign-off → go-live decision → deploy → post-launch handoff → maintenance/update intake.
+**Canonical ordered path:** [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — follow its execution-order table (steps 1–12) with stop/continue conditions.
 
 Key entry docs (the index links the rest in order):
 
 1. [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) — **stop** if Not Ready
 1a. [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) — **Go** before preflight; filled copy in private workspace only; **no** fake client
 1b. [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md) — before intake; private filled copy; **stop** if preflight stop conditions
-2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-intake-packet.md`](client-intake-packet.md) — primary kickoff + field companion ([`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md)); **stop** if intake stop conditions
-3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md) — scope review + approval record
-4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — **canonical** stage map + stop/continue table (fork → implementation → preview → QA → launch sign-off → go-live → deploy → post-launch → maintenance)
+2. [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) + [`client-intake-packet.md`](client-intake-packet.md) — primary kickoff + field companion; **stop** if intake stop conditions
+3. [`client-style-direction-intake.md`](client-style-direction-intake.md) → [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) → [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md)
+4. [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — **canonical** stage map
 
-Workflow polish references: [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) (059); [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md) (096 whole-system).
-
-**Do not** default to HI Seas unless explicitly reauthorized.
+Work in a **client fork** when authorized — not AtlasFront main unless the sprint explicitly targets platform work.
 
 ### I am handling post-launch maintenance
 
 **After go-live** — not a new delivery project; use Phase 3 operating model.
 
-1. [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) — lanes, classification
-2. [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md) — fork upkeep / upstream ports (Lane E)
-3. [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) — reusable signals → backlog (Lane F)
-4. [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) — §32–§35; MNT §14–§30; plan §27a / report §12e
-5. [`client-change-request-workflow.md`](client-change-request-workflow.md) — if scope changes (not routine tweaks)
-6. [`gated-work-registry.md`](gated-work-registry.md) — what not to auto-start (automation, CMS, provider, etc.)
+1. [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
+2. [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md)
+3. [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md)
+4. [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md)
+5. [`client-change-request-workflow.md`](client-change-request-workflow.md)
+6. [`gated-work-registry.md`](gated-work-registry.md)
 
 Work in **client fork**; do not add filled maintenance records to AtlasFront main.
 
@@ -96,7 +104,7 @@ Adopt in **client fork** — do not replace AtlasFront main `/`.
 
 ### I am handling visual direction
 
-- [`client-style-direction-intake.md`](client-style-direction-intake.md) — **client-facing** style questions (before fork)
+- [`client-style-direction-intake.md`](client-style-direction-intake.md)
 - [`visual-preset-strategy.md`](visual-preset-strategy.md)
 - [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md)
 - [`visual-qa-checklist.md`](visual-qa-checklist.md)
@@ -116,14 +124,6 @@ Adopt in **client fork** — do not replace AtlasFront main `/`.
 - [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md)
 
 AtlasFront main: **501 stub** until provider sprint in client fork when required.
-
-### I am reviewing HI Seas
-
-- [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) — **read first**
-- [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md)
-- [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md)
-
-**Do not continue HI Seas implementation** unless the user explicitly reauthorizes full rebuild. Client code lives in `hi-seas-lures-atlasfront`, not this repo.
 
 ### I am considering Road Repave
 
@@ -151,7 +151,8 @@ Do not start without explicit sprint authorization and gate checks:
 | Generator / CLI | Repave + documented pain |
 | CMS / admin / auth / ecommerce in Core | Module governance |
 | Motion / interactive sections | Repeated client need |
-| **HI Seas full rebuild** | [`hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) |
+
+Frozen historical client work and other retired targets are listed in [`gated-work-registry.md`](gated-work-registry.md) and [`documentation-map.md`](documentation-map.md) — not here.
 
 ---
 
@@ -162,7 +163,6 @@ Do not start without explicit sprint authorization and gate checks:
 - [ ] Confirm workspace is **AtlasFront main** (unless user names a client fork + authorization)
 - [ ] Classify work: framework / Core / client fork / evidence-only / future-only
 - [ ] If Stage D: check [`road-repave-decision-gate.md`](road-repave-decision-gate.md)
-- [ ] Do not treat frozen HI Seas as the active target
 - [ ] Run `pnpm lint`, `pnpm typecheck`, `pnpm build` when code changes occur
 
 ---

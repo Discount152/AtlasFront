@@ -91,7 +91,6 @@ Sprint 068 defines **process and templates** for real forks after validation. Hi
 
 ## Future-Only (Unchanged)
 
-Road Repave execution; HI Seas rebuild; fake client build; contact provider in main; config recipe switcher; runtime validation; static visual preset files; package extraction; generator/CLI; CMS/admin/ecommerce; booking; client portal; gallery lightbox/filter/upload; automated route smoke; automated asset audits; generated manifests; visual builder; motion library.
 
 ---
 

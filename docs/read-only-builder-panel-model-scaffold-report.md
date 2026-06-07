@@ -130,8 +130,6 @@ Confirm:
 - **lint:** Pass
 - **typecheck:** Pass
 - **build:** Pass — `ƒ /platform/schema-demo`
-- **removed-test search:** No queen-of-spades / tattoo test artifacts under `src/`
-- **HI Seas/source-artifact search:** No new HI Seas source artifacts (docs-only references acceptable)
 - **pivot/source reality search:** No dnd-kit/autosave/auth/DB in `package.json`; planning docs may mention future architecture
 - **editable-control search:** No matches in `src/platform` or `src/app/platform`
 - **panel-model-specific search:** `BuilderPanelModel`, helpers, summary components present in `src/` and this report

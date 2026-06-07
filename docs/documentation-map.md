@@ -23,7 +23,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`project-direction.md`](project-direction.md) | Strategic direction |
 | [`framework-roadmap.md`](framework-roadmap.md) | Phases and tracks |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Lane priorities |
-| [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) | Post-HI Seas default path |
+| [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md) | Self-service platform direction |
 
 ---
 
@@ -260,12 +260,7 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | -------- | ---- |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Repeatability gate |
 | [`dry-runs/`](dry-runs/) | Controlled validations (scratch / fictional) |
-| [`client-kickoffs/`](client-kickoffs/) | **Real client evidence** (HI Seas chain) |
-
-**HI Seas evidence** (frozen — not active work):
-
-- `hi-seas-lures-kickoff.md` through `hi-seas-lures-feasibility-freeze.md`
-- Sibling implementation: `../hi-seas-lures-atlasfront` (outside this repo)
+| [`client-kickoffs/`](client-kickoffs/) | Real client kickoff evidence (when authorized) |
 
 ---
 
@@ -275,7 +270,6 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | --- | ---- |
 | [`road-repave-audit-plan.md`](road-repave-audit-plan.md) | Audit plan (future execution) |
 | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | **Keep gated** (Sprint 055) |
-| [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) | Recenter after HI Seas |
 
 **Not present until audit runs:** `phase-2-road-repave-audit.md`
 
@@ -286,8 +280,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | Label | Meaning | Examples |
 | ----- | ------- | -------- |
 | **Active workflow** | Use for ongoing AtlasFront/client work | `start-here`, `client-fork-procedure`, `homepage-recipe-adoption-guide`, `sprint-decision-checklist` |
-| **Evidence / history** | Record of what happened; not an execution queue | `client-kickoffs/*`, `dry-runs/*`, `hi-seas-lures-v1-scope-plan` (frozen historical plan) |
-| **Future / gated** | Do not implement without authorization | `road-repave-audit-plan` execution, Stage D items, HI Seas full rebuild, provider SDKs |
+| **Evidence / history** | Record of what happened; not an execution queue | `dry-runs/*`, sprint reports |
+| **Future / gated** | Do not implement without authorization | `road-repave-audit-plan` execution, Stage D items, provider SDKs |
 
 **Agent rule:** If a doc says **frozen**, **deferred**, **planned**, or **keep gated** — do not treat it as the next implementation sprint.
 

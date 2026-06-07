@@ -82,7 +82,6 @@ Kickoff, fork procedure, delivery index, preview/launch/deploy/qa checklists, co
 
 ## Remaining Future-Only
 
-Road Repave execution; HI Seas rebuild; fake client build; contact provider (unless Outcome 3 sprint); config recipe switcher; runtime validation; static preset files; package extraction; generator/CLI; CMS/admin/ecommerce; booking; client portal; gallery lightbox/upload; automated asset audits; motion library.
 
 ---
 
@@ -94,7 +93,6 @@ Road Repave execution; HI Seas rebuild; fake client build; contact provider (unl
 
 **Purpose:** Docs-only — polish checklists used **immediately after intake** when creating and validating a real client fork (post-copy smoke, customization order, sign-off template). Use [`dry-runs/`](dry-runs/) patterns as reference — **do not** create a fake client fork or fake business in AtlasFront main.
 
-**Do not recommend automatically:** Road Repave, HI Seas rebuild, contact provider, fake client build, gallery implementation, preset runtime, package extraction.
 
 ---
 

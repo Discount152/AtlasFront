@@ -131,7 +131,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No `src/` artifacts
-- **HI Seas/source-artifact search:** Historical docs only
 - **source-boundary search:** No new DnD/auth/DB implementation in `package.json`/`src`
 - **editable-planning search:** Documented in new planning doc + hub updates
 - **source-implementation guardrail search:** No `"use client"`/inputs/`useState` in platform editor paths

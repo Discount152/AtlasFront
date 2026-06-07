@@ -82,7 +82,6 @@ All guardrails held. No source files added. `/platform/editor` and `/platform/sc
 - **git status:** Clean after commit
 - **lint / typecheck / build:** Pass (no source changes)
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
-- **removed-test / HI Seas searches:** No unexpected `src/` artifacts
 - **source-boundary search:** No new DnD/auth/DB in source/package
 - **editor-planning search:** Planning doc + report contain selection/tree boundaries
 - **source-implementation guardrail search:** No new `EditorSelectionState`, layout tree UI, or selection state in `src/platform` / `src/app/platform`

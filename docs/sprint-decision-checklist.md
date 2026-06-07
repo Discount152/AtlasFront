@@ -47,7 +47,6 @@ For **client-related** sprints, before writing the prompt:
 
 1. Identify the workflow **stage** (0–10) in [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 2. Confirm **stop conditions** for that stage are not violated (gate, kickoff, contact outcome 3, launch Red, etc.).
-3. **Do not** target frozen HI Seas or repave **execution** unless the user explicitly authorizes.
 
 See [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) for polish record.
 
@@ -80,7 +79,6 @@ Answer before green-lighting:
 8. **Does this move us toward or away from the roadmap?** (See [`framework-roadmap.md`](framework-roadmap.md), [`project-direction.md`](project-direction.md).)
 9. **Does this sprint run before or after the planned [Road Repave Audit](road-repave-audit-plan.md)?** Config-selected recipe switching, runtime validation helpers, static visual preset files, package extraction, generator/CLI, and CMS/admin work should generally run **after** the repave audit (which follows the **first real client fork**), unless the sprint is docs-only placement or the audit is explicitly skipped with written rationale.
 
-10. **Is this client-specific work explicitly authorized — or are we continuing a frozen feasibility proof?** HI Seas is **frozen** ([`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md)). Default workspace is **AtlasFront main** ([`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md)). If the sprint touches `hi-seas-lures-atlasfront` without reauthorization, **stop**.
 
 11. **Does this sprint bypass the [Road Repave decision gate](road-repave-decision-gate.md)?** Stage D work (config switching, runtime validation, presets, extraction, CLI) should run **after** repave **unless** the gate is reopened or user authorizes override. Sprint 055 decision: **audit keep gated**.
 
@@ -110,7 +108,6 @@ A sprint is **green-lit** if:
 - Adds platform complexity too early (CMS, CLI, monorepo without trigger)
 - Touches many modules without one clear reason
 - Implements production capability without honest limitations in docs
-- Continues **HI Seas** (or other frozen proof) without explicit reauthorization
 - Implements **Stage D** automation without checking [`road-repave-decision-gate.md`](road-repave-decision-gate.md) (currently **keep gated**)
 
 ---

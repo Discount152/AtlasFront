@@ -490,7 +490,6 @@ pnpm build
 
 **Route smoke:** Pass / Partial / Fail / Deferred — list routes checked in §7.
 
-**Guardrails (fork):** Removed-test search — no matches; HI Seas artifacts in `src/` — none.
 
 ---
 
@@ -544,7 +543,6 @@ Confirm for this sprint:
 
 **Do not recommend automatically as next sprint:**
 
-- Road Repave, HI Seas rebuild, fake client build  
 - Contact provider in AtlasFront main (unless Outcome 3 scoped in fork)  
 - Config recipe switcher, generator, package extraction  
 - CMS/admin/ecommerce modules, visual builder  

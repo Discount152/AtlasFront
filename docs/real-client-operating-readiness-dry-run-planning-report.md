@@ -65,7 +65,6 @@ No `CLIENT-*`, `MNT-###`, `CR-###`, or fictional business narratives added to At
 | ----- | ------ |
 | `pnpm lint` / `typecheck` / `build` | Pass (27 routes) |
 | Removed-test search (Grep) | Allowed historical refs only |
-| HI Seas `src/` search (Grep) | No artifacts under `src/` |
 | Source changed | No |
 | **rg substitution** | Workspace Grep — shell `rg` unavailable |
 

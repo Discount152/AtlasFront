@@ -112,7 +112,6 @@ Default Path B — review proposal/scope + approval handoff after intake stack i
 | `pnpm typecheck` | Pass |
 | `pnpm build` | Pass (27 routes) |
 | Removed-test guardrail (Grep) | No disallowed matches (allowed retired mention in registry) |
-| HI Seas `src/` guardrail (Grep) | No matches under `src/` |
 | `rg` substitution | Workspace **Grep** |
 
 ---

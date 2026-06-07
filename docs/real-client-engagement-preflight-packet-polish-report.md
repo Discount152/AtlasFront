@@ -136,7 +136,6 @@ Default Path B: review kickoff + intake stack after preflight is in place — st
 | `pnpm typecheck` | Pass |
 | `pnpm build` | Pass (27 routes) |
 | Removed-test guardrail (Grep) | No disallowed matches |
-| HI Seas `src/` guardrail (Grep) | No matches under `src/` |
 | `rg` substitution | Workspace **Grep** tool |
 
 ---

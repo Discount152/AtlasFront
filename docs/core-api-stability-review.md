@@ -178,7 +178,6 @@ Six components under `src/components/recipes/homepage/` with matching `src/conte
 | `/recipes/*` (six previews) | **Reference/preview-only** | Inspect in main; adopt component in client fork |
 | Framework `/` reference homepage | **Starter/Reference-Specific** | `PlannedModulesSection` rhythm — not a recipe |
 
-**Do not** classify recipes as Stable Core. **Do not** promote HI Seas ecommerce/catalog patterns into Core.
 
 ---
 
@@ -199,7 +198,6 @@ Revisit this document when:
 
 - **Before** any package extraction pilot
 - **After** Core API / matrix sync (Sprint 060 — [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md))
-- **After** additional real client fork evidence (HI Seas partial proof frozen — not launch-complete)
 - **After** changing feature module maturity (new Level 2+ components)
 - **After** adding a contact **provider contract** (Sprint 020) or real delivery
 - **Before** generator/CLI or monorepo evaluation

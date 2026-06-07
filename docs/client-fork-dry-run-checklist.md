@@ -99,7 +99,6 @@ Follow [`client-fork-procedure.md`](client-fork-procedure.md) — manual only. *
 | Branch / working tree state documented | |
 | `CLIENT-SCOPE-APPROVAL` + scope summary findable in fork `docs/` | |
 | No filled client records committed to AtlasFront main | |
-| HI Seas fork **not** used unless reauthorized | |
 
 ---
 
@@ -126,7 +125,6 @@ pnpm dev
 | `git status` — expected changes only in fork | |
 | `pnpm install` / `lint` / `typecheck` / `build` pass | |
 | Route count noted (~**27** on uncustomized copy; varies after route changes) | |
-| HI Seas / removed-test guardrail in `src/` — **no matches** | |
 | No client work committed to AtlasFront main | |
 
 **Stop** if baseline fails — classify as **Blocked** or **Needs follow-up** (§13); do not open implementation handoff until resolved or accepted.
@@ -251,8 +249,6 @@ Per [`gated-work-registry.md`](gated-work-registry.md) — same decisions as app
 
 | Check | OK |
 | ----- | -- |
-| No Queen of Spades / tattoo-test / retired client strings in `src/` | |
-| No HI Seas / `Hsl*` / `/examples/hi-seas-lures` artifacts in `src/` | |
 | Starter business name not presented as final client brand | |
 | Framework “module roadmap” / demo copy flagged temporary if still visible | |
 | Gallery placeholders not mistaken as final client photography | |

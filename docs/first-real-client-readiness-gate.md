@@ -6,7 +6,6 @@ Related: [`authorized-real-client-start-readiness-packet.md`](authorized-real-cl
 
 Sprint 047 — **evidence-based gate**; does not create a client fork or replace the kickoff packet.
 
-**Current status (Sprint 088 review):** Framework workflow is **Ready With Known Limitations** at the docs layer — see [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md). Partial first-client evidence (HI Seas 050–053, **frozen**). **Second** real client uses this gate + operating plan. Road Repave **execution** remains **gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md).
 
 ---
 
@@ -48,7 +47,6 @@ Inspected at Sprint 047 (`4b68d91` baseline). The following **exist and cross-li
 | **Deployment** | [`deployment-runbook.md`](deployment-runbook.md), [`first-deploy-checklist.md`](first-deploy-checklist.md) |
 | **Build health** | `pnpm lint`, `pnpm typecheck`, `pnpm build` pass on main (27 routes incl. `/recipes`, `/api/contact`) |
 
-**Evidence:** HI Seas feasibility fork (050–053) provides **partial** first-client proof — **frozen**, not launch-complete. **Next execution (business-gated):** second real client intake or an explicitly reauthorized client — not HI Seas by default.
 
 ---
 

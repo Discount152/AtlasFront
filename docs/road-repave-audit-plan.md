@@ -85,17 +85,11 @@ Run the Road Repave Audit when **any** of these is true:
 
 **Do not** trigger solely because one dry run passed — dry runs use fictional or scratch scenarios.
 
-### HI Seas feasibility (Sprint 054 note)
-
-HI Seas (Sprints 050–052) provides **partial** fork-workflow evidence — sibling copy, `productBrand`, content baseline, client-owned static `/shop`. It does **not** satisfy a full **launch-ready** client fork on its own.
 
 | Question | Sprint 054 answer |
 | -------- | ----------------- |
-| Does HI Seas **automatically** run repave? | **No** |
-| Does HI Seas **count toward** repave prep? | **Yes** — friction docs in [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) |
 | When to reconsider? | User authorizes audit, second real fork, or Stage D green-light attempt |
 
-See [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md).
 
 ---
 

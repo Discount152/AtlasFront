@@ -10,7 +10,6 @@ Sprint 060 — **not** Road Repave; **not** package extraction; **not** source r
 
 ## Purpose
 
-Verify that Core API and usage docs match the **committed** AtlasFront main tree after six homepage recipes, manual client workflows, and HI Seas feasibility evidence (frozen in sibling fork).
 
 **Inspection baseline:** commit `6b7bb92` (`git show HEAD` for source; `pnpm build` on workspace may differ if local tree is dirty).
 
@@ -18,12 +17,9 @@ Verify that Core API and usage docs match the **committed** AtlasFront main tree
 
 ## Preflight Note (Workspace)
 
-At sprint start, the working tree was **not clean**: uncommitted `src/app/examples/hi-seas-lures/*`, `src/components/examples/`, and `layout.tsx` changes were present locally but **not** on `origin/main`.
 
 | Rule | Action |
 | ---- | ------ |
-| HI Seas ecommerce/shop patterns | **Not** AtlasFront Core — frozen client fork only |
-| `/examples/hi-seas-lures/*` (uncommitted) | **Excluded** from this sync — do not promote to matrix |
 | Doc updates | Reflect **committed** `6b7bb92` surface (27 app routes in prior clean build) |
 
 Resolve local example routes separately (revert, stash, or move to client fork) — outside Sprint 060 scope.
@@ -186,7 +182,6 @@ No change to UI/layout/section Stable Core labels — source matches existing cl
 
 - New § Homepage recipes (recipe-owned)
 - New § Recipe preview routes (reference/preview-only)
-- Review triggers updated (post–Sprint 060; HI Seas partial evidence; repave gated)
 - Version footer Sprint 060
 
 ---
@@ -198,9 +193,6 @@ No change to UI/layout/section Stable Core labels — source matches existing cl
 | `core-api.md` omitted all recipe components and `/recipes` routes | Added § Client homepage recipes |
 | `core-api-stability-review.md` omitted recipes/previews | Added sections |
 | `public-usage-matrix.md` line claimed homepage recipes “future-only” while matrix lists six recipes | Corrected bullet text |
-| `first-real-client-readiness-gate.md` (prior) implied first fork pending | Addressed Sprint 059 — partial HI Seas evidence |
-| Uncommitted `/examples/hi-seas-lures/*` in local workspace | Documented as out-of-scope; **not** added to Core matrix |
-| HI Seas catalog/shop in client fork | Correctly **absent** from AtlasFront Core at HEAD |
 
 No critical mismatch in UI primitive list, feature module set, or contact 501 contract.
 
@@ -217,9 +209,7 @@ No critical mismatch in UI primitive list, feature module set, or contact 501 co
 | Package extraction | Deferred — [`package-extraction-notes.md`](package-extraction-notes.md) |
 | Generator / CLI | Future-only |
 | CMS / admin / auth / ecommerce | Future-only |
-| HI Seas full rebuild | Frozen — client fork only |
 | Road Repave Audit execution | Gated — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) |
-| HI Seas patterns in Core | **Must not** promote — ecommerce/shop belongs in client fork |
 
 ---
 
@@ -233,7 +223,6 @@ No critical mismatch in UI primitive list, feature module set, or contact 501 co
 
 **Alternatives:** Second real client intake (business-gated); Core API docs polish (lower urgency after Sprint 060).
 
-**Do not recommend:** Road Repave execution, HI Seas rebuild, Stage D implementation.
 
 ---
 

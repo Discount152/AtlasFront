@@ -106,7 +106,6 @@ Unchanged — runtime preset switching, static preset token files, config recipe
 
 **Purpose:** Docs-only — tighten [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), fork procedure, delivery workflow index, and launch/preview checklists so the **next real client fork** can start without fake client work. Wire contact launch outcomes and visual hub into intake templates.
 
-**Do not recommend automatically:** Road Repave, HI Seas rebuild, contact provider, gallery lightbox, preset runtime, package extraction, fake client build.
 
 ---
 

@@ -202,7 +202,6 @@ A module or recipe is **client-ready baseline** when it is:
 
 ## 12. Gated / future-only (unchanged)
 
-Do not start without explicit selection: Road Repave execution, HI Seas rebuild, package extraction, generator/CLI, CMS, admin, ecommerce, booking, client portal, visual builder, automated route smoke tooling, contact provider in main, gallery lightbox/filter/upload, fake-client simulation.
 
 ---
 

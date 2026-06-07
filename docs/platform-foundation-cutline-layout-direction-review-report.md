@@ -100,7 +100,6 @@ Confirm:
 - **git status:** Clean after commit
 - **lint / typecheck / build:** Pass (no source diff)
 - **removed-test search:** No artifacts under `src/`
-- **HI Seas search:** No new source artifacts
 - **pivot/source search:** No new DnD/auth/DB in `package.json` or new platform runtime
 - **foundation/cutline search:** Terms present in new decision docs + hub updates
 - **contact/provider search:** `CONTACT_DELIVERY_NOT_CONFIGURED` / 501 unchanged

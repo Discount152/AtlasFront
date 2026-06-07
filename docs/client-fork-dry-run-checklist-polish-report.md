@@ -74,7 +74,6 @@ Sprint 067 polishes **documentation for the next real client**. Historical proof
 
 ## Remaining Future-Only
 
-Automated route smoke; generator/CLI; contact provider (unless Outcome 3); config recipe switcher; runtime validation; package extraction; CMS/ecommerce; gallery pipeline; Road Repave; HI Seas rebuild; fake client build.
 
 ---
 

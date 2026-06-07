@@ -178,7 +178,6 @@ When all sections above pass → proceed to [Pre-Fork Checklist](#pre-fork-check
 | Contact unresolved | Contact gate |
 | Gated work unresolved | Re-scope proposal |
 | Clone/copy unresolved | Style intake |
-| HI Seas without reauthorization | Use new sibling copy |
 | Pricing/legal/SLA outside docs | Business process |
 
 ### Handoff to dry-run (after fork created)
@@ -209,9 +208,7 @@ fork start gate → fork procedure → dry-run sign-off → implementation hando
 
 - [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) outcome is **Not Ready**, or
 - [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) **stop conditions** are unresolved, or
-- You are targeting **frozen HI Seas** (`hi-seas-lures-atlasfront`) without explicit reauthorization.
 
-**Continue** only after [Client Fork Start Gate](#client-fork-start-gate-after-scope-approval) passes. Default: **new** sibling copy — not HI Seas unless authorized.
 
 Complete **in AtlasFront main** before creating a client copy:
 

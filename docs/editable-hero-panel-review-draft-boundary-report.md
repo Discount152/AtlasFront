@@ -128,7 +128,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No `src/` artifacts
-- **HI Seas/source-artifact search:** Historical docs only
 - **source-boundary search:** No DnD/auth/DB/persistence implementation in `package.json`/`src`
 - **editable hero review search:** Scaffold confined to intended editor/editable-panel paths
 - **forbidden expansion search:** No `EditablePageHero`, save/persist/storage APIs in platform source

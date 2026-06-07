@@ -114,7 +114,6 @@ Confirm:
 
 - **lint / typecheck / build:** Pass
 - **Build route:** `○ /platform/schema-demo`
-- **Guardrails:** No new DnD/auth deps; Queen of Spades / HI Seas — no `src/` artifacts
 - **Metadata search:** `BuilderModuleMetadata`, `getBuilderMetadataForSectionType`, `listBuilderModules` in `src/`
 - **Scaffold search:** Schema/registry/renderer unchanged and present
 - **Contact:** `CONTACT_DELIVERY_NOT_CONFIGURED` unchanged

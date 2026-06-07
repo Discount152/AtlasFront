@@ -63,8 +63,6 @@ Automation, provider, CMS/admin/ecommerce, Road Repave execution, fake filled re
 | Check | Result |
 | ----- | ------ |
 | `pnpm lint` / `typecheck` / `build` | Pass (27 routes) |
-| Queen of Spades search | No matches |
-| HI Seas in `src/` | No matches |
 | Source changed | No |
 
 ---

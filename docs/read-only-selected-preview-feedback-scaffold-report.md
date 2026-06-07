@@ -132,7 +132,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No `src/` artifacts
-- **HI Seas/source-artifact search:** Historical docs only
 - **source-boundary search:** No new DnD/auth/DB in `package.json` / `src`
 - **preview-feedback search:** `data-schema-section-id`, `selectedSectionId` on renderer/shell/editor
 - **forbidden-interaction search:** No preview `onClick`/hover/state/DnD in platform paths; static “No save/publish” copy only

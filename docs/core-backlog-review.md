@@ -2,7 +2,6 @@
 
 Formal review of AtlasFront’s **framework backlog** after Phase 2 repeatability milestones — **not** implementation, **not** the [Road Repave Audit](road-repave-audit-plan.md).
 
-Related: [`framework-backlog.md`](framework-backlog.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md), [`start-here.md`](start-here.md), [`road-repave-decision-gate.md`](road-repave-decision-gate.md), [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md).
 
 Sprint 057 — backlog/status review to choose the next safe sprint.
 
@@ -22,14 +21,12 @@ This document answers:
 | --------- | ------ |
 | Six homepage recipes + `/recipes` index | Done |
 | Manual recipe adoption + dry run | Done |
-| HI Seas feasibility proof | Done, **frozen** Sprint 053 |
 | Road Repave decision gate | **Keep gated** — Sprint 055 |
 | Start Here + Documentation Map | Done — Sprint 056 |
 
 **This is not:**
 
 - Road Repave Audit **execution**
-- HI Seas full V1 rebuild
 - Stage D automation (config switching, runtime validation, presets, extraction, CLI)
 - Contact provider implementation in AtlasFront main
 
@@ -43,7 +40,6 @@ This document answers:
 | **Phase** | **Phase 2** — make AtlasFront repeatable for real client delivery |
 | **Recipes** | Six complete; preview at `/recipes`; adopt manually in **client forks** |
 | **Starter `/`** | Framework reference — not the product |
-| **HI Seas** | Frozen feasibility fork in `hi-seas-lures-atlasfront` — **not** active rebuild |
 | **Road Repave** | Plan exists; **execution gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) |
 | **Contact** | 501 stub in main; provider selection docs done; implementation **deferred** until launch need in a fork |
 | **Build health** | `pnpm lint`, `typecheck`, `build` expected to pass on `main` |
@@ -78,11 +74,9 @@ Provider contract, selection criteria, launch decision gate — **no** provider 
 
 ### Evidence / Dry Runs
 
-`docs/dry-runs/` (recipe adoption dry run), `docs/client-kickoffs/` (HI Seas chain 048–053, freeze, lessons). HI Seas = **evidence**, not execution queue.
 
 ### Governance / Roadmap
 
-Module governance, sprint decision checklist, implementation rules, framework roadmap/backlog, phase-2 priorities, road repave plan + **decision gate**, post-HI Seas recenter, **start-here** + **documentation-map** (056).
 
 ---
 
@@ -91,13 +85,10 @@ Module governance, sprint decision checklist, implementation rules, framework ro
 | Candidate | Value | Risk | Recommended timing |
 | --------- | ----- | ---- | ------------------ |
 | **Framework docs pruning pass** | Reduces duplicate/conflicting workflow guidance after 056 map; lowers agent misreads | Low (docs-only) | **Next** — Sprint 058 |
-| **Manual workflow polish** | Tightens recipe/visual/contact checklists from HI Seas friction | Low–medium (scope creep if implementation sneaks in) | After or parallel to pruning |
 | **Core API / doc sync pass** | Aligns usage matrix with any future Core touches | Low | When Core changes; not urgent |
 | **Recipe preview / docs polish** | Clarifies `/recipes` vs client fork adoption | Low | Can fold into pruning |
 | **Asset / visual / contact doc refinement** | Lane 3 + contact gates from feasibility evidence | Low | After pruning or second client |
-| **Second real client intake** | Strongest repave trigger; validates repeatability in production | Medium (scope, HI Seas confusion) | **Business decision** — not default HI Seas |
 
-**Not recommended now:** Road Repave execution, HI Seas rebuild, Stage D automation, contact provider in main without launch need.
 
 ---
 
@@ -105,7 +96,6 @@ Module governance, sprint decision checklist, implementation rules, framework ro
 
 | Item | Gate | Rationale |
 | ---- | ---- | --------- |
-| **Road Repave Audit execution** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Partial HI Seas evidence; doc surface still large; repave is foundation hardening, not urgent |
 | **Config-selected recipe switching** | Repave + repeated fork friction | Stage D — premature without audit + more fork evidence |
 | **Runtime validation helpers** | Repave + validation strategy | Manual gates sufficient until repeated errors |
 | **Static visual preset token files** | Repave + 2+ forks same aesthetic | Stage C2 |
@@ -115,7 +105,6 @@ Module governance, sprint decision checklist, implementation rules, framework ro
 | **Generator / CLI** | Documented manual path pain | After 2–3 forks |
 | **CMS / admin / auth / ecommerce** | Module governance / product direction | Out of Phase 2 Core |
 | **Motion / interactive sections** | Client design need | Not automatic |
-| **HI Seas full rebuild** | [`hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | Explicit reauthorization only |
 
 ---
 
@@ -124,12 +113,9 @@ Module governance, sprint decision checklist, implementation rules, framework ro
 | Finding | Action |
 | ------- | ------ |
 | **Duplicate** “Road Repave Audit execution” rows in backlog **Now** | Consolidated to one row; status **`deferred`** with gate reference |
-| **“First real client fork (not dry run)”** in backlog **Next** still `planned` | HI Seas fork **done** (050); row marked **`done`**; second intake is separate planned item |
-| **Road Repave plan** “Blocked by: First real client fork evidence” | Evidence **partially met** (HI Seas); execution still **gated** per Sprint 055 — wording clarified in backlog |
 | **phase-2-product-priorities** “Recommended Next Sprint” still listed Sprint 049 candidates | Updated to post-057 recommendations |
 | **Backlog footer** “Sprint 048” | Updated to Sprint 057 |
 
-**No critical doc** still presents Road Repave as **active execution** or HI Seas as **active rebuild** — start-here, decision gate, freeze doc, and roadmap state **gated/frozen** correctly. Stale issues were mainly **backlog table duplication** and **Next** section lag.
 
 ---
 
@@ -143,10 +129,8 @@ Module governance, sprint decision checklist, implementation rules, framework ro
 
 1. **056–057** added navigation; pruning **reduces** agent/human confusion before deeper checklist edits.
 2. **Lowest risk** — no Core, routes, or provider work.
-3. **Does not** bypass Road Repave or HI Seas gates.
 4. Manual workflow polish remains a strong **059** candidate if pruning surfaces specific gaps.
 
-**Do not schedule Sprint 058 as:** repave execution, HI Seas rebuild, config-selected recipes, runtime validation, or contact SDK work.
 
 ---
 
@@ -155,9 +139,7 @@ Module governance, sprint decision checklist, implementation rules, framework ro
 | Factor | Conclusion |
 | ------ | ---------- |
 | **Phase 2 goal** | Repeatability is **documented**; next win is **clarity**, not new features |
-| **HI Seas** | Frozen — friction captured in lessons; no rebuild sprint |
 | **Repave** | Sprint 055 **keep gated** — evidence improved but not sufficient to override gate without user auth |
-| **Second client** | High value but **business-gated** and higher misread risk (HI Seas ≠ template) |
 | **Pruning** | Directly addresses large doc surface called out in repave gate evidence — **without** running the audit |
 
 ---

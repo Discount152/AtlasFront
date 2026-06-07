@@ -145,7 +145,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No `src/` artifacts
-- **HI Seas/source-artifact search:** Historical docs only
 - **source-boundary search:** No save/auth/DB/persistence in source/package
 - **persistence planning search:** Planning doc terms documented
 - **forbidden implementation search:** No draft API or storage in platform source

@@ -63,15 +63,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Real client kickoff packet | done | Pre-fork intake + decisions — [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | — | Sprint 046 |
 | Client delivery workflow index | done | Ordered client-delivery doc map — [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | — | Sprint 046 |
 | First real client readiness gate | done | Gate before first real fork — [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | — | Sprint 047 |
-| Road Repave Audit plan | done | Placement + triggers — [`road-repave-audit-plan.md`](road-repave-audit-plan.md); **audit not executed** | Partial HI Seas evidence; execution gated | Sprint 047 |
-| First real client intake (HI Seas Lures) | done | Kickoff recorded — [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | — | Sprint 048 |
-| HI Seas Lures V1 scope plan | done | Full V1 build plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Ecommerce/admin/builder in **client fork only**, phased after fork | Sprint 049 |
-| First **real** client fork (not dry run) | done | HI Seas bootstrap — [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md) | — | Sprint 050 |
-| HI Seas content/config/asset baseline | done | Client copy Sprint 051 — [`client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](client-kickoffs/hi-seas-lures-content-config-asset-baseline.md) | — | Sprint 051 |
-| HI Seas static catalog + /shop | done | Client copy Sprint 052 — [`client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](client-kickoffs/hi-seas-lures-catalog-static-storefront.md) | Frozen Sprint 053 | Sprint 052 |
-| HI Seas feasibility freeze | done | Fork paused as proof — [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | — | Sprint 053 |
-| Post-HI Seas roadmap recenter | done | Lessons + default framework path — [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Repave not executed | Sprint 054 |
-| HI Seas full V1 rebuild (cart/Stripe/builder/admin) | deferred | Historical plan — [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Explicit reauthorization only | Gated |
+| Road Repave Audit plan | done | Placement + triggers — [`road-repave-audit-plan.md`](road-repave-audit-plan.md); **audit not executed** | Execution gated | Sprint 047 |
 | Road Repave Audit decision gate | done | Go/no-go: **keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Audit execution deferred | Sprint 055 |
 | Docs start-here + documentation map | done | Entry points — [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | — | Sprint 056 |
 | Core backlog review | done | Next-work selection — [`core-backlog-review.md`](core-backlog-review.md) | — | Sprint 057 |
@@ -165,10 +157,10 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Site and page draft data model planning | done | Sprint 145 | SiteRecord + PageDraftRecord shapes | [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md) |
 | Auth provider and session strategy planning | done | Sprint 146 | Auth.js direction; session → ownerUserId | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
-| Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
+| Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
 | Road Repave Audit execution | deferred | Foundation hardening — `phase-2-road-repave-audit.md` | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — **keep gated** | Not now |
-| First full real client (new intake) | planned | Launch-ready client when business ready | Not HI Seas by default | Business decision |
+| First full real client (new intake) | planned | Launch-ready client when business ready | Business authorization | Business decision |
 | Contact provider implementation | deferred | Selection + gate documented Sprint 045 | Provider chosen in client fork | First client requires email |
 | Decouple `ContactPageModel` from content `typeof` | done | Explicit feature-owned types | — | Sprint 021 |
 | Header/footer config-coupling decision | done | Prop injection from root layout | — | Sprint 018 |
@@ -221,8 +213,7 @@ After Now items or when a **client launch** forces priority.
 | Optional page model types (gallery/faq page intro) | deferred | Record types already clean | Reuse need | See feature-content-boundary-audit |
 | Optional `satisfies` consistency on content arrays | deferred | `: Type[]` already correct direction | Low priority | Per-module cleanup sprint |
 | Favicon/OG asset baseline in starter | deferred | Guidance docs exist Sprint 037 | Client supplies files | Client fork launch |
-| First **real** client fork (HI Seas feasibility) | done | Fork 050–053; frozen proof — not full launch | — | Sprint 050–053 |
-| Second **real** client fork (new intake) | planned | Validate repeatability in prod | Business decision; not HI Seas default | **Actual client** when ready |
+| Second **real** client fork (new intake) | planned | Validate repeatability in prod | Business decision | **Actual client** when ready |
 | Versioning / changelog basics | planned | Multi-fork maintenance | Release process | 2+ active client forks |
 | Service detail rich body fields | deferred | Optional long copy per service | Type design | Content-heavy client |
 | Team photo fields on `TeamMember` | deferred | No asset pattern yet | Asset conventions | Client headshots supplied |

@@ -92,7 +92,6 @@ AtlasFront Sprint 092 — Real-Client Approval Sign-Off Packet Final Review
 | `pnpm typecheck` | Pass |
 | `pnpm build` | Pass (27 routes) |
 | Removed-test guardrail (Grep) | No disallowed matches |
-| HI Seas `src/` (Grep) | No matches |
 | `rg` substitution | Workspace **Grep** |
 
 ---

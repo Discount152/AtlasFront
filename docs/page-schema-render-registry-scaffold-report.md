@@ -119,8 +119,6 @@ Confirm:
 - **lint:** Pass (`pnpm lint`)
 - **typecheck:** Pass (`pnpm typecheck`)
 - **build:** Pass; route `○ /platform/schema-demo` in build output
-- **removed-test search:** Queen of Spades / tattoo test — docs-only historical references; no `src/` matches
-- **HI Seas/source-artifact search:** No matches under `src/`
 - **pivot/source reality search:** No `dnd-kit` / auth / ORM in `package.json` or new `src/`; DnD mentioned in planning doc only
 - **scaffold-specific search:** `PageSchema`, `SchemaPageRenderer`, `schema-demo`, registry present in `src/`
 - **contact/provider search:** `CONTACT_DELIVERY_NOT_CONFIGURED` unchanged in `src/app/api/contact` and contact feature; no provider SDK in `package.json`

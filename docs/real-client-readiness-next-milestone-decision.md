@@ -128,7 +128,6 @@ Sprint 099 should produce an **Authorized Real-Client Start Readiness Packet** t
 Reference [`gated-work-registry.md`](gated-work-registry.md) — do not auto-start:
 
 - Road Repave execution
-- HI Seas full rebuild / test-client revival
 - Package extraction, generator/CLI
 - CMS / admin / ecommerce / booking / client portal
 - Visual builder, automated route smoke/reporting

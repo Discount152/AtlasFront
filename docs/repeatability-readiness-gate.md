@@ -76,16 +76,8 @@ This includes:
 | Real client kickoff packet exists | Pre-fork intake + stop conditions | **Ready** | [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | Sprint 046 |
 | Client delivery workflow index exists | Ordered client-delivery doc map | **Ready** | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Sprint 046 |
 | First real client readiness gate exists | Pre-fork gate for real projects | **Ready** | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | Sprint 047 — Ready With Known Limitations |
-| First real client intake recorded | HI Seas Lures kickoff | **Ready (intake)** | [`client-kickoffs/hi-seas-lures-kickoff.md`](client-kickoffs/hi-seas-lures-kickoff.md) | Sprint 048 |
-| HI Seas V1 scope reconciliation | Full V1 build plan before fork | **Ready (plan)** | [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) | Sprint 049 |
-| First real client fork bootstrap | HI Seas sibling copy + productBrand at `/` | **Ready (fork)** | [`client-kickoffs/hi-seas-lures-fork-bootstrap.md`](client-kickoffs/hi-seas-lures-fork-bootstrap.md) | Sprint 050 |
-| HI Seas content/config/asset baseline | Client identity + honest V1 copy | **Ready (client baseline)** | [`client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](client-kickoffs/hi-seas-lures-content-config-asset-baseline.md) | Sprint 051 |
-| HI Seas static catalog /shop | Client-owned catalog preview | **Ready (shop preview)** | [`client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](client-kickoffs/hi-seas-lures-catalog-static-storefront.md) | Sprint 052 |
-| HI Seas feasibility freeze | Real fork proof; rebuild paused before creep | **Ready (frozen proof)** | [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) | Sprint 053 |
-| Post-HI Seas lessons + roadmap recenter | Framework default restored; repave gated | **Ready (recenter)** | [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | Sprint 054 |
 | Road Repave Audit decision gate | Formal go/no-go; audit not run | **Ready (gated)** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Sprint 055 — **keep gated** |
 | Documentation start-here + map | Doc navigation for agents/developers | **Ready** | [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | Sprint 056 |
-| Core backlog review | Next-work selection after HI Seas freeze + repave gate | **Ready** | [`core-backlog-review.md`](core-backlog-review.md) | Sprint 057 |
 | Documentation pruning pass | Source-of-truth map; stale workflow language corrected | **Ready** | [`documentation-pruning-report.md`](documentation-pruning-report.md) | Sprint 058 |
 | Manual workflow polish | Stop/continue cues; client stage order | **Ready** | [`manual-workflow-polish-report.md`](manual-workflow-polish-report.md) | Sprint 059 |
 | Core API / public usage matrix sync | Core API + matrix aligned to HEAD source | **Ready** | [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-report.md) | Sprint 060 |

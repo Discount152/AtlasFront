@@ -89,7 +89,6 @@ Sprint 069 improves **how to ask real clients** questions. Fictional dry-runs re
 
 ## Future-Only (Unchanged)
 
-Visual builder, drag-and-drop, preset runtime switching, config recipe switcher, provider implementation in main, CMS/admin/ecommerce, Road Repave, HI Seas rebuild, fake client build, automated asset audits, motion library, etc.
 
 ---
 

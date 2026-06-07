@@ -113,7 +113,6 @@ No historical report was otherwise rewritten. No source code touched.
 Reference [`gated-work-registry.md`](gated-work-registry.md) — do not auto-start:
 
 - Road Repave execution
-- HI Seas full rebuild / test-client revival
 - Package extraction, generator/CLI
 - CMS / admin / ecommerce / booking / client portal
 - Visual builder, automated route smoke/reporting

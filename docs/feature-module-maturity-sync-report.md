@@ -6,13 +6,11 @@ Related: [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md),
 
 Sprint 062 — **not** Road Repave; **not** source refactoring; **not** new modules.
 
-**Inspection baseline:** commit `72d2435` — clean tree; **27 routes**; no `/examples` or HI Seas source in `src/`.
 
 ---
 
 ## Purpose
 
-Confirm that maturity levels, ownership boundaries, and public usage classifications still match HEAD after Sprints 060–061 (Core API sync + HI Seas example cleanup).
 
 ---
 
@@ -25,7 +23,6 @@ Confirm that maturity levels, ownership boundaries, and public usage classificat
 | Routes | `src/app/{services,gallery,faq,testimonials,team,contact}/`, `src/app/api/contact/route.ts` |
 | Cross-check | `src/components/` (no catalog module); `src/lib/` (sitemap uses `getServices()`) |
 
-**HI Seas guard:** `rg` on `src/` — **no** `hi-seas-lures`, `/examples`, `Hsl*`, or `conditional-site-chrome`. Catalog/shop lives only in frozen client fork.
 
 ---
 
@@ -129,7 +126,6 @@ All six modules match documented levels after HEAD inspection. Levels were not u
 | Content in `src/content/` only | **Clean** |
 | Feature components props-driven | **Clean** — `GalleryCard`, `GalleryGrid`, `ContactForm` |
 | Contact provider-neutral | **Clean** — 501 stub; selection/launch gates documented (Sprint 045) |
-| HI Seas catalog/shop in Core/features | **Absent** — correct |
 | No `src/features/catalog` | **Confirmed** |
 
 [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md) summary table remains accurate.
@@ -154,13 +150,11 @@ All six modules match documented levels after HEAD inspection. Levels were not u
 | Item | Status |
 | ---- | ------ |
 | Contact provider implementation | Future — client fork + launch gate |
-| Catalog / ecommerce / cart / Stripe | **Not in AtlasFront** — HI Seas client fork only |
 | Gallery lightbox / filters / upload | Future-only |
 | Feature package extraction (Level 4) | Deferred |
 | Runtime validation helpers | Gated (Stage D) |
 | Config-selected recipe switching | Gated |
 | Road Repave Audit execution | Gated |
-| HI Seas full rebuild | Frozen |
 
 ---
 
