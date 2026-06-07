@@ -96,7 +96,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) | Sprint 139 — first editable hero panel on `/platform/editor` |
 | [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) | Sprint 140 — editable hero draft boundary review (durable) |
 | [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md) | Sprint 140 — draft boundary review evidence |
-| [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) | Sprint 141 — editable page-hero panel on `/platform/editor` |
+| [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) | Sprint 142 — editable text review + persistence cutline (durable) |
+| [`editable-text-panels-review-persistence-cutline-report.md`](editable-text-panels-review-persistence-cutline-report.md) | Sprint 142 — persistence cutline evidence |
 | [`contributor-handoff.md`](contributor-handoff.md) | contributor workspace map, sprint status, guardrails |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
