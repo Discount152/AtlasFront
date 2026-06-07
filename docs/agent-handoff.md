@@ -1,8 +1,7 @@
-# AtlasFront — Agent Handoff (Sprint 134 → 141 Complete)
+# AtlasFront — Agent Handoff (Sprint 134 → 142 Complete)
 
-**Audience:** New Cursor agent continuing platform editor work.  
-**Created:** After Sprint 141 push on `origin/main`.  
-**Rule:** Read **§0–§2** before changing anything. Implement **§12 (Sprint 142)** only when explicitly tasked.
+**Created:** After Sprint 142 push on `origin/main`.  
+**Rule:** Read **§0–§2** before changing anything. Implement **§12 (Sprint 143)** only when explicitly tasked.
 
 ---
 
@@ -12,9 +11,8 @@
 | ---- | ----- |
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
-| **`origin/main` HEAD** | `37698a6` — `feat(platform): scaffold editable page hero panel` |
-| **Working tree** | Clean after Sprint 140 push |
-| **Next sprint** | **142 — Editable Text Panels Review And Persistence Cutline** (planned) |
+| **`origin/main` HEAD** | Sprint 142 commit on `main` — see §13 |
+| **Next sprint** | **143 — Draft Persistence Architecture Planning** (planned) |
 | **Cursor workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
 | **Contact API** | HTTP **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — do not change |
 
@@ -301,14 +299,14 @@ URL ?section=
 
 ---
 
-## §12. Sprint 142 — Next (when tasked)
+## §12. Sprint 143 — Next (when tasked)
 
-**Name:** AtlasFront Sprint 142 — Editable Text Panels Review And Persistence Cutline  
-Docs-first review of hero + page-hero local draft; persistence cutline vs further expansion.
+**Name:** AtlasFront Sprint 143 — Draft Persistence Architecture Planning  
+Docs-only: draft shape, ownership, auth dependency, save boundary, dirty state — no implementation.
 
 ---
 
-## §13. Current `/platform/editor` architecture (post–Sprint 141)
+## §13. Current `/platform/editor` architecture (post–Sprint 141; cutline Sprint 142)
 
 ```txt
 ┌─────────────────────────────────────────────────────────────────┐
@@ -331,14 +329,15 @@ Docs-first review of hero + page-hero local draft; persistence cutline vs furthe
 
 ---
 
-## §13. Git commit chain (Sprint 134 → 140)
+## §14. Git commit chain (Sprint 134 → 142)
 
 Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 141)* | `37698a6` — `feat(platform): scaffold editable page hero panel` |
-| `c547cf5` | `docs(platform): add Sprint 140 full summary` |
+| *(Sprint 142)* | `docs(platform): review editable text panels persistence cutline` |
+| `1c043e9` | `docs(platform): sync agent handoff HEAD after Sprint 141 push` |
+| `37698a6` | `feat(platform): scaffold editable page hero panel` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
 | `44cd22f` | `docs(platform): plan first editable panel architecture` |
 | `07c9e43` | `docs(platform): finalize Sprint 137 report metadata` |
@@ -422,7 +421,8 @@ pnpm lint; pnpm typecheck; pnpm build
 | 139 | planning doc §14 | [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) |
 | 140 | [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) | [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md) |
 | 141 | — | [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) |
-| 142 (next) | — | text panels review + persistence cutline |
+| 142 | [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) | [`editable-text-panels-review-persistence-cutline-report.md`](editable-text-panels-review-persistence-cutline-report.md) |
+| 143 (next) | — | draft persistence architecture planning |
 
 **Architecture context:** [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md), [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md)
 
@@ -439,22 +439,22 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ## §18. Work transfer checklist for new agent
 
-Before starting Sprint 142, confirm:
+Before starting Sprint 143, confirm:
 
 - [ ] Cursor workspace root is `F:\Frameworks\AtlasFront`
-- [ ] `git status` clean; on `main` at Sprint 141 commit or newer
+- [ ] `git status` clean; on `main` at Sprint 142 commit or newer
 - [ ] `pnpm lint && pnpm typecheck && pnpm build` pass
-- [ ] Read [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md)
-- [ ] Hero + page-hero local draft; no persistence
+- [ ] Read [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md)
+- [ ] Hero + page-hero local draft only; persistence planning next
 
 **Paste into new agent first message:**
 
 ```txt
 Continue AtlasFront platform editor work from docs/agent-handoff.md.
-Workspace: F:\Frameworks\AtlasFront. Sprints 134–141 complete.
-Next: Sprint 142 — Editable Text Panels Review And Persistence Cutline.
+Workspace: F:\Frameworks\AtlasFront. Sprints 134–142 complete.
+Next: Sprint 143 — Draft Persistence Architecture Planning.
 ```
 
 ---
 
-*Last updated: Sprint 141 complete on `origin/main`. Next: Sprint 142.*
+*Last updated: Sprint 142 complete on `origin/main`. Next: Sprint 143.*
