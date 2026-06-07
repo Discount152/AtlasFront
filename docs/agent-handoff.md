@@ -61,9 +61,10 @@ Self-service website platform (“Make it Disney”) for non-technical small bus
 | 135 | Builder panel layout order | On `main` |
 | 136 | Read-only selected preview feedback planning | On `main` |
 | 137 | Read-only selected preview feedback scaffold | On `main` |
-| **138 (next)** | First editable panel architecture planning | Planned |
+| 138 | First editable panel architecture planning | On `main` |
+| **139 (next)** | First editable hero panel scaffold | Planned |
 
-Reports: [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md), [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md), [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md)
+Reports: [`first-editable-panel-architecture-planning-report.md`](first-editable-panel-architecture-planning-report.md), [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md)
 
 ## 5. Guardrails
 

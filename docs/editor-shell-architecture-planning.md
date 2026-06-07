@@ -252,9 +252,13 @@ Preview feedback boundaries — [`read-only-selected-preview-feedback-planning.m
 
 Passive preview section marker — [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md).
 
-### Recommended: Sprint 138 — First Editable Panel Architecture Planning
+### Sprint 138 — shipped (planning)
 
-- Docs-only cutline for first real editable panel boundary after read-only selection loop complete
+First editable panel architecture — [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md).
+
+### Recommended: Sprint 139 — First Editable Hero Panel Scaffold
+
+- Isolated client draft + hero text inputs + temporary local preview; no save/persistence
 
 ### Not recommended unless planning blocked
 
@@ -280,10 +284,11 @@ Sprint 134: editor chrome nav cleanup
 Sprint 135: panel layout order alignment
 Sprint 136: preview feedback planning (docs)
 Sprint 137: passive preview outline/label scaffold
-Sprint 138 (next): first editable panel architecture planning
-Future: preview click → editable panels → persistence → DnD → publish
+Sprint 138: first editable panel architecture planning (docs)
+Sprint 139 (next): first editable hero panel scaffold
+Future: page-hero parity → persistence → publish → DnD
 ```
 
 ---
 
-*Last updated: Sprint 137 — passive preview feedback; Sprint 138 = editable panel planning.*
+*Last updated: Sprint 138 — editable panel planning; Sprint 139 = hero scaffold.*

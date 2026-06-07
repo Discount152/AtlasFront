@@ -91,6 +91,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) | Sprint 136 — passive preview feedback boundaries (durable) |
 | [`read-only-selected-preview-feedback-planning-report.md`](read-only-selected-preview-feedback-planning-report.md) | Sprint 136 — preview feedback planning evidence |
 | [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) | Sprint 137 — passive preview section marker on `/platform/editor` |
+| [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md) | Sprint 138 — first editable panel boundaries (durable) |
+| [`first-editable-panel-architecture-planning-report.md`](first-editable-panel-architecture-planning-report.md) | Sprint 138 — editable panel planning evidence |
 | [`agent-handoff.md`](agent-handoff.md) | Agent workspace map, sprint status, guardrails |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
