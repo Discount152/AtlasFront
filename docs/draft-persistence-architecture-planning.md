@@ -381,15 +381,16 @@ Sprint 139–141: local client draft + hero/page-hero editable text
 Sprint 142:     persistence cutline review
 Sprint 143:     draft persistence architecture planning (this doc)
 Sprint 144:     auth + site ownership planning (complete — see auth-site-ownership-architecture-planning.md)
-Sprint 145:     site + page draft data model planning (recommended next)
-Sprint 146+:    page draft save boundary scaffold (future)
+Sprint 145:     site + page draft data model planning (complete — see site-page-draft-data-model-planning.md)
+Sprint 146:     auth provider + session strategy (recommended next)
+Sprint 147+:    page draft save boundary scaffold (future)
 Future:         validation architecture, publish, route generation
 ```
 
 ---
 
-## Recommended next sprint (post–Sprint 144)
+## Recommended next sprint (post–Sprint 145)
 
-**AtlasFront Sprint 145 — Site And Page Draft Data Model Planning**
+**AtlasFront Sprint 146 — Auth Provider And Session Strategy Planning**
 
-Auth and site ownership architecture is defined in [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md). Next: concrete `SiteRecord` / `PageDraftRecord` shapes before save or auth implementation.
+Site and page draft data model is defined in [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md). Next: auth/session strategy before save or database work.
