@@ -56,7 +56,16 @@ Before testing sign-in:
 docker compose up -d
 ```
 
-Ensure `.env` has `AUTH_SECRET`, `DATABASE_URL`, `AUTH_GOOGLE_ID`, and `AUTH_GOOGLE_SECRET`.
+Ensure `.env` has **all four** variables set to real values (not placeholders):
+
+| Variable | Required |
+| -------- | -------- |
+| `AUTH_SECRET` | Yes — `npx auth secret` |
+| `DATABASE_URL` | Yes — Postgres on port 5433 |
+| `AUTH_GOOGLE_ID` | Yes — from Google Cloud Console |
+| `AUTH_GOOGLE_SECRET` | Yes — from Google Cloud Console |
+
+Sprint 156 verified: without `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET`, `/api/auth/signin` renders Google but the OAuth redirect cannot complete. See [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md).
 
 Start the app:
 
