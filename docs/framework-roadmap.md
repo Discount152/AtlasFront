@@ -148,8 +148,6 @@ Sprint 015 audit complete — see [`feature-module-maturity-audit.md`](feature-m
 - Setup + deploy checklists (009)
 - Dry-run validation (008, 010, 044 recipe adoption)
 - **Starter freeze policy** (Sprint 014)
-- **HI Seas feasibility proof** — fork through static `/shop`; **frozen** Sprint 053 — see [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) (Sprint 054 recenter)
-- **First full real client launch** — still gated (HI Seas proved fork workflow, not launch)
 - **Road Repave Audit** — **gated** — Sprint 055: **do not run now** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md), plan [`road-repave-audit-plan.md`](road-repave-audit-plan.md) — execution **not** started
 - **Doc navigation** — Sprint 056 start-here + map; Sprint 057 [`core-backlog-review.md`](core-backlog-review.md) — next recommended: Sprint 058 docs pruning
 - Future generator criteria (document only — **after** repave audit)

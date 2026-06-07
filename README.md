@@ -6,10 +6,9 @@ AtlasFront is evolving into a **self-service website platform** (“Make it Disn
 
 **Preferred entry points** for humans and contributors:
 
-- **[`docs/start-here.md`](docs/start-here.md)** — what AtlasFront is, current status, task routing, gated work
+- **[`docs/start-here.md`](docs/start-here.md)** — what AtlasFront is, current status, task routing
 - **[`docs/documentation-map.md`](docs/documentation-map.md)** — full doc index by category (active vs evidence vs gated)
-
-HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave Audit is **gated** — latest decision: [`docs/road-repave-decision-gate.md`](docs/road-repave-decision-gate.md).
+- **[`docs/atlasfront-strategic-platform-direction.md`](docs/atlasfront-strategic-platform-direction.md)** — self-service platform direction (active product pivot)
 
 ## Current status
 
@@ -107,8 +106,6 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 
 **Sprint 062 — shipped earlier:** Feature module maturity sync — [`docs/feature-module-maturity-sync-report.md`](docs/feature-module-maturity-sync-report.md).
 
-**Sprint 061 — local cleanup (no commit):** Removed uncommitted HI Seas `/examples` artifacts; tree restored to `72d2435`.
-
 **Sprint 060 — shipped earlier:** Core API / usage matrix sync — [`docs/core-api-public-usage-sync-report.md`](docs/core-api-public-usage-sync-report.md).
 
 **Sprint 059 — shipped earlier:** Manual workflow polish — [`docs/manual-workflow-polish-report.md`](docs/manual-workflow-polish-report.md).
@@ -120,20 +117,6 @@ HI Seas Lures is a **frozen** feasibility fork (not active rebuild). Road Repave
 **Sprint 056 — shipped earlier:** Documentation entry points — [`docs/start-here.md`](docs/start-here.md), [`docs/documentation-map.md`](docs/documentation-map.md).
 
 **Sprint 055 — shipped earlier:** Road Repave decision gate — **keep gated** — [`docs/road-repave-decision-gate.md`](docs/road-repave-decision-gate.md).
-
-**Sprint 054 — shipped earlier:** Post-HI Seas recenter — [`docs/post-hi-seas-roadmap-recenter.md`](docs/post-hi-seas-roadmap-recenter.md).
-
-**Sprint 053 — shipped earlier:** HI Seas feasibility freeze — [`docs/client-kickoffs/hi-seas-lures-feasibility-freeze.md`](docs/client-kickoffs/hi-seas-lures-feasibility-freeze.md).
-
-**Sprint 052 (HI Seas client) — shipped earlier:** Static `/shop` preview — [`docs/client-kickoffs/hi-seas-lures-catalog-static-storefront.md`](docs/client-kickoffs/hi-seas-lures-catalog-static-storefront.md).
-
-**Sprint 051 (HI Seas client) — shipped earlier:** Content/config/asset baseline — [`docs/client-kickoffs/hi-seas-lures-content-config-asset-baseline.md`](docs/client-kickoffs/hi-seas-lures-content-config-asset-baseline.md).
-
-**Sprint 050 — shipped earlier:** HI Seas fork bootstrap — [`docs/client-kickoffs/hi-seas-lures-fork-bootstrap.md`](docs/client-kickoffs/hi-seas-lures-fork-bootstrap.md). **`productBrand` at `/` in client copy only** — AtlasFront main `/` unchanged.
-
-**Sprint 049 — shipped earlier:** HI Seas V1 scope plan — [`docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md`](docs/client-kickoffs/hi-seas-lures-v1-scope-plan.md).
-
-**Sprint 048 — shipped earlier:** First real client intake — [`docs/client-kickoffs/hi-seas-lures-kickoff.md`](docs/client-kickoffs/hi-seas-lures-kickoff.md).
 
 **Sprint 047 — shipped earlier:** First real client readiness gate + Road Repave Audit placement — [`docs/first-real-client-readiness-gate.md`](docs/first-real-client-readiness-gate.md), [`docs/road-repave-audit-plan.md`](docs/road-repave-audit-plan.md). **Outcome:** Ready with known limitations; repave audit is a **future** milestone (not active).
 

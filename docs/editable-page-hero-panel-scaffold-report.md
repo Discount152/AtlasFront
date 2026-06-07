@@ -150,7 +150,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No `src/` artifacts
-- **HI Seas/source-artifact search:** Historical docs only
 - **source-boundary search:** No DnD/auth/DB/persistence in source/package
 - **editable page-hero search:** `EditablePageHeroSectionPanel` in workspace/editable-panel paths
 - **forbidden expansion search:** No marketing-cta/FAQ/testimonials editing or persistence APIs

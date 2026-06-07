@@ -124,7 +124,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No `src/` artifacts
-- **HI Seas/source-artifact search:** Historical docs only
 - **source-boundary search:** No DnD/auth/DB/persistence in source/package
 - **editable text panel review search:** Hero/page-hero scaffolds confined to intended paths
 - **forbidden implementation search:** No marketing-cta/FAQ editing or persistence APIs

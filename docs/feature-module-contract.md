@@ -4,7 +4,6 @@ Defines how **feature modules** are shaped, what they own, and how routes and Co
 
 Related: [`feature-module-maturity-sync-report.md`](feature-module-maturity-sync-report.md), [`framework-roadmap.md`](framework-roadmap.md), [`core-api.md`](core-api.md), [`core-boundary.md`](core-boundary.md), [`content-architecture.md`](content-architecture.md), [`architecture.md`](architecture.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`feature-content-boundary-audit.md`](feature-content-boundary-audit.md), [`module-maturity-checklist.md`](module-maturity-checklist.md), [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md).
 
-**AtlasFront main:** six feature modules only (`services`, `gallery`, `faq`, `testimonials`, `team`, `contact`) — **no** catalog/ecommerce module; HI Seas catalog stays in client fork.
 
 ---
 

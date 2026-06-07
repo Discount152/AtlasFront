@@ -61,7 +61,6 @@ Related: [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-u
 | ----- | ------ |
 | `pnpm lint` / `typecheck` / `build` | Pass (27 routes) |
 | Removed-test guardrail | No matches |
-| HI Seas `src/` artifact guardrail | No artifacts under `src/` |
 | Source changed | No |
 
 ---

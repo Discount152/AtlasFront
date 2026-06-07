@@ -25,7 +25,6 @@ This sprint **shortened duplicates**, **linked to source-of-truth docs**, and **
 | Topic | Source of truth | Supporting docs | Notes |
 | ----- | --------------- | --------------- | ----- |
 | **Project direction** | [`project-direction.md`](project-direction.md) | [`framework-roadmap.md`](framework-roadmap.md), [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Strategy, not sprint queue |
-| **Roadmap** | [`framework-roadmap.md`](framework-roadmap.md) | [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) | Phases/tracks; recenter is HI Seas context |
 | **Current backlog** | [`framework-backlog.md`](framework-backlog.md) | [`core-backlog-review.md`](core-backlog-review.md) | Review doc = latest recommendation snapshot |
 | **Start / navigation** | [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md) | [`../README.md`](../README.md) | First read for humans/contributors |
 | **Sprint governance** | [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`implementation-rules.md`](implementation-rules.md) | This report, [`core-backlog-review.md`](core-backlog-review.md) | Checklist before every sprint |
@@ -36,7 +35,6 @@ This sprint **shortened duplicates**, **linked to source-of-truth docs**, and **
 | **Assets** | [`asset-starter-pack.md`](asset-starter-pack.md), [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | [`assets-and-media.md`](assets-and-media.md) | Starter pack = checklist; assets-and-media = conventions |
 | **Contact** | [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) | Client workflow Stage 6 | Main stays 501 until fork launch need |
 | **Road Repave** | [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Recenter doc (historical 054 evaluation) | **Execution gated** — Sprint 055 |
-| **HI Seas feasibility evidence** | [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md), [`client-kickoffs/hi-seas-lures-feasibility-lessons.md`](client-kickoffs/hi-seas-lures-feasibility-lessons.md) | [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md), other `client-kickoffs/*` | **Frozen** — not active rebuild |
 
 ---
 
@@ -46,7 +44,6 @@ This sprint **shortened duplicates**, **linked to source-of-truth docs**, and **
 | --- | ----------- |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | Current-status note; repave line clarified (**gated**, not automatic) |
 | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | Source-of-truth note; validation step shortened → links to contract/validation docs |
-| [`post-hi-seas-roadmap-recenter.md`](post-hi-seas-roadmap-recenter.md) | Current-status banner; stale “Recommended Next Direction” replaced with links |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Lane 1 stale “first fork next” replaced; Sprint 059 recommendation |
 | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) | Keep-gated banner reinforced; next-direction section points to live entry docs |
 | [`repeatability-readiness-gate.md`](repeatability-readiness-gate.md) | Pointer to start-here/backlog review for current sprint selection |
@@ -62,15 +59,12 @@ This sprint **shortened duplicates**, **linked to source-of-truth docs**, and **
 
 ### Terms searched
 
-`next sprint`, `automatic next`, `recommended next`, `active rebuild`, `full rebuild`, `Road Repave now`, `run repave`, `Stage D next`, `config-selected next`, `HI Seas next`, `contact provider implementation next`
 
 ### Findings
 
 | Location | Issue | Action |
 | -------- | ----- | ------ |
-| `phase-2-product-priorities.md` Lane 1 | Still said “Next: First real client fork” / “Then: Road Repave” as if fork pending | **Corrected** — HI Seas fork done; repave gated |
 | `client-delivery-workflow-index.md` Stage 0 | “Schedule repave after first fork” without gate | **Corrected** — gated language |
-| `post-hi-seas-roadmap-recenter.md` | Sprint 054–056 era “Recommended Next Direction” | **Replaced** with links to live docs |
 | `road-repave-decision-gate.md` | Sprint 055 “Recommended Next Direction” listed consolidation as #1 | **Updated** — points to backlog review + pruning complete |
 | `core-backlog-review.md` | References pre-058 stale items | **Left** — records Sprint 057 findings (historical) |
 | `client-kickoffs/*` | “Recommended next action”, V1 rebuild tables | **Left** — evidence/history |
@@ -78,7 +72,6 @@ This sprint **shortened duplicates**, **linked to source-of-truth docs**, and **
 
 ### Corrections made
 
-Active workflow docs updated where stale language could imply HI Seas rebuild, automatic repave, or pending first fork.
 
 ### Items intentionally left (historical)
 
@@ -94,7 +87,6 @@ Active workflow docs updated where stale language could imply HI Seas rebuild, a
 | Area | Why |
 | ---- | --- |
 | `docs/dry-runs/` | Records validated manual adoption and fork proof |
-| `docs/client-kickoffs/` | HI Seas evidence chain; superseded plans kept for audit trail |
 | `docs/recipe-content-contract-audit.md` | Authoritative per-recipe shapes — no shortening |
 | `docs/recipe-validation-strategy.md` | Authoritative validation gates |
 | `docs/real-client-kickoff-packet.md` | Full intake detail — workflow index links here |
@@ -110,7 +102,6 @@ Active workflow docs updated where stale language could imply HI Seas rebuild, a
 | **Evidence docs contain old recommendations** | Treat as history; check **Current status** notes in recenter/gate docs |
 | **New docs without map updates** | Maintenance rule in [`documentation-map.md`](documentation-map.md) |
 | **Stage D before repave** | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) + [`start-here.md`](start-here.md) gated table |
-| **HI Seas mistaken as default target** | Freeze doc + start-here task routing |
 
 ---
 
@@ -118,13 +109,11 @@ Active workflow docs updated where stale language could imply HI Seas rebuild, a
 
 ### AtlasFront Sprint 059 — Manual Workflow Polish
 
-**Type:** Docs-only — tighten recipe/visual/contact checklists from HI Seas friction and dry-run learnings; **link** rather than duplicate source-of-truth docs.
 
 **Why (over Core API sync pass):**
 
 - Pruning exposed repeated checklist overlap in adoption vs validation docs — polish closes that gap
 - Core API matrix is stable; sync pass is lower urgency until Core changes
-- Still no repave, HI Seas rebuild, Stage D, or provider SDK work
 
 **Alternative Sprint 059:** Core API / public usage matrix sync — if Core edits land before manual polish.
 

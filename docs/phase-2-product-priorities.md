@@ -87,7 +87,6 @@ Phase 2 is **not complete** when this doc ships—it defines the **priority lane
 
 **Also in place:** fork procedure, local preview, launch readiness, intake packet, recipe adoption dry run.
 
-**Done (evidence):** HI Seas feasibility fork (048–053, frozen) — partial first-client proof; not launch-complete.
 
 **Next (not automatic):** Pick via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) and [`framework-backlog.md`](framework-backlog.md). See [`core-backlog-review.md`](core-backlog-review.md) and [`documentation-pruning-report.md`](documentation-pruning-report.md) for source-of-truth map.
 
@@ -282,12 +281,9 @@ Select via [`sprint-decision-checklist.md`](sprint-decision-checklist.md) — **
 | **Testimonials and FAQ UI hardening** | 4 | **Done (Sprint 106)** — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md) |
 | **Module and recipe hardening review** | 4 | **Done (Sprint 107)** — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) |
 | **Core docs final alignment** | 6 | Alternative docs-only pass |
-| **Second real client intake** | 1 / 6 | Business execution — not HI Seas default |
 | **Road Repave Audit execution** | deferred | **Keep gated** — [`road-repave-decision-gate.md`](road-repave-decision-gate.md) Sprint 055 |
-| **HI Seas full V1 rebuild** | deferred | Frozen — explicit reauthorization only |
 | **Contact provider implementation** | 2 | Deferred until launch need in client fork |
 
-**Completed:** Sprint 062 — feature module maturity sync. Sprint 060 — Core API / public usage matrix sync. Sprint 059 — manual workflow polish. Sprint 058 — documentation pruning. Sprint 057 — core backlog review. Sprint 056 — start-here + documentation map. Sprint 055 — Road Repave decision gate (keep gated). Sprint 054 — post-HI Seas recenter. Sprint 053 — HI Seas freeze. Sprint 052 (HI Seas) — static catalog + `/shop`. Sprint 051 (HI Seas) — content/config/asset baseline. Sprint 050 — HI Seas fork bootstrap. Sprint 049 — HI Seas V1 scope reconciliation. Sprint 048 — HI Seas Lures real client intake. Sprint 047 — readiness gate + repave placement. Sprint 042 — recipe content contract audit + validation strategy. Sprint 041 — homepage recipe adoption guide. Sprint 040 — personal brand homepage recipe (`personalBrand`) — completes six-recipe homepage family. Sprint 039 — landing page homepage recipe (`landingPage`). Sprint 038 — product brand homepage recipe (`productBrand`). Sprint 037 — asset starter pack + favicon/OG guidance. Sprint 036 — local business homepage recipe. Sprint 035 — studio portfolio homepage recipe.
 
 ---
 

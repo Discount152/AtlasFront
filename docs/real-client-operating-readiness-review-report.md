@@ -28,7 +28,6 @@ Ready with minor follow-up
 
 **Why:** Full pre-launch and post-launch chain has canonical docs, consistent private-record rules, honest contact/gated boundaries, and Phase 3 maintenance lanes A–F at docs layer. **Minor follow-up:** refresh meta/version lines on [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) (still labeled Sprint 059). **Not a workflow blocker.**
 
-**Not ready for:** real client **execution** — requires business authorization + real fork; HI Seas is not a substitute for a second authorized client.
 
 ---
 
@@ -92,7 +91,6 @@ Ready with minor follow-up
 | ----- | ------ |
 | `pnpm lint` / `typecheck` / `build` | Pass (27 routes) |
 | Removed-test search (Grep) | Allowed historical refs only |
-| HI Seas `src/` search (Grep) | No artifacts under `src/` |
 | Source changed | No |
 | **rg substitution** | Workspace Grep |
 

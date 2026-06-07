@@ -117,7 +117,6 @@ Sprint 063 polished contact launch boundaries. Sprint 064 makes gallery **option
 
 **Alternatives:** Core docs final alignment; second real client intake (business-gated).
 
-**Do not recommend:** Gallery lightbox/upload implementation in main without client need; Road Repave execution; HI Seas rebuild.
 
 ---
 

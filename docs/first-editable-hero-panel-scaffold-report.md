@@ -150,7 +150,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No `src/` artifacts
-- **HI Seas/source-artifact search:** Historical docs only
 - **source-boundary search:** No DnD/auth/DB implementation in `package.json` / `src`; planning mentions only
 - **editable hero search:** `EditorDraftWorkspace`, `EditableHeroSectionPanel`, `structuredClone`, hero props, `useState`, inputs in isolated editor/editable-panel paths
 - **forbidden persistence/save search:** No `localStorage`/`use server`/draft APIs; explanatory “not saved” copy only in editable scaffold

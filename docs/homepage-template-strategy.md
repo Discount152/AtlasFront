@@ -91,7 +91,6 @@ Variants reuse existing sections and feature modules where possible; they differ
 | ------- | -------- | --------------- | ----- |
 | **frameworkReference** | AtlasFront itself | Product hero, principles, module roadmap, services preview, next steps | **Current upstream homepage** |
 | **serviceBusiness** | Local service companies | Service-focused hero, trust/value cards, services preview, process, testimonials, contact CTA | **Implemented Sprint 029** — service-led rhythm |
-| **studioPortfolio** | Tattoo shops, artists, salons, photographers | Visual hero, featured work, specialties, studio intro, process, testimonials, contact CTA | **Implemented Sprint 035** — portfolio-led rhythm |
 | **localBusiness** | Small local shops | Location-forward hero, hours/contact, offerings, trust points, visit process, reviews, location CTA | **Implemented Sprint 036** — location/contact-forward rhythm |
 | **productBrand** | Small product/catalog brands | Product hero, featured products, categories, brand story, benefits, proof, inquiry CTA | **Implemented Sprint 038** — product/category/brand-story rhythm; **not ecommerce** |
 | **landingPage** | Single-offer sites | Conversion hero, problem/solution, benefits, proof, FAQ preview, strong CTA | **Implemented Sprint 039** — single-offer conversion rhythm; **not marketing automation** |

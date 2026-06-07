@@ -254,7 +254,6 @@ Located in `src/components/recipes/homepage/`. Paired content in `src/content/pa
 
 See [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md).
 
-**HI Seas catalog/shop/ecommerce patterns are not Core** — they belong in the frozen client fork only.
 
 ---
 

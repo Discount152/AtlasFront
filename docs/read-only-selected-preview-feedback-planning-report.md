@@ -137,7 +137,6 @@ Confirm:
 - **build:** Pass
 - **build route output:** `ƒ /platform/editor`, `ƒ /platform/schema-demo`
 - **removed-test search:** No matches under `src/` (historical docs only if any)
-- **HI Seas/source-artifact search:** No unexpected `src/` artifacts
 - **source-boundary search:** Planning mentions only; no new DnD/auth/DB in `package.json` / `src`
 - **preview-feedback planning search:** Documented in new planning doc + hub updates
 - **source-implementation guardrail search:** `selectedSectionId` in editor/tree/panels only (pre-existing Sprint 132); no preview outline/`data-selected-section` in rendering

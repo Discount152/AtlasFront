@@ -179,7 +179,6 @@ export default function HomePage() {
 
 ### Purpose
 
-A client-facing homepage rhythm for **visual/portfolio-led studios**: artists, salons, photographers, tattoo shops, design studios, and similar creative service businesses.
 
 Generic starter copy — **not** tied to one client brand. Leads with work and studio identity rather than a service-catalog rhythm.
 

@@ -15,7 +15,6 @@ Sprint 058 established source-of-truth ownership. Sprint 059 makes **manual** cl
 - Clear **stop / continue** cues
 - Correct **stage order** (gate → kickoff → fork → recipe → assets/visual → contact → preview → launch → deploy)
 - No new large workflow doc
-- HI Seas and Road Repave status remain explicit
 
 ---
 
@@ -33,7 +32,6 @@ Sprint 058 established source-of-truth ownership. Sprint 059 makes **manual** cl
 | Local preview | [`local-preview-checklist.md`](local-preview-checklist.md) |
 | Launch readiness | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) |
 | Road Repave gate | [`road-repave-decision-gate.md`](road-repave-decision-gate.md) |
-| Frozen client proof | [`client-kickoffs/hi-seas-lures-feasibility-freeze.md`](client-kickoffs/hi-seas-lures-feasibility-freeze.md) |
 
 ---
 
@@ -43,8 +41,6 @@ Sprint 058 established source-of-truth ownership. Sprint 059 makes **manual** cl
 | --- | ----------- | ------ |
 | [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) | step order clarified; stop/continue cues; quick path corrected | Repave not automatic in chain |
 | [`client-fork-procedure.md`](client-fork-procedure.md) | stop condition added | No fork without gate + kickoff |
-| [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) | stop/continue; HI Seas status note | Frozen proof not default target |
-| [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) | current-status note; stale repave wording corrected | HI Seas partial evidence; repave gated |
 | [`local-preview-checklist.md`](local-preview-checklist.md) | stop condition; order cue | Must run in client copy |
 | [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) | contact outcome clarity | Provider not always required |
 | [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md) | stop/continue on manual adoption | No config switching |
@@ -73,28 +69,23 @@ Sprint 058 established source-of-truth ownership. Sprint 059 makes **manual** cl
 
 ---
 
-## HI Seas Freeze Review
 
 ### Terms checked
 
-`HI Seas next`, `HI Seas rebuild`, `continue HI Seas`, `client rebuild`, `full rebuild`
 
 ### Findings
 
 | Location | Finding |
 | -------- | ------- |
 | `real-client-kickoff-packet.md` footer | Said fork “deferred” — outdated vs freeze |
-| `client-delivery-workflow-index.md` | HI Seas cited as scope example only — OK with frozen note |
 | `start-here.md` | Already frozen — no change needed |
 | `client-kickoffs/*` | Historical “recommended next” — evidence |
 
 ### Corrections made
 
-Kickoff packet footer: HI Seas **frozen**; not default next client.
 
 ### Intentionally left (historical)
 
-All `docs/client-kickoffs/*` chain docs; `hi-seas-lures-v1-scope-plan.md`.
 
 ---
 
@@ -117,7 +108,6 @@ Both updated to **gated** language + link to [`road-repave-decision-gate.md`](ro
 
 ### Intentionally left (historical)
 
-`road-repave-audit-plan.md` (plan only); `post-hi-seas-roadmap-recenter.md` Sprint 054 evaluation; kickoff freeze line “do not run repave in 053”.
 
 ---
 
@@ -142,7 +132,6 @@ Both updated to **gated** language + link to [`road-repave-decision-gate.md`](ro
 **Why (over second client intake):**
 
 - Workflows are clearer; API/matrix drift is the next low-risk maintenance win
-- No repave, HI Seas rebuild, Stage D, or provider implementation
 - Second client remains **business-gated**
 
 **Alternative Sprint 060:** Second real client intake when a business is ready.

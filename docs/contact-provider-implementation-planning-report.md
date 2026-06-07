@@ -109,8 +109,6 @@ Confirm:
 - **lint:** Pass
 - **typecheck:** Pass
 - **build:** Pass
-- **removed-test search:** No matches for queen of spades / tattoo test / ATLASFRONT_QUEEN_OF_SPADES patterns in repo search
-- **HI Seas/source-artifact search:** No `hi-seas-lures` / `conditional-site-chrome` / `Hsl` artifacts under `src/`; historical doc references only where intentional
 - **contact/provider-specific search:** Provider names in **docs only**; `CONTACT_DELIVERY_NOT_CONFIGURED` and 501 in `src/app/api/contact/route.ts` and contact feature libs; **no** provider packages in `package.json`
 
 ## 8. Commit

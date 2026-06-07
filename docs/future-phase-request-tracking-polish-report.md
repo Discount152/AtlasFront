@@ -91,7 +91,6 @@ Lane E — merge policy, conflict reporting, when client forks pull AtlasFront m
 
 **Alternative:** Lane F — Framework candidate capture polish — only if Sprint 085 findings justify backlog hygiene first.
 
-**Not default:** Road Repave execution, real client dry-run, HI Seas, provider/CMS/admin/ecommerce implementation, automation, generator/CLI, package extraction.
 
 ---
 

@@ -10,7 +10,6 @@ Related: [`start-here.md`](start-here.md), [`documentation-map.md`](documentatio
 
 **In scope:** read-only audit of the client workflow documentation surface, plus targeted navigation repairs to entry/catalog/ordered-path docs and status sync in meta-docs.
 
-**Non-goals (unchanged from sprint brief):** no source/Core changes, no fake client artifacts, no real implementation/deployment/maintenance work, no pricing/legal/SLA language, no automation, no un-gating of future work, no HI Seas / Road Repave execution.
 
 ---
 
@@ -88,7 +87,6 @@ All client-fork record names are used consistently wherever referenced (verified
 
 - **No-clone rule** ("same framework quality system, different client visual identity") — present and consistent in style-intake and recipe docs; unchanged.
 - **Contact outcomes** (1 stub/honest-limitation, 2 alternate path, 3 provider required) — consistent; AtlasFront main stays a 501 stub.
-- **Future-gated list** — Road Repave execution, config-selected recipe switching, runtime validation, static preset files, provider implementation, package extraction, generator/CLI, CMS/admin/auth/ecommerce, motion sections, HI Seas full rebuild all **remain gated**; nothing was recommended or un-gated.
 - **Backoffice/admin/CMS/ecommerce** requests remain future-phase/governed.
 - **Verification expectation** (`pnpm lint` / `typecheck` / `build` + manual route smoke) referenced consistently for client code work.
 - **Source vs docs reality** — docs describe client-fork records and manual processes; no doc implies non-existent AtlasFront main source behavior.

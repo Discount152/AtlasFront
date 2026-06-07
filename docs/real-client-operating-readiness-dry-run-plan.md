@@ -66,7 +66,6 @@ Before starting an **authorized** real-client workflow:
 | 9 | Sprint reporting and change/maintenance routing understood |
 | 10 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) allows (**Ready** or **Ready With Known Limitations**) |
 
-**HI Seas** remains **frozen** unless explicitly reauthorized — not the default new client.
 
 ---
 

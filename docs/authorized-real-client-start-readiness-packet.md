@@ -74,7 +74,6 @@ Plain language only — not a contract. If **No** or **Unclear** → **Pause —
 | Contact person / requester known | |
 | Not a fake/test workflow simulation | |
 | Not creating a project only to exercise docs | |
-| Not defaulting to frozen HI Seas without reauthorization | |
 
 If engagement is only to test workflow → **Stop — fake/test simulation request**.
 

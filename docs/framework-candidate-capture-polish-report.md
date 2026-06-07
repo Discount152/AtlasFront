@@ -61,7 +61,6 @@ Related: [`framework-candidate-capture-workflow.md`](framework-candidate-capture
 | ----- | ------ |
 | `pnpm lint` / `typecheck` / `build` | Pass (27 routes) |
 | Removed-test search (Grep) | No matches — allowed gated-work historical refs only |
-| HI Seas `src/` search (Grep) | No artifacts under `src/` |
 | Source changed | No |
 | **rg substitution** | Shell `rg` unavailable — used workspace Grep |
 

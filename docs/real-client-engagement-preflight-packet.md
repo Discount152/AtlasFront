@@ -198,7 +198,6 @@ Carried through intake → proposal → implementation → launch → framework 
 | **Pause — gated-work discovery needed** | CMS, ecommerce, provider, repave, etc. | Discovery / decision gate — do not fork as routine build |
 | **Pause — contact outcome clarification needed** | Form delivery expectation unclear | [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) |
 | **Reject / not a fit** | Outside scope, no authorization, or main-repo client work | Stop — no intake |
-| **Route to separate discovery** | Large or ambiguous scope (e.g. V1 reconciliation) | Private discovery doc; example pattern: [`client-kickoffs/hi-seas-lures-v1-scope-plan.md`](client-kickoffs/hi-seas-lures-v1-scope-plan.md) (historical) |
 
 ---
 

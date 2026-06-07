@@ -13,7 +13,6 @@ Related: [`client-workflow-end-to-end-navigation-audit-report.md`](client-workfl
 | Source terminology | Read-only: `package.json`, `src/app/`, `src/config/`, `src/content/`, `src/components/recipes/`, `src/features/`, contact API route |
 | Workflow docs | Review set from Sprint 079 brief (066–078 chain + launch/deploy/supporting docs) |
 | Navigation / status | `README.md`, `start-here.md`, `documentation-map.md`, `client-delivery-workflow-index.md`, meta status docs |
-| Guardrails | `rg` searches (Queen of Spades, HI Seas source artifacts, phase/sprint/status, record ladder, future-gated terms) |
 | Build health | `pnpm lint`, `pnpm typecheck`, `pnpm build` on clean `main` |
 
 No source edits. No fake client artifacts. No Road Repave execution.
@@ -194,7 +193,6 @@ Wording: *Same framework quality system. Different client visual identity.*
 
 Confirmed **still gated** in `start-here.md`, `road-repave-decision-gate.md`, sprint briefs, and backlog—none auto-recommended:
 
-Road Repave execution, HI Seas rebuild, fake client/launch/handoff/maintenance artifacts, contact provider in main, config-selected recipe switching, runtime validation helpers, static visual preset files, package extraction, generator/CLI, CMS/admin/ecommerce, booking/client portal, gallery lightbox/filter/upload, automation (QA/blocker/launch/deploy/maintenance/update), visual builder / drag-and-drop, pricing/legal/invoice/SLA automation, motion library.
 
 **Phase 2 closure does not open these gates.**
 
@@ -208,7 +206,6 @@ Reviewed `road-repave-audit-plan.md` and `road-repave-decision-gate.md`. Sprint 
 
 | Trigger | Status |
 | ------- | ------ |
-| Full real client launch complete | **No** (HI Seas frozen pre-launch) |
 | Second real client fork friction | **No** |
 | Severe doc contradictions | **No** (078 navigation audit clean) |
 | Stage D / extraction / CLI imminent | **No** |
@@ -249,7 +246,6 @@ Phase 3 does **not** require reopening Phase 2 workflow docs unless real client 
 | Caveat | Severity |
 | ------ | -------- |
 | Phase 2 is **docs-complete** but not proven by a **full real client launch** using 071–077 fork records | Expected; operational validation is Phase 3 / real-client work |
-| Only one real client-style fork chain (HI Seas, frozen pre-launch) | Repave and automation triggers still weak |
 | Contact provider delivery future-only | Documented limitation |
 | Gallery Level 2 (no lightbox/CMS/upload) | Documented limitation |
 | CMS/admin/ecommerce/booking/client portal future-only | Governed |
@@ -273,7 +269,6 @@ Phase 3 does **not** require reopening Phase 2 workflow docs unless real client 
 4. Future-gated work remains gated; Road Repave correctly stays deferred.
 5. Remaining gaps are **operational proof** and **Phase 3 scope**, not missing Phase 2 workflow documentation.
 
-Closing Phase 2 does **not** mean: ready to skip client decisions, implement providers, run repave, or treat HI Seas as active rebuild.
 
 ---
 
@@ -299,9 +294,6 @@ Open Phase 3 by planning the maintenance/update operating system after Phase 2 r
 | `pnpm lint` | Pass |
 | `pnpm typecheck` | Pass |
 | `pnpm build` | Pass (27 routes) |
-| Queen of Spades search | No matches |
-| HI Seas source-artifact search (`src/`) | No matches |
-| HI Seas in `docs/` | Allowed historical/evidence references only (`client-kickoffs/*`, backlog, gates) |
 
 ---
 
