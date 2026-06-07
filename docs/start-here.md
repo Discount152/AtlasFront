@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–148 on `main`:** editable hero/page-hero local draft; persistence through database/storage strategy planning ([`database-storage-strategy-planning-report.md`](database-storage-strategy-planning-report.md)). **Next:** Sprint 149 — database schema architecture planning. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–149 on `main`:** editable hero/page-hero local draft; persistence through database schema architecture planning ([`database-schema-architecture-planning-report.md`](database-schema-architecture-planning-report.md)). **Next:** Sprint 150 — Prisma schema scaffold. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — no save, auth, or database yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
@@ -48,6 +48,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 - [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) — auth/session planning chain
 - [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) — save API contract (Sprint 147)
 - [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) — PostgreSQL + Prisma direction (Sprint 148)
+- [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) — Prisma models + relations (Sprint 149)
 - [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) — draft save model
 - Dev URLs: `/platform/editor`, `/platform/schema-demo`
 
@@ -169,4 +170,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–148 on `main` — PostgreSQL + Prisma storage direction planned. Next: Sprint 149 schema architecture. No save yet.*
+*Sprint 134–149 on `main` — Prisma schema architecture planned. Next: Sprint 150 Prisma scaffold. No save yet.*

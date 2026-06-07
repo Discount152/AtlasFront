@@ -21,7 +21,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Save UI location?** | Top bar on authenticated editor only — **not** `/platform/editor` |
 | **Sprint 147 implements?** | **No** — planning only |
 | **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
-| **Recommended Sprint 149** | **Database Schema Architecture Planning** |
+| **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
+| **Recommended Sprint 150** | **Prisma Schema Scaffold** |
 
 ---
 
@@ -312,13 +313,14 @@ Shared: `EditorDraftWorkspace`, `SchemaPageRenderer`, editable panels, selection
 
 ```txt
 1. Database And Storage Strategy (Sprint 148 — complete)
-2. Database Schema Architecture Planning (Sprint 149 recommended)
-3. SiteRecord / PageDraftRecord persistence layer
-4. Auth Foundation Scaffold (Auth.js + UserRecord)
-5. Persisted editor route (/app/sites/[siteId]/editor)
-6. Schema validation helpers (minimal)
-7. Save Route Handler implementation
-8. Save UI in authenticated top bar
+2. Database Schema Architecture Planning (Sprint 149 — complete)
+3. Prisma Schema Scaffold (Sprint 150 recommended)
+4. SiteRecord / PageDraftRecord persistence layer
+5. Auth Foundation Scaffold (Auth.js + UserRecord)
+6. Persisted editor route (/app/sites/[siteId]/editor)
+7. Schema validation helpers (minimal)
+8. Save Route Handler implementation
+9. Save UI in authenticated top bar
 ```
 
 Cannot implement save honestly before **storage + auth + authenticated route**.
@@ -327,9 +329,9 @@ Cannot implement save honestly before **storage + auth + authenticated route**.
 
 ## 15. First future implementation slice
 
-**Recommended: AtlasFront Sprint 149 — Database Schema Architecture Planning**
+**Recommended: AtlasFront Sprint 150 — Prisma Schema Scaffold**
 
-Storage direction chosen in [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md): PostgreSQL + Prisma + `@auth/prisma-adapter`. Next: concrete Prisma models and migration plan before package install.
+Schema architecture defined in [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md). Next: install Prisma, add `schema.prisma`, run initial migration — no Auth.js or save wiring yet.
 
 | Alternative | Why not first |
 | ----------- | ------------- |

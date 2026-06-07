@@ -19,7 +19,8 @@ Related: [`draft-persistence-architecture-planning.md`](draft-persistence-archit
 | **App UserRecord?** | **Map to Auth.js `User`** — extend with app fields; `ownerUserId` = `User.id` |
 | **Normalize sections?** | **No v1** — defer normalization |
 | **Sprint 148 installs anything?** | **No** — planning only |
-| **Recommended Sprint 149** | **Database Schema Architecture Planning** |
+| **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
+| **Recommended Sprint 150** | **Prisma Schema Scaffold** |
 
 ---
 
@@ -233,8 +234,9 @@ Breaking JSON changes: migrate via app scripts if needed — not SQL column spli
 
 ```txt
 Sprint 148: database/storage strategy (this doc)
-Sprint 149: database schema architecture planning (recommended)
-Future:    prisma install + initial migration + Auth.js adapter wiring
+Sprint 149: database schema architecture planning (complete — see database-schema-architecture-planning.md)
+Sprint 150: Prisma schema scaffold (recommended next)
+Future:    Auth.js adapter wiring + auth foundation scaffold
 Future:    auth foundation scaffold
 Future:    persisted editor route
 Future:    save Route Handler implementation
@@ -270,7 +272,7 @@ Auth scaffold **after** schema is defined — adapter needs table shapes.
 | ----- | ------ |
 | `prisma` / `@prisma/client` install | Deferred |
 | `@auth/prisma-adapter` install | Deferred |
-| Migrations / `schema.prisma` | Deferred → Sprint 149 |
+| Migrations / `schema.prisma` | Deferred → Sprint 150 |
 | Auth.js install | Deferred |
 | Save API | Deferred |
 | Publish tables | Deferred |
@@ -281,11 +283,11 @@ Auth scaffold **after** schema is defined — adapter needs table shapes.
 
 ---
 
-## Recommended Sprint 149
+## Recommended Sprint 150
 
-**AtlasFront Sprint 149 — Database Schema Architecture Planning**
+**AtlasFront Sprint 150 — Prisma Schema Scaffold**
 
-Storage direction is chosen; next step is concrete Prisma models, Auth.js adapter tables, indexes, and migration plan before any package install.
+Schema architecture is defined in [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md). Next: install Prisma, add `schema.prisma`, run initial migration — no Auth.js or save wiring yet.
 
 ---
 

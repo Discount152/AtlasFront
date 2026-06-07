@@ -385,14 +385,15 @@ Sprint 145:     site + page draft data model planning (complete — see site-pag
 Sprint 146:     auth provider + session strategy (complete — see auth-provider-session-strategy-planning.md)
 Sprint 147:     draft save boundary planning (complete — see draft-save-boundary-planning.md)
 Sprint 148:     database and storage strategy (complete — see database-storage-strategy-planning.md)
-Sprint 149:     database schema architecture planning (recommended next)
+Sprint 149:     database schema architecture planning (complete — see database-schema-architecture-planning.md)
+Sprint 150:     Prisma schema scaffold (recommended next)
 Future:         validation architecture, publish, route generation
 ```
 
 ---
 
-## Recommended next sprint (post–Sprint 148)
+## Recommended next sprint (post–Sprint 149)
 
-**AtlasFront Sprint 149 — Database Schema Architecture Planning**
+**AtlasFront Sprint 150 — Prisma Schema Scaffold**
 
-Storage direction defined in [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md). Next: Prisma schema models, Auth.js adapter tables, indexes, and migration plan before package install.
+Schema architecture defined in [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md). Next: install Prisma, add `schema.prisma`, run initial migration — no Auth.js or save wiring yet.

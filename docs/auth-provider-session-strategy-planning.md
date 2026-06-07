@@ -23,7 +23,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Auth before database?** | **Plan auth direction first**; database adapter wired when storage sprint runs |
 | **Sprint 146 implements anything?** | **No** — planning only |
 | **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
-| **Recommended Sprint 149** | **Database Schema Architecture Planning** |
+| **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
+| **Recommended Sprint 150** | **Prisma Schema Scaffold** |
 
 ---
 
@@ -347,9 +348,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 149 — Database Schema Architecture Planning**
+**Recommended: AtlasFront Sprint 150 — Prisma Schema Scaffold**
 
-Storage direction defined in [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md): PostgreSQL + Prisma + `@auth/prisma-adapter`. Next: concrete Prisma models before Auth.js install.
+Schema architecture defined in [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md). Next: install Prisma and add `schema.prisma` before Auth.js adapter wiring.
 
 ---
 
@@ -381,8 +382,9 @@ Sprint 145: site + page draft data model (done)
 Sprint 146: auth provider + session strategy (done)
 Sprint 147: draft save boundary planning (complete — see draft-save-boundary-planning.md)
 Sprint 148: database and storage strategy (complete — see database-storage-strategy-planning.md)
-Sprint 149: database schema architecture planning (recommended next)
-Future:     Prisma install + Auth.js adapter + auth foundation scaffold
+Sprint 149: database schema architecture planning (complete — see database-schema-architecture-planning.md)
+Sprint 150: Prisma schema scaffold (recommended next)
+Future:     Auth.js adapter + auth foundation scaffold
 Future:     save implementation
 ```
 
