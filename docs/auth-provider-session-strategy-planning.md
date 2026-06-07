@@ -356,9 +356,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 156 — Google Auth Runtime Verification**
+**Recommended: AtlasFront Sprint 160 — Auth Entry UI Scaffold**
 
-Google provider scaffold complete (Sprint 155). Next: verify sign-in with real Google credentials and Postgres; no login polish, route protection, or save APIs yet.
+Auth entry UI planning complete (Sprint 159). Next: branded `/sign-in` route with `signIn("google")`; no route protection, onboarding, or save APIs yet.
 
 ---
 
