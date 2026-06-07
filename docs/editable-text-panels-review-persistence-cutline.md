@@ -200,6 +200,6 @@ Sprint 142 verification confirms: no save/autosave/publish/auth/database/storage
 
 ## Recommended Sprint 143
 
-**AtlasFront Sprint 143 — Draft Persistence Architecture Planning**
+**AtlasFront Sprint 143 — Draft Persistence Architecture Planning** — **complete** — see [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md). **Next:** Sprint 144 — Auth And Site Ownership Architecture Planning.
 
 Hero and page-hero have proven the local editable text pattern. The next major blocker is how drafts will eventually be saved — not another local-only section type.
