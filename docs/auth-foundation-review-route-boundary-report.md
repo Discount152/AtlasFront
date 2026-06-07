@@ -188,10 +188,10 @@ Confirm:
 
 ## 9. Commit
 
-- **Commit created:** Pending this report commit
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `cc26e65`
 - **Commit message:** `docs(platform): review auth foundation route boundary`
-- **Follow-up commits, if any:** None expected
+- **Follow-up commits, if any:** None
 - **Pushed to main:** Pending
 
 ## 10. Remaining Caveats / Follow-Up
