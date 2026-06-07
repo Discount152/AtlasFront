@@ -188,11 +188,11 @@ Confirm:
 
 ## 9. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `9e29194`
 - **Commit message:** `docs(platform): plan first auth provider`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes
 
 ## 10. Remaining Caveats / Follow-Up
 
