@@ -31,7 +31,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 154** | **First Auth Provider Planning** — **complete** — see [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) |
 | **First provider (Sprint 154)** | **Google OAuth** |
 | **Recommended Sprint 155** | **Google Auth Provider Scaffold** — **complete** — see [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) |
-| **Recommended Sprint 156** | **Google Auth Runtime Verification** |
+| **Recommended Sprint 159** | **Auth Entry UI Planning** — **complete** — see [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
+| **Recommended Sprint 160** | **Auth Entry UI Scaffold** |
 
 ---
 
