@@ -146,7 +146,7 @@ Confirm:
 ## 8. Commit
 
 - **Commit created:** Yes
-- **Commit hash:** `5598a06`
+- **Commit hash:** `809828f`
 - **Commit message:** `docs(platform): plan read-only selected preview feedback`
 - **Pushed to main:** Yes (`origin/main`)
 - **Prior cleanup commit:** `ceb5d00` — `docs(platform): finalize Sprint 134 and 135 report metadata` (Step 0)
