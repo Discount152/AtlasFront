@@ -11,7 +11,7 @@
 | ---- | ----- |
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
-| **`origin/main` HEAD** | `6807ae2` — `docs(platform): review editable text panels persistence cutline` |
+| **`origin/main` HEAD** | `66d8ab0` — `docs(platform): finalize Sprint 142 report metadata` (review `6807ae2`) |
 | **Next sprint** | **143 — Draft Persistence Architecture Planning** (planned) |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
 | **Contact API** | HTTP **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — do not change |
