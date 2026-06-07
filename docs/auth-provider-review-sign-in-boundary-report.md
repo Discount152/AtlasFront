@@ -165,11 +165,11 @@ Confirm:
 
 ## 9. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `cf3a636`
 - **Commit message:** `docs(platform): review google sign-in boundary`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes
 
 ## 10. Remaining Caveats / Follow-Up
 
