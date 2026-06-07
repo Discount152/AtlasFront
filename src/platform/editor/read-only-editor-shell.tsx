@@ -77,6 +77,7 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
             <BuilderPagePanelModels
               page={page}
               pageTitle={page.title}
+              sectionOrder="layout"
               selectedSectionId={selectedSectionId}
             />
           </div>
