@@ -7,8 +7,11 @@ import type {
   BuilderPanelModel,
   BuilderPanelModelResolved,
 } from "@/platform/builder/panel/builder-panel-model";
+import { getOrderedPageSections } from "@/platform/schema/layout-helpers";
 import type { PageSectionSchema } from "@/platform/schema/page-schema";
 import type { PageSchema } from "@/platform/schema/page-schema";
+
+export type BuilderPanelModelsSectionOrder = "flat" | "layout";
 
 function mapFieldDefinition(
   definition: BuilderFieldDefinition,
@@ -82,9 +85,19 @@ export function resolveBuilderPanelModelForSection(
   };
 }
 
+export type GetBuilderPanelModelsForPageOptions = {
+  /** Flat `page.sections[]` (default) or layout zone traversal order. */
+  sectionOrder?: BuilderPanelModelsSectionOrder;
+};
+
 /** Panel models for every section on a schema-rendered page (read-only). */
 export function getBuilderPanelModelsForPage(
   page: PageSchema,
+  options?: GetBuilderPanelModelsForPageOptions,
 ): readonly BuilderPanelModelResolved[] {
-  return page.sections.map(resolveBuilderPanelModelForSection);
+  const sections =
+    options?.sectionOrder === "layout"
+      ? getOrderedPageSections(page)
+      : page.sections;
+  return sections.map(resolveBuilderPanelModelForSection);
 }

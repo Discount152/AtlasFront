@@ -1,10 +1,15 @@
 import { BuilderPanelModelSummary } from "@/platform/builder/panel/builder-panel-model-summary";
-import { getBuilderPanelModelsForPage } from "@/platform/builder/panel/get-builder-panel-model";
+import {
+  getBuilderPanelModelsForPage,
+  type BuilderPanelModelsSectionOrder,
+} from "@/platform/builder/panel/get-builder-panel-model";
 import type { PageSchema } from "@/platform/schema/page-schema";
 
 export type BuilderPagePanelModelsProps = {
   page: PageSchema;
   pageTitle: string;
+  /** Flat `page.sections[]` (default) or layout traversal order. Editor uses layout. */
+  sectionOrder?: BuilderPanelModelsSectionOrder;
   /** Read-only highlight for URL-driven section selection — not editable state. */
   selectedSectionId?: string | null;
 };
@@ -16,9 +21,28 @@ export type BuilderPagePanelModelsProps = {
 export function BuilderPagePanelModels({
   page,
   pageTitle,
+  sectionOrder = "flat",
   selectedSectionId = null,
 }: BuilderPagePanelModelsProps) {
-  const panels = getBuilderPanelModelsForPage(page);
+  const panels = getBuilderPanelModelsForPage(page, { sectionOrder });
+  const orderDescription =
+    sectionOrder === "layout" ? (
+      <>
+        in layout zone → container → section order (matches left layout tree on{" "}
+        <code className="rounded bg-surface-muted px-1 font-mono text-[10px]">
+          /platform/editor
+        </code>
+        )
+      </>
+    ) : (
+      <>
+        in flat{" "}
+        <code className="rounded bg-surface-muted px-1 font-mono text-[10px]">
+          page.sections[]
+        </code>{" "}
+        order (not layout container order)
+      </>
+    );
 
   return (
     <section
@@ -34,9 +58,8 @@ export function BuilderPagePanelModels({
         </h3>
         <p className="text-xs text-muted-foreground">
           Derived from builder metadata for each section on &quot;{pageTitle}
-          &quot; in flat <code className="rounded bg-surface-muted px-1 font-mono text-[10px]">page.sections[]</code> order
-          (not layout container order). Shows future control groupings only —
-          no editing, save, drag-and-drop, or persistence.
+          &quot; {orderDescription}. Shows future control groupings only — no
+          editing, save, drag-and-drop, or persistence.
         </p>
       </header>
       <div className="space-y-3">
