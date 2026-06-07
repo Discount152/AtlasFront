@@ -12,7 +12,7 @@
 | ---- | ----- |
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
-| **`origin/main` HEAD** | Sprint 140 commit on `main` — see §13 |
+| **`origin/main` HEAD** | `8ed2371` — `docs(platform): review editable hero draft boundary` |
 | **Working tree** | Clean after Sprint 140 push |
 | **Next sprint** | **141 — Editable Page-Hero Panel Scaffold** (planned) |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
@@ -336,7 +336,7 @@ Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 140)* | `docs(platform): review editable hero draft boundary` |
+| *(Sprint 140)* | `8ed2371` — `docs(platform): review editable hero draft boundary` |
 | `d80f4d6` | `docs(platform): sync contributor handoff HEAD after Sprint 139 push` |
 | `3d60526` | `feat(platform): scaffold editable hero panel` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |

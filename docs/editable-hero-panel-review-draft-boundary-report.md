@@ -181,7 +181,7 @@ Review:
 ## 9. Commit
 
 - **Commit created:** Yes (at push time)
-- **Commit hash:** *(filled at commit)*
+- **Commit hash:** `8ed2371`
 - **Commit message:** `docs(platform): review editable hero draft boundary`
 - **Pushed to main:** Yes
 
