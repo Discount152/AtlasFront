@@ -156,7 +156,7 @@ Confirm:
 ## 8. Commit
 
 - **Commit created:** Yes (at push time)
-- **Primary commit hash:** *(filled at commit)*
+- **Primary commit hash:** `5336aba`
 - **Commit message:** `docs(platform): plan draft persistence architecture`
 - **Pushed to main:** Yes
 
