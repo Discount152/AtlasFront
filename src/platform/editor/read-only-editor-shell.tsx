@@ -1,10 +1,7 @@
-import { BuilderPagePanelModels } from "@/platform/builder/panel/builder-page-panel-models";
+import { EditorDraftWorkspace } from "@/platform/editor/editing/editor-draft-workspace";
 import { EditorLayoutTree } from "@/platform/editor/layout-tree/editor-layout-tree";
 import { getEditorLayoutTree } from "@/platform/editor/layout-tree/get-editor-layout-tree";
 import type { EditorShellPagePreviewResult } from "@/platform/editor/editor-shell-page-preview";
-import type { EditorSectionSelectionResult } from "@/platform/editor/section-selection/editor-section-selection";
-import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
-import { SchemaPreviewShell } from "@/platform/rendering/schema-preview-shell";
 import type { PageSchema } from "@/platform/schema/page-schema";
 import type { SiteSchema } from "@/platform/schema/site-schema";
 
@@ -15,9 +12,10 @@ export type ReadOnlyEditorShellProps = {
 };
 
 /**
- * Read-only editor shell — top bar, left layout tree, center preview, right panel.
- * Not the visual editor; no save, publish, DnD, auth, or persistence.
- * Section focus is URL-only (<code>?section=</code>) — not editable.
+ * Editor shell — top bar and left layout tree (server); center preview and right
+ * panel use an isolated client draft workspace when hero editing is scaffolded.
+ * No save, publish, DnD, auth, or persistence.
+ * Section focus is URL-only (<code>?section=</code>).
  */
 export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
   const { site, page, selectedPageId, invalidPageMessage, sectionSelection } =
@@ -33,6 +31,7 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
     EDITOR_SHELL_PATH,
     selectedSectionId,
   );
+  const draftWorkspaceKey = `${page.id}-${selectedSectionId ?? "none"}`;
 
   return (
     <div
@@ -51,110 +50,24 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
           </div>
         </aside>
 
-        <div className="min-w-0 flex-1 border-b border-border xl:border-b-0 xl:border-r">
-          <SchemaPreviewShell
-            site={site}
-            selectedPage={page}
-            selectedPageId={selectedPageId}
-            invalidPageMessage={invalidPageMessage}
-            pageNavBasePath={EDITOR_SHELL_PATH}
-            showPageNav={false}
-            chromeLabel="Editor preview"
-            chromeDescription="Read-only render from static site seed. Switch pages in the left layout tree — not here. Same registry path as a future published site; not generated routes or saved drafts."
-          >
-            <SchemaPageRenderer
-              page={page}
-              selectedSectionId={selectedSectionId}
-            />
-          </SchemaPreviewShell>
-        </div>
-
-        <aside
-          className="w-full shrink-0 bg-surface-muted/30 lg:w-[min(100%,22rem)] xl:w-80"
-          aria-label="Builder panel area"
-        >
-          <div className="sticky top-0 max-h-[70vh] overflow-y-auto p-4">
-            <EditorSelectedSectionContext
-              sectionSelection={sectionSelection}
-            />
-            <BuilderPagePanelModels
-              page={page}
-              pageTitle={page.title}
-              sectionOrder="layout"
-              selectedSectionId={selectedSectionId}
-            />
-          </div>
-        </aside>
+        <EditorDraftWorkspace
+          key={draftWorkspaceKey}
+          site={site}
+          initialPage={page}
+          selectedPageId={selectedPageId}
+          invalidPageMessage={invalidPageMessage}
+          sectionSelection={sectionSelection}
+          selectedSectionId={selectedSectionId}
+        />
       </div>
     </div>
   );
-};
+}
 
 type EditorShellTopBarProps = {
   site: SiteSchema;
   page: PageSchema;
 };
-
-type EditorSelectedSectionContextProps = {
-  sectionSelection: EditorSectionSelectionResult;
-};
-
-function EditorSelectedSectionContext({
-  sectionSelection,
-}: EditorSelectedSectionContextProps) {
-  if (sectionSelection.status === "none") {
-    return (
-      <p
-        className="mb-4 rounded-md border border-dashed border-border bg-surface-muted/40 px-3 py-2 text-[10px] text-muted-foreground"
-        role="status"
-      >
-        No section selected. Use layout tree section links with{" "}
-        <code className="text-foreground">?section=</code> — read-only, not
-        editable.
-      </p>
-    );
-  }
-
-  if (sectionSelection.status === "invalid") {
-    return (
-      <p
-        className="mb-4 rounded-md border border-primary/30 bg-primary/5 px-3 py-2 text-[10px] text-foreground"
-        role="status"
-      >
-        {sectionSelection.message}
-      </p>
-    );
-  }
-
-  const placement =
-    sectionSelection.zoneId && sectionSelection.containerId
-      ? `${sectionSelection.zoneId} → ${sectionSelection.containerId}`
-      : "not referenced in layout tree";
-
-  return (
-    <div
-      className="mb-4 rounded-md border border-primary/40 bg-primary/5 px-3 py-2"
-      role="status"
-      aria-live="polite"
-    >
-      <p className="text-[10px] font-medium uppercase tracking-wide text-primary">
-        Selected section (read-only)
-      </p>
-      <p className="mt-1 text-xs text-foreground">
-        {sectionSelection.label}{" "}
-        <span className="font-mono text-muted-foreground">
-          ({sectionSelection.sectionType})
-        </span>
-      </p>
-      <p className="mt-0.5 font-mono text-[10px] text-muted-foreground">
-        id: {sectionSelection.sectionId} · layout: {placement}
-        {sectionSelection.metadataStatus === "missing-metadata"
-          ? " · no builder metadata"
-          : null}
-      </p>
-    </div>
-  );
-}
 
 function EditorShellTopBar({ site, page }: EditorShellTopBarProps) {
   return (
@@ -168,7 +81,7 @@ function EditorShellTopBar({ site, page }: EditorShellTopBarProps) {
             {site.name} — {page.title}
           </h1>
           <p className="text-xs text-muted-foreground">
-            Read-only · Static seed data · No save or publish · No accounts
+            Local hero draft scaffold · No save or publish · No accounts
           </p>
         </div>
         <p

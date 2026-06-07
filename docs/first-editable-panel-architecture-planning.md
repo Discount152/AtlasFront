@@ -1,6 +1,6 @@
 # First Editable Panel Architecture Planning
 
-**Sprint 138 — durable planning.** Defines how AtlasFront introduces the **first editable builder panel** before implementation. Read-only selection loop complete Sprint 137 — [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md). Builder panel model read-only since Sprint 120. Editor shell boundaries — [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md).
+**Sprint 138 — durable planning.** Defines how AtlasFront introduces the **first editable builder panel** before implementation. **Sprint 139 shipped** the hero scaffold per §14 — [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md). Read-only selection loop complete Sprint 137 — [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md). Builder panel model read-only since Sprint 120. Editor shell boundaries — [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md).
 
 Related: [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md), [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md), [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md).
 
