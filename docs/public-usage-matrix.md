@@ -92,6 +92,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Auth provider and session strategy | Platform editor UX | Planned (Sprint 146) | No | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) | Auth.js direction; internal userId for owner checks |
 | Draft save boundary | Platform editor UX | Planned (Sprint 147) | No | [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) | PUT /api/sites/.../draft contract |
 | Database and storage strategy | Platform editor UX | Planned (Sprint 148) | No | [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) | PostgreSQL + Prisma + Auth.js adapter direction |
+| Database schema architecture | Platform editor UX | Planned (Sprint 149) | No | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) | Prisma Site + PageDraft + Auth.js adapter models |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; no section selection |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |

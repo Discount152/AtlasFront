@@ -158,6 +158,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Auth provider and session strategy planning | done | Sprint 146 | Auth.js direction; session → ownerUserId | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) |
 | Draft save boundary planning | done | Sprint 147 | PUT draft API contract; dirty state | [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) |
 | Database and storage strategy planning | done | Sprint 148 | PostgreSQL + Prisma + Auth.js adapter direction | [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
+| Database schema architecture planning | done | Sprint 149 | Prisma models, relations, indexes, migration plan | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

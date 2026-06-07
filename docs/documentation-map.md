@@ -109,6 +109,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`draft-save-boundary-planning-report.md`](draft-save-boundary-planning-report.md) | Sprint 147 — save boundary planning evidence |
 | [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) | Sprint 148 — database and storage strategy (durable) |
 | [`database-storage-strategy-planning-report.md`](database-storage-strategy-planning-report.md) | Sprint 148 — storage strategy planning evidence |
+| [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) | Sprint 149 — Prisma/PostgreSQL schema architecture (durable) |
+| [`database-schema-architecture-planning-report.md`](database-schema-architecture-planning-report.md) | Sprint 149 — schema architecture planning evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
