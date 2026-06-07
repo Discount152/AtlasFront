@@ -116,7 +116,7 @@ All guardrails confirmed — no auth, DB, save, fake state, contributor-handoff 
 ## 8. Commit
 
 - **Commit created:** Yes (at push time)
-- **Primary commit hash:** *(filled at commit)*
+- **Primary commit hash:** `8c6f190`
 - **Commit message:** `docs(platform): plan site page draft data model`
 - **Pushed to main:** Yes
 
