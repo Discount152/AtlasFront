@@ -221,7 +221,7 @@ Implementation complete — see [`read-only-editor-section-selection-scaffold-re
 
 ### Sprint 133 — shipped (review)
 
-[`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) — chrome nav cleanup next; panel order Sprint 135 candidate.
+[`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) — chrome nav Sprint 134; panel order Sprint 135. Preview feedback — [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) (Sprint 136); scaffold Sprint 137.
 
 ### Recommended: Sprint 134 — Editor Chrome Navigation Cleanup
 
