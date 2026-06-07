@@ -12,9 +12,9 @@ Related: [`editor-shell-section-selection-planning.md`](editor-shell-section-sel
 | -------- | -------- |
 | **Is the selection loop healthy?** | **Yes** — URL → resolver → tree → context → panel highlight is coherent; no repair sprint. |
 | **Biggest alignment friction?** | **Duplicate page navigation** — left tree page list + `SchemaPreviewShell` / `SchemaDemoPageNav` on `/platform/editor`. |
-| **Panel order mismatch?** | Real but **mitigated** by selection highlight; fix after chrome cleanup via existing `getOrderedPageSections()`. |
+| **Panel order mismatch?** | **Mitigated on editor** — Sprint 135 uses `getOrderedPageSections` via `sectionOrder="layout"`. Schema-demo still shows flat order intentionally. |
 | **Preview selected-section feedback?** | **Defer** — outline/click after chrome + panel order stable. |
-| **Sprint 134?** | **Editor Chrome Navigation Cleanup** — hide/slim preview page nav on editor route only. |
+| **Sprint 134?** | **Shipped** — [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md). |
 
 **Sprint 133 does not implement source changes** — review only.
 
@@ -182,27 +182,17 @@ Platform already provides `getOrderedPageSections(page)` in `layout-helpers.ts` 
 
 ## 8. Next source sprint decision
 
-### Recommended: Sprint 134 — Editor Chrome Navigation Cleanup
+### Sprint 134 — shipped
 
-**In scope**
+See [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md).
 
-- `SchemaPreviewShell`: optional `showPageNav` (default `true`)
-- `ReadOnlyEditorShell`: pass `showPageNav={false}` to preview shell
-- Verify schema-demo unchanged
-- Honest copy if needed (“Page navigation: use layout tree”)
+### Recommended: Sprint 135 — shipped
 
-**Out of scope**
+See [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md).
 
-- Panel reorder, preview outline, preview click, editing, DnD, persistence
+### Recommended: Sprint 136 — Preview Selected-Section Feedback
 
-### Not recommended for Sprint 134
-
-| Alternative | Why not now |
-| ----------- | ----------- |
-| Builder Panel Layout Order Alignment | Valid Sprint 135; highlight mitigates; helper exists but lower session friction than duplicate nav |
-| Read-Only Selected Preview Feedback Planning | Defer until chrome + panel order stable; no blocker |
-| Editor Shell Selection Repair | Loop is healthy |
-| Pause / Business Direction | Unchanged |
+Read-only outline/ring on selected section in center preview.
 
 ---
 
@@ -224,8 +214,9 @@ Platform already provides `getOrderedPageSections(page)` in `layout-helpers.ts` 
 ```txt
 Sprint 132: ?section= + tree + panel highlight (shipped)
 Sprint 133: this review
-Sprint 134 (next): editor chrome nav cleanup
-Sprint 135 (candidate): panel layout order via getOrderedPageSections
+Sprint 134: editor chrome nav cleanup (shipped)
+Sprint 135: panel layout order via getOrderedPageSections (shipped)
+Sprint 136 (next): preview selected-section feedback
 Later: preview outline → click selection → editable panels → persistence → DnD
 ```
 

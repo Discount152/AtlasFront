@@ -236,9 +236,17 @@ Read-only `?section=` selection — [`read-only-editor-section-selection-scaffol
 
 Selection/panel alignment — [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md).
 
-### Recommended: Sprint 134 — Editor Chrome Navigation Cleanup
+### Sprint 134 — shipped
 
-- `SchemaPreviewShell` optional `showPageNav`; editor hides nav; schema-demo unchanged
+Editor chrome nav cleanup — [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md).
+
+### Sprint 135 — shipped
+
+Builder panel layout order alignment — [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md).
+
+### Recommended: Sprint 136 — Preview Selected-Section Feedback
+
+- Read-only outline/ring on selected section in center preview (optional; defer if QA stable)
 
 ### Not recommended unless planning blocked
 
@@ -260,11 +268,12 @@ Sprint 130: read-only left layout tree
 Sprint 131: section selection planning (docs)
 Sprint 132: read-only section selection scaffold
 Sprint 133: selection and panel alignment review (docs)
-Sprint 134 (next): editor chrome nav cleanup
-Sprint 135 (candidate): panel layout order alignment
+Sprint 134: editor chrome nav cleanup
+Sprint 135: panel layout order alignment
+Sprint 136 (next): preview selected-section feedback
 Future: preview outline → click selection → editable panels → persistence → DnD → publish
 ```
 
 ---
 
-*Last updated: Sprint 133 — alignment review; Sprint 134 = chrome nav cleanup.*
+*Last updated: Sprint 135 — panel layout order alignment; Sprint 136 = preview selected-section feedback.*
