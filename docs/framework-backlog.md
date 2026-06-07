@@ -161,6 +161,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Editable page-hero panel scaffold | done | Sprint 141 | Local draft page-hero text on `/platform/editor` | [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) |
 | Editable text panels review and persistence cutline | done | Sprint 142 | Docs-only; plan persistence next | [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) |
 | Draft persistence architecture planning | done | Sprint 143 | Page draft snapshot model; auth dependency | [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) |
+| Auth and site ownership architecture planning | done | Sprint 144 | User → site → page draft; owner-only v1 | [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
