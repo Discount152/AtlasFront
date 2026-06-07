@@ -195,7 +195,7 @@ Confirm:
 - **Commit created:** Yes
 - **Commit hash:** `1879dbb`
 - **Commit message:** `docs(platform): plan auth entry ui`
-- **Follow-up commits, if any:** None
+- **Follow-up commits, if any:** `5c138cd` — `docs(platform): fix Sprint 159 report commit hash`
 - **Pushed to main:** Yes
 
 ## 10. Remaining Caveats / Follow-Up
