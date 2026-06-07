@@ -90,6 +90,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md) | Sprint 135 — layout-order builder panels on `/platform/editor` |
 | [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) | Sprint 136 — passive preview feedback boundaries (durable) |
 | [`read-only-selected-preview-feedback-planning-report.md`](read-only-selected-preview-feedback-planning-report.md) | Sprint 136 — preview feedback planning evidence |
+| [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) | Sprint 137 — passive preview section marker on `/platform/editor` |
 | [`contributor-handoff.md`](contributor-handoff.md) | contributor workspace map, sprint status, guardrails |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |

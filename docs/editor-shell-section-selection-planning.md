@@ -14,7 +14,7 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **How is selection stored?** | **URL-first:** `?page=` + optional `?section=` — no React client selection state in Sprint 132. |
 | **How does the tree select?** | Section rows become **plain links** preserving `?page=` and adding `?section=` — `aria-current` on selected section. |
 | **What does the right panel do?** | **All panels stay visible**; selected panel gets clear visual + `aria` marking — no filter/hide yet. |
-| **What does preview do?** | **No change in Sprint 132** — defer click/hover/outline; optional read-only outline in a later sprint. |
+| **What does preview do?** | **Sprint 137 shipped** — passive ring/label on selected section when `?section=` valid; no click/hover. |
 | **What is Sprint 132?** | **Shipped** — read-only `?section=` ([`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md)). |
 
 **Sprint 131 does not implement any of the above in source** — planning only.
@@ -221,7 +221,7 @@ Implementation complete — see [`read-only-editor-section-selection-scaffold-re
 
 ### Sprint 133 — shipped (review)
 
-[`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) — chrome nav Sprint 134; panel order Sprint 135. Preview feedback — [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) (Sprint 136); scaffold Sprint 137.
+[`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) — chrome nav Sprint 134; panel order Sprint 135. Preview feedback — [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) (Sprint 137 shipped).
 
 ### Recommended: Sprint 134 — Editor Chrome Navigation Cleanup
 

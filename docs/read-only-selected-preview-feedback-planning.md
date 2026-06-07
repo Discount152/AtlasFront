@@ -17,9 +17,9 @@ Related: [`editor-shell-section-selection-planning.md`](editor-shell-section-sel
 | **Invalid / missing section?** | **No preview feedback** when `sectionSelection.status !== "selected"`. Missing builder metadata does **not** block feedback if section exists and renders. |
 | **Schema-demo?** | **Unchanged** — do not pass `selectedSectionId`; no preview feedback by default. |
 | **Auto-scroll / focus?** | **Defer** — static passive feedback only in Sprint 137. |
-| **What is Sprint 137?** | **Read-Only Selected Preview Feedback Scaffold** — add stable section id on shell + passive outline/label when selected. |
+| **What is Sprint 137?** | **Shipped** — read-only preview scaffold ([`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md)). |
 
-**Sprint 136 does not implement any of the above in source** — planning only.
+**Sprint 136 did not implement source** — planning only. **Sprint 137 shipped** passive preview feedback on `/platform/editor`.
 
 ---
 

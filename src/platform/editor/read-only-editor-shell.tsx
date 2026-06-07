@@ -62,7 +62,10 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
             chromeLabel="Editor preview"
             chromeDescription="Read-only render from static site seed. Switch pages in the left layout tree — not here. Same registry path as a future published site; not generated routes or saved drafts."
           >
-            <SchemaPageRenderer page={page} />
+            <SchemaPageRenderer
+              page={page}
+              selectedSectionId={selectedSectionId}
+            />
           </SchemaPreviewShell>
         </div>
 
