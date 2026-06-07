@@ -27,7 +27,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
 | **Recommended Sprint 151** | **Prisma Migration Environment Setup** — **complete** |
 | **Recommended Sprint 152** | **Auth Foundation Scaffold** — **complete** — see [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) |
-| **Recommended Sprint 153** | **Auth Foundation Review And Route Boundary** |
+| **Recommended Sprint 153** | **Auth Foundation Review And Route Boundary** — **complete** — see [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) |
+| **Recommended Sprint 154** | **First Auth Provider Planning** |
 
 ---
 
@@ -351,9 +352,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 153 — Auth Foundation Review And Route Boundary**
+**Recommended: AtlasFront Sprint 154 — First Auth Provider Planning**
 
-Auth foundation scaffold complete (Sprint 152). Next: review boundary before first provider and route protection.
+Auth foundation review complete (Sprint 153). Next: choose and plan first real sign-in method before login UI, route protection, or save APIs.
 
 ---
 
@@ -389,8 +390,9 @@ Sprint 149: database schema architecture planning (complete — see database-sch
 Sprint 150: Prisma schema scaffold (complete — see prisma-schema-scaffold-report.md)
 Sprint 151: Prisma migration environment setup (complete)
 Sprint 152: Auth foundation scaffold (complete — see auth-foundation-scaffold-report.md)
-Sprint 153: Auth foundation review and route boundary (recommended next)
-Future:     Auth.js adapter + auth foundation scaffold
+Sprint 153: Auth foundation review and route boundary (complete — see auth-foundation-review-route-boundary-report.md)
+Sprint 154: First auth provider planning (recommended next)
+Future:     Provider implementation + login UI
 Future:     save implementation
 ```
 
