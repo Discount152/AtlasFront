@@ -117,7 +117,7 @@ All guardrails confirmed — no auth implementation, fake users, contributor-han
 ## 8. Commit
 
 - **Commit created:** Yes (at push time)
-- **Primary commit hash:** *(filled at commit)*
+- **Primary commit hash:** `3f60eea`
 - **Commit message:** `docs(platform): plan auth provider session strategy`
 - **Pushed to main:** Yes
 
