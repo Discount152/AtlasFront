@@ -117,7 +117,7 @@ All guardrails confirmed — no save, auth, DB, fake state, agent-handoff recrea
 ## 8. Commit
 
 - **Commit created:** Yes (at push time)
-- **Primary commit hash:** *(filled at commit)*
+- **Primary commit hash:** `392baee`
 - **Commit message:** `docs(platform): plan draft save boundary`
 - **Pushed to main:** Yes
 
