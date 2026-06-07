@@ -75,6 +75,8 @@ Sprint 156–157 verified: without `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET`, `/ap
 4. Copy Client secret → `AUTH_GOOGLE_SECRET` in local `.env`
 5. Restart dev server and sign in at `/api/auth/signin`
 
+**Sprint 158 verified:** Real Google sign-in creates User, Account (google), and Session rows only — no Site or PageDraft. See [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md).
+
 Start the app:
 
 ```bash
