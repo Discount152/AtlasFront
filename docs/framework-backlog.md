@@ -155,6 +155,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Builder panel layout order alignment | done | Sprint 135 | `sectionOrder="layout"` on editor; `getOrderedPageSections` | [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md) |
 | Read-only selected preview feedback planning | done | Sprint 136 | Docs-only: `SchemaSectionShell` + passive outline boundary | [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) |
 | Read-only selected preview feedback scaffold | done | Sprint 137 | Passive ring/label via `selectedSectionId` on editor only | [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) |
+| First editable panel architecture planning | done | Sprint 138 | Docs-only: hero draft + client island boundary | [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
