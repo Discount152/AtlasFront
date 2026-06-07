@@ -219,9 +219,13 @@ Optional chrome line (honest, static):
 
 Implementation complete — see [`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md).
 
-### Recommended: Sprint 133 — Editor Shell Selection And Panel Alignment Review
+### Sprint 133 — shipped (review)
 
-Docs-only review of preview nav overlap, panel order, and preview outline cutline.
+[`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) — chrome nav cleanup next; panel order Sprint 135 candidate.
+
+### Recommended: Sprint 134 — Editor Chrome Navigation Cleanup
+
+Hide `SchemaDemoPageNav` on `/platform/editor` only.
 
 ---
 

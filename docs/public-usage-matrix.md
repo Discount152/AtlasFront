@@ -82,6 +82,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `/platform/editor` | App route | Platform editor scaffold | No | direct URL; `robots` noindex | Not in `sitemap.ts`; no save/publish |
 | Editor selection / layout tree (planned) | Platform editor UX | Planning (Sprint 129) | No | [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md) | `?page=` today; layout tree shipped Sprint 130 |
 | Editor section selection | Platform editor UX | Evolving scaffold | No | `/platform/editor?section=` | URL-first; tree links + panel highlight; not editable |
+| Editor shell alignment review | Platform editor UX | Review (Sprint 133) | No | [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) | Chrome nav cleanup next; panel order deferred |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; no section selection |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
