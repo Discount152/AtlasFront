@@ -181,7 +181,8 @@ Test:
 - **Commit created:** Yes (at push time)
 - **Primary commit hash:** `6807ae2`
 - **Commit message:** `docs(platform): review editable text panels persistence cutline`
-- **Pushed to main:** Yes
+- **Follow-up commits:** `66d8ab0` (finalize report metadata), `8e59b46` (sync contributor handoff HEAD)
+- **Final `origin/main` HEAD:** `8e59b46`
 
 ## 10. Remaining Caveats / Follow-Up
 
