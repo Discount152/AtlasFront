@@ -190,11 +190,11 @@ Confirm:
 
 ## 9. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `1879dbb`
 - **Commit message:** `docs(platform): plan auth entry ui`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes
 
 ## 10. Remaining Caveats / Follow-Up
 
