@@ -157,7 +157,7 @@ Confirm:
 ## 8. Commit
 
 - **Commit created:** Yes (at push time)
-- **Primary commit hash:** *(filled at commit)*
+- **Primary commit hash:** `2a9a90c`
 - **Commit message:** `docs(platform): plan auth and site ownership`
 - **Pushed to main:** Yes
 
