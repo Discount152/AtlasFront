@@ -200,6 +200,10 @@ Confirm:
 
 ## 13. Recommended Sprint 156
 
-**AtlasFront Sprint 156 — Google Auth Runtime Verification**
+**AtlasFront Sprint 156 — Google Auth Runtime Verification** — **complete** — see [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md).
 
 **Reason:** Google provider is configured and build passes, but full sign-in flow was not tested because local Google OAuth credentials were not available. Next sprint should verify `/api/auth/signin`, Google redirect, callback, and Prisma User/Account/Session creation with real credentials and Postgres running.
+
+## 14. Sprint 156 runtime outcome
+
+Partial verification passed (session `null`, sign-in page lists Google, Postgres OK). Full OAuth blocked: `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET` missing from local `.env`. **Recommended Sprint 157:** Google Auth Runtime Setup Repair.
