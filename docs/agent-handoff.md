@@ -1,8 +1,8 @@
-# AtlasFront — Agent Handoff (Sprint 134 → 140 Complete)
+# AtlasFront — Agent Handoff (Sprint 134 → 141 Complete)
 
 **Audience:** New Cursor agent continuing platform editor work.  
-**Created:** After Sprint 140 push on `origin/main`.  
-**Rule:** Read **§0–§2** before changing anything. Implement **§11 (Sprint 141)** only when explicitly tasked.
+**Created:** After Sprint 141 push on `origin/main`.  
+**Rule:** Read **§0–§2** before changing anything. Implement **§12 (Sprint 142)** only when explicitly tasked.
 
 ---
 
