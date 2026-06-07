@@ -148,7 +148,7 @@ Confirm:
 
 ## 7. Verification Results
 
-- **git status:** _(filled post-commit)_
+- **git status:** Clean after primary commit; report metadata finalized in follow-up commit
 - **lint:** pass
 - **typecheck:** pass
 - **build:** pass
@@ -165,10 +165,10 @@ Confirm:
 
 ## 8. Commit
 
-- **Commit created:** _(filled post-commit)_
-- **Commit hash:** _(filled post-commit)_
+- **Commit created:** Yes
+- **Primary commit hash:** `02f6051`
 - **Commit message:** `docs(platform): plan database storage strategy`
-- **Pushed to main:** _(filled post-push)_
+- **Pushed to main:** Yes
 
 ## 9. Remaining Caveats / Follow-Up
 
