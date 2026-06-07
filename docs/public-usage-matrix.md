@@ -95,6 +95,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Database schema architecture | Platform editor UX | Planned (Sprint 149) | No | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) | Prisma Site + PageDraft + Auth.js adapter models |
 | Prisma schema scaffold | Platform editor UX | Shipped (Sprint 150) | No | [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) | `prisma/schema.prisma` exists; no app DB wiring |
 | Prisma migration environment | Platform editor UX | Shipped (Sprint 151) | No | [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) | `prisma/migrations/*_init`; local Postgres on 5433 |
+| Auth foundation scaffold | Platform editor UX | Shipped (Sprint 152) | No | [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) | `/api/auth/[...nextauth]`; no providers/login UI |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; no section selection |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |

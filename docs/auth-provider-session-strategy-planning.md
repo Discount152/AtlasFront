@@ -25,7 +25,9 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
 | **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
 | **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
-| **Recommended Sprint 151** | **Prisma Migration Environment Setup** |
+| **Recommended Sprint 151** | **Prisma Migration Environment Setup** — **complete** |
+| **Recommended Sprint 152** | **Auth Foundation Scaffold** — **complete** — see [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) |
+| **Recommended Sprint 153** | **Auth Foundation Review And Route Boundary** |
 
 ---
 
@@ -349,9 +351,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 151 — Prisma Migration Environment Setup**
+**Recommended: AtlasFront Sprint 153 — Auth Foundation Review And Route Boundary**
 
-Prisma schema scaffold complete (Sprint 150). Run initial migration, then Auth.js adapter wiring in Auth Foundation sprint.
+Auth foundation scaffold complete (Sprint 152). Next: review boundary before first provider and route protection.
 
 ---
 
@@ -385,7 +387,9 @@ Sprint 147: draft save boundary planning (complete — see draft-save-boundary-p
 Sprint 148: database and storage strategy (complete — see database-storage-strategy-planning.md)
 Sprint 149: database schema architecture planning (complete — see database-schema-architecture-planning.md)
 Sprint 150: Prisma schema scaffold (complete — see prisma-schema-scaffold-report.md)
-Sprint 151: Prisma migration environment setup (recommended next)
+Sprint 151: Prisma migration environment setup (complete)
+Sprint 152: Auth foundation scaffold (complete — see auth-foundation-scaffold-report.md)
+Sprint 153: Auth foundation review and route boundary (recommended next)
 Future:     Auth.js adapter + auth foundation scaffold
 Future:     save implementation
 ```
