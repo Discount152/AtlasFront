@@ -59,13 +59,14 @@ Self-service website platform (“Make it Disney”) for non-technical small bus
 | 128–133 | Editor shell scaffold + review | On `main` |
 | 134 | Editor chrome nav cleanup | On `main` |
 | 135 | Builder panel layout order | On `main` |
-| **136 (next)** | Read-only selected preview feedback | Planned |
+| 136 | Read-only selected preview feedback planning | On `main` |
+| **137 (next)** | Read-only selected preview feedback scaffold | Planned |
 
-Reports: [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md), [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md)
+Reports: [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md), [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md), [`read-only-selected-preview-feedback-planning-report.md`](read-only-selected-preview-feedback-planning-report.md)
 
 ## 5. Guardrails
 
-**Forbidden unless sprint explicitly allows:** editable inputs, client selection state, DnD, preview click-to-select (136 may add passive outline only), auth/DB/persistence, fake Saved/Published UI, customer route generation, breaking schema-demo or flat `PageSchema.sections[]`.
+**Forbidden unless sprint explicitly allows:** editable inputs, client selection state, DnD, preview click-to-select (137 may add passive outline only), auth/DB/persistence, fake Saved/Published UI, customer route generation, breaking schema-demo or flat `PageSchema.sections[]`.
 
 **Must preserve:** Contact API → HTTP 501 `CONTACT_DELIVERY_NOT_CONFIGURED`.
 

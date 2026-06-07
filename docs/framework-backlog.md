@@ -153,6 +153,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Editor shell selection and panel alignment review | done | Sprint 133 | Docs-only cutline after selection scaffold | [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) |
 | Editor chrome navigation cleanup | done | Sprint 134 | `showPageNav` on preview shell; editor hides nav | [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md) |
 | Builder panel layout order alignment | done | Sprint 135 | `sectionOrder="layout"` on editor; `getOrderedPageSections` | [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md) |
+| Read-only selected preview feedback planning | done | Sprint 136 | Docs-only: `SchemaSectionShell` + passive outline boundary | [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Not HI Seas default | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

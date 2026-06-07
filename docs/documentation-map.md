@@ -88,6 +88,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`editor-shell-selection-panel-alignment-review-report.md`](editor-shell-selection-panel-alignment-review-report.md) | Sprint 133 — alignment review evidence |
 | [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md) | Sprint 134 — hide preview page nav on `/platform/editor` |
 | [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md) | Sprint 135 — layout-order builder panels on `/platform/editor` |
+| [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) | Sprint 136 — passive preview feedback boundaries (durable) |
+| [`read-only-selected-preview-feedback-planning-report.md`](read-only-selected-preview-feedback-planning-report.md) | Sprint 136 — preview feedback planning evidence |
 | [`agent-handoff.md`](agent-handoff.md) | Agent workspace map, sprint status, guardrails |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |

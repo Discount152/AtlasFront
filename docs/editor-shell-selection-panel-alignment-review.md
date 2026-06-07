@@ -13,7 +13,7 @@ Related: [`editor-shell-section-selection-planning.md`](editor-shell-section-sel
 | **Is the selection loop healthy?** | **Yes** — URL → resolver → tree → context → panel highlight is coherent; no repair sprint. |
 | **Biggest alignment friction?** | **Duplicate page navigation** — left tree page list + `SchemaPreviewShell` / `SchemaDemoPageNav` on `/platform/editor`. |
 | **Panel order mismatch?** | **Mitigated on editor** — Sprint 135 uses `getOrderedPageSections` via `sectionOrder="layout"`. Schema-demo still shows flat order intentionally. |
-| **Preview selected-section feedback?** | **Defer** — outline/click after chrome + panel order stable. |
+| **Preview selected-section feedback?** | **Planned** — Sprint 136 planning; Sprint 137 passive scaffold — [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md). |
 | **Sprint 134?** | **Shipped** — [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md). |
 
 **Sprint 133 does not implement source changes** — review only.
@@ -190,16 +190,20 @@ See [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-clea
 
 See [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md).
 
-### Recommended: Sprint 136 — Preview Selected-Section Feedback
+### Sprint 136 — shipped (planning)
 
-Read-only outline/ring on selected section in center preview.
+See [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md).
+
+### Recommended: Sprint 137 — Read-Only Selected Preview Feedback Scaffold
+
+Passive outline/ring + read-only label on selected section in center preview.
 
 ---
 
 ## 9. Deferrals
 
 - Preview click / hover selection
-- Selected preview outline / ring
+- Selected preview outline / ring (Sprint 137 scaffold)
 - Zone/container selection query params
 - Panel layout-order sort (candidate Sprint 135)
 - Drag-and-drop, move/reorder
@@ -216,8 +220,9 @@ Sprint 132: ?section= + tree + panel highlight (shipped)
 Sprint 133: this review
 Sprint 134: editor chrome nav cleanup (shipped)
 Sprint 135: panel layout order via getOrderedPageSections (shipped)
-Sprint 136 (next): preview selected-section feedback
-Later: preview outline → click selection → editable panels → persistence → DnD
+Sprint 136: preview feedback planning (shipped)
+Sprint 137 (next): passive preview outline/label scaffold
+Later: preview click → editable panels → persistence → DnD
 ```
 
 ---
