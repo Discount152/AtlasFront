@@ -180,9 +180,11 @@ Review:
 
 ## 9. Commit
 
-- **Commit created:** Yes (at push time)
-- **Commit hash:** `8ed2371`
+- **Commit created:** Yes
+- **Primary commit hash:** `8ed2371`
 - **Commit message:** `docs(platform): review editable hero draft boundary`
+- **Follow-up commits:** `26b4607` (finalize report metadata), `b7cc8ae` (sync contributor handoff HEAD)
+- **Final `origin/main` HEAD:** `b7cc8ae`
 - **Pushed to main:** Yes
 
 ## 10. Remaining Caveats / Follow-Up
