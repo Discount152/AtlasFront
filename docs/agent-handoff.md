@@ -321,7 +321,7 @@ Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 139)* | `feat(platform): scaffold editable hero panel` |
+| *(Sprint 139)* | `3d60526` — `feat(platform): scaffold editable hero panel` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
 | `44cd22f` | `docs(platform): plan first editable panel architecture` |
 | `07c9e43` | `docs(platform): finalize Sprint 137 report metadata` |

@@ -203,7 +203,7 @@ Expected:
 ## 11. Commit
 
 - **Commit created:** Yes (at push time)
-- **Commit hash:** *(filled at commit)*
+- **Commit hash:** `3d60526`
 - **Commit message:** `feat(platform): scaffold editable hero panel`
 - **Pushed to main:** Yes
 
