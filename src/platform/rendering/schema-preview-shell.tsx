@@ -11,6 +11,8 @@ export type SchemaPreviewShellProps = {
   children: ReactNode;
   /** Override page nav links (e.g. `/platform/editor`). */
   pageNavBasePath?: string;
+  /** When false, hides seed page nav (editor shell uses left tree). Default true. */
+  showPageNav?: boolean;
   chromeLabel?: string;
   chromeDescription?: string;
 };
@@ -26,6 +28,7 @@ export function SchemaPreviewShell({
   invalidPageMessage,
   children,
   pageNavBasePath,
+  showPageNav = true,
   chromeLabel = "Schema preview scaffold",
   chromeDescription = "Read-only preview of schema-rendered pages from site seed data. No editor controls, persistence, generated routes, or publishing.",
 }: SchemaPreviewShellProps) {
@@ -77,11 +80,13 @@ export function SchemaPreviewShell({
             </p>
           </div>
 
-          <SchemaDemoPageNav
-            site={site}
-            selectedPageId={selectedPageId}
-            basePath={pageNavBasePath}
-          />
+          {showPageNav ? (
+            <SchemaDemoPageNav
+              site={site}
+              selectedPageId={selectedPageId}
+              basePath={pageNavBasePath}
+            />
+          ) : null}
         </div>
       </div>
 
