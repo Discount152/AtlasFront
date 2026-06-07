@@ -384,14 +384,15 @@ Sprint 144:     auth + site ownership planning (complete — see auth-site-owner
 Sprint 145:     site + page draft data model planning (complete — see site-page-draft-data-model-planning.md)
 Sprint 146:     auth provider + session strategy (complete — see auth-provider-session-strategy-planning.md)
 Sprint 147:     draft save boundary planning (complete — see draft-save-boundary-planning.md)
-Sprint 148:     database and storage strategy (recommended next)
+Sprint 148:     database and storage strategy (complete — see database-storage-strategy-planning.md)
+Sprint 149:     database schema architecture planning (recommended next)
 Future:         validation architecture, publish, route generation
 ```
 
 ---
 
-## Recommended next sprint (post–Sprint 147)
+## Recommended next sprint (post–Sprint 148)
 
-**AtlasFront Sprint 148 — Database And Storage Strategy Planning**
+**AtlasFront Sprint 149 — Database Schema Architecture Planning**
 
-Save boundary defined in [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md). Next: storage layer for SiteRecord/PageDraftRecord before auth adapter and save handler.
+Storage direction defined in [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md). Next: Prisma schema models, Auth.js adapter tables, indexes, and migration plan before package install.

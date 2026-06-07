@@ -20,7 +20,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Conflict v1?** | Optional `clientLastKnownSavedAt` — soft check; full conflict resolution deferred |
 | **Save UI location?** | Top bar on authenticated editor only — **not** `/platform/editor` |
 | **Sprint 147 implements?** | **No** — planning only |
-| **Recommended Sprint 148** | **Database And Storage Strategy Planning** |
+| **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
+| **Recommended Sprint 149** | **Database Schema Architecture Planning** |
 
 ---
 
@@ -310,13 +311,14 @@ Shared: `EditorDraftWorkspace`, `SchemaPageRenderer`, editable panels, selection
 ## 14. Save boundary implementation dependencies
 
 ```txt
-1. Database And Storage Strategy (Sprint 148 recommended)
-2. SiteRecord / PageDraftRecord persistence layer
-3. Auth Foundation Scaffold (Auth.js + UserRecord)
-4. Persisted editor route (/app/sites/[siteId]/editor)
-5. Schema validation helpers (minimal)
-6. Save Route Handler implementation
-7. Save UI in authenticated top bar
+1. Database And Storage Strategy (Sprint 148 — complete)
+2. Database Schema Architecture Planning (Sprint 149 recommended)
+3. SiteRecord / PageDraftRecord persistence layer
+4. Auth Foundation Scaffold (Auth.js + UserRecord)
+5. Persisted editor route (/app/sites/[siteId]/editor)
+6. Schema validation helpers (minimal)
+7. Save Route Handler implementation
+8. Save UI in authenticated top bar
 ```
 
 Cannot implement save honestly before **storage + auth + authenticated route**.
@@ -325,15 +327,15 @@ Cannot implement save honestly before **storage + auth + authenticated route**.
 
 ## 15. First future implementation slice
 
-**Recommended: AtlasFront Sprint 148 — Database And Storage Strategy Planning**
+**Recommended: AtlasFront Sprint 149 — Database Schema Architecture Planning**
 
-Save boundary contract is defined. Next blocker: where SiteRecord/PageDraftRecord live and how Auth.js adapter attaches.
+Storage direction chosen in [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md): PostgreSQL + Prisma + `@auth/prisma-adapter`. Next: concrete Prisma models and migration plan before package install.
 
 | Alternative | Why not first |
 | ----------- | ------------- |
-| Auth Foundation Scaffold | Needs storage target for sessions/records |
+| Auth Foundation Scaffold | Needs schema.prisma table shapes first |
 | Persisted Editor Route | Needs data loaders + auth |
-| Draft Validation Architecture | Can follow storage + first save scaffold |
+| Draft Validation Architecture | Can follow schema + first save scaffold |
 
 ---
 
