@@ -103,6 +103,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`auth-site-ownership-architecture-planning-report.md`](auth-site-ownership-architecture-planning-report.md) | Sprint 144 — auth/ownership planning evidence |
 | [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md) | Sprint 145 — site/page draft data model (durable) |
 | [`site-page-draft-data-model-planning-report.md`](site-page-draft-data-model-planning-report.md) | Sprint 145 — data model planning evidence |
+| [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) | Sprint 146 — auth provider and session strategy (durable) |
+| [`auth-provider-session-strategy-planning-report.md`](auth-provider-session-strategy-planning-report.md) | Sprint 146 — auth/session planning evidence |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
