@@ -14,7 +14,7 @@
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
 | **`origin/main` HEAD** | `26b4607` — `docs(platform): finalize Sprint 140 report metadata` (review `8ed2371`) |
 | **Working tree** | Clean after Sprint 140 push |
-| **Next sprint** | **141 — Editable Page-Hero Panel Scaffold** (planned) |
+| **Next sprint** | **142 — Editable Text Panels Review And Persistence Cutline** (planned) |
 | **Cursor workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
 | **Contact API** | HTTP **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — do not change |
 
@@ -62,6 +62,7 @@ pnpm exec next dev --webpack   # Windows: avoid Turbopack panics
 - Editor: http://localhost:3000/platform/editor
 - Schema demo: http://localhost:3000/platform/schema-demo
 - Hero smoke: http://localhost:3000/platform/editor?section=hero-main
+- Page-hero smoke: http://localhost:3000/platform/editor?page=page-lead-generation-home&section=page-hero-main
 
 ---
 
@@ -336,9 +337,8 @@ Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 140)* | `8ed2371` — `docs(platform): review editable hero draft boundary` |
-| `d80f4d6` | `docs(platform): sync agent handoff HEAD after Sprint 139 push` |
-| `3d60526` | `feat(platform): scaffold editable hero panel` |
+| *(Sprint 141)* | `feat(platform): scaffold editable page hero panel` |
+| `c547cf5` | `docs(platform): add Sprint 140 full summary` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
 | `44cd22f` | `docs(platform): plan first editable panel architecture` |
 | `07c9e43` | `docs(platform): finalize Sprint 137 report metadata` |
@@ -421,7 +421,8 @@ pnpm lint; pnpm typecheck; pnpm build
 | 138 | [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md) | [`first-editable-panel-architecture-planning-report.md`](first-editable-panel-architecture-planning-report.md) |
 | 139 | planning doc §14 | [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) |
 | 140 | [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) | [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md) |
-| 141 (next) | — | page-hero editable scaffold |
+| 141 | — | [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) |
+| 142 (next) | — | text panels review + persistence cutline |
 
 **Architecture context:** [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md), [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md)
 
@@ -438,23 +439,22 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ## §18. Work transfer checklist for new agent
 
-Before starting Sprint 141, confirm:
+Before starting Sprint 142, confirm:
 
 - [ ] Cursor workspace root is `F:\Frameworks\AtlasFront`
-- [ ] `git status` clean; on `main` at Sprint 140 commit or newer
+- [ ] `git status` clean; on `main` at Sprint 141 commit or newer
 - [ ] `pnpm lint && pnpm typecheck && pnpm build` pass
-- [ ] Read [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md)
-- [ ] Understand: hero boundary reviewed healthy; page-hero is next safe expansion
-- [ ] Do not commit secrets; push only when sprint asks
+- [ ] Read [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md)
+- [ ] Hero + page-hero local draft; no persistence
 
 **Paste into new agent first message:**
 
 ```txt
 Continue AtlasFront platform editor work from docs/agent-handoff.md.
-Workspace: F:\Frameworks\AtlasFront. Sprints 134–140 complete.
-Next: Sprint 141 — Editable Page-Hero Panel Scaffold.
+Workspace: F:\Frameworks\AtlasFront. Sprints 134–141 complete.
+Next: Sprint 142 — Editable Text Panels Review And Persistence Cutline.
 ```
 
 ---
 
-*Last updated: Sprint 140 complete on `origin/main`. Next: Sprint 141.*
+*Last updated: Sprint 141 complete on `origin/main`. Next: Sprint 142.*

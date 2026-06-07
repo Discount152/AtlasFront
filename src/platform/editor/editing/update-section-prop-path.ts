@@ -1,28 +1,28 @@
 import type { PageSchema } from "@/platform/schema/page-schema";
 
-/** Hero scaffold editable prop paths only — not a generic form engine. */
-export type HeroEditablePropPath =
+/** Text prop paths for hero and page-hero editable scaffolds — not a generic form engine. */
+export type EditableTextPropPath =
   | "props.eyebrow"
   | "props.title"
   | "props.description";
 
-const heroPropKeyByPath: Record<HeroEditablePropPath, string> = {
+const textPropKeyByPath: Record<EditableTextPropPath, string> = {
   "props.eyebrow": "eyebrow",
   "props.title": "title",
   "props.description": "description",
 };
 
 /**
- * Immutable update for a single hero text prop on one section.
+ * Immutable update for a single text prop on one section (hero or page-hero).
  * Does not mutate the input page or seed defaults.
  */
 export function updateSectionPropPath(
   page: PageSchema,
   sectionId: string,
-  propPath: HeroEditablePropPath,
+  propPath: EditableTextPropPath,
   value: string,
 ): PageSchema {
-  const propKey = heroPropKeyByPath[propPath];
+  const propKey = textPropKeyByPath[propPath];
 
   return {
     ...page,

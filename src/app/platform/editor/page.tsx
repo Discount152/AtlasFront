@@ -5,9 +5,9 @@ import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = {
   ...buildPageMetadata({
-    title: "Editor shell (read-only)",
+    title: "Editor shell",
     description:
-      "Read-only Atlas editor shell with layout tree, section selection, static seed preview, and builder panel models.",
+      "Atlas editor shell with layout tree, section selection, local hero/page-hero draft scaffold, and builder panels. Not saved — no publish or persistence.",
     pathname: "/platform/editor",
   }),
   robots: { index: false, follow: false },
@@ -40,7 +40,8 @@ export default async function PlatformEditorPage({
       <p className="mb-4 text-xs text-muted-foreground">
         Product workspace scaffold at{" "}
         <code className="rounded bg-surface-muted px-1">/platform/editor</code>{" "}
-        (read-only layout tree, <code>?section=</code> selection, preview, panels).
+        (layout tree, <code>?section=</code> selection, temporary local hero/page-hero
+        draft editing — not saved; no publish or persistence).
         For primitive proofs use{" "}
         <a
           href="/platform/schema-demo"

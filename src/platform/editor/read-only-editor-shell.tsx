@@ -81,7 +81,7 @@ function EditorShellTopBar({ site, page }: EditorShellTopBarProps) {
             {site.name} — {page.title}
           </h1>
           <p className="text-xs text-muted-foreground">
-            Local hero draft scaffold · No save or publish · No accounts
+            Local hero/page-hero draft scaffold · No save or publish · No accounts
           </p>
         </div>
         <p

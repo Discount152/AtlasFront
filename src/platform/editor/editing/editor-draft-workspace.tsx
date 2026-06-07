@@ -2,14 +2,17 @@
 
 import { useCallback, useState } from "react";
 import { EditableHeroSectionPanel } from "@/platform/builder/editable-panel/editable-hero-section-panel";
+import { EditablePageHeroSectionPanel } from "@/platform/builder/editable-panel/editable-page-hero-section-panel";
 import {
   EDITABLE_DRAFT_RESET_NOTICE,
   EDITABLE_HERO_PANEL_NOTICE,
-  EDITABLE_NON_HERO_NOTICE,
+  EDITABLE_NON_EDITABLE_SECTION_NOTICE,
+  EDITABLE_PAGE_HERO_PANEL_NOTICE,
   EDITABLE_PREVIEW_CHROME_DESCRIPTION,
 } from "@/platform/builder/editable-panel/editable-panel-copy";
 import { BuilderPanelModelSummary } from "@/platform/builder/panel/builder-panel-model-summary";
 import { getBuilderPanelModelsForPage } from "@/platform/builder/panel/get-builder-panel-model";
+import type { EditableTextPropPath } from "@/platform/editor/editing/update-section-prop-path";
 import { updateSectionPropPath } from "@/platform/editor/editing/update-section-prop-path";
 import type { EditorSectionSelectionResult } from "@/platform/editor/section-selection/editor-section-selection";
 import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
@@ -28,16 +31,32 @@ export type EditorDraftWorkspaceProps = {
 
 const EDITOR_SHELL_PATH = "/platform/editor";
 
+const EDITABLE_TEXT_SECTION_TYPES = ["hero", "page-hero"] as const;
+type EditableTextSectionType = (typeof EDITABLE_TEXT_SECTION_TYPES)[number];
+
 const READ_ONLY_PREVIEW_CHROME_DESCRIPTION =
   "Read-only render from static site seed. Switch pages in the left layout tree — not here. Same registry path as a future published site; not generated routes or saved drafts.";
+
+function isEditableTextSectionType(
+  sectionType: string,
+): sectionType is EditableTextSectionType {
+  return EDITABLE_TEXT_SECTION_TYPES.includes(sectionType as EditableTextSectionType);
+}
 
 function cloneInitialPage(page: PageSchema): PageSchema {
   return structuredClone(page);
 }
 
-function readHeroTextProp(props: Record<string, unknown>, key: string): string {
+function readTextProp(props: Record<string, unknown>, key: string): string {
   const value = props[key];
   return typeof value === "string" ? value : "";
+}
+
+function editablePanelNotice(sectionType: EditableTextSectionType): string {
+  if (sectionType === "page-hero") {
+    return EDITABLE_PAGE_HERO_PANEL_NOTICE;
+  }
+  return EDITABLE_HERO_PANEL_NOTICE;
 }
 
 export function EditorDraftWorkspace({
@@ -50,19 +69,19 @@ export function EditorDraftWorkspace({
 }: EditorDraftWorkspaceProps) {
   const [draftPage, setDraftPage] = useState(() => cloneInitialPage(initialPage));
 
-  const isEditableHeroSelected =
+  const isEditableTextSectionSelected =
     sectionSelection.status === "selected" &&
-    sectionSelection.sectionType === "hero" &&
+    isEditableTextSectionType(sectionSelection.sectionType) &&
     selectedSectionId !== null;
 
-  const previewChromeDescription = isEditableHeroSelected
+  const previewChromeDescription = isEditableTextSectionSelected
     ? `${EDITABLE_PREVIEW_CHROME_DESCRIPTION} ${EDITABLE_DRAFT_RESET_NOTICE}`
     : READ_ONLY_PREVIEW_CHROME_DESCRIPTION;
 
   const panels = getBuilderPanelModelsForPage(draftPage, { sectionOrder: "layout" });
 
-  const updateHeroProp = useCallback(
-    (propPath: "props.eyebrow" | "props.title" | "props.description", value: string) => {
+  const updateTextProp = useCallback(
+    (propPath: EditableTextPropPath, value: string) => {
       if (!selectedSectionId) {
         return;
       }
@@ -73,12 +92,20 @@ export function EditorDraftWorkspace({
     [selectedSectionId],
   );
 
-  const selectedHeroSection =
-    isEditableHeroSelected && selectedSectionId
+  const selectedEditableSection =
+    isEditableTextSectionSelected && selectedSectionId
       ? draftPage.sections.find(
-          (section) => section.id === selectedSectionId && section.type === "hero",
+          (section) =>
+            section.id === selectedSectionId &&
+            isEditableTextSectionType(section.type),
         )
       : undefined;
+
+  const selectedEditableSectionType =
+    sectionSelection.status === "selected" &&
+    isEditableTextSectionType(sectionSelection.sectionType)
+      ? sectionSelection.sectionType
+      : null;
 
   return (
     <>
@@ -119,8 +146,8 @@ export function EditorDraftWorkspace({
                 Builder panel area
               </h3>
               <p className="text-xs text-muted-foreground">
-                {isEditableHeroSelected
-                  ? "Selected hero uses editable scaffold; other sections remain read-only summaries in layout order."
+                {isEditableTextSectionSelected
+                  ? "Selected hero or page intro uses editable scaffold; other sections remain read-only summaries in layout order."
                   : "Read-only builder panel models in layout zone → container → section order. No save, drag-and-drop, or persistence."}
               </p>
             </header>
@@ -128,28 +155,54 @@ export function EditorDraftWorkspace({
             <div className="space-y-3">
               {panels.map((resolved) => {
                 const sectionId = resolved.sectionId;
-                const isSelectedHeroSlot =
-                  isEditableHeroSelected &&
+                const isSelectedEditableSlot =
+                  isEditableTextSectionSelected &&
                   selectedSectionId === sectionId &&
-                  selectedHeroSection;
+                  selectedEditableSection &&
+                  selectedEditableSectionType;
 
-                if (isSelectedHeroSlot) {
+                if (isSelectedEditableSlot && selectedEditableSectionType === "hero") {
                   return (
                     <EditableHeroSectionPanel
                       key={sectionId}
                       sectionId={sectionId}
-                      eyebrow={readHeroTextProp(selectedHeroSection.props, "eyebrow")}
-                      title={readHeroTextProp(selectedHeroSection.props, "title")}
-                      description={readHeroTextProp(
-                        selectedHeroSection.props,
+                      eyebrow={readTextProp(selectedEditableSection.props, "eyebrow")}
+                      title={readTextProp(selectedEditableSection.props, "title")}
+                      description={readTextProp(
+                        selectedEditableSection.props,
                         "description",
                       )}
                       onEyebrowChange={(value) =>
-                        updateHeroProp("props.eyebrow", value)
+                        updateTextProp("props.eyebrow", value)
                       }
-                      onTitleChange={(value) => updateHeroProp("props.title", value)}
+                      onTitleChange={(value) => updateTextProp("props.title", value)}
                       onDescriptionChange={(value) =>
-                        updateHeroProp("props.description", value)
+                        updateTextProp("props.description", value)
+                      }
+                    />
+                  );
+                }
+
+                if (
+                  isSelectedEditableSlot &&
+                  selectedEditableSectionType === "page-hero"
+                ) {
+                  return (
+                    <EditablePageHeroSectionPanel
+                      key={sectionId}
+                      sectionId={sectionId}
+                      eyebrow={readTextProp(selectedEditableSection.props, "eyebrow")}
+                      title={readTextProp(selectedEditableSection.props, "title")}
+                      description={readTextProp(
+                        selectedEditableSection.props,
+                        "description",
+                      )}
+                      onEyebrowChange={(value) =>
+                        updateTextProp("props.eyebrow", value)
+                      }
+                      onTitleChange={(value) => updateTextProp("props.title", value)}
+                      onDescriptionChange={(value) =>
+                        updateTextProp("props.description", value)
                       }
                     />
                   );
@@ -208,7 +261,10 @@ function EditorDraftSelectedSectionContext({
     );
   }
 
-  const isEditableHero = sectionSelection.sectionType === "hero";
+  const editNotice = isEditableTextSectionType(sectionSelection.sectionType)
+    ? editablePanelNotice(sectionSelection.sectionType)
+    : EDITABLE_NON_EDITABLE_SECTION_NOTICE;
+
   const placement =
     sectionSelection.zoneId && sectionSelection.containerId
       ? `${sectionSelection.zoneId} → ${sectionSelection.containerId}`
@@ -235,9 +291,7 @@ function EditorDraftSelectedSectionContext({
           ? " · no builder metadata"
           : null}
       </p>
-      <p className="mt-2 text-[10px] text-muted-foreground">
-        {isEditableHero ? EDITABLE_HERO_PANEL_NOTICE : EDITABLE_NON_HERO_NOTICE}
-      </p>
+      <p className="mt-2 text-[10px] text-muted-foreground">{editNotice}</p>
     </div>
   );
 }
