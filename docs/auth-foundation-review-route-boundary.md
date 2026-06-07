@@ -20,7 +20,9 @@ Related: [`core-boundary.md`](core-boundary.md), [`draft-save-boundary-planning.
 | **Middleware/proxy protection?** | **Deferred** — per-route `auth()` when app routes exist |
 | **Save API / persistence?** | **Not started** — auth frame does not imply save |
 | **First provider next?** | **Yes** — Sprint 154 should plan first real sign-in method |
-| **Recommended Sprint 154** | **First Auth Provider Planning** |
+| **Recommended Sprint 154** | **First Auth Provider Planning** — **complete** — see [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) |
+| **First provider decision** | **Google OAuth** — see [`first-auth-provider-planning.md`](first-auth-provider-planning.md) |
+| **Recommended Sprint 155** | **Google Auth Provider Scaffold** |
 
 ---
 
@@ -185,9 +187,9 @@ Guardrail searches found only documentation/comments mentioning persistence — 
 
 ## 12. Next sprint decision
 
-**Recommended: AtlasFront Sprint 154 — First Auth Provider Planning**
+**Recommended: AtlasFront Sprint 155 — Google Auth Provider Scaffold**
 
-Auth foundation is healthy and correctly scoped. The next blocker is choosing and planning the first real sign-in method (likely Google OAuth for self-service users) — not route protection, not save APIs, not persisted editor routes yet.
+Sprint 154 chose **Google OAuth** as first provider. Next: bounded provider scaffold in `auth.ts` — not route protection, save APIs, or persisted editor routes yet.
 
 **Not recommended:** Auth Foundation Repair (no defects found), Persisted Editor Route Architecture Planning (can follow provider decision), Auth Route Protection Planning (premature without provider), Pause (no business blocker).
 
