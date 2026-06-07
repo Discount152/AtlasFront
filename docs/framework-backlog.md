@@ -161,6 +161,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Database schema architecture planning | done | Sprint 149 | Prisma models, relations, indexes, migration plan | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
 | Prisma schema scaffold | done | Sprint 150 | `prisma/schema.prisma`; client generated; migration pending env | [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
 | Prisma migration environment setup | done | Sprint 151 | Initial migration + local Postgres docs | [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) |
+| Auth foundation scaffold | done | Sprint 152 | next-auth + Prisma adapter; no providers yet | [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
