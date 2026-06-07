@@ -12,7 +12,7 @@
 | **Canonical repo root** | `F:\Frameworks\AtlasFront` |
 | **Remote / branch** | https://github.com/Discount152/AtlasFront.git — `main` |
 | **Next sprint** | **144 — Auth And Site Ownership Architecture Planning** (planned) |
-| **`origin/main` HEAD** | Sprint 143 commit on `main` — see §14 |
+| **`origin/main` HEAD** | `5336aba` — `docs(platform): plan draft persistence architecture` |
 | **engineering workspace** | Must open **`F:\Frameworks\AtlasFront`** — not OneDrive paths |
 | **Contact API** | HTTP **501** `CONTACT_DELIVERY_NOT_CONFIGURED` — do not change |
 
@@ -335,7 +335,7 @@ Newest first (all on `origin/main`):
 
 | Commit | Message |
 | ------ | ------- |
-| *(Sprint 143)* | `docs(platform): plan draft persistence architecture` |
+| *(Sprint 143)* | `5336aba` — `docs(platform): plan draft persistence architecture` |
 | `01b213e` | `docs(platform): update Sprint 142 report commit metadata` |
 | `37698a6` | `feat(platform): scaffold editable page hero panel` |
 | `27cc43e` | `docs(platform): finalize Sprint 138 report metadata` |
@@ -355,7 +355,7 @@ Newest first (all on `origin/main`):
 
 ---
 
-## §14. Guardrails (always)
+## §15. Guardrails (always)
 
 ### Forbidden unless sprint explicitly allows
 
@@ -394,7 +394,7 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ---
 
-## §15. Smoke test checklist (current behavior)
+## §16. Smoke test checklist (current behavior)
 
 | Check | URL / action | Expected |
 | ----- | ------------ | -------- |
@@ -409,7 +409,7 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ---
 
-## §16. Key documentation index (Sprint 134+)
+## §17. Key documentation index (Sprint 134+)
 
 | Sprint | Durable doc | Report |
 | ------ | ----------- | ------ |
@@ -429,7 +429,7 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ---
 
-## §17. Migration and chat workspace notes
+## §18. Migration and chat workspace notes
 
 1. Repo was copied from OneDrive to **`F:\Frameworks\AtlasFront`** after disk-full incident during Sprint 134.
 2. **`move_agent_to_root`** to `F:\` fails on long-running chats (engineering “Missing blob” migration error) — manual **File → Open Folder → `F:\Frameworks\AtlasFront`** required.
@@ -438,7 +438,7 @@ pnpm lint; pnpm typecheck; pnpm build
 
 ---
 
-## §18. Work transfer checklist for new contributor
+## §19. Work transfer checklist for new contributor
 
 Before starting Sprint 144, confirm:
 
