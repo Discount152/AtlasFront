@@ -28,7 +28,7 @@ Full map: [`documentation-map.md`](documentation-map.md). Source-of-truth owners
 - **Six homepage recipes** complete with preview index at `/recipes`
 - **Manual recipe adoption** documented — no config-selected switching yet
 - **Real client workflow** documented **end-to-end** — OS closed (097). **Before intake:** [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md) → preflight → kickoff. Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Do not** treat polish/final-review reports as execution queues.
-- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 134–140 on `main`:** editable hero local draft (139); draft boundary review complete ([`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md)); schema-demo unchanged. **Next:** Sprint 141 — editable page-hero panel scaffold. Schema-demo stays dev-only. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110) — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md). Framework era: tag **`framework-era-final`**. **Sprint 134–141 on `main`:** editable hero + page-hero local draft on `/platform/editor` ([`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md)); schema-demo unchanged. **Next:** Sprint 142 — editable text panels review and persistence cutline. Schema-demo stays dev-only. Workflow-doc polish **stopped**. Real-client go/no-go **deferred**.
 - **HI Seas** (048–053): feasibility fork through static `/shop`; **frozen** Sprint 053
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
@@ -167,4 +167,4 @@ Do not start without explicit sprint authorization and gate checks:
 
 ---
 
-*Sprint 134–140 on `main` — hero draft boundary reviewed healthy. Next: Sprint 141 page-hero scaffold. No save/persistence. Real-client go/no-go deferred.*
+*Sprint 134–141 on `main` — hero + page-hero local draft on `/platform/editor`; no save/persistence. Next: Sprint 142 text panels review + persistence cutline. Real-client go/no-go deferred.*
