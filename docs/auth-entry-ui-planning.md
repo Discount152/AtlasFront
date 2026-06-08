@@ -19,7 +19,7 @@ Related: [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-ar
 | **Onboarding on sign-in** | **No** — no Site/PageDraft auto-creation |
 | **`/platform/editor`** | **Stays public** — no sign-in link yet |
 | **Route protection** | **Deferred** until `/app/sites/[siteId]/editor` planning |
-| **Recommended Sprint 160** | **Auth Entry UI Scaffold** — **complete** ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)); next: **Sprint 161 — Auth Entry Route Review And Navigation Boundary** |
+| **Recommended Sprint 160** | **Auth Entry UI Scaffold** — **complete** ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)); **Sprint 161** review + roadmap also complete ([`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md)); next: **Sprint 162 — Persisted Editor Route Architecture Planning** |
 
 ---
 
@@ -232,7 +232,7 @@ Avoid framework jargon, developer OAuth terminology in user-facing copy, and fak
 
 **Recommended: AtlasFront Sprint 160 — Auth Entry UI Scaffold** — **complete** ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)).
 
-`/sign-in` scope was clear and bounded — shipped without route protection, onboarding, or save APIs. **Next: Sprint 161 — Auth Entry Route Review And Navigation Boundary.**
+`/sign-in` scope was clear and bounded — shipped without route protection, onboarding, or save APIs. **Sprint 161** (review + destination roadmap) is complete; **next: Sprint 162 — Persisted Editor Route Architecture Planning.**
 
 ---
 

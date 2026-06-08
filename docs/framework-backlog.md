@@ -169,7 +169,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Google auth runtime setup repair | done | Sprint 157 | Human Google creds still missing; partial runtime re-verified | [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) |
 | Auth provider review and sign-in boundary | done | Sprint 158 | Google sign-in verified; User/Account/Session; no Site/PageDraft | [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md) |
 | Auth entry UI planning | done | Sprint 159 | /sign-in planned (shipped Sprint 160); no nav links yet | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
-| Minimal auth entry route scaffold | done | Sprint 160 | `/sign-in` minimal Atlas page; `pages.signIn` configured; no nav links | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
+| Minimal auth entry route scaffold | done | Sprint 160 | `/sign-in` minimal Atlas page; `pages.signIn` configured; sign-out, `callbackUrl`, `pages.error` added | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
+| Auth entry route review and navigation boundary | done (planning) | Sprint 161 | Nav-link + post-login destination decisions; destination roadmap to persisted editor | [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -304,4 +305,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 160. Active platform track: auth entry. Last completed: Sprint 160 — minimal `/sign-in` scaffold ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)). Next recommended: Sprint 161 — Auth Entry Route Review And Navigation Boundary. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 161. Active platform track: auth entry → persisted editor. Last completed: Sprint 161 — auth entry route review + navigation boundary planning ([`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md)). Next recommended: Sprint 162 — Persisted Editor Route Architecture Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

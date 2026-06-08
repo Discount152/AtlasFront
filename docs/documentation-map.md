@@ -129,6 +129,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`auth-entry-ui-planning.md`](auth-entry-ui-planning.md) | Sprint 159 — auth entry UI planning (durable) |
 | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) | Sprint 159 — auth entry UI planning evidence |
 | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) | Sprint 160 — minimal `/sign-in` route scaffold |
+| [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) | Sprint 161 — auth entry route review, nav boundary + destination roadmap (durable) |
+| [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
