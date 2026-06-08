@@ -132,13 +132,19 @@ All guardrails confirmed — docs-only review; no publish, autosave, new editabl
 
 ## 10. Remaining Caveats / Follow-Up
 
-- Unsaved edits lost on page/section navigation — plan warning UX in Sprint 172.
+- Unsaved edits lost on page/section navigation — **planned** in Sprint 172 ([`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md)); implementation deferred to Sprint 173.
 - `EditableHeroSectionPanel` / `EditablePageHeroSectionPanel` static copy still says “temporary local draft · not saved” even when `saveTarget` exists — copy alignment follow-up.
 - `formatSavedAt` uses `toLocaleString()` — may trigger hydration mismatch in dev.
 - Failure and warning save paths not manually tested.
 
 ## 11. Recommended Sprint 172
 
-**AtlasFront Sprint 172 — Unsaved Navigation Warning Planning**
+**AtlasFront Sprint 172 — Unsaved Navigation Warning Planning** — **completed** ([`unsaved-navigation-warning-planning-report.md`](unsaved-navigation-warning-planning-report.md)).
 
 **Reason:** The save loop is verified healthy (edit → save → refresh persists). The largest honest gap is navigation without unsaved-change protection. Publish planning should wait; this planning sprint addresses the documented navigation boundary before adding more editing surfaces or app shell work.
+
+## 12. Recommended Sprint 173
+
+**AtlasFront Sprint 173 — Unsaved Navigation Warning Scaffold**
+
+**Reason:** Sprint 172 defines v1 scope (tree link intercept + Save/Discard/Stay dialog) reusing existing dirty state and PUT API. Implementation is the natural next step before publish planning or app navigation shell.
