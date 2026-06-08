@@ -25,7 +25,8 @@ Related: [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-
 | **Save API?** | **Out of scope** — initial `PageDraft` insert ≠ draft save API |
 | **Sprint 164 implements?** | **No** — planning only |
 | **Recommended Sprint 165** | **Persisted Editor Route Read-Only Scaffold** — **complete** — see [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) |
-| **Recommended Sprint 166** | **First Site Onboarding Scaffold** — `/app/sites/new` + redirect to working editor |
+| **Recommended Sprint 166** | **First Site Onboarding Scaffold** — **complete** — see [`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md) |
+| **Recommended Sprint 167** | **App Site List Scaffold** — owned sites on `/app` |
 
 ---
 

@@ -109,6 +109,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Minimal signed-in landing (`/app`) | Platform editor UX | Shipped (Sprint 163) | No | [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) | Protected `/app`; identity + no-sites-yet; no Site/PageDraft reads |
 | First site onboarding architecture planning | Platform editor UX | Complete — planning (Sprint 164) | No | [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) | `/app/sites/new` + Site/PageDraft creation design; no routes or DB writes |
 | Persisted editor route read-only (`/app/sites/[siteId]/editor`) | Platform editor UX | Shipped (Sprint 165) | No | [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) | Auth + ownership; loads Site/PageDraft JSON; read-only; `/platform/editor` unchanged |
+| First site onboarding (`/app/sites/new`) | Platform editor UX | Shipped (Sprint 166) | No | [`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md) | Site name form; `basic-business-site` copy; `$transaction` create; redirect to editor |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -220,4 +221,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 165. Persisted editor read-only scaffold shipped. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 166. First site onboarding shipped. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

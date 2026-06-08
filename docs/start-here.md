@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–165 on `main`:** persisted editor read-only scaffold shipped ([`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md)); `/app/sites/[siteId]/editor` loads owned drafts — no save yet. **Next:** Sprint 166 — first site onboarding scaffold. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–166 on `main`:** first-site onboarding at `/app/sites/new` ([`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md)); creates Site + PageDraft → persisted editor. **Next:** Sprint 167 — app site list scaffold. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–165 on `main` — persisted editor read-only at `/app/sites/[siteId]/editor` (Sprint 165). No save/onboarding yet. Next: Sprint 166 — first site onboarding scaffold.*
+*Sprint 134–166 on `main` — `/app/sites/new` creates real records (Sprint 166). Persisted editor read-only (Sprint 165). No save API yet. Next: Sprint 167 — app site list.*

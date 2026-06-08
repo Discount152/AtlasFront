@@ -36,13 +36,17 @@ export default async function AppLandingPage() {
         </div>
 
         <p className="text-sm text-muted-foreground">
-          Your saved sites are not connected here yet.
+          Site list is not connected here yet.
         </p>
 
         <p className="text-xs text-muted-foreground">
-          Site creation, saved drafts, and the persisted editor are planned
-          next.
+          Start a first site to create real saved drafts. The persisted editor
+          loads them read-only — edits are not saved to the database yet.
         </p>
+
+        <div className="flex flex-col items-center gap-3">
+          <Button href="/app/sites/new">Start a first site</Button>
+        </div>
 
         <form action={signOutAction} className="flex justify-center">
           <Button type="submit" variant="outline">
