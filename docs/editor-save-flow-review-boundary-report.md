@@ -125,8 +125,8 @@ All guardrails confirmed — docs-only review; no publish, autosave, new editabl
 - **Commit created:** Yes
 - **Commit hash:** `d73f6a7`
 - **Commit message:** `docs(platform): review editor save flow boundary`
-- **Follow-up commits, if any:** None
-- **Pushed to main:** Yes (`d73f6a7`)
+- **Follow-up commits, if any:** `9cecc0c` — note Sprint 171 push in report
+- **Pushed to main:** Yes (`d73f6a7`, `9cecc0c`)
 
 ## 10. Remaining Caveats / Follow-Up
 
