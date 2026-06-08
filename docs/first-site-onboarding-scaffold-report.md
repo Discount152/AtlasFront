@@ -217,11 +217,11 @@ Confirm:
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `111f9e6`
 - **Commit message:** `feat(platform): scaffold first site onboarding`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Pending push
 
 ## 12. Remaining Caveats / Follow-Up
 
