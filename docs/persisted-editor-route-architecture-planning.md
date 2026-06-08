@@ -20,7 +20,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Middleware?** | **Deferred** — per-route `auth()` + ownership in the page (and optional future `/app` layout) |
 | **Missing PageDraft?** | **Honest empty state** — do not auto-create; onboarding sprint creates records |
 | **Sprint 162 implements anything?** | **No** — planning only |
-| **Recommended Sprint 163** | **Minimal Signed-In Landing (`/app`)** — protected landing before editor scaffold |
+| **Recommended Sprint 163** | **Minimal Signed-In Landing (`/app`)** — **complete** — see [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) |
+| **Recommended Sprint 164** | **First Site Onboarding Architecture Planning** |
 
 ---
 
@@ -337,9 +338,9 @@ Save API, persistence wiring, onboarding/site creation, `/app` landing (Sprint 1
 
 ## 14. Next sprint decision
 
-**Recommended: AtlasFront Sprint 163 — Minimal Signed-In Landing (`/app`).**
+**Recommended: AtlasFront Sprint 163 — Minimal Signed-In Landing (`/app`)** — **complete** ([`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md)).
 
-The persisted editor design is complete, but users need a **protected `/app` entry** before the editor route — especially the "no sites yet" case. Sprint 163 establishes the `/app` namespace and `auth()` pattern with minimal scope; Sprint 165 then implements the editor scaffold against this design.
+**Next: AtlasFront Sprint 164 — First Site Onboarding Architecture Planning.** `/app` landing is live; plan how the first `Site` + `PageDraft` records are created before Sprint 165 editor scaffold.
 
 ---
 

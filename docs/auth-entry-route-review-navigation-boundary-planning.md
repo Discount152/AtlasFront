@@ -118,4 +118,8 @@ Sign-in is solid and its boundaries are now decided. The highest-value, lowest-r
 
 ## 10. Sprint 162 outcome
 
-Persisted editor route architecture planned — see [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md). **`/app/sites/[siteId]/editor`** designed with auth/ownership gate and Prisma load path. **Recommended Sprint 163:** Minimal Signed-In Landing (`/app`).
+Persisted editor route architecture planned — see [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md). **`/app/sites/[siteId]/editor`** designed with auth/ownership gate and Prisma load path.
+
+## 11. Sprint 163 outcome
+
+Minimal `/app` landing shipped — see [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md). **Recommended Sprint 164:** First Site Onboarding Architecture Planning.
