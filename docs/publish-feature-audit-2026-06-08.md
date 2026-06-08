@@ -339,8 +339,9 @@ In rough priority order:
 6. ~~**Owner preview review** (Sprint 185).~~ Done — [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md); healthy enough to build on.
 7. ~~**Publish UI planning** (Sprint 186).~~ Done — [`publish-ui-planning.md`](publish-ui-planning.md).
 8. ~~**Publish UI scaffold** (Sprint 187).~~ Done — [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md).
-9. **Publish UI review** (Sprint 188) — runtime QA + copy review.
-10. **Consumption side (later)** — *Public site rendering* from snapshots (introduces public routes + deferred `Site.slug`).
+9. ~~**Publish UI review** (Sprint 188).~~ Done — [`publish-ui-review-report.md`](publish-ui-review-report.md).
+10. **Public route model planning** (Sprint 189) — `Site.slug` + public route blueprint (planning only).
+11. **Consumption side (later)** — *Public site rendering* from snapshots.
 11. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
    UI copy.
    ("published snapshot created", not "site is live", until public routes exist).
