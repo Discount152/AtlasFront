@@ -130,9 +130,9 @@ None — docs-only planning sprint.
 
 | Field | Value |
 | ----- | ----- |
-| **Hash** | _(filled after commit)_ |
+| **Hash** | `0bda54c` — `docs(platform): plan publish ui` |
 | **Message** | `docs(platform): plan publish ui` |
-| **Pushed to `origin/main`** | _(filled after push)_ |
+| **Pushed to `origin/main`** | Yes — `0bda54c` on `main` |
 | **Follow-up commits** | None expected |
 
 ## 12. Remaining Caveats / Follow-Up
