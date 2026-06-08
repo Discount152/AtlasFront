@@ -166,7 +166,4 @@ None — docs-only review sprint.
 
 **Verdict: Healthy Enough To Build On**
 
-**Sprint 186 — Publish UI Planning**
-
-- Plan owner-facing publish control in editor with honest copy (“snapshot created”, not “site is live”).
-- Keep public routes and `Site.slug` deferred until after publish UI scaffold/review.
+**Sprint 186 — Publish UI Planning** — complete ([`publish-ui-planning.md`](publish-ui-planning.md)). **Next:** Sprint 187 — Publish UI Scaffold (preflight: signed-in preview spot-check).

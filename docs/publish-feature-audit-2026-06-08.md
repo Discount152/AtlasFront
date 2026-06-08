@@ -340,11 +340,12 @@ In rough priority order:
 4. ~~**Owner preview planning** (Sprint 183).~~ Done — [`owner-published-preview-planning.md`](owner-published-preview-planning.md).
 5. ~~**Owner preview scaffold** (Sprint 184).~~ Done — [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md).
 6. ~~**Owner preview review** (Sprint 185).~~ Done — [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md); healthy enough to build on.
-7. **Publish UI planning** (Sprint 186) — editor publish control blueprint with honest copy.
-8. **Consumption side (later)** — *Public site rendering* from snapshots (introduces public routes + deferred `Site.slug`).
-9. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
+7. ~~**Publish UI planning** (Sprint 186).~~ Done — [`publish-ui-planning.md`](publish-ui-planning.md).
+8. **Publish UI scaffold** (Sprint 187) — implement editor **Publish snapshot** control per plan.
+9. **Consumption side (later)** — *Public site rendering* from snapshots (introduces public routes + deferred `Site.slug`).
+10. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
    UI copy.
-10. **Publish button / editor wiring** after publish UI planning, with honest copy
+11. **Publish button / editor wiring** (Sprint 187 scaffold) per [`publish-ui-planning.md`](publish-ui-planning.md)
    ("published snapshot created", not "site is live", until public routes exist).
 
 ---
