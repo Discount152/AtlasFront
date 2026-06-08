@@ -143,6 +143,6 @@ None.
 
 ## 13. Recommended Next Sprint
 
-**Sprint 185 — Owner Published Preview Review** — complete. **Next:** Sprint 186 — Publish UI Planning.
+**Sprint 185 — Owner Published Preview Review** — complete. **Sprint 186 — Publish UI Planning** — complete ([`publish-ui-planning.md`](publish-ui-planning.md)). **Next:** Sprint 187 — Publish UI Scaffold.
 
 **Verdict: Healthy Enough To Build On** (scaffold); review confirmed in Sprint 185.

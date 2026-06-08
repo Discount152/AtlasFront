@@ -208,4 +208,4 @@ Synthetic `validatePublishReadiness()` input with extra draft `orphan-page-181`:
 
 ## 13. Recommended Next Sprint
 
-**AtlasFront Sprint 184 — Owner Published Preview Scaffold** — see [`owner-published-preview-planning.md`](owner-published-preview-planning.md) (Sprint 183 planning complete).
+Sprints 184–185 — owner preview scaffold + review complete. Sprint 186 — publish UI planning complete ([`publish-ui-planning.md`](publish-ui-planning.md)). **Next:** Sprint 187 — Publish UI Scaffold.

@@ -34,7 +34,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 183** | **Owner Published Preview Planning** — shipped ([`owner-published-preview-planning.md`](owner-published-preview-planning.md)) |
 | **Sprint 184** | **Owner Published Preview Scaffold** — shipped ([`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md)) |
 | **Sprint 185** | **Owner Published Preview Review** — shipped ([`owner-published-preview-review-report.md`](owner-published-preview-review-report.md)) |
-| **Recommended Sprint 186** | **Publish UI Planning** |
+| **Sprint 186** | **Publish UI Planning** — shipped ([`publish-ui-planning.md`](publish-ui-planning.md)) |
+| **Recommended Sprint 187** | **Publish UI Scaffold** |
 
 ---
 
