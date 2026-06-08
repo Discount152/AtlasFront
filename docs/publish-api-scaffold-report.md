@@ -122,10 +122,10 @@ Further cases (404 non-owned, 422 validation failure, successful publish, re-pub
 
 ## 11. Commit
 
-- **Commit hash:** _(filled after commit)_
+- **Commit hash:** `b5d0c2e` — `feat(platform): scaffold publish api`
 - **Commit message:** `feat(platform): scaffold publish api`
-- **Pushed to origin/main:** _(filled after push)_
-- **Follow-up commits:** None expected
+- **Pushed to origin/main:** Yes (`bf41dec..b5d0c2e`)
+- **Follow-up commits:** None
 
 ## 12. Remaining Caveats / Follow-Up
 
