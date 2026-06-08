@@ -197,6 +197,10 @@ Confirm:
 
 ## 13. Recommended Sprint 164
 
-**AtlasFront Sprint 164 — First Site Onboarding Architecture Planning**
+**AtlasFront Sprint 164 — First Site Onboarding Architecture Planning** — **complete** — see [`first-site-onboarding-architecture-planning-report.md`](first-site-onboarding-architecture-planning-report.md).
 
 **Reason:** `/app` is protected and working for signed-out redirect and signed-in empty state. The next safe step is planning how a signed-in user gets their first real `Site` + `PageDraft` records — without implementing onboarding or the persisted editor yet.
+
+## 14. Follow-up (Sprint 164 outcome)
+
+Sprint 164 planned onboarding at **`/app/sites/new`**, template copy from **`basic-business-site`**, and **`prisma.$transaction`** Site + PageDraft creation. **Recommended Sprint 165:** Persisted Editor Route Read-Only Scaffold — prove DB load before onboarding UI.

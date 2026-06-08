@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–163 on `main`:** minimal `/app` landing shipped ([`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md)). **Next:** Sprint 164 — first site onboarding architecture planning. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–164 on `main`:** first-site onboarding planned ([`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md)); `/app` landing shipped Sprint 163 ([`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md)). **Next:** Sprint 165 — persisted editor route read-only scaffold. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–163 on `main` — minimal `/app` landing shipped (Sprint 163); signed-out → `/sign-in?callbackUrl=/app`. No save yet. Next: Sprint 164 — onboarding planning.*
+*Sprint 134–164 on `main` — onboarding architecture planned (Sprint 164); `/app` landing (Sprint 163). No Site/PageDraft app code yet. Next: Sprint 165 — persisted editor read-only scaffold.*

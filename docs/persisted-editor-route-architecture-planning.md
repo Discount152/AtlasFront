@@ -2,7 +2,7 @@
 
 **Sprint 162 — durable planning.** Designs the authenticated persisted editor route `/app/sites/[siteId]/editor` — route shape, auth/ownership gate, data loading from Prisma `Site`/`PageDraft`, reuse of the existing editor shell, and read-only-first scaffold boundaries — before any route implementation, save API, or persistence wiring. Prerequisites: [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md), [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md), [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md), [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md).
 
-Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md), [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md), [`core-boundary.md`](core-boundary.md).
+Related: [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md), [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md), [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md), [`core-boundary.md`](core-boundary.md).
 
 ---
 
@@ -21,7 +21,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Missing PageDraft?** | **Honest empty state** — do not auto-create; onboarding sprint creates records |
 | **Sprint 162 implements anything?** | **No** — planning only |
 | **Recommended Sprint 163** | **Minimal Signed-In Landing (`/app`)** — **complete** — see [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) |
-| **Recommended Sprint 164** | **First Site Onboarding Architecture Planning** |
+| **Recommended Sprint 164** | **First Site Onboarding Architecture Planning** — **complete** — see [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) |
+| **Recommended Sprint 165** | **Persisted Editor Route Read-Only Scaffold** — prove DB load path before onboarding UI |
 
 ---
 
@@ -62,7 +63,8 @@ This sprint defines **exactly how that route works** so Sprint 165 (scaffold) an
 | `/platform/editor` | Static seed via `getSchemaDemoRenderSite()` | None | Local `useState` only |
 | `/platform/schema-demo` | Static seed | None | None |
 | `/sign-in` | N/A | Google OAuth | Session rows only |
-| `/app/**` | **Does not exist** | N/A | N/A |
+| `/app` | Identity + no-sites-yet landing (Sprint 163) | `auth()` | None |
+| `/app/sites/**` | **Does not exist** | N/A | N/A |
 | Prisma `Site`/`PageDraft` | Models + migration exist | N/A | **Zero `src/` usage** |
 
 **Key reuse points in source today:**

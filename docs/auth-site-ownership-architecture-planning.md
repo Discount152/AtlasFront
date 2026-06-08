@@ -2,7 +2,7 @@
 
 **Sprint 144 — durable planning.** Defines the auth and site ownership architecture AtlasFront needs before honest draft persistence, save APIs, auth packages, or save UI. Draft shape prerequisite: [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md). Editable scaffold: [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md).
 
-Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md), [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md), [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md), [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md), [`gated-work-registry.md`](gated-work-registry.md).
 
 ---
 

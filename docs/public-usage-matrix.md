@@ -107,6 +107,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Auth entry route review and navigation boundary | Platform editor UX | Complete — planning (Sprint 161) | No | [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) | Nav-link + post-login destination decisions; roadmap to persisted editor; no implementation |
 | Persisted editor route architecture planning | Platform editor UX | Complete — planning (Sprint 162) | No | [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) | `/app/sites/[siteId]/editor` design; auth/ownership + Prisma load; read-only-first; no route built |
 | Minimal signed-in landing (`/app`) | Platform editor UX | Shipped (Sprint 163) | No | [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) | Protected `/app`; identity + no-sites-yet; no Site/PageDraft reads |
+| First site onboarding architecture planning | Platform editor UX | Complete — planning (Sprint 164) | No | [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) | `/app/sites/new` + Site/PageDraft creation design; no routes or DB writes |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -218,4 +219,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 163. `/app` landing shipped. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 164. Onboarding architecture planned. `/app` landing shipped Sprint 163. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

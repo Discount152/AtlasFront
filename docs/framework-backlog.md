@@ -173,6 +173,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Auth entry route review and navigation boundary | done (planning) | Sprint 161 | Nav-link + post-login destination decisions; destination roadmap to persisted editor | [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) |
 | Persisted editor route architecture planning | done (planning) | Sprint 162 | `/app/sites/[siteId]/editor` design; auth/ownership + Prisma load; read-only-first | [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) |
 | Minimal signed-in landing scaffold | done | Sprint 163 | Protected `/app` landing; sign-out; no Site/PageDraft reads | [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) |
+| First site onboarding architecture planning | done (planning) | Sprint 164 | `/app/sites/new` design; template copy; transaction; no implementation | [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -307,4 +308,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 163. Active platform track: auth entry → onboarding → persisted editor. Last completed: Sprint 163 — minimal signed-in landing ([`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md)). Next recommended: Sprint 164 — First Site Onboarding Architecture Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 164. Active platform track: auth entry → persisted editor read scaffold → onboarding create → save. Last completed: Sprint 164 — first site onboarding architecture planning ([`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md)). Next recommended: Sprint 165 — Persisted Editor Route Read-Only Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
