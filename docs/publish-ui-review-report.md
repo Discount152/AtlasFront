@@ -129,9 +129,9 @@ No Go live / Launch / View live / Public URL / Share / Make public in publish UI
 
 | Field | Value |
 | ----- | ----- |
-| **Hash** | _(filled after commit)_ |
+| **Hash** | `19b4444` — `docs(platform): review publish ui` |
 | **Message** | `docs(platform): review publish ui` |
-| **Pushed to `origin/main`** | _(filled after push)_ |
+| **Pushed to `origin/main`** | Yes — `19b4444` on `main` |
 
 ## 12. Remaining Caveats / Follow-Up
 
