@@ -124,11 +124,11 @@ All guardrails confirmed — docs-only review; no publish, autosave, new editabl
 
 ## 9. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `d73f6a7`
 - **Commit message:** `docs(platform): review editor save flow boundary`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes (`d73f6a7`)
 
 ## 10. Remaining Caveats / Follow-Up
 
