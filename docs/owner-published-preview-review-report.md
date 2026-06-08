@@ -151,9 +151,9 @@ None — docs-only review sprint.
 
 | Field | Value |
 | ----- | ----- |
-| **Hash** | _(filled after commit)_ |
+| **Hash** | `801734e` — `docs(platform): review owner published preview` |
 | **Message** | `docs(platform): review owner published preview` |
-| **Pushed to `origin/main`** | _(filled after push)_ |
+| **Pushed to `origin/main`** | Yes — `801734e` on `main` |
 | **Follow-up commits** | None expected |
 
 ## 12. Remaining Caveats / Follow-Up
