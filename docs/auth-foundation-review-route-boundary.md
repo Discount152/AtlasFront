@@ -68,11 +68,11 @@ Related: [`core-boundary.md`](core-boundary.md), [`draft-save-boundary-planning.
 | `PrismaAdapter(prisma)` | Yes |
 | `session.strategy: "database"` | Yes |
 | Session callback sets `session.user.id` | Yes — `session.user.id = user.id` |
-| `providers` | **Empty array** — intentional |
+| `providers` | Empty array at Sprint 153; **Google added Sprint 155** |
 | Fake credentials provider | **None** |
-| Builds cleanly with empty providers | Yes — `pnpm build` passes |
+| Builds cleanly | Yes — `pnpm build` passes |
 
-`auth()`, `signIn`, and `signOut` are exported but **unused** by app routes — correct for foundation-only scope.
+`auth()`, `signIn`, and `signOut` were exported but unused at Sprint 153. **Update:** since Sprint 160, `src/app/sign-in/page.tsx` uses `signIn("google")` and `signOut()`, and `auth.ts` sets `pages.signIn: "/sign-in"`. See [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md).
 
 ---
 

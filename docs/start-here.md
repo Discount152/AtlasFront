@@ -63,7 +63,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 ### I am planning the next sprint
 
 - [`sprint-decision-checklist.md`](sprint-decision-checklist.md)
-- [`core-backlog-review.md`](core-backlog-review.md) — latest backlog review + recommended next sprint
+- [`core-backlog-review.md`](core-backlog-review.md) — historical backlog review (Sprint 058 era); for the **current** recommended next sprint see the status block at the top of this doc and [`../README.md`](../README.md)
 - [`implementation-rules.md`](implementation-rules.md)
 - [`framework-backlog.md`](framework-backlog.md)
 - [`road-repave-decision-gate.md`](road-repave-decision-gate.md) — before Stage D work
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–159 on `main` — auth entry planned; /api/auth/signin only until Sprint 160. No save yet.*
+*Sprint 134–160 on `main` — minimal `/sign-in` scaffold shipped (Sprint 160) with a Sign out button; `/api/auth/signin` redirects to `/sign-in`. No save yet. Next: Sprint 161.*

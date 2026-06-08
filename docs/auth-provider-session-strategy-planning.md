@@ -398,8 +398,13 @@ Sprint 152: Auth foundation scaffold (complete — see auth-foundation-scaffold-
 Sprint 153: Auth foundation review and route boundary (complete — see auth-foundation-review-route-boundary-report.md)
 Sprint 154: First auth provider planning (complete — Google chosen)
 Sprint 155: Google auth provider scaffold (complete)
-Sprint 156: Google auth runtime verification (recommended next)
-Future:     Login UI polish + route protection
+Sprint 156: Google auth runtime verification (complete)
+Sprint 157: Google auth runtime setup repair (complete)
+Sprint 158: Auth provider review and sign-in boundary (complete — Google sign-in verified)
+Sprint 159: Auth entry UI planning (complete)
+Sprint 160: Minimal auth entry route scaffold (complete — /sign-in + sign-out)
+Sprint 161: Auth entry route review and navigation boundary (recommended next)
+Future:     Route protection + persisted editor route
 Future:     save implementation
 ```
 

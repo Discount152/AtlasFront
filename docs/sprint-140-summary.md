@@ -229,4 +229,3 @@ Apply the proven local-draft pattern to `page-hero` with the same three text fie
 - Durable review: [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md)
 - Sprint report: [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md)
 - Sprint 139 implementation: [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md)
-- contributor handoff: [`contributor-handoff.md`](contributor-handoff.md)

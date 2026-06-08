@@ -12,6 +12,7 @@
 ## 2. Summary Of Implementation
 
 - Added public **`/sign-in`** route with minimal temporary **Atlas** umbrella copy and a **Sign in with Google** server action via `signIn("google")`.
+- Signed-in visitors see their identity plus a **Sign out** button (`signOut({ redirectTo: "/sign-in" })`) so the Google login flow can be re-tested without manually clearing the session (follow-up commit `f2fb517`).
 - Configured **`pages.signIn: "/sign-in"`** in `auth.ts` so `/api/auth/signin` redirects to the custom page.
 - **No** nav links, `/account`, route protection, onboarding, persistence, or final self-service product branding.
 - **Recommend Sprint 161 — Auth Entry Route Review And Navigation Boundary** — `/sign-in` works; next safe step is planning where entry links appear.
@@ -53,7 +54,7 @@
 ### `/sign-in` Route
 
 - Public route at `src/app/sign-in/page.tsx`.
-- Renders minimal Atlas copy; Google sign-in form; optional server-side signed-in message.
+- Renders minimal Atlas copy; Google sign-in form; server-side signed-in message with a **Sign out** button.
 - No dashboard, account, onboarding, or editor links.
 
 ### Auth.js Custom Page Config
@@ -81,6 +82,7 @@
 ### Signed-In State
 
 - Server `auth()` check shows **You are signed in as {email/name}** when session exists.
+- A **Sign out** button calls `signOut({ redirectTo: "/sign-in" })` (added in follow-up commit `f2fb517`) so sign-in can be re-tested.
 - No links to dashboard, account, or editor.
 
 ### Login UI Boundary
@@ -215,7 +217,7 @@ Confirm:
 
 - `/sign-in` is minimal temporary Atlas copy — not final product branding.
 - No nav links point to `/sign-in` yet; users must know the URL or hit `/api/auth/signin`.
-- Signed-in users see identity text only — no continue/dashboard/onboarding CTA.
+- Signed-in users see identity text plus a **Sign out** button — no continue/dashboard/onboarding CTA yet.
 - Full OAuth browser re-test recommended when changing auth wiring.
 
 ## 13. Recommended Sprint 161

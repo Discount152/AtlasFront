@@ -168,7 +168,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Google auth runtime verification | done | Sprint 156 | Session/sign-in OK; full OAuth blocked on missing Google env | [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) |
 | Google auth runtime setup repair | done | Sprint 157 | Human Google creds still missing; partial runtime re-verified | [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) |
 | Auth provider review and sign-in boundary | done | Sprint 158 | Google sign-in verified; User/Account/Session; no Site/PageDraft | [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md) |
-| Auth entry UI planning | done | Sprint 159 | /sign-in planned; default Auth.js page temporary; no nav links yet | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
+| Auth entry UI planning | done | Sprint 159 | /sign-in planned (shipped Sprint 160); no nav links yet | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
 | Minimal auth entry route scaffold | done | Sprint 160 | `/sign-in` minimal Atlas page; `pages.signIn` configured; no nav links | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
@@ -304,4 +304,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 073. Next recommended: Sprint 074 — Client Preview Feedback Workflow Polish — see [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md).*
+*Framework backlog version: Sprint 160. Active platform track: auth entry. Last completed: Sprint 160 — minimal `/sign-in` scaffold ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)). Next recommended: Sprint 161 — Auth Entry Route Review And Navigation Boundary. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
