@@ -141,6 +141,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`draft-save-api-architecture-planning.md`](draft-save-api-architecture-planning.md) | Sprint 168 — draft save API architecture (durable) |
 | [`draft-save-api-architecture-planning-report.md`](draft-save-api-architecture-planning-report.md) | Sprint 168 — draft save API planning evidence |
 | [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md) | Sprint 169 — draft save API scaffold evidence |
+| [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md) | Sprint 170 — editor save UI + dirty state scaffold evidence |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
@@ -349,4 +350,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 169 — draft save API scaffold.*
+*Sprint 056 — documentation map. Updated Sprint 170 — editor save UI scaffold.*

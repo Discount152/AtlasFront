@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: PersistedEditorPageProps) {
     ...buildPageMetadata({
       title: "Site editor",
       description:
-        "Authenticated persisted editor — load saved drafts only; no save or publish yet.",
+        "Authenticated persisted editor — load and save page drafts; no publish yet.",
       pathname: `/app/sites/${siteId}/editor`,
     }),
     robots: { index: false, follow: false },
@@ -84,8 +84,9 @@ export default async function PersistedEditorPage({
       <p className="mb-4 text-xs text-muted-foreground">
         Persisted editor at{" "}
         <code className="rounded bg-surface-muted px-1">{editorBasePath}</code>{" "}
-        — loads your saved Site and PageDraft records. Read-only: no save, publish,
-        or onboarding. Local hero/page-hero edits are temporary.
+        — loads your saved Site and PageDraft records. Use Save draft in the builder
+        panel to persist hero/page-hero edits. Manual save only — no autosave or
+        publish.
       </p>
       <ReadOnlyEditorShell preview={preview} editorBasePath={editorBasePath} />
     </Container>

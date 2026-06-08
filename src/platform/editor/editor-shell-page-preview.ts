@@ -12,6 +12,12 @@ export type EditorShellPagePreviewResolution =
   | "selected"
   | "invalid-fallback-home";
 
+export type EditorSaveTarget = {
+  siteId: string;
+  pageId: string;
+  lastSavedAt: string | null;
+};
+
 export type EditorShellPagePreviewResult = {
   page: PageSchema;
   site: SiteSchema;
@@ -23,6 +29,8 @@ export type EditorShellPagePreviewResult = {
   missingDraftMessage?: string;
   /** Persisted route loaded Site + PageDraft from database. */
   loadedFromDatabase?: boolean;
+  /** Persisted editor only — enables save UI when PageDraft exists. */
+  saveTarget?: EditorSaveTarget;
   sectionSelection: EditorSectionSelectionResult;
 };
 

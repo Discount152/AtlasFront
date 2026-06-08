@@ -177,12 +177,12 @@ All guardrails confirmed — API only; no save UI, autosave, publish, PageDraft 
 
 ## 12. Remaining Caveats / Follow-Up
 
-- Editor still does not call save API — edits lost on refresh until Sprint 170.
+- ~~Editor still does not call save API~~ — **Sprint 170 wired** Save draft UI + dirty state + PUT `fetch` on persisted editor ([`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md)); `/platform/editor` unchanged.
 - Authenticated HTTP save E2E not curl-verified (session cookie requirement).
 - 409 conflict detection still deferred.
 
 ## 13. Recommended Sprint 170
 
-**AtlasFront Sprint 170 — Editor Save UI And Dirty State Scaffold**
+**AtlasFront Sprint 170 — Editor Save UI And Dirty State Scaffold** — **complete** — see [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md).
 
-**Reason:** PUT route is implemented per Sprint 168 contract; unauthenticated behavior verified; build includes the API route. Next step is wiring `EditorDraftWorkspace` with save button, dirty state, and `fetch` to the API — not API repair or further planning.
+**Reason:** PUT route is implemented per Sprint 168 contract; unauthenticated behavior verified; build includes the API route. Sprint 170 wired `EditorDraftWorkspace` with save button, dirty state, and `fetch` to the API on persisted editor only.

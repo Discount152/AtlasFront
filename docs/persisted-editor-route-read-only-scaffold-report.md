@@ -264,4 +264,4 @@ Persisted editor remains read/load only; local hero/page-hero edits still do not
 
 **AtlasFront Sprint 169 — Draft Save API Scaffold** — **complete** — see [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md).
 
-`PUT /api/sites/[siteId]/pages/[pageId]/draft` now exists with auth, ownership, and PageDraft update. Persisted editor route still has **no save button or client wiring** — local edits remain unsaved until Sprint 170 Editor Save UI.
+`PUT /api/sites/[siteId]/pages/[pageId]/draft` now exists with auth, ownership, and PageDraft update. **Sprint 170 — Editor Save UI wired** — see [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md). Persisted editor has Save draft UI, dirty state, and PUT `fetch`; `/platform/editor` unchanged; no autosave or publish.
