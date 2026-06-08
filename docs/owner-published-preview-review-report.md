@@ -166,4 +166,4 @@ None — docs-only review sprint.
 
 **Verdict: Healthy Enough To Build On**
 
-**Sprint 186 — Publish UI Planning** — complete ([`publish-ui-planning.md`](publish-ui-planning.md)). **Next:** Sprint 187 — Publish UI Scaffold (preflight: signed-in preview spot-check).
+**Sprint 186 — Publish UI Planning** — complete. **Sprint 187 — Publish UI Scaffold** — complete ([`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md)). **Next:** Sprint 188 — Publish UI Review.

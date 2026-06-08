@@ -19,6 +19,7 @@ import { BuilderPanelModelSummary } from "@/platform/builder/panel/builder-panel
 import { getBuilderPanelModelsForPage } from "@/platform/builder/panel/get-builder-panel-model";
 import type { EditableTextPropPath } from "@/platform/editor/editing/update-section-prop-path";
 import { updateSectionPropPath } from "@/platform/editor/editing/update-section-prop-path";
+import { EditorPublishControl } from "@/platform/editor/editing/editor-publish-control";
 import type { EditorSaveTarget } from "@/platform/editor/editor-shell-page-preview";
 import type { EditorSectionSelectionResult } from "@/platform/editor/section-selection/editor-section-selection";
 import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
@@ -307,14 +308,21 @@ export function EditorDraftWorkspace({
       >
         <div className="sticky top-0 max-h-[70vh] overflow-y-auto p-4">
           {saveTarget ? (
-            <EditorDraftSaveControls
-              isDirty={isDirty}
-              isSaving={isSaving}
-              saveError={saveError}
-              lastSavedAt={lastSavedAt}
-              saveWarnings={saveWarnings}
-              onSave={handleSaveDraft}
-            />
+            <>
+              <EditorDraftSaveControls
+                isDirty={isDirty}
+                isSaving={isSaving}
+                saveError={saveError}
+                lastSavedAt={lastSavedAt}
+                saveWarnings={saveWarnings}
+                onSave={handleSaveDraft}
+              />
+              <EditorPublishControl
+                siteId={saveTarget.siteId}
+                isDirty={isDirty}
+                isSaving={isSaving}
+              />
+            </>
           ) : null}
 
           <EditorDraftSelectedSectionContext

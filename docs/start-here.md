@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–186 on `main`:** publish UI planned ([`publish-ui-planning.md`](publish-ui-planning.md)). **Next:** Sprint 187 — publish UI scaffold (preflight: signed-in preview spot-check). Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Daymark** = placeholder name for the self-service builder layer (not final branding). **Sprint 134–187 on `main`:** publish UI scaffold shipped ([`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md)). **Next:** Sprint 188 — publish UI review. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
