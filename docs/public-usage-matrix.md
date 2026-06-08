@@ -121,7 +121,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `PublishedSnapshotPayload` / publishing helpers | Platform publish | Shipped (Sprint 176) | No | `src/platform/publishing/` | Pure types + JSON parsers for future render/publish; no Prisma queries |
 | Publish validation architecture planning | Platform publish | Complete — planning (Sprint 177) | No | [`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md) | Server-side blocker/warning rules before snapshot writes |
 | `validatePublishReadiness` | Platform publish | Shipped (Sprint 178) | No | `src/platform/publishing/validation/` | Pure validation over supplied Site + PageDraft state; no Prisma/auth |
-| Publish API architecture planning | Platform publish | Complete — planning (Sprint 179) | No | [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | POST publish route + transaction blueprint; not implemented |
+| Publish API architecture planning | Platform publish | Complete — planning (Sprint 179) | No | [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | POST publish route + transaction blueprint |
+| `POST /api/sites/[siteId]/publish` | Platform publish API | Shipped (Sprint 180) | No | [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md) | Owner-only; saved DB state; validation + snapshot write; no UI/public routes |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -233,4 +234,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 179. Publish API architecture planned. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 180. Publish API scaffold shipped. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

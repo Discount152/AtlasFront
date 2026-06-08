@@ -156,6 +156,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md) | Sprint 178 — publish validation scaffold evidence |
 | [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | Sprint 179 — publish API architecture (durable) |
 | [`publish-api-architecture-planning-report.md`](publish-api-architecture-planning-report.md) | Sprint 179 — publish API planning evidence |
+| [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md) | Sprint 180 — publish API scaffold evidence |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
@@ -364,4 +365,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 179 — publish API architecture planning.*
+*Sprint 056 — documentation map. Updated Sprint 180 — publish API scaffold.*
