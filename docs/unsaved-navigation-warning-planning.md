@@ -22,7 +22,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **`/platform/editor`?** | **No warning** — local-only scaffold |
 | **Server route?** | **Stay server** — auth/load on RSC; warning logic client-only in shell/workspace |
 | **Sprint 172 implements?** | **No** — planning only |
-| **Recommended Sprint 173** | **Unsaved Navigation Warning Scaffold** |
+| **Sprint 173 implements?** | **Yes** — see [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md) |
+| **Recommended Sprint 174** | **Editor Save And Navigation Safety Review** |
 
 ---
 

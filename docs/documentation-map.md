@@ -145,6 +145,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md) | Sprint 171 — editor save flow review + boundary evidence (browser E2E verified) |
 | [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Sprint 172 — unsaved navigation warning architecture (durable) |
 | [`unsaved-navigation-warning-planning-report.md`](unsaved-navigation-warning-planning-report.md) | Sprint 172 — unsaved navigation warning planning evidence |
+| [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md) | Sprint 173 — unsaved navigation warning scaffold evidence |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
@@ -353,4 +354,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 172 — unsaved navigation warning planning.*
+*Sprint 056 — documentation map. Updated Sprint 173 — unsaved navigation warning scaffold.*

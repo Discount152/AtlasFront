@@ -1,5 +1,7 @@
-import Link from "next/link";
+"use client";
+
 import { cn } from "@/lib/cn";
+import { GuardedEditorLink } from "@/platform/editor/editing/guarded-editor-link";
 import type { EditorLayoutTreeModel } from "@/platform/editor/layout-tree/editor-layout-tree-model";
 
 export type EditorLayoutTreeProps = {
@@ -90,7 +92,7 @@ export function EditorLayoutTree({ tree }: EditorLayoutTreeProps) {
         <ul className="space-y-1">
           {tree.pages.map((page) => (
             <li key={page.id}>
-              <Link
+              <GuardedEditorLink
                 href={page.href}
                 className={cn(
                   "block rounded-md border px-2 py-1.5 transition-colors",
@@ -104,7 +106,7 @@ export function EditorLayoutTree({ tree }: EditorLayoutTreeProps) {
                 <span className="mt-0.5 block font-mono text-[10px] opacity-80">
                   {page.id}
                 </span>
-              </Link>
+              </GuardedEditorLink>
             </li>
           ))}
         </ul>
@@ -149,7 +151,7 @@ export function EditorLayoutTree({ tree }: EditorLayoutTreeProps) {
                       ) : (
                         container.sections.map((section) => (
                           <li key={section.id}>
-                            <Link
+                            <GuardedEditorLink
                               href={section.href}
                               className={cn(
                                 "block rounded px-1.5 py-1 transition-colors",
@@ -175,7 +177,7 @@ export function EditorLayoutTree({ tree }: EditorLayoutTreeProps) {
                                   </span>
                                 ) : null}
                               </p>
-                            </Link>
+                            </GuardedEditorLink>
                           </li>
                         ))
                       )}

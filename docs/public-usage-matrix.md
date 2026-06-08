@@ -113,7 +113,8 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | App site list (`/app`) | Platform editor UX | Shipped (Sprint 167) | No | [`app-site-list-scaffold-report.md`](app-site-list-scaffold-report.md) | Owned Site list; editor links; empty state; no PageDraft query |
 | Draft save API architecture planning | Platform editor UX | Complete — planning (Sprint 168) | No | [`draft-save-api-architecture-planning.md`](draft-save-api-architecture-planning.md) | PUT draft route design; auth/ownership/validation |
 | `PUT /api/sites/[siteId]/pages/[pageId]/draft` | Platform editor API | Shipped (Sprint 169–170); E2E verified (Sprint 171) | No | [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md), [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md), [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md) | Auth + ownership + PageDraft update; wired from persisted editor Save draft UI (Sprint 170); full save loop verified browser E2E (Sprint 171); `/platform/editor` does not call API |
-| Unsaved navigation warning planning | Platform editor UX | Complete — planning (Sprint 172) | No | [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Tree-link intercept + Save/Discard/Stay dialog design for persisted editor; defers beforeunload/sign-out; no implementation |
+| Unsaved navigation warning planning | Platform editor UX | Complete — planning (Sprint 172) | No | [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Tree-link intercept + Save/Discard/Stay dialog design for persisted editor |
+| Unsaved navigation warning scaffold | Platform editor UX | Shipped (Sprint 173) | No | [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md) | Guarded tree links + dialog on persisted editor when dirty; defers beforeunload/sign-out; `/platform/editor` unchanged |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -225,4 +226,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 172. Unsaved navigation warning planned; save flow verified (Sprint 171). Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 173. Unsaved navigation warning shipped on persisted editor. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
