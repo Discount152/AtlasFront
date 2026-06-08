@@ -195,11 +195,11 @@ Confirm:
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `983dd2f`
 - **Commit message:** `feat(platform): scaffold app site list`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Pending push
 
 ## 12. Remaining Caveats / Follow-Up
 
