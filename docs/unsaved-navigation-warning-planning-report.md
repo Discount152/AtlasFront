@@ -158,8 +158,8 @@ All guardrails confirmed — no warning UI, route blocker, beforeunload, autosav
 - **Commit created:** Yes
 - **Commit hash:** `77a17ad`
 - **Commit message:** `docs(platform): plan unsaved navigation warning`
-- **Follow-up commits, if any:** None
-- **Pushed to main:** Yes (`77a17ad`)
+- **Follow-up commits, if any:** `6f4b05d` — note Sprint 172 push in report
+- **Pushed to main:** Yes (`77a17ad`, `6f4b05d`)
 
 ## 12. Remaining Caveats / Follow-Up
 
