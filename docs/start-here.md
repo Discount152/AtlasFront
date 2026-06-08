@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–172 on `main`:** unsaved navigation warning planned ([`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md)); save loop verified (Sprint 171). **Next:** Sprint 173 — unsaved navigation warning scaffold. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–173 on `main`:** unsaved navigation warning shipped on persisted editor ([`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md)). **Next:** Sprint 174 — editor save and navigation safety review. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–172 on `main` — unsaved navigation warning planned (Sprint 172). Save loop verified. Next: Sprint 173 — unsaved navigation warning scaffold. No autosave or publish.*
+*Sprint 134–173 on `main` — unsaved navigation warning scaffold shipped (Sprint 173). Next: Sprint 174 — save + navigation safety review. No autosave or publish.*

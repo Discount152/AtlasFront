@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { useEditorDirtyNavigation } from "@/platform/editor/editing/editor-dirty-navigation-context";
 import { Button } from "@/components/ui/button";
 import { EditableHeroSectionPanel } from "@/platform/builder/editable-panel/editable-hero-section-panel";
 import { EditablePageHeroSectionPanel } from "@/platform/builder/editable-panel/editable-page-hero-section-panel";
@@ -178,9 +179,9 @@ export function EditorDraftWorkspace({
     [selectedSectionId],
   );
 
-  const handleSaveDraft = useCallback(async () => {
+  const saveDraft = useCallback(async (): Promise<boolean> => {
     if (!saveTarget || isSaving || !isDirty) {
-      return;
+      return false;
     }
 
     setIsSaving(true);
@@ -211,19 +212,50 @@ export function EditorDraftWorkspace({
             ? data.message
             : "Save failed — local edits kept.";
         setSaveError(message);
-        return;
+        return false;
       }
 
       setLastSavedDraftPage(clonePage(draftPage));
       setLastSavedAt(data.lastSavedAt);
       setSaveWarnings(data.warnings ?? []);
       setSaveError(null);
+      return true;
     } catch {
       setSaveError("Save failed — local edits kept.");
+      return false;
     } finally {
       setIsSaving(false);
     }
   }, [draftPage, isDirty, isSaving, lastSavedAt, saveTarget]);
+
+  const handleSaveDraft = useCallback(() => {
+    void saveDraft();
+  }, [saveDraft]);
+
+  const discardLocalEdits = useCallback(() => {
+    setDraftPage(clonePage(lastSavedDraftPage));
+    setSaveError(null);
+    setSaveWarnings([]);
+  }, [lastSavedDraftPage]);
+
+  const { registerNavigationApi } = useEditorDirtyNavigation();
+
+  useEffect(() => {
+    registerNavigationApi({
+      isDirty,
+      isSaving,
+      saveError,
+      saveDraft,
+      discardLocalEdits,
+    });
+  }, [
+    discardLocalEdits,
+    isDirty,
+    isSaving,
+    registerNavigationApi,
+    saveDraft,
+    saveError,
+  ]);
 
   const selectedEditableSection =
     isEditableTextSectionSelected && selectedSectionId

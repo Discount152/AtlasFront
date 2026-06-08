@@ -182,7 +182,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Editor save UI | done | Sprint 170 | Save button + dirty state + PUT fetch on persisted editor; no autosave/publish | [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md) | Sprint 170 |
 | Editor save flow review | done (review) | Sprint 171 | Full save loop verified; healthy enough to build on | [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md) | Sprint 171 |
 | Unsaved navigation warning planning | done (planning) | Sprint 172 | Tree-link intercept + Save/Discard/Stay dialog design | [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Sprint 172 |
-| Unsaved navigation warning scaffold | planned | Sprint 173 | Implement dialog + tree intercept on persisted editor | — | Sprint 173 |
+| Unsaved navigation warning scaffold | shipped | Sprint 173 | Tree intercept + Save/Discard/Stay dialog on persisted editor | [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md) | Sprint 173 |
+| Editor save and navigation safety review | planned | Sprint 174 | Review combined save + warning before publish planning | — | Sprint 174 |
 | Publish / route generation planning | planned | After Sprint 172 | Post-save product loop; publish deferred | Unsaved navigation planning | TBD |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
@@ -318,4 +319,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 172. Active platform track: auth → create → list → editor → save → navigation warning. Last completed: Sprint 172 — unsaved navigation warning planning ([`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md)). Next recommended: Sprint 173 — Unsaved Navigation Warning Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 173. Active platform track: auth → create → list → editor → save → navigation warning. Last completed: Sprint 173 — unsaved navigation warning scaffold ([`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md)). Next recommended: Sprint 174 — Editor Save And Navigation Safety Review. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
