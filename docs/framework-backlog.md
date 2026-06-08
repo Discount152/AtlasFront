@@ -190,8 +190,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Publish validation scaffold | done | Sprint 178 | Pure `validatePublishReadiness()` module; no API/writes | [`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md) | Sprint 178 |
 | Publish API architecture planning | done (planning) | Sprint 179 | POST publish route + transaction + response contract | [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | Sprint 179 |
 | Publish API scaffold | done | Sprint 180 | `POST /api/sites/[siteId]/publish` — validation + transaction | [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md) | Sprint 180 |
-| Publish API review | planned | Sprint 181 | Auth/422/publish/re-publish E2E before UI | Publish API scaffold | Sprint 181 |
-| Publish / route generation planning | planned | After Sprint 181+ | Owner preview → public routes | Publish API review | TBD |
+| Publish API review | done | Sprint 181 | Auth/422/publish/re-publish E2E; healthy enough to build on | [`publish-api-review-report.md`](publish-api-review-report.md) | Sprint 181 |
+| Publish validation test harness | planned | Sprint 182 | Unit/integration tests for validation + route contracts | Publish API review | Sprint 182 |
+| Publish / route generation planning | planned | After Sprint 182+ | Owner preview → public routes | Test harness | TBD |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -326,4 +327,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 180. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack. Last completed: Sprint 180 — publish API scaffold ([`publish-api-scaffold-report.md`](publish-api-scaffold-report.md)). Next recommended: Sprint 181 — Publish API Review. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 181. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack. Last completed: Sprint 181 — publish API review ([`publish-api-review-report.md`](publish-api-review-report.md)). Next recommended: Sprint 182 — Publish Validation Test Harness. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

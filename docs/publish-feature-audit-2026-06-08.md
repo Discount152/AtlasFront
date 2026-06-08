@@ -58,8 +58,9 @@ ea54a86 docs(platform): plan publish validation architecture <- Sprint 177
 8edc147 docs(platform): plan publish architecture     <- Sprint 175
 ```
 
-> The post-180 fix pass described in §6 is currently **staged/working-tree only**
-> (not yet committed). See §9 working-tree state.
+> The post-180 fix pass (§6) was committed in Sprint 180A as `7015e0e`.
+> Sprint 181 review verdict: **healthy enough to build on** — see
+> [`publish-api-review-report.md`](publish-api-review-report.md).
 
 ---
 
@@ -298,25 +299,10 @@ decision, both non-defects (§8).
 
 ---
 
-## 9. Working-Tree State (uncommitted fix pass)
+## 9. Working-Tree State
 
-The fixes in §6 are present in the working tree and **not yet committed**:
-
-```
- M .gitignore
- M docs/publish-api-scaffold-report.md
- M docs/publish-validation-scaffold-report.md
- M src/app/api/sites/[siteId]/publish/route.ts
- M src/platform/publishing/index.ts
- M src/platform/publishing/validation/index.ts
- M src/platform/publishing/validation/publish-validation-types.ts
- M src/platform/publishing/validation/validate-publish-readiness.ts
- M src/platform/publishing/validation/validate-publish-snapshot-readiness.ts
-```
-
-**Action for next dev:** commit this fix pass (suggested:
-`fix(platform): single-parse publish payload + exclude orphan drafts`) before
-starting new work, so history stays clean.
+Sprint 180A committed the fix pass (`7015e0e`). Sprint 181 completed publish API
+review (docs-only). No outstanding publish-backend fix pass in the working tree.
 
 ---
 
@@ -347,16 +333,17 @@ starting new work, so history stays clean.
 
 In rough priority order:
 
-1. **Commit the fix pass** (§9).
-2. **Publish Validation Test Harness sprint** (resolves F3): add a test runner +
+1. ~~**Commit the fix pass** (§9).~~ Done (Sprint 180A).
+2. ~~**Publish API review** (Sprint 181).~~ Done — healthy enough to build on.
+3. **Publish Validation Test Harness sprint** (Sprint 182): add a test runner +
    unit tests covering each blocker/warning code and the orphan/payload logic.
-3. **Consumption side** — choose one to start:
+4. **Consumption side** — choose one to start:
    - *Owner preview route* (authenticated, renders latest snapshot), or
    - *Public site rendering* from snapshots (introduces public routes + the
      deferred `Site.slug` decision).
-4. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
+5. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
    UI copy.
-5. **Publish button / editor wiring** once a consumer exists, with honest copy
+6. **Publish button / editor wiring** once a consumer exists, with honest copy
    ("published snapshot created", not "site is live", until public routes exist).
 
 ---
