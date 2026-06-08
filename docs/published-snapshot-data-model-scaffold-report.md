@@ -125,10 +125,10 @@
 
 ## 11. Commit
 
-- **Commit hash:** _(filled after commit)_
+- **Commit hash:** `0972654` — `feat(platform): scaffold published snapshot data model`
 - **Commit message:** `feat(platform): scaffold published snapshot data model`
-- **Pushed to origin/main:** _(filled after push)_
-- **Follow-up commits:** None expected
+- **Pushed to origin/main:** Yes (`7fed5c7..0972654`)
+- **Follow-up commits:** None
 
 ## 12. Remaining Caveats / Follow-Up
 
