@@ -198,8 +198,11 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Publish UI planning | done (planning) | Sprint 186 | Editor publish control blueprint | [`publish-ui-planning.md`](publish-ui-planning.md) | Sprint 186 |
 | Publish UI scaffold | done | Sprint 187 | Persisted editor Publish snapshot control | [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md) | Sprint 187 |
 | Publish UI review | done | Sprint 188 | Runtime + source review; healthy enough | [`publish-ui-review-report.md`](publish-ui-review-report.md) | Sprint 188 |
-| Public route model planning | planned | Sprint 189 | `Site.slug` + public route blueprint | Publish UI review | Sprint 189 |
-| Publish / public route scaffold | planned | After Sprint 189+ | Public renderer implementation | Route planning | TBD |
+| Public route model planning | done | Sprint 189 | `/sites/[siteSlug]` blueprint | [`public-route-model-planning.md`](public-route-model-planning.md) | Sprint 189 |
+| Site slug data model scaffold | planned | Sprint 190 | `Site.slug` migration + backfill + create flow | Public route planning | Sprint 190 |
+| Public route scaffold planning | planned | Sprint 191 | Route files + PublicSiteShell API | Site slug scaffold | Sprint 191 |
+| Public route scaffold | planned | Sprint 192 | `/sites/[siteSlug]` implementation | Route scaffold planning | Sprint 192 |
+| Public route review | planned | Sprint 193 | Runtime QA + copy boundary | Public route scaffold | Sprint 193 |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -334,4 +337,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 188. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI. Last completed: Sprint 188 — publish UI review ([`publish-ui-review-report.md`](publish-ui-review-report.md)). Next recommended: Sprint 189 — Public Route Model Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 189. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI → public route planning. Last completed: Sprint 189 — public route model planning ([`public-route-model-planning.md`](public-route-model-planning.md)). Next recommended: Sprint 190 — Site Slug Data Model Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

@@ -26,7 +26,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 186 implements?** | **No** — planning only |
 | **Sprint 187 implements?** | **Yes** — `EditorPublishControl` in persisted editor |
 | **Sprint 188 review?** | **Yes** — [`publish-ui-review-report.md`](publish-ui-review-report.md); healthy enough to build on |
-| **Recommended Sprint 189** | **Public Route Model Planning** |
+| **Sprint 189 public routes?** | **Planned** — [`public-route-model-planning.md`](public-route-model-planning.md) |
+| **Recommended Sprint 190** | **Site Slug Data Model Scaffold** |
 
 ---
 
