@@ -24,7 +24,8 @@ Related: [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-
 | **Duplicate onboarding?** | `/app/sites/new` remains valid for additional sites; empty state only when count = 0 |
 | **Save API?** | **Out of scope** — initial `PageDraft` insert ≠ draft save API |
 | **Sprint 164 implements?** | **No** — planning only |
-| **Recommended Sprint 165** | **Persisted Editor Route Read-Only Scaffold** — prove load path with one manual dev row before onboarding UI |
+| **Recommended Sprint 165** | **Persisted Editor Route Read-Only Scaffold** — **complete** — see [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) |
+| **Recommended Sprint 166** | **First Site Onboarding Scaffold** — `/app/sites/new` + redirect to working editor |
 
 ---
 
