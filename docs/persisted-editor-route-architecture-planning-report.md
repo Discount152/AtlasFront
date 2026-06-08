@@ -123,11 +123,11 @@ Confirm:
 
 ## 9. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `3484c82`
 - **Commit message:** `docs(platform): plan persisted editor route architecture`
 - **Follow-up commits, if any:** None
-- **Pushed to main:** Pending
+- **Pushed to main:** Yes
 
 ## 10. Remaining Caveats / Follow-Up
 
