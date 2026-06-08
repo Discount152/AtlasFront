@@ -231,6 +231,6 @@ Confirm:
 
 ## 13. Recommended Sprint 167
 
-**AtlasFront Sprint 167 — App Site List Scaffold**
+**AtlasFront Sprint 167 — App Site List Scaffold** — **complete** — see [`app-site-list-scaffold-report.md`](app-site-list-scaffold-report.md).
 
 **Reason:** `/app/sites/new` creates records and redirects to the working persisted editor. Users should not need to memorize `/app/sites/[siteId]/editor` URLs. Next step: query owned sites on `/app` and link to editor — still no dashboard, save API, or template picker.

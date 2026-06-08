@@ -176,6 +176,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | First site onboarding architecture planning | done (planning) | Sprint 164 | `/app/sites/new` design; template copy; transaction; no implementation | [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) |
 | Persisted editor route read-only scaffold | done | Sprint 165 | `/app/sites/[siteId]/editor` auth/ownership + DB load; no save | [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) |
 | First site onboarding scaffold | done | Sprint 166 | `/app/sites/new` + transactional Site/PageDraft create; redirect to editor | [`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md) |
+| App site list scaffold | done | Sprint 167 | `/app` lists owned sites; links to persisted editor; no PageDraft query | [`app-site-list-scaffold-report.md`](app-site-list-scaffold-report.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -310,4 +311,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 166. Active platform track: auth entry → create site → persisted editor → site list → save. Last completed: Sprint 166 — first site onboarding scaffold ([`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md)). Next recommended: Sprint 167 — App Site List Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 167. Active platform track: auth entry → create site → list sites → persisted editor → save. Last completed: Sprint 167 — app site list scaffold ([`app-site-list-scaffold-report.md`](app-site-list-scaffold-report.md)). Next recommended: Sprint 168 — Draft Save API Architecture Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
