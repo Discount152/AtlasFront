@@ -38,7 +38,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 187** | **Publish UI Scaffold** — shipped ([`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md)) |
 | **Sprint 188** | **Publish UI Review** — shipped ([`publish-ui-review-report.md`](publish-ui-review-report.md)) |
 | **Sprint 189** | **Public Route Model Planning** — shipped ([`public-route-model-planning.md`](public-route-model-planning.md)) |
-| **Recommended Sprint 190** | **Site Slug Data Model Scaffold** |
+| **Sprint 190** | **Site Slug Data Model Scaffold** — shipped ([`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md)) |
+| **Recommended Sprint 191** | **Public Route Scaffold Planning** |
 
 ---
 

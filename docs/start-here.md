@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Daymark** = placeholder name for the self-service builder layer (not final branding). **Sprint 134–189 on `main`:** public route model planned ([`public-route-model-planning.md`](public-route-model-planning.md)). **Next:** Sprint 190 — Site slug data model scaffold. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Daymark** = placeholder name for the self-service builder layer (not final branding). **Sprint 134–190 on `main`:** `Site.slug` scaffold shipped ([`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md)); public routes not built yet. **Next:** Sprint 191 — public route scaffold planning. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
