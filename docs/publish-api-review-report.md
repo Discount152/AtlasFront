@@ -193,9 +193,10 @@ Synthetic `validatePublishReadiness()` input with extra draft `orphan-page-181`:
 
 ## 11. Commit
 
-- **Commit hash:** _(filled after commit)_
+- **Commit hash:** `0e410d8` — `docs(platform): review publish api`
 - **Commit message:** `docs(platform): review publish api`
-- **Pushed to origin/main:** _(filled after push)_
+- **Pushed to origin/main:** Yes (`7015e0e..0e410d8`)
+- **Follow-up commits:** None
 
 ## 12. Remaining Caveats / Follow-Up
 
