@@ -165,10 +165,8 @@ All guardrails confirmed — save UI only on persisted editor; no autosave, publ
 
 - Navigating away with unsaved edits may lose local changes (no beforeunload).
 - Multi-page unsaved buffer not implemented.
-- Browser save + refresh persistence should be manually verified with OAuth.
+- ~~Browser save + refresh persistence should be manually verified with OAuth.~~ **Sprint 171 verified** — see [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md).
 
 ## 13. Recommended Sprint 171
 
-**AtlasFront Sprint 171 — Editor Save Flow Review And Boundary**
-
-**Reason:** Save UI and dirty state are implemented and guardrails pass, but full browser save loop (edit → save → refresh) should be reviewed and documented before publish planning or more editing surfaces.
+**AtlasFront Sprint 171 — Editor Save Flow Review And Boundary** — **complete** — see [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md).

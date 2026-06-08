@@ -176,7 +176,7 @@ All guardrails confirmed — API only; no save UI, autosave, publish, PageDraft 
 ## 12. Remaining Caveats / Follow-Up
 
 - ~~Editor still does not call save API~~ — **Sprint 170 wired** Save draft UI + dirty state + PUT `fetch` on persisted editor ([`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md)); `/platform/editor` unchanged.
-- Authenticated HTTP save E2E not curl-verified (session cookie requirement).
+- ~~Authenticated HTTP save E2E not curl-verified~~ — **Sprint 171 browser E2E verified** via persisted editor UI — see [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md).
 - 409 conflict detection still deferred.
 
 ## 13. Recommended Sprint 170
