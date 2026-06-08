@@ -1,6 +1,6 @@
 # Draft Save API Architecture Planning
 
-**Sprint 168 — durable planning.** **Sprint 169 — implemented (API scaffold only):** `PUT /api/sites/[siteId]/pages/[pageId]/draft` shipped per [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md); editor save UI deferred to Sprint 170.
+**Sprint 168 — durable planning.** **Sprint 169 — implemented (API scaffold only):** `PUT /api/sites/[siteId]/pages/[pageId]/draft` shipped per [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md). **Sprint 170 — editor save UI wired:** Save draft UI, dirty state, and PUT `fetch` on persisted editor per [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md); `/platform/editor` unchanged; no autosave or publish.
 
 Designs the first authenticated **PageDraft save API** for `/app/sites/[siteId]/editor` — route shape, auth/ownership, request/response contract, validation, dirty-state contract, editor UI boundaries, and deferrals — **before** any save implementation, save button, autosave, or publish. Prerequisites: [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md), [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md), [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md), [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md), [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md).
 

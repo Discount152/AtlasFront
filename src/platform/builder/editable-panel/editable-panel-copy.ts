@@ -18,5 +18,14 @@ export const EDITABLE_DRAFT_RESET_NOTICE =
 export const EDITABLE_DRAFT_BANNER =
   "Temporary local draft only. Changes are not saved.";
 
+export const PERSISTED_EDITABLE_HERO_PANEL_NOTICE =
+  "Hero editing enabled · use Save draft to persist changes.";
+
+export const PERSISTED_EDITABLE_PAGE_HERO_PANEL_NOTICE =
+  "Page intro editing enabled · use Save draft to persist changes.";
+
+export const PERSISTED_EDITABLE_DRAFT_RESET_NOTICE =
+  "Navigating away with unsaved changes may lose local edits. Use Save draft before leaving this page.";
+
 /** @deprecated Use EDITABLE_NON_EDITABLE_SECTION_NOTICE */
 export const EDITABLE_NON_HERO_NOTICE = EDITABLE_NON_EDITABLE_SECTION_NOTICE;

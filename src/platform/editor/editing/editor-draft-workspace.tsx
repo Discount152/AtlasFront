@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import { Button } from "@/components/ui/button";
 import { EditableHeroSectionPanel } from "@/platform/builder/editable-panel/editable-hero-section-panel";
 import { EditablePageHeroSectionPanel } from "@/platform/builder/editable-panel/editable-page-hero-section-panel";
 import {
@@ -9,11 +10,15 @@ import {
   EDITABLE_NON_EDITABLE_SECTION_NOTICE,
   EDITABLE_PAGE_HERO_PANEL_NOTICE,
   EDITABLE_PREVIEW_CHROME_DESCRIPTION,
+  PERSISTED_EDITABLE_DRAFT_RESET_NOTICE,
+  PERSISTED_EDITABLE_HERO_PANEL_NOTICE,
+  PERSISTED_EDITABLE_PAGE_HERO_PANEL_NOTICE,
 } from "@/platform/builder/editable-panel/editable-panel-copy";
 import { BuilderPanelModelSummary } from "@/platform/builder/panel/builder-panel-model-summary";
 import { getBuilderPanelModelsForPage } from "@/platform/builder/panel/get-builder-panel-model";
 import type { EditableTextPropPath } from "@/platform/editor/editing/update-section-prop-path";
 import { updateSectionPropPath } from "@/platform/editor/editing/update-section-prop-path";
+import type { EditorSaveTarget } from "@/platform/editor/editor-shell-page-preview";
 import type { EditorSectionSelectionResult } from "@/platform/editor/section-selection/editor-section-selection";
 import { SchemaPageRenderer } from "@/platform/rendering/schema-page-renderer";
 import { SchemaPreviewShell } from "@/platform/rendering/schema-preview-shell";
@@ -27,6 +32,7 @@ export type EditorDraftWorkspaceProps = {
   invalidPageMessage?: string;
   missingDraftMessage?: string;
   loadedFromDatabase?: boolean;
+  saveTarget?: EditorSaveTarget;
   editorBasePath?: string;
   sectionSelection: EditorSectionSelectionResult;
   selectedSectionId: string | null;
@@ -41,7 +47,30 @@ const READ_ONLY_PREVIEW_CHROME_DESCRIPTION =
   "Read-only render from static site seed. Switch pages in the left layout tree — not here. Same registry path as a future published site; not generated routes or saved drafts.";
 
 const PERSISTED_PREVIEW_CHROME_DESCRIPTION =
-  "Loaded from your saved draft. Switch pages in the left layout tree. Local hero/page-hero edits are temporary — not saved to database.";
+  "Loaded from your saved draft. Switch pages in the left layout tree. Use Save draft to persist hero/page-hero edits.";
+
+const PERSISTED_PREVIEW_CHROME_DESCRIPTION_UNSAVED =
+  "Loaded from your saved draft. Unsaved local edits — use Save draft before leaving this page.";
+
+type DraftValidationWarning = {
+  code: string;
+  message: string;
+  path?: string;
+};
+
+type SavePageDraftSuccess = {
+  status: "saved";
+  pageId: string;
+  lastSavedAt: string;
+  updatedByUserId: string;
+  warnings?: DraftValidationWarning[];
+};
+
+type SavePageDraftError = {
+  status: "error";
+  code: string;
+  message: string;
+};
 
 function isEditableTextSectionType(
   sectionType: string,
@@ -49,7 +78,7 @@ function isEditableTextSectionType(
   return EDITABLE_TEXT_SECTION_TYPES.includes(sectionType as EditableTextSectionType);
 }
 
-function cloneInitialPage(page: PageSchema): PageSchema {
+function clonePage(page: PageSchema): PageSchema {
   return structuredClone(page);
 }
 
@@ -58,11 +87,32 @@ function readTextProp(props: Record<string, unknown>, key: string): string {
   return typeof value === "string" ? value : "";
 }
 
-function editablePanelNotice(sectionType: EditableTextSectionType): string {
+function editablePanelNotice(
+  sectionType: EditableTextSectionType,
+  saveTarget?: EditorSaveTarget,
+): string {
+  if (saveTarget) {
+    if (sectionType === "page-hero") {
+      return PERSISTED_EDITABLE_PAGE_HERO_PANEL_NOTICE;
+    }
+    return PERSISTED_EDITABLE_HERO_PANEL_NOTICE;
+  }
   if (sectionType === "page-hero") {
     return EDITABLE_PAGE_HERO_PANEL_NOTICE;
   }
   return EDITABLE_HERO_PANEL_NOTICE;
+}
+
+function formatSavedAt(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) {
+    return iso;
+  }
+  return date.toLocaleString();
+}
+
+function buildSaveApiPath(saveTarget: EditorSaveTarget): string {
+  return `/api/sites/${saveTarget.siteId}/pages/${saveTarget.pageId}/draft`;
 }
 
 export function EditorDraftWorkspace({
@@ -72,11 +122,24 @@ export function EditorDraftWorkspace({
   invalidPageMessage,
   missingDraftMessage,
   loadedFromDatabase,
+  saveTarget,
   editorBasePath = DEFAULT_EDITOR_BASE_PATH,
   sectionSelection,
   selectedSectionId,
 }: EditorDraftWorkspaceProps) {
-  const [draftPage, setDraftPage] = useState(() => cloneInitialPage(initialPage));
+  const [draftPage, setDraftPage] = useState(() => clonePage(initialPage));
+  const [lastSavedDraftPage, setLastSavedDraftPage] = useState(() =>
+    clonePage(initialPage),
+  );
+  const [lastSavedAt, setLastSavedAt] = useState<string | null>(
+    saveTarget?.lastSavedAt ?? null,
+  );
+  const [isSaving, setIsSaving] = useState(false);
+  const [saveError, setSaveError] = useState<string | null>(null);
+  const [saveWarnings, setSaveWarnings] = useState<DraftValidationWarning[]>([]);
+
+  const isDirty =
+    JSON.stringify(draftPage) !== JSON.stringify(lastSavedDraftPage);
 
   const isEditableTextSectionSelected =
     sectionSelection.status === "selected" &&
@@ -84,11 +147,19 @@ export function EditorDraftWorkspace({
     selectedSectionId !== null;
 
   const baseChromeDescription = loadedFromDatabase
-    ? PERSISTED_PREVIEW_CHROME_DESCRIPTION
+    ? saveTarget
+      ? isDirty
+        ? PERSISTED_PREVIEW_CHROME_DESCRIPTION_UNSAVED
+        : PERSISTED_PREVIEW_CHROME_DESCRIPTION
+      : "Loaded from your saved draft. Switch pages in the left layout tree. No saveable draft for this page."
     : READ_ONLY_PREVIEW_CHROME_DESCRIPTION;
 
   const previewChromeDescription = isEditableTextSectionSelected
-    ? `${EDITABLE_PREVIEW_CHROME_DESCRIPTION} ${EDITABLE_DRAFT_RESET_NOTICE}`
+    ? `${EDITABLE_PREVIEW_CHROME_DESCRIPTION} ${
+        saveTarget
+          ? PERSISTED_EDITABLE_DRAFT_RESET_NOTICE
+          : EDITABLE_DRAFT_RESET_NOTICE
+      }`
     : baseChromeDescription;
 
   const panels = getBuilderPanelModelsForPage(draftPage, { sectionOrder: "layout" });
@@ -101,9 +172,58 @@ export function EditorDraftWorkspace({
       setDraftPage((current) =>
         updateSectionPropPath(current, selectedSectionId, propPath, value),
       );
+      setSaveError(null);
+      setSaveWarnings([]);
     },
     [selectedSectionId],
   );
+
+  const handleSaveDraft = useCallback(async () => {
+    if (!saveTarget || isSaving || !isDirty) {
+      return;
+    }
+
+    setIsSaving(true);
+    setSaveError(null);
+
+    try {
+      const response = await fetch(buildSaveApiPath(saveTarget), {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          pageSchema: draftPage,
+          clientLastKnownSavedAt: lastSavedAt ?? undefined,
+        }),
+      });
+
+      let data: SavePageDraftSuccess | SavePageDraftError | null = null;
+      try {
+        data = (await response.json()) as
+          | SavePageDraftSuccess
+          | SavePageDraftError;
+      } catch {
+        data = null;
+      }
+
+      if (!response.ok || !data || data.status !== "saved") {
+        const message =
+          data && data.status === "error" && data.message
+            ? data.message
+            : "Save failed — local edits kept.";
+        setSaveError(message);
+        return;
+      }
+
+      setLastSavedDraftPage(clonePage(draftPage));
+      setLastSavedAt(data.lastSavedAt);
+      setSaveWarnings(data.warnings ?? []);
+      setSaveError(null);
+    } catch {
+      setSaveError("Save failed — local edits kept.");
+    } finally {
+      setIsSaving(false);
+    }
+  }, [draftPage, isDirty, isSaving, lastSavedAt, saveTarget]);
 
   const selectedEditableSection =
     isEditableTextSectionSelected && selectedSectionId
@@ -154,7 +274,21 @@ export function EditorDraftWorkspace({
         aria-label="Builder panel area"
       >
         <div className="sticky top-0 max-h-[70vh] overflow-y-auto p-4">
-          <EditorDraftSelectedSectionContext sectionSelection={sectionSelection} />
+          {saveTarget ? (
+            <EditorDraftSaveControls
+              isDirty={isDirty}
+              isSaving={isSaving}
+              saveError={saveError}
+              lastSavedAt={lastSavedAt}
+              saveWarnings={saveWarnings}
+              onSave={handleSaveDraft}
+            />
+          ) : null}
+
+          <EditorDraftSelectedSectionContext
+            sectionSelection={sectionSelection}
+            saveTarget={saveTarget}
+          />
 
           <section
             className="space-y-4"
@@ -169,8 +303,12 @@ export function EditorDraftWorkspace({
               </h3>
               <p className="text-xs text-muted-foreground">
                 {isEditableTextSectionSelected
-                  ? "Selected hero or page intro uses editable scaffold; other sections remain read-only summaries in layout order."
-                  : "Read-only builder panel models in layout zone → container → section order. No save, drag-and-drop, or persistence."}
+                  ? saveTarget
+                    ? "Selected hero or page intro uses editable scaffold; use Save draft to persist changes."
+                    : "Selected hero or page intro uses editable scaffold; other sections remain read-only summaries in layout order."
+                  : saveTarget
+                    ? "Read-only builder panel models in layout order. Hero/page-hero edits require Save draft."
+                    : "Read-only builder panel models in layout zone → container → section order. No save, drag-and-drop, or persistence."}
               </p>
             </header>
 
@@ -253,12 +391,82 @@ export function EditorDraftWorkspace({
   );
 }
 
+type EditorDraftSaveControlsProps = {
+  isDirty: boolean;
+  isSaving: boolean;
+  saveError: string | null;
+  lastSavedAt: string | null;
+  saveWarnings: DraftValidationWarning[];
+  onSave: () => void;
+};
+
+function EditorDraftSaveControls({
+  isDirty,
+  isSaving,
+  saveError,
+  lastSavedAt,
+  saveWarnings,
+  onSave,
+}: EditorDraftSaveControlsProps) {
+  const statusMessage = (() => {
+    if (isSaving) {
+      return "Saving…";
+    }
+    if (saveError) {
+      return saveError;
+    }
+    if (isDirty) {
+      return "Unsaved changes";
+    }
+    if (lastSavedAt) {
+      return `Draft saved · Saved at ${formatSavedAt(lastSavedAt)}`;
+    }
+    return "Draft saved";
+  })();
+
+  return (
+    <div
+      className="mb-4 space-y-2 rounded-md border border-border bg-background px-3 py-3"
+      role="status"
+      aria-live="polite"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="text-xs font-medium text-foreground">Draft save</p>
+        <Button
+          type="button"
+          variant="primary"
+          className="h-8 px-3 text-xs"
+          disabled={!isDirty || isSaving}
+          onClick={onSave}
+        >
+          {isSaving ? "Saving…" : "Save draft"}
+        </Button>
+      </div>
+      <p
+        className={`text-[10px] ${
+          saveError ? "text-destructive" : "text-muted-foreground"
+        }`}
+      >
+        {statusMessage}
+      </p>
+      {saveWarnings.length > 0 ? (
+        <p className="text-[10px] text-muted-foreground">
+          Saved with warnings · {saveWarnings.length}{" "}
+          {saveWarnings.length === 1 ? "warning" : "warnings"}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
 type EditorDraftSelectedSectionContextProps = {
   sectionSelection: EditorSectionSelectionResult;
+  saveTarget?: EditorSaveTarget;
 };
 
 function EditorDraftSelectedSectionContext({
   sectionSelection,
+  saveTarget,
 }: EditorDraftSelectedSectionContextProps) {
   if (sectionSelection.status === "none") {
     return (
@@ -284,7 +492,7 @@ function EditorDraftSelectedSectionContext({
   }
 
   const editNotice = isEditableTextSectionType(sectionSelection.sectionType)
-    ? editablePanelNotice(sectionSelection.sectionType)
+    ? editablePanelNotice(sectionSelection.sectionType, saveTarget)
     : EDITABLE_NON_EDITABLE_SECTION_NOTICE;
 
   const placement =

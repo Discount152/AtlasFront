@@ -30,6 +30,7 @@ export function ReadOnlyEditorShell({
     invalidPageMessage,
     missingDraftMessage,
     loadedFromDatabase,
+    saveTarget,
     sectionSelection,
   } = preview;
   const selectedSectionId =
@@ -54,6 +55,7 @@ export function ReadOnlyEditorShell({
         site={site}
         page={page}
         loadedFromDatabase={loadedFromDatabase}
+        saveEnabled={Boolean(saveTarget)}
       />
 
       <div className="flex flex-1 flex-col xl:flex-row">
@@ -74,6 +76,7 @@ export function ReadOnlyEditorShell({
           invalidPageMessage={invalidPageMessage}
           missingDraftMessage={missingDraftMessage}
           loadedFromDatabase={loadedFromDatabase}
+          saveTarget={saveTarget}
           editorBasePath={editorBasePath}
           sectionSelection={sectionSelection}
           selectedSectionId={selectedSectionId}
@@ -87,12 +90,14 @@ type EditorShellTopBarProps = {
   site: SiteSchema;
   page: PageSchema;
   loadedFromDatabase?: boolean;
+  saveEnabled?: boolean;
 };
 
 function EditorShellTopBar({
   site,
   page,
   loadedFromDatabase,
+  saveEnabled,
 }: EditorShellTopBarProps) {
   return (
     <header className="border-b border-border bg-surface-muted/50 px-4 py-4 sm:px-6">
@@ -108,7 +113,9 @@ function EditorShellTopBar({
           </h1>
           <p className="text-xs text-muted-foreground">
             {loadedFromDatabase
-              ? "Loaded from your saved draft · Local hero/page-hero edits are temporary · Not saved to database"
+              ? saveEnabled
+                ? "Loaded from your saved draft · Use Save draft in the builder panel · No publish"
+                : "Loaded from your saved draft · No saveable draft for this page · No publish"
               : "Local hero/page-hero draft scaffold · No save or publish · No accounts"}
           </p>
         </div>
@@ -117,7 +124,9 @@ function EditorShellTopBar({
           role="status"
         >
           {loadedFromDatabase
-            ? "Read-only load · No save or publish yet"
+            ? saveEnabled
+              ? "Persisted editor · Manual save only · No autosave or publish"
+              : "Persisted load · No save for this page · No publish"
             : "Not the product editor yet. Developer route excluded from sitemap."}
         </p>
       </div>

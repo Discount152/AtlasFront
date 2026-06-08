@@ -130,5 +130,10 @@ export async function resolvePersistedEditorPagePreview(
     invalidPageMessage,
     sectionSelection: resolveEditorSectionSelection(page, input.sectionId),
     loadedFromDatabase: true,
+    saveTarget: {
+      siteId: input.siteId,
+      pageId: selectedPageId,
+      lastSavedAt: pageDraft.lastSavedAt?.toISOString() ?? null,
+    },
   };
 }
