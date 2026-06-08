@@ -141,11 +141,11 @@
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `69e49ec`
 - **Commit message:** `docs(platform): review editor save navigation safety`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes (`69e49ec`)
 
 ## 12. Remaining Caveats / Follow-Up
 
