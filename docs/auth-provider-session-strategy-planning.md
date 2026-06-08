@@ -35,7 +35,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 160** | **Auth Entry UI Scaffold** — **complete** — see [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
 | **Recommended Sprint 161** | **Auth Entry Route Review And Navigation Boundary** — **complete** — see [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) |
 | **Recommended Sprint 162** | **Persisted Editor Route Architecture Planning** — **complete** — see [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) |
-| **Recommended Sprint 163** | **Minimal Signed-In Landing (`/app`)** |
+| **Recommended Sprint 163** | **Minimal Signed-In Landing (`/app`)** — **complete** — see [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) |
+| **Recommended Sprint 164** | **First Site Onboarding Architecture Planning** |
 
 ---
 
@@ -359,9 +360,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 163 — Minimal Signed-In Landing (`/app`)**
+**Recommended: AtlasFront Sprint 164 — First Site Onboarding Architecture Planning**
 
-Persisted editor route architecture complete (Sprint 162). Next: protected `/app` landing before editor scaffold; no Site creation, save API, or persistence yet.
+Minimal `/app` landing complete (Sprint 163). Next: plan first Site + PageDraft creation; no onboarding implementation or save API yet.
 
 ---
 
@@ -407,8 +408,9 @@ Sprint 159: Auth entry UI planning (complete)
 Sprint 160: Minimal auth entry route scaffold (complete — /sign-in + sign-out + callbackUrl/error)
 Sprint 161: Auth entry route review and navigation boundary (complete — planning)
 Sprint 162: Persisted editor route architecture planning (complete)
-Sprint 163: Minimal signed-in landing /app (recommended next)
-Future:     Onboarding, persisted editor scaffold, save API, persistence
+Sprint 163: Minimal signed-in landing /app (complete)
+Sprint 164: First site onboarding architecture planning (recommended next)
+Future:     Persisted editor scaffold, save API, persistence
 ```
 
 ---
