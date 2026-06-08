@@ -253,3 +253,9 @@ Confirm:
 **AtlasFront Sprint 166 — First Site Onboarding Scaffold** — **complete** — see [`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md).
 
 **Reason:** Persisted editor read path is implemented — auth redirect, ownership gate, DB load, shell reuse, and `editorBasePath` work. Sprint 164 planned `/app/sites/new` + transactional Site/PageDraft creation with redirect to this route. Onboarding is the natural next step so users do not depend on manual Prisma Studio rows.
+
+## 14. Sprint 168 follow-up
+
+**AtlasFront Sprint 168 — Draft Save API Architecture Planning** — **complete** — see [`draft-save-api-architecture-planning-report.md`](draft-save-api-architecture-planning-report.md).
+
+Persisted editor remains read/load only; local hero/page-hero edits still do not save. Sprint 168 planned `PUT /api/sites/[siteId]/pages/[pageId]/draft` for Sprint 169 implementation.

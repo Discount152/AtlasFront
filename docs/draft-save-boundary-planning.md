@@ -2,7 +2,7 @@
 
 **Sprint 147 — durable planning.** Defines the future draft save/load server boundary before save API, Auth.js, database, or save UI implementation. Prerequisites: [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md), [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md), [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md), [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md).
 
-Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md).
+Related: [`draft-save-api-architecture-planning.md`](draft-save-api-architecture-planning.md), [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md).
 
 ---
 
@@ -23,7 +23,9 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 148** | **Database And Storage Strategy Planning** — **complete** — see [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
 | **Recommended Sprint 149** | **Database Schema Architecture Planning** — **complete** — see [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
 | **Recommended Sprint 150** | **Prisma Schema Scaffold** — **complete** — see [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
-| **Recommended Sprint 151** | **Prisma Migration Environment Setup** |
+| **Recommended Sprint 151** | **Prisma Migration Environment Setup** — **complete** |
+| **Recommended Sprint 168** | **Draft Save API Architecture Planning** — **complete** — see [`draft-save-api-architecture-planning.md`](draft-save-api-architecture-planning.md) |
+| **Recommended Sprint 169** | **Draft Save API Scaffold** |
 
 ---
 
