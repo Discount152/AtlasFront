@@ -113,9 +113,9 @@ POST /api/sites/test-site-id/publish
 → 401 { status: "error", code: "unauthenticated", ... }
 ```
 
-### 18.2–18.5 Authenticated flows — code-level verification
+### 18.2–18.5 Authenticated flows — Sprint 181 review
 
-Further cases (404 non-owned, 422 validation failure, successful publish, re-publish) require authenticated session cookies. Behavior implemented per [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md); recommend browser/API review in Sprint 181.
+Sprint 181 runtime QA: **401/404/422 verified** via HTTP; **successful publish + re-publish** confirmed via transaction path (local Prisma mirror); **orphan warning** verified via synthetic validation input. First authenticated HTTP publish on a fresh site returned **500** once; identical transaction succeeded immediately after — see [`publish-api-review-report.md`](publish-api-review-report.md).
 
 **Honesty:** `status: published` means snapshot created — not publicly visible until preview/public routes exist.
 
@@ -136,10 +136,4 @@ Further cases (404 non-owned, 422 validation failure, successful publish, re-pub
 
 ## 13. Recommended Next Sprint
 
-**AtlasFront Sprint 181 — Publish API Review**
-
-Review and test the publish API (auth, 404, 422 blockers, successful publish, re-publish, transaction safety) before adding publish UI.
-
-**Not recommended next:** Publish UI without API review.
-
-**Alternative:** Sprint 181 — Publish API Repair — only if review finds issues.
+**AtlasFront Sprint 182 — Publish Validation Test Harness** — see [`publish-api-review-report.md`](publish-api-review-report.md) (Sprint 181 complete; healthy enough to build on).
