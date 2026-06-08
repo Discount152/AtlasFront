@@ -140,10 +140,6 @@
 
 ## 13. Recommended Next Sprint
 
-**AtlasFront Sprint 177 — Publish Validation Architecture Planning**
+**AtlasFront Sprint 177 — Publish Validation Architecture Planning** — completed ([`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md)).
 
-Before a publish API can safely write `PublishedSnapshot` rows, AtlasFront needs a documented server-side validation boundary: what makes saved drafts visitor-ready vs draft-save-tolerant.
-
-**Not recommended next:** Publish API implementation, public routes, or owner preview — validation must be planned (and likely scaffolded) first.
-
-**Alternative if migration issues surface:** Sprint 177 — PublishedSnapshot Data Model Repair — **not needed**; migration applied cleanly.
+**Current recommendation:** Sprint 178 — Publish Validation Scaffold.

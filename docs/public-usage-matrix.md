@@ -119,6 +119,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Publish architecture planning | Platform publish | Complete — planning (Sprint 175) | No | [`publish-architecture-planning.md`](publish-architecture-planning.md) | Site-level PublishedSnapshot blueprint; save ≠ publish |
 | PublishedSnapshot data model scaffold | Platform publish | Shipped (Sprint 176) | No | [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md) | Prisma model + migration + `src/platform/publishing/` helpers; no publish API/UI/routes |
 | `PublishedSnapshotPayload` / publishing helpers | Platform publish | Shipped (Sprint 176) | No | `src/platform/publishing/` | Pure types + JSON parsers for future render/publish; no Prisma queries |
+| Publish validation architecture planning | Platform publish | Complete — planning (Sprint 177) | No | [`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md) | Server-side blocker/warning rules before snapshot writes; not implemented |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -230,4 +231,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 176. PublishedSnapshot scaffold shipped. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 177. Publish validation architecture planned. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
