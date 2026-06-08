@@ -123,9 +123,10 @@ Sprint 181 HTTP **200** publish caveat carried forward — does not block previe
 
 ## 11. Commit
 
-- **Commit hash:** _(filled after commit)_
+- **Commit hash:** `13ec976` — `docs(platform): plan owner published preview`
 - **Commit message:** `docs(platform): plan owner published preview`
-- **Pushed to origin/main:** _(filled after push)_
+- **Pushed to origin/main:** Yes (`3adefd5..13ec976`)
+- **Follow-up commits:** None
 
 ## 12. Remaining Caveats / Follow-Up
 
