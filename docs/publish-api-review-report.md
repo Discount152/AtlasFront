@@ -208,4 +208,4 @@ Synthetic `validatePublishReadiness()` input with extra draft `orphan-page-181`:
 
 ## 13. Recommended Next Sprint
 
-**AtlasFront Sprint 183 — Owner Published Preview Planning** — see [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) (Sprint 182 test harness complete).
+**AtlasFront Sprint 184 — Owner Published Preview Scaffold** — see [`owner-published-preview-planning.md`](owner-published-preview-planning.md) (Sprint 183 planning complete).

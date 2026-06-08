@@ -29,7 +29,10 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 178** | **Publish Validation Scaffold** — shipped ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)) |
 | **Sprint 179** | **Publish API Architecture Planning** — shipped ([`publish-api-architecture-planning.md`](publish-api-architecture-planning.md)) |
 | **Sprint 180** | **Publish API Scaffold** — shipped ([`publish-api-scaffold-report.md`](publish-api-scaffold-report.md)) |
-| **Recommended Sprint 181** | **Publish API Review** |
+| **Sprint 181** | **Publish API Review** — shipped ([`publish-api-review-report.md`](publish-api-review-report.md)) |
+| **Sprint 182** | **Publish Validation Test Harness** — shipped ([`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md)) |
+| **Sprint 183** | **Owner Published Preview Planning** — shipped ([`owner-published-preview-planning.md`](owner-published-preview-planning.md)) |
+| **Recommended Sprint 184** | **Owner Published Preview Scaffold** |
 
 ---
 
