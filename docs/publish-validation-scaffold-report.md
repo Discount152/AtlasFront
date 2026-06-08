@@ -124,10 +124,10 @@
 
 ## 11. Commit
 
-- **Commit hash:** _(filled after commit)_
+- **Commit hash:** `951c3c9` — `feat(platform): scaffold publish validation`
 - **Commit message:** `feat(platform): scaffold publish validation`
-- **Pushed to origin/main:** _(filled after push)_
-- **Follow-up commits:** None expected
+- **Pushed to origin/main:** Yes (`6943cf3..951c3c9`)
+- **Follow-up commits:** None
 
 ## 12. Remaining Caveats / Follow-Up
 
