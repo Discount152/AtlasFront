@@ -2,7 +2,7 @@
 
 **Sprint 143 — durable planning.** Defines how AtlasFront should eventually persist editor drafts before any save, database, auth, or publish implementation. Current local draft: [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md). Editable scaffold: [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md), [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md).
 
-Related: [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md), [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md), [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md), [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md), [`gated-work-registry.md`](gated-work-registry.md).
 
 ---
 

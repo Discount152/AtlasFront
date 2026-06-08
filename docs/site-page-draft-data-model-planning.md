@@ -2,7 +2,7 @@
 
 **Sprint 145 — durable planning.** Defines concrete record shapes and data contracts for future persisted sites and page drafts before auth provider selection, database/ORM choice, or save implementation. Prerequisites: [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md), [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md).
 
-Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md), [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md).
+Related: [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md), [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md), [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md), [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md).
 
 ---
 
