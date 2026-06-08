@@ -1,5 +1,5 @@
-// AtlasFront platform schema scaffold (Sprint 150).
-// Auth.js adapter-compatible models + Site + PageDraft. No app wiring yet.
+// AtlasFront platform schema scaffold (Sprint 150+).
+// Auth.js adapter-compatible models + Site + PageDraft + PublishedSnapshot (Sprint 176).
 
 generator client {
   provider = "prisma-client-js"
@@ -12,6 +12,7 @@ datasource db {
 
 enum SiteStatus {
   DRAFT
+  PUBLISHED
   ARCHIVED
 }
 
@@ -24,10 +25,11 @@ model User {
   createdAt     DateTime  @default(now())
   updatedAt     DateTime  @updatedAt
 
-  accounts      Account[]
-  sessions      Session[]
-  sites         Site[]
-  updatedDrafts PageDraft[] @relation("PageDraftUpdatedBy")
+  accounts           Account[]
+  sessions           Session[]
+  sites              Site[]
+  updatedDrafts      PageDraft[]         @relation("PageDraftUpdatedBy")
+  publishedSnapshots PublishedSnapshot[] @relation("PublishedSnapshotBy")
 }
 
 model Account {
@@ -77,10 +79,30 @@ model Site {
   createdAt   DateTime   @default(now())
   updatedAt   DateTime   @updatedAt
 
-  owner      User        @relation(fields: [ownerUserId], references: [id], onDelete: Restrict)
-  pageDrafts PageDraft[]
+  owner              User                @relation(fields: [ownerUserId], references: [id], onDelete: Restrict)
+  pageDrafts         PageDraft[]
+  publishedSnapshots PublishedSnapshot[]
 
   @@index([ownerUserId])
+}
+
+/// Frozen public-ready site bundle written by a future publish API (Sprint 176 scaffold).
+model PublishedSnapshot {
+  id                   String    @id @default(cuid())
+  siteId               String
+  siteSchema           Json
+  pageSchemas          Json
+  publishedAt          DateTime  @default(now())
+  publishedByUserId    String
+  sourceDraftUpdatedAt DateTime?
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+
+  site        Site @relation(fields: [siteId], references: [id], onDelete: Cascade)
+  publishedBy User @relation("PublishedSnapshotBy", fields: [publishedByUserId], references: [id], onDelete: Restrict)
+
+  @@index([siteId, publishedAt])
+  @@index([publishedByUserId])
 }
 
 model PageDraft {
