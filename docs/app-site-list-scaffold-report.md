@@ -209,6 +209,6 @@ Confirm:
 
 ## 13. Recommended Sprint 168
 
-**AtlasFront Sprint 168 — Draft Save API Architecture Planning**
+**AtlasFront Sprint 168 — Draft Save API Architecture Planning** — **complete** — see [`draft-save-api-architecture-planning-report.md`](draft-save-api-architecture-planning-report.md).
 
 **Reason:** The discovery loop is complete — sign in → `/app` → list or create → persisted editor. The largest remaining product gap is honest draft persistence (hero/page-hero edits and future sections). App shell navigation can wait; save architecture should be planned before implementation so it does not collide with read-only boundaries or `/platform/editor`.
