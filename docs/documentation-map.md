@@ -135,6 +135,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) | Sprint 163 — minimal `/app` signed-in landing scaffold |
 | [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) | Sprint 164 — first-site onboarding architecture (durable) |
 | [`first-site-onboarding-architecture-planning-report.md`](first-site-onboarding-architecture-planning-report.md) | Sprint 164 — first-site onboarding planning evidence |
+| [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) | Sprint 165 — persisted editor read-only scaffold |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
@@ -343,4 +344,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 164 — first-site onboarding architecture planning.*
+*Sprint 056 — documentation map. Updated Sprint 165 — persisted editor read-only scaffold.*

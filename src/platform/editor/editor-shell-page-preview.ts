@@ -19,6 +19,10 @@ export type EditorShellPagePreviewResult = {
   requestedPageId: string | null;
   resolution: EditorShellPagePreviewResolution;
   invalidPageMessage?: string;
+  /** Persisted route only — no PageDraft row or invalid draft JSON. */
+  missingDraftMessage?: string;
+  /** Persisted route loaded Site + PageDraft from database. */
+  loadedFromDatabase?: boolean;
   sectionSelection: EditorSectionSelectionResult;
 };
 

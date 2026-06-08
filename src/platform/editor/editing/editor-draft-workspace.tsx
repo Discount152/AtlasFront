@@ -25,17 +25,23 @@ export type EditorDraftWorkspaceProps = {
   initialPage: PageSchema;
   selectedPageId: string;
   invalidPageMessage?: string;
+  missingDraftMessage?: string;
+  loadedFromDatabase?: boolean;
+  editorBasePath?: string;
   sectionSelection: EditorSectionSelectionResult;
   selectedSectionId: string | null;
 };
 
-const EDITOR_SHELL_PATH = "/platform/editor";
+const DEFAULT_EDITOR_BASE_PATH = "/platform/editor";
 
 const EDITABLE_TEXT_SECTION_TYPES = ["hero", "page-hero"] as const;
 type EditableTextSectionType = (typeof EDITABLE_TEXT_SECTION_TYPES)[number];
 
 const READ_ONLY_PREVIEW_CHROME_DESCRIPTION =
   "Read-only render from static site seed. Switch pages in the left layout tree — not here. Same registry path as a future published site; not generated routes or saved drafts.";
+
+const PERSISTED_PREVIEW_CHROME_DESCRIPTION =
+  "Loaded from your saved draft. Switch pages in the left layout tree. Local hero/page-hero edits are temporary — not saved to database.";
 
 function isEditableTextSectionType(
   sectionType: string,
@@ -64,6 +70,9 @@ export function EditorDraftWorkspace({
   initialPage,
   selectedPageId,
   invalidPageMessage,
+  missingDraftMessage,
+  loadedFromDatabase,
+  editorBasePath = DEFAULT_EDITOR_BASE_PATH,
   sectionSelection,
   selectedSectionId,
 }: EditorDraftWorkspaceProps) {
@@ -74,9 +83,13 @@ export function EditorDraftWorkspace({
     isEditableTextSectionType(sectionSelection.sectionType) &&
     selectedSectionId !== null;
 
+  const baseChromeDescription = loadedFromDatabase
+    ? PERSISTED_PREVIEW_CHROME_DESCRIPTION
+    : READ_ONLY_PREVIEW_CHROME_DESCRIPTION;
+
   const previewChromeDescription = isEditableTextSectionSelected
     ? `${EDITABLE_PREVIEW_CHROME_DESCRIPTION} ${EDITABLE_DRAFT_RESET_NOTICE}`
-    : READ_ONLY_PREVIEW_CHROME_DESCRIPTION;
+    : baseChromeDescription;
 
   const panels = getBuilderPanelModelsForPage(draftPage, { sectionOrder: "layout" });
 
@@ -114,16 +127,25 @@ export function EditorDraftWorkspace({
           site={site}
           selectedPage={draftPage}
           selectedPageId={selectedPageId}
-          invalidPageMessage={invalidPageMessage}
-          pageNavBasePath={EDITOR_SHELL_PATH}
+          invalidPageMessage={invalidPageMessage ?? missingDraftMessage}
+          pageNavBasePath={editorBasePath}
           showPageNav={false}
           chromeLabel="Editor preview"
           chromeDescription={previewChromeDescription}
         >
-          <SchemaPageRenderer
-            page={draftPage}
-            selectedSectionId={selectedSectionId}
-          />
+          {missingDraftMessage ? (
+            <p
+              className="rounded-md border border-dashed border-border bg-surface-muted/40 px-4 py-6 text-sm text-muted-foreground"
+              role="status"
+            >
+              {missingDraftMessage}
+            </p>
+          ) : (
+            <SchemaPageRenderer
+              page={draftPage}
+              selectedSectionId={selectedSectionId}
+            />
+          )}
         </SchemaPreviewShell>
       </div>
 

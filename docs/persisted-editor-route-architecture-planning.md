@@ -22,7 +22,8 @@ Related: [`first-site-onboarding-architecture-planning.md`](first-site-onboardin
 | **Sprint 162 implements anything?** | **No** — planning only |
 | **Recommended Sprint 163** | **Minimal Signed-In Landing (`/app`)** — **complete** — see [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) |
 | **Recommended Sprint 164** | **First Site Onboarding Architecture Planning** — **complete** — see [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) |
-| **Recommended Sprint 165** | **Persisted Editor Route Read-Only Scaffold** — prove DB load path before onboarding UI |
+| **Recommended Sprint 165** | **Persisted Editor Route Read-Only Scaffold** — **complete** — see [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) |
+| **Recommended Sprint 166** | **First Site Onboarding Scaffold** — `/app/sites/new` + transaction + redirect to editor |
 
 ---
 
@@ -64,7 +65,7 @@ This sprint defines **exactly how that route works** so Sprint 165 (scaffold) an
 | `/platform/schema-demo` | Static seed | None | None |
 | `/sign-in` | N/A | Google OAuth | Session rows only |
 | `/app` | Identity + no-sites-yet landing (Sprint 163) | `auth()` | None |
-| `/app/sites/**` | **Does not exist** | N/A | N/A |
+| `/app/sites/[siteId]/editor` | Persisted read-only editor (Sprint 165) | `auth()` + ownership | Load Site + PageDraft only |
 | Prisma `Site`/`PageDraft` | Models + migration exist | N/A | **Zero `src/` usage** |
 
 **Key reuse points in source today:**

@@ -9,6 +9,8 @@ export const EDITOR_SHELL_PATH = "/platform/editor";
 
 export type ReadOnlyEditorShellProps = {
   preview: EditorShellPagePreviewResult;
+  /** Base path for layout tree links — defaults to `/platform/editor`. */
+  editorBasePath?: string;
 };
 
 /**
@@ -17,9 +19,19 @@ export type ReadOnlyEditorShellProps = {
  * No save, publish, DnD, auth, or persistence.
  * Section focus is URL-only (<code>?section=</code>).
  */
-export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
-  const { site, page, selectedPageId, invalidPageMessage, sectionSelection } =
-    preview;
+export function ReadOnlyEditorShell({
+  preview,
+  editorBasePath = EDITOR_SHELL_PATH,
+}: ReadOnlyEditorShellProps) {
+  const {
+    site,
+    page,
+    selectedPageId,
+    invalidPageMessage,
+    missingDraftMessage,
+    loadedFromDatabase,
+    sectionSelection,
+  } = preview;
   const selectedSectionId =
     sectionSelection.status === "selected"
       ? sectionSelection.sectionId
@@ -28,7 +40,7 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
     site,
     page,
     selectedPageId,
-    EDITOR_SHELL_PATH,
+    editorBasePath,
     selectedSectionId,
   );
   const draftWorkspaceKey = `${page.id}-${selectedSectionId ?? "none"}`;
@@ -38,7 +50,11 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
       className="flex min-h-[70vh] flex-col border border-border bg-background"
       data-editor-shell="read-only"
     >
-      <EditorShellTopBar site={site} page={page} />
+      <EditorShellTopBar
+        site={site}
+        page={page}
+        loadedFromDatabase={loadedFromDatabase}
+      />
 
       <div className="flex flex-1 flex-col xl:flex-row">
         <aside
@@ -56,6 +72,9 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
           initialPage={page}
           selectedPageId={selectedPageId}
           invalidPageMessage={invalidPageMessage}
+          missingDraftMessage={missingDraftMessage}
+          loadedFromDatabase={loadedFromDatabase}
+          editorBasePath={editorBasePath}
           sectionSelection={sectionSelection}
           selectedSectionId={selectedSectionId}
         />
@@ -67,28 +86,39 @@ export function ReadOnlyEditorShell({ preview }: ReadOnlyEditorShellProps) {
 type EditorShellTopBarProps = {
   site: SiteSchema;
   page: PageSchema;
+  loadedFromDatabase?: boolean;
 };
 
-function EditorShellTopBar({ site, page }: EditorShellTopBarProps) {
+function EditorShellTopBar({
+  site,
+  page,
+  loadedFromDatabase,
+}: EditorShellTopBarProps) {
   return (
     <header className="border-b border-border bg-surface-muted/50 px-4 py-4 sm:px-6">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="space-y-1">
           <p className="text-xs font-medium uppercase tracking-wide text-primary">
-            Atlas editor shell scaffold
+            {loadedFromDatabase
+              ? "Atlas persisted editor"
+              : "Atlas editor shell scaffold"}
           </p>
           <h1 className="text-lg font-semibold text-foreground">
             {site.name} — {page.title}
           </h1>
           <p className="text-xs text-muted-foreground">
-            Local hero/page-hero draft scaffold · No save or publish · No accounts
+            {loadedFromDatabase
+              ? "Loaded from your saved draft · Local hero/page-hero edits are temporary · Not saved to database"
+              : "Local hero/page-hero draft scaffold · No save or publish · No accounts"}
           </p>
         </div>
         <p
           className="rounded-md border border-dashed border-border bg-background px-3 py-2 text-[10px] text-muted-foreground"
           role="status"
         >
-          Not the product editor yet. Developer route excluded from sitemap.
+          {loadedFromDatabase
+            ? "Read-only load · No save or publish yet"
+            : "Not the product editor yet. Developer route excluded from sitemap."}
         </p>
       </div>
     </header>
