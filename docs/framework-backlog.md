@@ -184,8 +184,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Unsaved navigation warning planning | done (planning) | Sprint 172 | Tree-link intercept + Save/Discard/Stay dialog design | [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Sprint 172 |
 | Unsaved navigation warning scaffold | shipped | Sprint 173 | Tree intercept + Save/Discard/Stay dialog on persisted editor | [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md) | Sprint 173 |
 | Editor save and navigation safety review | done (review) | Sprint 174 | Combined save + warning loop verified healthy | [`editor-save-navigation-safety-review.md`](editor-save-navigation-safety-review.md) | Sprint 174 |
-| Publish architecture planning | planned | Sprint 175 | Plan publish/route output after save+navi review | — | Sprint 175 |
-| Publish / route generation planning | planned | After Sprint 172 | Post-save product loop; publish deferred | Unsaved navigation planning | TBD |
+| Publish architecture planning | done (planning) | Sprint 175 | Site-level PublishedSnapshot blueprint; save ≠ publish | [`publish-architecture-planning.md`](publish-architecture-planning.md) | Sprint 175 |
+| PublishedSnapshot data model scaffold | planned | Sprint 176 | Prisma model + migration; no publish API yet | Publish architecture planning | Sprint 176 |
+| Publish / route generation planning | planned | After Sprint 176 | Owner preview → public routes | PublishedSnapshot scaffold | TBD |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -320,4 +321,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 174. Active platform track: auth → create → list → editor → save → navigation warning → safety review. Last completed: Sprint 174 — editor save and navigation safety review ([`editor-save-navigation-safety-review.md`](editor-save-navigation-safety-review.md)). Next recommended: Sprint 175 — Publish Architecture Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 175. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish planning. Last completed: Sprint 175 — publish architecture planning ([`publish-architecture-planning.md`](publish-architecture-planning.md)). Next recommended: Sprint 176 — PublishedSnapshot Data Model Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

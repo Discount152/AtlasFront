@@ -116,6 +116,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Unsaved navigation warning planning | Platform editor UX | Complete — planning (Sprint 172) | No | [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Tree-link intercept + Save/Discard/Stay dialog design for persisted editor |
 | Unsaved navigation warning scaffold | Platform editor UX | Shipped (Sprint 173); reviewed (Sprint 174) | No | [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md), [`editor-save-navigation-safety-review.md`](editor-save-navigation-safety-review.md) | Guarded tree links + dialog; combined loop verified healthy |
 | Editor save and navigation safety review | Platform editor UX | Complete — review (Sprint 174) | No | [`editor-save-navigation-safety-review.md`](editor-save-navigation-safety-review.md) | Save + warning loop review; healthy enough for publish planning |
+| Publish architecture planning | Platform publish | Complete — planning (Sprint 175) | No | [`publish-architecture-planning.md`](publish-architecture-planning.md) | Site-level PublishedSnapshot blueprint; save ≠ publish; no implementation |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -227,4 +228,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 174. Save + navigation safety review passed. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 175. Publish architecture planned. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
