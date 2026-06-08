@@ -27,7 +27,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 176** | **PublishedSnapshot Data Model Scaffold** — shipped ([`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md)) |
 | **Sprint 177** | **Publish Validation Architecture Planning** — shipped ([`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md)) |
 | **Sprint 178** | **Publish Validation Scaffold** — shipped ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)) |
-| **Recommended Sprint 179** | **Publish API Architecture Planning** |
+| **Sprint 179** | **Publish API Architecture Planning** — shipped ([`publish-api-architecture-planning.md`](publish-api-architecture-planning.md)) |
+| **Recommended Sprint 180** | **Publish API Scaffold** |
 
 ---
 
@@ -395,8 +396,14 @@ Server-side publish validation rules documented in [`publish-validation-architec
 
 ---
 
-## 18. Recommended Sprint 179
+## 18. Sprint 179 publish API planning (shipped)
 
-**AtlasFront Sprint 179 — Publish API Architecture Planning**
+[`publish-api-architecture-planning.md`](publish-api-architecture-planning.md).
 
-Plan transactional publish API that calls validation before writing snapshots.
+---
+
+## 19. Recommended Sprint 180
+
+**AtlasFront Sprint 180 — Publish API Scaffold**
+
+Implement `POST /api/sites/[siteId]/publish` per planning doc.
