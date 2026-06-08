@@ -96,7 +96,9 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) | Sprint 139 — first editable hero panel on `/platform/editor` |
 | [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) | Sprint 140 — editable hero draft boundary review (durable) |
 | [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md) | Sprint 140 — draft boundary review evidence |
+| [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) | Sprint 141 — editable page-hero panel on `/platform/editor` |
 | [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) | Sprint 142 — editable text review + persistence cutline (durable) |
+| [`editable-text-panels-review-persistence-cutline-report.md`](editable-text-panels-review-persistence-cutline-report.md) | Sprint 142 — editable text review evidence |
 | [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) | Sprint 143 — draft persistence architecture (durable) |
 | [`draft-persistence-architecture-planning-report.md`](draft-persistence-architecture-planning-report.md) | Sprint 143 — persistence planning evidence |
 | [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) | Sprint 144 — auth and site ownership architecture (durable) |
@@ -334,4 +336,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 080 — Phase 3 planning + gated-work registry.*
+*Sprint 056 — documentation map. Updated Sprint 160 — auth entry chain through the minimal `/sign-in` scaffold.*

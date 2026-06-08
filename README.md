@@ -314,6 +314,8 @@ See [`docs/project-direction.md`](docs/project-direction.md).
 
 ## Sprint status
 
+> **Note:** This table is a historical index of the early framework era (Sprints 001–043+). For the **current** status and the latest completed/next sprint, see the **Current status** section near the top of this README and [`docs/start-here.md`](docs/start-here.md). This table is not kept current beyond the framework era.
+
 | Sprint   | Focus                                                            |
 | -------- | ---------------------------------------------------------------- |
 | **001**  | Foundation, tokens, config/content skeleton, docs                |

@@ -15,11 +15,11 @@ Related: [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-ar
 | **Future product route** | **`/sign-in`** evolves to final branded login; same Auth.js wrapper |
 | **`/account`** | **Deferred** until persisted app shell exists |
 | **Nav sign-in links now** | **No** — not on marketing routes or `/platform/editor` |
-| **Signed-in UX now** | **None** in app chrome |
+| **Signed-in UX now** | Minimal — `/sign-in` shows identity + **Sign out** (Sprint 160); none elsewhere in app chrome |
 | **Onboarding on sign-in** | **No** — no Site/PageDraft auto-creation |
 | **`/platform/editor`** | **Stays public** — no sign-in link yet |
 | **Route protection** | **Deferred** until `/app/sites/[siteId]/editor` planning |
-| **Recommended Sprint 160** | **Auth Entry UI Scaffold** |
+| **Recommended Sprint 160** | **Auth Entry UI Scaffold** — **complete** ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)); next: **Sprint 161 — Auth Entry Route Review And Navigation Boundary** |
 
 ---
 
@@ -149,8 +149,8 @@ Auth entry planning connects verified sign-in → future `/sign-in` → future o
 ## 8. Sign-out boundary
 
 - No branded `/sign-out` page.
-- Future account menu / app shell calls Auth.js `signOut()`.
-- Default Auth.js sign-out behavior sufficient for v1 scaffold.
+- **Sprint 160 update:** `/sign-in` itself now calls Auth.js `signOut({ redirectTo: "/sign-in" })` for signed-in visitors; future account menu / app shell will reuse the same helper.
+- Default Auth.js sign-out behavior remains for direct `/api/auth/signout` visits.
 
 ---
 
@@ -230,9 +230,9 @@ Avoid framework jargon, developer OAuth terminology in user-facing copy, and fak
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 160 — Auth Entry UI Scaffold**
+**Recommended: AtlasFront Sprint 160 — Auth Entry UI Scaffold** — **complete** ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)).
 
-`/sign-in` scope is clear and bounded — can ship without route protection, onboarding, or save APIs.
+`/sign-in` scope was clear and bounded — shipped without route protection, onboarding, or save APIs. **Next: Sprint 161 — Auth Entry Route Review And Navigation Boundary.**
 
 ---
 

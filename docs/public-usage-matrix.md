@@ -86,13 +86,13 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `SchemaPreviewShell.showPageNav` | Platform preview chrome | Evolving scaffold | No | editor: `false`; schema-demo: default `true` | Left tree owns editor page nav |
 | Read-only selected preview feedback | Platform editor UX | Shipped (Sprint 137) | No | [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) | Passive ring/label on `/platform/editor` via `selectedSectionId`; schema-demo unchanged |
 | First editable hero panel scaffold | Platform editor UX | Shipped (Sprint 139) | No | [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) | Hero eyebrow/title/description local draft on `/platform/editor` only; not saved |
-| Draft persistence architecture | Platform editor UX | Planned (Sprint 143) | No | [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) | Page-level PageSchema snapshot; auth required for save |
-| Auth and site ownership architecture | Platform editor UX | Planned (Sprint 144) | No | [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) | User → SiteRecord → PageDraftRecord; owner-only v1 |
-| Site and page draft data model | Platform editor UX | Planned (Sprint 145) | No | [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md) | SiteRecord shell + PageDraftRecord full PageSchema |
-| Auth provider and session strategy | Platform editor UX | Planned (Sprint 146) | No | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) | Auth.js direction; internal userId for owner checks |
-| Draft save boundary | Platform editor UX | Planned (Sprint 147) | No | [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) | PUT /api/sites/.../draft contract |
-| Database and storage strategy | Platform editor UX | Planned (Sprint 148) | No | [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) | PostgreSQL + Prisma + Auth.js adapter direction |
-| Database schema architecture | Platform editor UX | Planned (Sprint 149) | No | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) | Prisma Site + PageDraft + Auth.js adapter models |
+| Draft persistence architecture | Platform editor UX | Complete — planning (Sprint 143) | No | [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) | Page-level PageSchema snapshot; auth required for save |
+| Auth and site ownership architecture | Platform editor UX | Complete — planning (Sprint 144) | No | [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) | User → SiteRecord → PageDraftRecord; owner-only v1 |
+| Site and page draft data model | Platform editor UX | Complete — planning (Sprint 145) | No | [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md) | SiteRecord shell + PageDraftRecord full PageSchema |
+| Auth provider and session strategy | Platform editor UX | Complete — planning (Sprint 146) | No | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) | Auth.js direction; internal userId for owner checks |
+| Draft save boundary | Platform editor UX | Complete — planning (Sprint 147) | No | [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) | PUT /api/sites/.../draft contract |
+| Database and storage strategy | Platform editor UX | Complete — planning (Sprint 148) | No | [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) | PostgreSQL + Prisma + Auth.js adapter direction |
+| Database schema architecture | Platform editor UX | Complete — planning (Sprint 149) | No | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) | Prisma Site + PageDraft + Auth.js adapter models |
 | Prisma schema scaffold | Platform editor UX | Shipped (Sprint 150) | No | [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) | `prisma/schema.prisma` exists; no app DB wiring |
 | Prisma migration environment | Platform editor UX | Shipped (Sprint 151) | No | [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) | `prisma/migrations/*_init`; local Postgres on 5433 |
 | Auth foundation scaffold | Platform editor UX | Shipped (Sprint 152) | No | [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) | `/api/auth/[...nextauth]`; no providers/login UI |
@@ -102,9 +102,9 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Google auth runtime verification | Platform editor UX | Shipped (Sprint 156) | No | [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) | Session/sign-in OK; full OAuth needs local Google credentials |
 | Google auth runtime setup repair | Platform editor UX | Shipped (Sprint 157) | No | [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) | Human Google creds still required; 0 User/Account/Session rows |
 | Auth provider review and sign-in boundary | Platform editor UX | Shipped (Sprint 158) | No | [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md) | Google sign-in verified; auth records only; no Site/PageDraft |
-| Auth entry UI planning | Platform editor UX | Shipped (Sprint 159) | No | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) | /sign-in planned; default Auth.js page temporary; no nav links |
+| Auth entry UI planning | Platform editor UX | Shipped (Sprint 159) | No | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) | /sign-in planned (shipped Sprint 160); no nav links |
 | Minimal auth entry route scaffold | Platform editor UX | Shipped (Sprint 160) | No | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) | `/sign-in` minimal Atlas page; Google button; no nav links or protection |
-| `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; no section selection |
+| `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
 | `/recipes/service-business` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not in primary nav |
@@ -215,4 +215,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 064. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md). Route baseline: 27.*
+*Matrix version: Sprint 160. Auth rows current through the minimal `/sign-in` scaffold. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

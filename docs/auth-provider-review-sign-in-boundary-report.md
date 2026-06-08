@@ -175,7 +175,7 @@ Confirm:
 
 ## 10. Remaining Caveats / Follow-Up
 
-- Default Auth.js sign-in at `/api/auth/signin` is the only entry point — no app navigation link yet.
+- Default Auth.js sign-in at `/api/auth/signin` was the only entry point at Sprint 158 — **superseded by the `/sign-in` route in Sprint 160** (see §13). No app navigation link yet.
 - `/platform/editor` remains public — sign-in does not gate editor access.
 - Test user data (email, etc.) lives in local Postgres only — not in git; deletable via Prisma Studio.
 - Google password is never stored — OAuth only.

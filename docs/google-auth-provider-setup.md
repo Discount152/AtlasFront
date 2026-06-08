@@ -90,7 +90,7 @@ pnpm dev
 | Step | Expected |
 | ---- | -------- |
 | `GET /api/auth/session` (logged out) | Empty / null session JSON |
-| `GET /api/auth/signin` | Default Auth.js sign-in page lists Google |
+| `GET /api/auth/signin` | Redirects (302) to the custom `/sign-in` page (Sprint 160); `/sign-in` lists the Google button |
 | Click Google sign-in | Redirect to Google consent |
 | After consent | Redirect to `/api/auth/callback/google` then app |
 | Database | `User`, `Account`, `Session` rows created via Prisma adapter |
