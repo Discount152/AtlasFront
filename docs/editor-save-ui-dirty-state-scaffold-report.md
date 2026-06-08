@@ -157,11 +157,11 @@ All guardrails confirmed — save UI only on persisted editor; no autosave, publ
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `0ca26b4`
 - **Commit message:** `feat(platform): scaffold editor save ui`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes (`0ca26b4`)
 
 ## 12. Remaining Caveats / Follow-Up
 
