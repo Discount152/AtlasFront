@@ -158,7 +158,7 @@ None — docs-only planning sprint.
 - **Commit hash:** `8edc147` — `docs(platform): plan publish architecture`
 - **Commit message:** `docs(platform): plan publish architecture`
 - **Pushed to origin/main:** Yes (`15b7a48..8edc147`)
-- **Follow-up commits:** None
+- **Follow-up commits:** `ad14fca` — `docs(platform): fix Sprint 175 report commit note`
 
 ## 12. Remaining Caveats / Follow-Up
 
