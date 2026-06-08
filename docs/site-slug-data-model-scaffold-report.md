@@ -132,9 +132,9 @@
 
 | Field | Value |
 | ----- | ----- |
-| **Hash** | _(filled after commit)_ |
+| **Hash** | `5981d16` — `feat(platform): scaffold site slug model` |
 | **Message** | `feat(platform): scaffold site slug model` |
-| **Pushed to `origin/main`** | _(filled after push)_ |
+| **Pushed to `origin/main`** | Yes — `5981d16` on `main` |
 
 ## 12. Remaining Caveats / Follow-Up
 
