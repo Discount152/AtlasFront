@@ -196,7 +196,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Owner published preview scaffold | done | Sprint 184 | `/app/sites/[siteId]/published-preview` | [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md) | Sprint 184 |
 | Owner published preview review | done | Sprint 185 | Runtime QA + source review; healthy enough | [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md) | Sprint 185 |
 | Publish UI planning | done (planning) | Sprint 186 | Editor publish control blueprint | [`publish-ui-planning.md`](publish-ui-planning.md) | Sprint 186 |
-| Publish UI scaffold | planned | Sprint 187 | Persisted editor Publish snapshot control | Publish UI planning | Sprint 187 |
+| Publish UI scaffold | done | Sprint 187 | Persisted editor Publish snapshot control | [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md) | Sprint 187 |
 | Publish UI review | planned | Sprint 188 | Runtime QA + copy review | Publish UI scaffold | Sprint 188 |
 | Publish / route generation planning | planned | After publish UI review | Public routes + `Site.slug` | Publish UI track | TBD |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
@@ -333,4 +333,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 186. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI. Last completed: Sprint 186 — publish UI planning ([`publish-ui-planning.md`](publish-ui-planning.md)). Next recommended: Sprint 187 — Publish UI Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 187. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI. Last completed: Sprint 187 — publish UI scaffold ([`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md)). Next recommended: Sprint 188 — Publish UI Review. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

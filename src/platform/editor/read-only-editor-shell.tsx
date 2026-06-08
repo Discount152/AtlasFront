@@ -106,8 +106,8 @@ function EditorShellTopBar({
           <p className="text-xs text-muted-foreground">
             {loadedFromDatabase
               ? saveEnabled
-                ? "Loaded from your saved draft · Use Save draft in the builder panel · No publish"
-                : "Loaded from your saved draft · No saveable draft for this page · No publish"
+                ? "Loaded from your saved draft · Save draft and Publish snapshot in the builder panel"
+                : "Loaded from your saved draft · No saveable draft for this page · No publish on this page"
               : "Local hero/page-hero draft scaffold · No save or publish · No accounts"}
           </p>
         </div>
@@ -117,8 +117,8 @@ function EditorShellTopBar({
         >
           {loadedFromDatabase
             ? saveEnabled
-              ? "Persisted editor · Manual save only · No autosave or publish"
-              : "Persisted load · No save for this page · No publish"
+              ? "Persisted editor · Manual save · Publish snapshot when draft is saved"
+              : "Persisted load · No save for this page · No publish on this page"
             : "Not the product editor yet. Developer route excluded from sitemap."}
         </p>
       </div>

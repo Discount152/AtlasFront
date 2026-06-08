@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: PersistedEditorPageProps) {
     ...buildPageMetadata({
       title: "Site editor",
       description:
-        "Authenticated persisted editor — load and save page drafts; no publish yet.",
+        "Authenticated persisted editor — load, save, and publish snapshots privately; not a public website.",
       pathname: `/app/sites/${siteId}/editor`,
     }),
     robots: { index: false, follow: false },

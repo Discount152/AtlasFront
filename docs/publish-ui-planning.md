@@ -1,6 +1,8 @@
 # Publish UI Planning
 
-**Sprint 186 — durable planning.** Designs how the **persisted editor** should eventually expose publishing now that the publish API and owner published preview exist. **No implementation in Sprint 186.**
+**Sprint 186 — durable planning; Sprint 187 — scaffold shipped.** Designs and implements how the **persisted editor** exposes publishing. Evidence: [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md).
+
+**Product naming context:** Atlas = umbrella; AtlasFront = framework/developer layer; **Daymark** = temporary placeholder for the self-service builder/product layer (not final branding).
 
 Prerequisites: [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md), [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md), [`publish-api-review-report.md`](publish-api-review-report.md), [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md), [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md), [`publish-architecture-planning.md`](publish-architecture-planning.md).
 
@@ -22,8 +24,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Public/live copy?** | **Forbidden** until public routes exist |
 | **`Site.status = PUBLISHED` meaning?** | At least one snapshot exists — **not** “site is publicly live” |
 | **Sprint 186 implements?** | **No** — planning only |
-| **Sprint 187 preflight?** | Quick **signed-in owner preview browser spot-check** (Sprint 185 caveat) before publish UI scaffold |
-| **Recommended Sprint 187** | **Publish UI Scaffold** |
+| **Sprint 187 implements?** | **Yes** — `EditorPublishControl` in persisted editor |
+| **Recommended Sprint 188** | **Publish UI Review** |
 
 ---
 
