@@ -131,10 +131,10 @@ None.
 
 | Field | Value |
 | ----- | ----- |
-| **Hash** | _(filled after commit)_ |
+| **Hash** | `a3eae69` — `feat(platform): scaffold owner published preview` |
 | **Message** | `feat(platform): scaffold owner published preview` |
-| **Pushed to `origin/main`** | _(filled after push)_ |
-| **Follow-up commits** | None expected |
+| **Pushed to `origin/main`** | Yes — `a3eae69` on `main` |
+| **Follow-up commits** | `docs(platform): fix Sprint 184 report commit note` (metadata) |
 
 ## 12. Remaining Caveats / Follow-Up
 
