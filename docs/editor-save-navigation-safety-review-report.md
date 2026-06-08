@@ -143,8 +143,8 @@
 - **Commit created:** Yes
 - **Commit hash:** `69e49ec`
 - **Commit message:** `docs(platform): review editor save navigation safety`
-- **Follow-up commits, if any:** None
-- **Pushed to main:** Yes (`69e49ec`)
+- **Follow-up commits, if any:** `5b1f707` — note Sprint 174 push in report
+- **Pushed to main:** Yes (`69e49ec`, `5b1f707`)
 
 ## 12. Remaining Caveats / Follow-Up
 
