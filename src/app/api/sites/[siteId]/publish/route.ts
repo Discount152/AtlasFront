@@ -1,15 +1,9 @@
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import {
-  parsePageSchemaJson,
-  parseSiteSchemaJson,
-} from "@/platform/editor/persisted-editor/persisted-editor-schema-guards";
-import {
-  createPublishedSnapshotPayload,
   validatePublishReadiness,
   type PublishValidationIssue,
 } from "@/platform/publishing";
-import type { PageSchema } from "@/platform/schema/page-schema";
 import type { Prisma } from "@prisma/client";
 
 type PublishRouteParams = {
@@ -100,7 +94,7 @@ export async function POST(
     })),
   });
 
-  if (!validation.canPublish) {
+  if (!validation.canPublish || !validation.payload) {
     return Response.json(
       {
         status: "validation_failed",
@@ -111,29 +105,7 @@ export async function POST(
     );
   }
 
-  const siteSchema = parseSiteSchemaJson(site.siteSchema);
-  if (!siteSchema) {
-    return publishError(
-      500,
-      "server_error",
-      "Unable to publish site.",
-    );
-  }
-
-  const pages: PageSchema[] = [];
-  for (const draft of pageDrafts) {
-    const pageSchema = parsePageSchemaJson(draft.pageSchema);
-    if (!pageSchema) {
-      return publishError(
-        500,
-        "server_error",
-        "Unable to publish site.",
-      );
-    }
-    pages.push(pageSchema);
-  }
-
-  const payload = createPublishedSnapshotPayload(siteSchema, pages);
+  const payload = validation.payload;
   const sourceDraftUpdatedAt = maxDraftUpdatedAt(pageDrafts);
   const warnings: PublishValidationIssue[] = validation.issues.filter(
     (issue) => issue.severity === "warning",

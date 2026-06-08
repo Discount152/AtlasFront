@@ -29,6 +29,20 @@ export function validatePublishSnapshotReadiness(
     pageIds.add(entry.pageId);
   }
 
+  // Drafts not referenced by the site are excluded from the snapshot — warn so
+  // the owner knows stale drafts will not be published.
+  const sitePageIds = new Set(siteSchema.pages.map((page) => page.id));
+  for (const entry of validatedPages) {
+    if (!sitePageIds.has(entry.pageId)) {
+      pushPublishIssue(issues, {
+        severity: "warning",
+        code: "orphan_page_draft",
+        message: `Page draft "${entry.pageId}" is not referenced by the site and will be excluded from the published snapshot.`,
+        pageId: entry.pageId,
+      });
+    }
+  }
+
   for (const pageStub of siteSchema.pages) {
     if (!validatedPages.some((entry) => entry.pageId === pageStub.id)) {
       pushPublishIssue(issues, {

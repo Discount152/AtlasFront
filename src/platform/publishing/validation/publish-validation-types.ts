@@ -1,3 +1,5 @@
+import type { PublishedSnapshotPayload } from "@/platform/publishing/published-snapshot-payload";
+
 export type PublishValidationSeverity = "blocker" | "warning";
 
 export type PublishValidationIssue = {
@@ -12,19 +14,15 @@ export type PublishValidationIssue = {
 export type PublishValidationResult = {
   canPublish: boolean;
   issues: PublishValidationIssue[];
+  /**
+   * Snapshot-ready payload, present only when `canPublish` is true. Built from
+   * `siteSchema.pages` (orphan drafts excluded) so callers avoid re-parsing.
+   */
+  payload?: PublishedSnapshotPayload;
 };
 
 export function hasPublishBlockers(issues: readonly PublishValidationIssue[]): boolean {
   return issues.some((issue) => issue.severity === "blocker");
-}
-
-export function createPublishValidationResult(
-  issues: PublishValidationIssue[],
-): PublishValidationResult {
-  return {
-    canPublish: !hasPublishBlockers(issues),
-    issues,
-  };
 }
 
 export function pushPublishIssue(

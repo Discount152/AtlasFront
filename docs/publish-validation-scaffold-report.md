@@ -21,7 +21,7 @@
 
 | File | Purpose |
 | --- | --- |
-| `src/platform/publishing/validation/publish-validation-types.ts` | Result types + `hasPublishBlockers` / `createPublishValidationResult` |
+| `src/platform/publishing/validation/publish-validation-types.ts` | Result types + `hasPublishBlockers` / `pushPublishIssue` |
 | `src/platform/publishing/validation/publish-validation-input.ts` | `PublishValidationInput` shape |
 | `src/platform/publishing/validation/validate-publish-site.ts` | Site-level checks |
 | `src/platform/publishing/validation/validate-publish-pages.ts` | Page-level checks |
