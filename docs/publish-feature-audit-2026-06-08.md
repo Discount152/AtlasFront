@@ -339,11 +339,12 @@ In rough priority order:
    11 unit tests; see [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md).
 4. ~~**Owner preview planning** (Sprint 183).~~ Done — [`owner-published-preview-planning.md`](owner-published-preview-planning.md).
 5. ~~**Owner preview scaffold** (Sprint 184).~~ Done — [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md).
-6. **Owner preview review** (Sprint 185) — runtime QA + copy/UX review before publish UI.
-7. **Consumption side (later)** — *Public site rendering* from snapshots (introduces public routes + deferred `Site.slug`).
-8. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
+6. ~~**Owner preview review** (Sprint 185).~~ Done — [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md); healthy enough to build on.
+7. **Publish UI planning** (Sprint 186) — editor publish control blueprint with honest copy.
+8. **Consumption side (later)** — *Public site rendering* from snapshots (introduces public routes + deferred `Site.slug`).
+9. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
    UI copy.
-9. **Publish button / editor wiring** once owner preview is reviewed, with honest copy
+10. **Publish button / editor wiring** after publish UI planning, with honest copy
    ("published snapshot created", not "site is live", until public routes exist).
 
 ---

@@ -141,15 +141,10 @@ None.
 - `pnpm prisma generate` Windows EPERM rename issue may still occur (non-blocking).
 - Sprint 181 HTTP **200** on live publish route not reliably captured — unchanged.
 - Publish route HTTP contract tests still deferred.
-- Runtime auth/snapshot browser QA recommended in Sprint 185 review.
-- No publish UI — intentional; do not add until preview reviewed.
+- Sprint 185 review complete — see [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md).
 
 ## 13. Recommended Next Sprint
 
-**Sprint 185 — Owner Published Preview Review**
+**Sprint 185 — Owner Published Preview Review** — complete. **Next:** Sprint 186 — Publish UI Planning.
 
-- Runtime QA: unauthenticated redirect, owned site with/without snapshot, `?page=` navigation, draft divergence.
-- Copy/UX review of private shell and empty/error states.
-- Confirm no public-route leakage before publish UI planning.
-
-**Verdict: Healthy Enough To Build On**
+**Verdict: Healthy Enough To Build On** (scaffold); review confirmed in Sprint 185.
