@@ -14,3 +14,15 @@ export {
   parsePublishedPageSchemasJson,
   parsePublishedSnapshotPayloadJson,
 } from "@/platform/publishing/published-snapshot-json";
+export type {
+  PublishValidationInput,
+  PublishValidationIssue,
+  PublishValidationPageDraftInput,
+  PublishValidationResult,
+  PublishValidationSeverity,
+} from "@/platform/publishing/validation";
+export {
+  createPublishValidationResult,
+  hasPublishBlockers,
+  validatePublishReadiness,
+} from "@/platform/publishing/validation";

@@ -26,7 +26,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 175 implements?** | **No** — planning only |
 | **Sprint 176** | **PublishedSnapshot Data Model Scaffold** — shipped ([`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md)) |
 | **Sprint 177** | **Publish Validation Architecture Planning** — shipped ([`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md)) |
-| **Recommended Sprint 178** | **Publish Validation Scaffold** |
+| **Sprint 178** | **Publish Validation Scaffold** — shipped ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)) |
+| **Recommended Sprint 179** | **Publish API Architecture Planning** |
 
 ---
 
@@ -365,7 +366,7 @@ Adjust numbers in backlog as needed — order matters more than exact sprint IDs
 - [x] Publish architecture plan (Sprint 175)
 - [x] `PublishedSnapshot` model + migration + typed helpers (Sprint 176)
 - [x] Publish validation architecture plan (Sprint 177)
-- [ ] Publish validation module (Sprint 178 scaffold)
+- [x] Publish validation module (Sprint 178 scaffold)
 - [ ] Owner preview route before public URLs
 
 ---
@@ -388,8 +389,14 @@ Server-side publish validation rules documented in [`publish-validation-architec
 
 ---
 
-## 17. Recommended Sprint 178
+## 17. Sprint 178 validation scaffold (shipped)
 
-**AtlasFront Sprint 178 — Publish Validation Scaffold**
+`validatePublishReadiness()` at `src/platform/publishing/validation/` — evidence: [`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md).
 
-Implement `validatePublishReadiness()` as pure functions — no publish API, no snapshot writes.
+---
+
+## 18. Recommended Sprint 179
+
+**AtlasFront Sprint 179 — Publish API Architecture Planning**
+
+Plan transactional publish API that calls validation before writing snapshots.

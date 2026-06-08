@@ -142,4 +142,6 @@
 
 **AtlasFront Sprint 177 — Publish Validation Architecture Planning** — completed ([`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md)).
 
-**Current recommendation:** Sprint 178 — Publish Validation Scaffold.
+**Sprint 178 — Publish Validation Scaffold** — completed ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)).
+
+**Current recommendation:** Sprint 179 — Publish API Architecture Planning.
