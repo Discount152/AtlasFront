@@ -123,6 +123,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `validatePublishReadiness` | Platform publish | Shipped (Sprint 178); tested (Sprint 182) | No | `src/platform/publishing/validation/`, [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) | Pure validation; 11 Vitest unit tests (`pnpm test`); no Prisma/auth in tests |
 | Publish API architecture planning | Platform publish | Complete — planning (Sprint 179) | No | [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | POST publish route + transaction blueprint |
 | `POST /api/sites/[siteId]/publish` | Platform publish API | Shipped (Sprint 180); reviewed (Sprint 181) | No | [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md), [`publish-api-review-report.md`](publish-api-review-report.md) | Owner-only; saved DB state; validation + snapshot write; 401/404/422 runtime-verified; transaction/orphan verified; no UI/public routes |
+| Owner published preview (`/app/sites/[siteId]/published-preview`) | Platform publish preview | Planned (Sprint 183) | No | [`owner-published-preview-planning.md`](owner-published-preview-planning.md) | Authenticated owner-only; latest `PublishedSnapshot`; not public; not implemented |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -234,4 +235,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 182. Publish validation test harness shipped. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 183. Owner published preview planned. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

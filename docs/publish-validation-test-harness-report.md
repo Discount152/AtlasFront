@@ -140,10 +140,4 @@ pnpm test:watch
 
 ## 13. Recommended Next Sprint
 
-**AtlasFront Sprint 183 — Owner Published Preview Planning**
-
-Plan authenticated owner preview of published snapshots — docs-only; no public routes yet.
-
-**Not recommended next:** Publish UI, public site routes, or owner preview implementation without planning.
-
-**Alternative:** Sprint 183 — Publish API Runtime QA Follow-Up — only if HTTP 200 route behavior becomes a blocker.
+**AtlasFront Sprint 184 — Owner Published Preview Scaffold** — see [`owner-published-preview-planning.md`](owner-published-preview-planning.md) (Sprint 183 planning complete).
