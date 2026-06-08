@@ -24,7 +24,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **After publish edits?** | `PageDraft` diverges privately; UI shows **Unpublished changes** (diff deferred) |
 | **Failed publish?** | **No public output change** — transactional write |
 | **Sprint 175 implements?** | **No** — planning only |
-| **Recommended Sprint 176** | **PublishedSnapshot Data Model Scaffold** |
+| **Sprint 176** | **PublishedSnapshot Data Model Scaffold** — shipped ([`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md)) |
+| **Recommended Sprint 177** | **Publish Validation Architecture Planning** |
 
 ---
 
@@ -49,17 +50,17 @@ sign in → /app → /app/sites/new → Site + PageDraft rows
 → /app/sites/[siteId]/editor → edit hero/page-hero → save draft → reload persists
 ```
 
-### Prisma models (today)
+### Prisma models (Sprint 176+)
 
 | Model | Role |
 | ----- | ---- |
 | `User` | Auth identity |
-| `Site` | Ownership shell; `siteSchema` JSON; `status` = `DRAFT` \| `ARCHIVED` |
-| `PageDraft` | Full `pageSchema` per `(siteId, pageId)` |
+| `Site` | Ownership shell; `siteSchema` JSON; `status` = `DRAFT` \| `PUBLISHED` \| `ARCHIVED` |
+| `PageDraft` | Full `pageSchema` per `(siteId, pageId)` — private editing source |
+| `PublishedSnapshot` | Frozen `siteSchema` + `pageSchemas` JSON bundle — **storage only** (Sprint 176 scaffold) |
 
-### What does not exist
+### What does not exist yet
 
-- `PublishedSnapshot` model
 - Publish API or button
 - Public site routes
 - Route generation / sitemap for tenant sites
@@ -361,16 +362,26 @@ Adjust numbers in backlog as needed — order matters more than exact sprint IDs
 - [x] Navigation warning (Sprint 173)
 - [x] Save + navigation safety review (Sprint 174)
 - [x] Publish architecture plan (Sprint 175)
-- [ ] `PublishedSnapshot` model
+- [x] `PublishedSnapshot` model + migration + typed helpers (Sprint 176)
 - [ ] Publish validation module
 - [ ] Owner preview route before public URLs
 
 ---
 
-## 15. Recommended Sprint 176
+## 15. Sprint 176 scaffold (shipped)
 
-**AtlasFront Sprint 176 — PublishedSnapshot Data Model Scaffold**
+**`PublishedSnapshot`** Prisma model, `SiteStatus.PUBLISHED` enum value, migration `20260608150729_add_published_snapshot`, and pure helpers under `src/platform/publishing/`.
 
-Add Prisma model, migration, and typed accessors only — no publish API, no button, no public routes. Validates the planned JSON bundle shape against existing `Site` / `PageDraft` patterns before API work.
+- **No rows written** — storage shape only; future publish API will insert snapshots.
+- **`pageSchemas` shape:** `Record<string, PageSchema>` keyed by page id.
+- **`sourceDraftUpdatedAt`** optional column for future "unpublished changes" detection.
 
-Alternative if schema questions remain: Sprint 176 — Publish Data Model Implementation Planning (second planning pass) — **not needed** if this document is accepted as blueprint.
+Evidence: [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md).
+
+---
+
+## 16. Recommended Sprint 177
+
+**AtlasFront Sprint 177 — Publish Validation Architecture Planning**
+
+Define server-side publish validation rules before any publish API writes snapshots. Planning only unless validation scaffold is explicitly scoped.

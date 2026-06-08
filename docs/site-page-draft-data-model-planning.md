@@ -132,24 +132,28 @@ PageDraftRecord
 
 ## 4. PublishedSnapshot boundary
 
-### Deferred — conceptual only
+### Scaffolded (Sprint 176) — storage only
+
+Prisma model `PublishedSnapshot` ships in Sprint 176. See [`publish-architecture-planning.md`](publish-architecture-planning.md) and [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md).
 
 ```txt
-PublishedSnapshotRecord (future — not Sprint 145)
+PublishedSnapshot (Sprint 176 — Prisma)
   id: string
   siteId: string
-  publishedAt: ISO8601
+  siteSchema: Json
+  pageSchemas: Json          // Record<string, PageSchema>
+  publishedAt: DateTime
   publishedByUserId: string
-  // shape TBD in publish planning — likely site-level bundle of page snapshots
+  sourceDraftUpdatedAt?: DateTime
 ```
 
 | Question | Decision |
 | -------- | -------- |
-| Site-level or page-level publish? | **Defer** — likely page snapshots rolled into site publish bundle |
-| Model deeply now? | **No** — name the record type; fields wait |
+| Site-level or page-level publish? | **Site-level bundle** — one snapshot row per publish |
+| Model deeply now? | **Yes (Sprint 176)** — Prisma + migration; no rows written yet |
 | Relation to PageDraftRecord? | Publish **copies from saved draft**, not unsaved client state |
 
-**Verdict:** Document boundary; **do not design publish storage** in Sprint 145.
+**Verdict:** Storage shape exists; publish API/UI/routes still deferred.
 
 ---
 

@@ -150,6 +150,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`editor-save-navigation-safety-review-report.md`](editor-save-navigation-safety-review-report.md) | Sprint 174 — safety review evidence |
 | [`publish-architecture-planning.md`](publish-architecture-planning.md) | Sprint 175 — publish architecture (durable) |
 | [`publish-architecture-planning-report.md`](publish-architecture-planning-report.md) | Sprint 175 — publish architecture planning evidence |
+| [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md) | Sprint 176 — PublishedSnapshot data model scaffold evidence |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
@@ -358,4 +359,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 175 — publish architecture planning.*
+*Sprint 056 — documentation map. Updated Sprint 176 — PublishedSnapshot data model scaffold.*
