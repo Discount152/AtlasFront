@@ -239,7 +239,7 @@ Confirm:
 - **Commit hash:** `bd192ac`
 - **Commit message:** `feat(platform): scaffold persisted editor read route`
 - **Follow-up commits, if any:** None
-- **Pushed to main:** Pending push
+- **Pushed to main:** Yes (`bd192ac`, `3c1c362`)
 
 ## 12. Remaining Caveats / Follow-Up
 
