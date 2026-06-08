@@ -180,6 +180,8 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Draft save API architecture planning | done (planning) | Sprint 168 | `PUT /api/sites/[siteId]/pages/[pageId]/draft` design | [`draft-save-api-architecture-planning.md`](draft-save-api-architecture-planning.md) |
 | Draft save API scaffold | done | Sprint 169 | PUT route + auth/ownership + PageDraft update; no save UI | [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md) |
 | Editor save UI | done | Sprint 170 | Save button + dirty state + PUT fetch on persisted editor; no autosave/publish | [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md) | Sprint 170 |
+| Editor save flow review | done (review) | Sprint 171 | Full save loop verified; healthy enough to build on | [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md) | Sprint 171 |
+| Unsaved navigation warning planning | planned | Sprint 172 | Plan UX before route-blocking | — | Sprint 172 |
 | Publish / route generation planning | planned | Sprint 171 | Post-save product loop; publish deferred | Editor save UI scaffold | Sprint 171 |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
@@ -315,4 +317,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 170. Active platform track: auth → create → list → editor → save API → save UI. Last completed: Sprint 170 — editor save UI scaffold ([`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md)). Next recommended: Sprint 171. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 171. Active platform track: auth → create → list → editor → save API → save UI → save flow review. Last completed: Sprint 171 — editor save flow review ([`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md)). Next recommended: Sprint 172 — Unsaved Navigation Warning Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
