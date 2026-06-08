@@ -138,8 +138,8 @@
 - **Commit created:** Yes
 - **Commit hash:** `cd7c011`
 - **Commit message:** `feat(platform): scaffold unsaved editor navigation warning`
-- **Follow-up commits, if any:** None
-- **Pushed to main:** Yes (`cd7c011`)
+- **Follow-up commits, if any:** `278b43c` — note Sprint 173 push in report
+- **Pushed to main:** Yes (`cd7c011`, `278b43c`)
 
 ## 12. Remaining Caveats / Follow-Up
 
