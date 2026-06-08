@@ -234,11 +234,11 @@ Confirm:
 
 ## 9. Commit
 
-- **Commit created:** Pending this report inclusion
-- **Commit hash:** (filled after commit)
+- **Commit created:** Yes
+- **Commit hash:** `5bcc28d`
 - **Commit message:** `docs(platform): plan first site onboarding architecture`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes (`5bcc28d`)
 
 ## 10. Remaining Caveats / Follow-Up
 
