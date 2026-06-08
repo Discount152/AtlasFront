@@ -169,11 +169,11 @@ All guardrails confirmed — API only; no save UI, autosave, publish, PageDraft 
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `9fa5780`
 - **Commit message:** `feat(platform): scaffold draft save api`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes (`9fa5780`)
 
 ## 12. Remaining Caveats / Follow-Up
 
