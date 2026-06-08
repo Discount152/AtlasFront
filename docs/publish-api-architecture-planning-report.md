@@ -123,10 +123,10 @@ None — docs-only planning sprint.
 
 ## 11. Commit
 
-- **Commit hash:** _(filled after commit)_
+- **Commit hash:** `c00cf48` — `docs(platform): plan publish api architecture`
 - **Commit message:** `docs(platform): plan publish api architecture`
-- **Pushed to origin/main:** _(filled after push)_
-- **Follow-up commits:** None expected
+- **Pushed to origin/main:** Yes (`d81a07c..c00cf48`)
+- **Follow-up commits:** None
 
 ## 12. Remaining Caveats / Follow-Up
 
