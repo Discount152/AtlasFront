@@ -120,7 +120,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | PublishedSnapshot data model scaffold | Platform publish | Shipped (Sprint 176) | No | [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md) | Prisma model + migration + `src/platform/publishing/` helpers; no publish API/UI/routes |
 | `PublishedSnapshotPayload` / publishing helpers | Platform publish | Shipped (Sprint 176) | No | `src/platform/publishing/` | Pure types + JSON parsers for future render/publish; no Prisma queries |
 | Publish validation architecture planning | Platform publish | Complete — planning (Sprint 177) | No | [`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md) | Server-side blocker/warning rules before snapshot writes |
-| `validatePublishReadiness` | Platform publish | Shipped (Sprint 178) | No | `src/platform/publishing/validation/` | Pure validation over supplied Site + PageDraft state; no Prisma/auth |
+| `validatePublishReadiness` | Platform publish | Shipped (Sprint 178); tested (Sprint 182) | No | `src/platform/publishing/validation/`, [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) | Pure validation; 11 Vitest unit tests (`pnpm test`); no Prisma/auth in tests |
 | Publish API architecture planning | Platform publish | Complete — planning (Sprint 179) | No | [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | POST publish route + transaction blueprint |
 | `POST /api/sites/[siteId]/publish` | Platform publish API | Shipped (Sprint 180); reviewed (Sprint 181) | No | [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md), [`publish-api-review-report.md`](publish-api-review-report.md) | Owner-only; saved DB state; validation + snapshot write; 401/404/422 runtime-verified; transaction/orphan verified; no UI/public routes |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
@@ -234,4 +234,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 181. Publish API reviewed. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 182. Publish validation test harness shipped. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

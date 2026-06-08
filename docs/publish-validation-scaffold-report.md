@@ -142,4 +142,8 @@
 
 **Sprint 180 — Publish API Scaffold** — completed ([`publish-api-scaffold-report.md`](publish-api-scaffold-report.md)); route calls `validatePublishReadiness()`.
 
-**Current recommendation:** Sprint 181 — Publish API Review.
+**Sprint 181 — Publish API Review** — completed ([`publish-api-review-report.md`](publish-api-review-report.md)).
+
+**Sprint 182 — Publish Validation Test Harness** — completed ([`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md)); 11 Vitest tests for `validatePublishReadiness()`.
+
+**Current recommendation:** Sprint 183 — Owner Published Preview Planning.

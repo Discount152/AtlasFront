@@ -158,6 +158,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`publish-api-architecture-planning-report.md`](publish-api-architecture-planning-report.md) | Sprint 179 — publish API planning evidence |
 | [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md) | Sprint 180 — publish API scaffold evidence |
 | [`publish-api-review-report.md`](publish-api-review-report.md) | Sprint 181 — publish API review / authenticated E2E evidence |
+| [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) | Sprint 182 — Vitest harness for `validatePublishReadiness()` |
 | [`publish-feature-audit-2026-06-08.md`](publish-feature-audit-2026-06-08.md) | Post-180 audit handoff (Sprint 180A fix pass + Sprint 181 review pointer) |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
@@ -367,4 +368,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 181 — publish API review.*
+*Sprint 056 — documentation map. Updated Sprint 182 — publish validation test harness.*

@@ -291,7 +291,7 @@ decision, both non-defects (§8).
 
 | Item | Why deferred | Recommendation |
 | ---- | ------------ | -------------- |
-| **No unit tests for validation** | Adding tests requires introducing a test runner (vitest/jest) — a deliberate infra/scope decision prior sprints intentionally avoided. Not added silently. | Dedicated "Publish Validation Test Harness" sprint. Highest-ROI gap; the pure functions are ideal for fast unit tests (no DB/auth mocking). |
+| ~~**No unit tests for validation**~~ | Addressed Sprint 182 — Vitest + 11 tests ([`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md)). | Route HTTP contract tests still deferred. |
 | **`pnpm prisma generate` EPERM (Windows)** | Environmental file-lock during the client rename. Does **not** affect lint/typecheck/build because the committed generated client is current. | Document as a known dev-env caveat; consider closing editors/processes holding the client, or running generate in CI/Linux. Not a code defect. |
 
 ---
@@ -332,8 +332,8 @@ In rough priority order:
 
 1. ~~**Commit the fix pass** (§9).~~ Done (Sprint 180A).
 2. ~~**Publish API review** (Sprint 181).~~ Done — healthy enough to build on.
-3. **Publish Validation Test Harness sprint** (Sprint 182): add a test runner +
-   unit tests covering each blocker/warning code and the orphan/payload logic.
+3. ~~**Publish Validation Test Harness sprint** (Sprint 182).~~ Done — Vitest +
+   11 unit tests; see [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md).
 4. **Consumption side** — choose one to start:
    - *Owner preview route* (authenticated, renders latest snapshot), or
    - *Public site rendering* from snapshots (introduces public routes + the
