@@ -1,6 +1,6 @@
 # Owner Published Preview Planning
 
-**Sprint 183 — durable planning.** Designs the authenticated owner-only route that renders the **latest `PublishedSnapshot`** for an owned site — private preview of published output, **not** a public website. **No implementation in Sprint 183.**
+**Sprint 183 — durable planning; Sprint 184 — scaffold shipped.** Designs and implements the authenticated owner-only route that renders the **latest `PublishedSnapshot`** for an owned site — private preview of published output, **not** a public website. Evidence: [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md).
 
 Prerequisites: [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md), [`publish-api-review-report.md`](publish-api-review-report.md), [`publish-feature-audit-2026-06-08.md`](publish-feature-audit-2026-06-08.md), [`publish-architecture-planning.md`](publish-architecture-planning.md), [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md).
 
@@ -22,7 +22,8 @@ Related: [`publish-api-architecture-planning.md`](publish-api-architecture-plann
 | **Site.slug?** | **Not required** — `siteId` in URL only |
 | **No snapshot?** | Honest empty state — no publish button in v1 |
 | **Sprint 183 implements?** | **No** — planning only |
-| **Recommended Sprint 184** | **Owner Published Preview Scaffold** |
+| **Sprint 184 implements?** | **Yes** — scaffold at `src/app/app/sites/[siteId]/published-preview/page.tsx` |
+| **Recommended Sprint 185** | **Owner Published Preview Review** |
 
 ---
 
@@ -54,7 +55,7 @@ sign in → edit drafts → save → publish API → owner published preview →
 | `validatePublishReadiness()` + Vitest tests | Shipped (Sprints 178, 182) |
 | `POST /api/sites/[siteId]/publish` | Shipped (Sprint 180); reviewed (Sprint 181) |
 | Publish UI / button | **Does not exist** |
-| Owner preview route | **Does not exist** |
+| Owner preview route | **Shipped (Sprint 184)** — `/app/sites/[siteId]/published-preview` |
 | Public `/sites/*` routes | **Does not exist** |
 | `Site.slug` column | **Does not exist** |
 
