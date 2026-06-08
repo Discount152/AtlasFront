@@ -194,7 +194,7 @@ Confirm:
 ## 12. Remaining Caveats / Follow-Up
 
 - `/app` has no nav links pointing to it yet — users must know the URL or complete sign-in with `callbackUrl=/app`.
-- No Site list or editor links — onboarding planning (Sprint 164) comes next.
+- No Site list at Sprint 163 — added Sprint 167 ([`app-site-list-scaffold-report.md`](app-site-list-scaffold-report.md)).
 - Post-login default from `/sign-in` still goes to `/` unless `callbackUrl` is set.
 
 ## 13. Recommended Sprint 164
