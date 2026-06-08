@@ -210,10 +210,4 @@ Synthetic `validatePublishReadiness()` input with extra draft `orphan-page-181`:
 
 ## 13. Recommended Next Sprint
 
-**AtlasFront Sprint 182 — Publish Validation Test Harness**
-
-Add a test runner and unit/integration tests for `validatePublishReadiness()` and publish route contracts. Do **not** recommend publish UI or owner preview implementation yet.
-
-**Not recommended next:** Publish UI, owner preview routes, public `/sites` routes.
-
-**Alternative:** Sprint 182 — Publish API Repair — only if HTTP 200 investigation finds a reproducible route bug (not indicated by source review).
+**AtlasFront Sprint 183 — Owner Published Preview Planning** — see [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) (Sprint 182 test harness complete).

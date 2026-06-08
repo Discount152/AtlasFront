@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–181 on `main`:** publish API reviewed ([`publish-api-review-report.md`](publish-api-review-report.md)). **Next:** Sprint 182 — publish validation test harness. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–182 on `main`:** publish validation test harness ([`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md)); `pnpm test`. **Next:** Sprint 183 — owner published preview planning. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
@@ -34,7 +34,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 - **Real client workflow** documented end-to-end — OS closed (097). Canonical path: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md). **Deferred** until business authorizes a new client.
 - **Road Repave:** Sprint 055 decision — **keep gated**
 - **Contact:** 501 stub; provider not selected
-- **Build health:** `pnpm lint`, `typecheck`, `build` expected to pass on `main`
+- **Build health:** `pnpm lint`, `typecheck`, `test`, `build` expected to pass on `main`
 
 ---
 
