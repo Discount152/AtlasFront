@@ -25,7 +25,8 @@ Related: [`draft-persistence-architecture-planning.md`](draft-persistence-archit
 | **Layout responsive issues?** | **Warning** — audits are non-blocking today |
 | **Future module location?** | `src/platform/publishing/validation/` |
 | **Sprint 178** | **Publish Validation Scaffold** — shipped ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)) |
-| **Recommended Sprint 179** | **Publish API Architecture Planning** |
+| **Sprint 179** | **Publish API Architecture Planning** — shipped ([`publish-api-architecture-planning.md`](publish-api-architecture-planning.md)) |
+| **Recommended Sprint 180** | **Publish API Scaffold** |
 
 ---
 
@@ -425,21 +426,25 @@ Evidence: [`publish-validation-scaffold-report.md`](publish-validation-scaffold-
 
 ---
 
-## 18. Recommended Sprint 179
+## 18. Sprint 179 publish API planning (shipped)
 
-**AtlasFront Sprint 179 — Publish API Architecture Planning**
-
-Plan how the future publish API loads Site + PageDraft, calls `validatePublishReadiness()`, and transactionally writes `PublishedSnapshot`.
+[`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) — `POST /api/sites/[siteId]/publish` contract.
 
 ---
 
-## 19. Implementation sequence (updated)
+## 19. Recommended Sprint 180
+
+**AtlasFront Sprint 180 — Publish API Scaffold**
+
+---
+
+## 20. Implementation sequence (updated)
 
 | Sprint | Scope |
 | ------ | ----- |
 | 176 | PublishedSnapshot model ✅ |
 | **177** | Publish validation planning ✅ |
 | **178** | Publish validation scaffold ✅ |
-| **179** | Publish API architecture planning |
-| 180 | Publish API scaffold |
+| **179** | Publish API architecture planning ✅ |
+| **180** | Publish API scaffold |
 | 181+ | Publish UI, owner preview, public routes |

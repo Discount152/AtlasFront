@@ -138,10 +138,6 @@
 
 ## 13. Recommended Next Sprint
 
-**AtlasFront Sprint 179 — Publish API Architecture Planning**
+**AtlasFront Sprint 179 — Publish API Architecture Planning** — completed ([`publish-api-architecture-planning.md`](publish-api-architecture-planning.md)).
 
-Plan how the publish API authenticates, loads Site + PageDraft, calls `validatePublishReadiness()`, and transactionally writes `PublishedSnapshot` on success.
-
-**Not recommended next:** Publish API implementation or public routes without API planning.
-
-**Alternative:** Sprint 179 — Publish Validation Repair — **not needed**; scaffold is clean.
+**Current recommendation:** Sprint 180 — Publish API Scaffold.
