@@ -250,6 +250,6 @@ Confirm:
 
 ## 13. Recommended Sprint 166
 
-**AtlasFront Sprint 166 — First Site Onboarding Scaffold**
+**AtlasFront Sprint 166 — First Site Onboarding Scaffold** — **complete** — see [`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md).
 
 **Reason:** Persisted editor read path is implemented — auth redirect, ownership gate, DB load, shell reuse, and `editorBasePath` work. Sprint 164 planned `/app/sites/new` + transactional Site/PageDraft creation with redirect to this route. Onboarding is the natural next step so users do not depend on manual Prisma Studio rows.
