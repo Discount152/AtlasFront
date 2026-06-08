@@ -119,9 +119,10 @@ Sprint 181 **HTTP 200 live-route** caveat **carried forward** — not addressed 
 
 ## 11. Commit
 
-- **Commit hash:** _(filled after commit)_
+- **Commit hash:** `17edd07` — `test(platform): add publish validation harness`
 - **Commit message:** `test(platform): add publish validation harness`
-- **Pushed to origin/main:** _(filled after push)_
+- **Pushed to origin/main:** Yes (`3e51246..17edd07`)
+- **Follow-up commits:** None
 
 ## 12. Remaining Caveats / Follow-Up
 
