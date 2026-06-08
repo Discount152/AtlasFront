@@ -233,11 +233,11 @@ Confirm:
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `bd192ac`
 - **Commit message:** `feat(platform): scaffold persisted editor read route`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Pending push
 
 ## 12. Remaining Caveats / Follow-Up
 
