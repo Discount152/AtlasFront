@@ -110,9 +110,9 @@
 
 | Field | Value |
 | ----- | ----- |
-| **Hash** | _(filled after commit)_ |
+| **Hash** | `969e66c` — `feat(platform): scaffold publish ui` |
 | **Message** | `feat(platform): scaffold publish ui` |
-| **Pushed to `origin/main`** | _(filled after push)_ |
+| **Pushed to `origin/main`** | Yes — `969e66c` on `main` |
 
 ## 12. Remaining Caveats / Follow-Up
 
