@@ -23,7 +23,8 @@ Related: [`publish-api-architecture-planning.md`](publish-api-architecture-plann
 | **No snapshot?** | Honest empty state — no publish button in v1 |
 | **Sprint 183 implements?** | **No** — planning only |
 | **Sprint 184 implements?** | **Yes** — scaffold at `src/app/app/sites/[siteId]/published-preview/page.tsx` |
-| **Recommended Sprint 185** | **Owner Published Preview Review** |
+| **Sprint 185 review?** | **Yes** — [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md); healthy enough to build on |
+| **Recommended Sprint 186** | **Publish UI Planning** |
 
 ---
 

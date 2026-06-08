@@ -33,7 +33,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 182** | **Publish Validation Test Harness** — shipped ([`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md)) |
 | **Sprint 183** | **Owner Published Preview Planning** — shipped ([`owner-published-preview-planning.md`](owner-published-preview-planning.md)) |
 | **Sprint 184** | **Owner Published Preview Scaffold** — shipped ([`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md)) |
-| **Recommended Sprint 185** | **Owner Published Preview Review** |
+| **Sprint 185** | **Owner Published Preview Review** — shipped ([`owner-published-preview-review-report.md`](owner-published-preview-review-report.md)) |
+| **Recommended Sprint 186** | **Publish UI Planning** |
 
 ---
 

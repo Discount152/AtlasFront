@@ -194,8 +194,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Publish validation test harness | done | Sprint 182 | Vitest + 11 `validatePublishReadiness()` tests | [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) | Sprint 182 |
 | Owner published preview planning | done (planning) | Sprint 183 | `/app/sites/[siteId]/published-preview` blueprint | [`owner-published-preview-planning.md`](owner-published-preview-planning.md) | Sprint 183 |
 | Owner published preview scaffold | done | Sprint 184 | `/app/sites/[siteId]/published-preview` | [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md) | Sprint 184 |
-| Owner published preview review | planned | Sprint 185 | Runtime QA + UX review | Preview scaffold | Sprint 185 |
-| Publish / route generation planning | planned | After Sprint 185+ | Public routes after owner preview review | Preview review | TBD |
+| Owner published preview review | done | Sprint 185 | Runtime QA + source review; healthy enough | [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md) | Sprint 185 |
+| Publish UI planning | planned | Sprint 186 | Editor publish control blueprint | Preview review | Sprint 186 |
+| Publish / route generation planning | planned | After publish UI | Public routes + `Site.slug` | Publish UI track | TBD |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -330,4 +331,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 184. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview. Last completed: Sprint 184 — owner published preview scaffold ([`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md)). Next recommended: Sprint 185 — Owner Published Preview Review. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 185. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI. Last completed: Sprint 185 — owner published preview review ([`owner-published-preview-review-report.md`](owner-published-preview-review-report.md)). Next recommended: Sprint 186 — Publish UI Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
