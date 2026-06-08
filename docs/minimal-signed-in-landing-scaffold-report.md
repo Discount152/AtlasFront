@@ -186,7 +186,7 @@ Confirm:
 - **Commit created:** Yes
 - **Commit hash:** `df13221`
 - **Commit message:** `feat(platform): scaffold minimal signed-in landing`
-- **Follow-up commits, if any:** None
+- **Follow-up commits, if any:** `cd4331e` — `docs(platform): fix Sprint 163 report commit hash`
 - **Pushed to main:** Yes
 
 ## 12. Remaining Caveats / Follow-Up
