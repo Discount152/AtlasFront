@@ -161,6 +161,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) | Sprint 182 — Vitest harness for `validatePublishReadiness()` |
 | [`owner-published-preview-planning.md`](owner-published-preview-planning.md) | Sprint 183 — owner published preview architecture (durable) |
 | [`owner-published-preview-planning-report.md`](owner-published-preview-planning-report.md) | Sprint 183 — owner preview planning evidence |
+| [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md) | Sprint 184 — owner preview scaffold evidence |
 | [`publish-feature-audit-2026-06-08.md`](publish-feature-audit-2026-06-08.md) | Post-180 audit handoff (Sprint 180A fix pass + Sprint 181 review pointer) |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
@@ -370,4 +371,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 183 — owner published preview planning.*
+*Sprint 056 — documentation map. Updated Sprint 184 — owner published preview scaffold.*
