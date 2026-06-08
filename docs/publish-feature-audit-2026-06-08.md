@@ -343,8 +343,10 @@ In rough priority order:
 7. ~~**Publish UI planning** (Sprint 186).~~ Done — [`publish-ui-planning.md`](publish-ui-planning.md).
 8. ~~**Publish UI scaffold** (Sprint 187).~~ Done — [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md).
 9. ~~**Publish UI review** (Sprint 188).~~ Done — [`publish-ui-review-report.md`](publish-ui-review-report.md).
-10. **Public route model planning** (Sprint 189) — `Site.slug` + public route blueprint (planning only).
-11. **Consumption side (later)** — *Public site rendering* from snapshots.
+10. ~~**Public route model planning** (Sprint 189).~~ Done — [`public-route-model-planning.md`](public-route-model-planning.md).
+11. **Site slug data model scaffold** (Sprint 190) — `Site.slug` migration + backfill.
+12. **Public route scaffold** (Sprints 191–193) — planning → implementation → review.
+13. **Consumption side (later)** — custom domains, sitemap, SEO automation.
 11. **Unpublish / re-publish state model** (§10.2) before any "your site is live"
    UI copy.
    ("published snapshot created", not "site is live", until public routes exist).

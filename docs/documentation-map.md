@@ -167,6 +167,8 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`publish-ui-planning-report.md`](publish-ui-planning-report.md) | Sprint 186 — publish UI planning evidence |
 | [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md) | Sprint 187 — publish UI scaffold evidence |
 | [`publish-ui-review-report.md`](publish-ui-review-report.md) | Sprint 188 — publish UI review evidence |
+| [`public-route-model-planning.md`](public-route-model-planning.md) | Sprint 189 — public route model blueprint |
+| [`public-route-model-planning-report.md`](public-route-model-planning-report.md) | Sprint 189 — public route model planning evidence |
 | [`publish-feature-audit-2026-06-08.md`](publish-feature-audit-2026-06-08.md) | Post-180 audit handoff (Sprint 180A fix pass + Sprint 181 review pointer) |
 | [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
@@ -376,4 +378,4 @@ Ephemeral sprint reports in client forks do not require map updates unless promo
 
 ---
 
-*Sprint 056 — documentation map. Updated Sprint 188 — publish UI review.*
+*Sprint 056 — documentation map. Updated Sprint 189 — public route model planning.*

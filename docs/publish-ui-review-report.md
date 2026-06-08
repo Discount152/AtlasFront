@@ -143,9 +143,4 @@ No Go live / Launch / View live / Public URL / Share / Make public in publish UI
 
 **Verdict: Healthy Enough To Build On**
 
-**Sprint 189 — Public Route Model Planning** (docs-only)
-
-- Plan `Site.slug`, public `/sites/*` shape, and honest launch copy transition — **no implementation**.
-- Alternative if team wants more containment first: **Sprint 189 — Publish Boundary Review** (combined publish + preview + API docs-only audit).
-
-Do **not** implement public routes in Sprint 189.
+**Sprint 189 — Public Route Model Planning** — complete ([`public-route-model-planning.md`](public-route-model-planning.md)). **Next:** Sprint 190 — Site Slug Data Model Scaffold.
