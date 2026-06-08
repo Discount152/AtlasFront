@@ -187,8 +187,9 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Publish architecture planning | done (planning) | Sprint 175 | Site-level PublishedSnapshot blueprint; save ≠ publish | [`publish-architecture-planning.md`](publish-architecture-planning.md) | Sprint 175 |
 | PublishedSnapshot data model scaffold | done | Sprint 176 | Prisma model + migration + typed helpers; no publish API | [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md) | Sprint 176 |
 | Publish validation architecture planning | done (planning) | Sprint 177 | Server-side publish readiness rules; blockers vs warnings | [`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md) | Sprint 177 |
-| Publish validation scaffold | planned | Sprint 178 | Pure `validatePublishReadiness()` module; no API/writes | Publish validation planning | Sprint 178 |
-| Publish / route generation planning | planned | After Sprint 178+ | Owner preview → public routes | Publish validation scaffold | TBD |
+| Publish validation scaffold | done | Sprint 178 | Pure `validatePublishReadiness()` module; no API/writes | [`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md) | Sprint 178 |
+| Publish API architecture planning | planned | Sprint 179 | Transactional publish API contract before implementation | Publish validation scaffold | Sprint 179 |
+| Publish / route generation planning | planned | After Sprint 179+ | Owner preview → public routes | Publish API planning | TBD |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -323,4 +324,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 177. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish planning → PublishedSnapshot scaffold → publish validation planning. Last completed: Sprint 177 — publish validation architecture planning ([`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md)). Next recommended: Sprint 178 — Publish Validation Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 178. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish planning → PublishedSnapshot scaffold → publish validation. Last completed: Sprint 178 — publish validation scaffold ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)). Next recommended: Sprint 179 — Publish API Architecture Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

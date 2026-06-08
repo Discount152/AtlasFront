@@ -24,7 +24,8 @@ Related: [`draft-persistence-architecture-planning.md`](draft-persistence-archit
 | **Layout placement invalid?** | **Blocker** |
 | **Layout responsive issues?** | **Warning** — audits are non-blocking today |
 | **Future module location?** | `src/platform/publishing/validation/` |
-| **Recommended Sprint 178** | **Publish Validation Scaffold** — pure server module, no API, no writes |
+| **Sprint 178** | **Publish Validation Scaffold** — shipped ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)) |
+| **Recommended Sprint 179** | **Publish API Architecture Planning** |
 
 ---
 
@@ -400,9 +401,17 @@ Export from `src/platform/publishing/index.ts` when implemented.
 
 ---
 
-## 16. Explicit deferrals
+## 16. Sprint 178 scaffold (shipped)
 
-- Validation module implementation (Sprint 178)
+Pure module at `src/platform/publishing/validation/` — `validatePublishReadiness()` with site/page/section/layout/snapshot checks. No Prisma, no auth, no writes.
+
+Evidence: [`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md).
+
+---
+
+## 17. Explicit deferrals
+
+- Publish API implementation
 - Publish API, button, UI
 - `PublishedSnapshot` writes
 - Owner preview route, public `/sites` routes
@@ -416,24 +425,21 @@ Export from `src/platform/publishing/index.ts` when implemented.
 
 ---
 
-## 17. Recommended Sprint 178
+## 18. Recommended Sprint 179
 
-**AtlasFront Sprint 178 — Publish Validation Scaffold**
+**AtlasFront Sprint 179 — Publish API Architecture Planning**
 
-Implement `validatePublishReadiness()` and issue collectors as pure functions with no publish API and no snapshot writes. Unit-testable if repo adds tests later; no new test framework required.
-
-**Not recommended next:** Publish API or public routes — validation scaffold must exist and pass on seed site data first.
-
-**Alternative:** Sprint 178 — Publish Validation Planning Follow-Up — **not needed** if this document is accepted.
+Plan how the future publish API loads Site + PageDraft, calls `validatePublishReadiness()`, and transactionally writes `PublishedSnapshot`.
 
 ---
 
-## 18. Implementation sequence (updated)
+## 19. Implementation sequence (updated)
 
 | Sprint | Scope |
 | ------ | ----- |
 | 176 | PublishedSnapshot model ✅ |
 | **177** | Publish validation planning ✅ |
-| **178** | Publish validation scaffold |
-| 179 | Publish API architecture planning or API scaffold |
-| 180+ | Publish UI, owner preview, public routes |
+| **178** | Publish validation scaffold ✅ |
+| **179** | Publish API architecture planning |
+| 180 | Publish API scaffold |
+| 181+ | Publish UI, owner preview, public routes |
