@@ -124,6 +124,4 @@
 
 **Verdict: Healthy Enough To Build On**
 
-**Sprint 188 — Publish UI Review**
-
-- Runtime QA: dirty block, save-then-publish, 422 display, success + preview link, platform boundary.
+**Sprint 188 — Publish UI Review** — complete ([`publish-ui-review-report.md`](publish-ui-review-report.md)). **Next:** Sprint 189 — Public Route Model Planning.

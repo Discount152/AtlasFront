@@ -25,7 +25,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **`Site.status = PUBLISHED` meaning?** | At least one snapshot exists — **not** “site is publicly live” |
 | **Sprint 186 implements?** | **No** — planning only |
 | **Sprint 187 implements?** | **Yes** — `EditorPublishControl` in persisted editor |
-| **Recommended Sprint 188** | **Publish UI Review** |
+| **Sprint 188 review?** | **Yes** — [`publish-ui-review-report.md`](publish-ui-review-report.md); healthy enough to build on |
+| **Recommended Sprint 189** | **Public Route Model Planning** |
 
 ---
 

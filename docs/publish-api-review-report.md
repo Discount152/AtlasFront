@@ -210,4 +210,4 @@ Synthetic `validatePublishReadiness()` input with extra draft `orphan-page-181`:
 
 ## 13. Recommended Next Sprint
 
-Sprints 184–187 — owner preview + publish UI scaffold complete. **Next:** Sprint 188 — Publish UI Review.
+Sprints 184–188 — owner preview + publish UI scaffold + review complete. **Next:** Sprint 189 — Public Route Model Planning.
