@@ -182,7 +182,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Editor save UI | done | Sprint 170 | Save button + dirty state + PUT fetch on persisted editor; no autosave/publish | [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md) | Sprint 170 |
 | Editor save flow review | done (review) | Sprint 171 | Full save loop verified; healthy enough to build on | [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md) | Sprint 171 |
 | Unsaved navigation warning planning | planned | Sprint 172 | Plan UX before route-blocking | — | Sprint 172 |
-| Publish / route generation planning | planned | Sprint 171 | Post-save product loop; publish deferred | Editor save UI scaffold | Sprint 171 |
+| Publish / route generation planning | planned | After Sprint 172 | Post-save product loop; publish deferred | Unsaved navigation planning | TBD |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |

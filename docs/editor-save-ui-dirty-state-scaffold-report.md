@@ -84,7 +84,7 @@ None.
 
 ### Refresh Persistence
 
-- Not browser-tested in this sprint — requires signed-in OAuth session; code path saves to PageDraft via Sprint 169 API.
+- Not browser-tested in Sprint 170 — requires signed-in OAuth session; code path saves to PageDraft via Sprint 169 API. **Sprint 171 browser E2E verified** — edit → save → refresh persists; see [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md).
 
 ### Page / Section Navigation Boundary
 
@@ -104,7 +104,7 @@ None.
 
 ### Runtime Result
 
-- Build/lint/typecheck pass; platform no-save guardrails pass; full browser save E2E not verified (OAuth session).
+- Build/lint/typecheck pass; platform no-save guardrails pass. Full browser save E2E not verified in Sprint 170 (OAuth session). **Sprint 171 verified** full save loop — see [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md).
 
 ### Source / Docs Reality
 
