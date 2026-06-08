@@ -68,8 +68,9 @@ None.
 
 ### Snapshot + transaction
 
-- `createPublishedSnapshotPayload()` after validation.
+- Snapshot payload is returned by `validatePublishReadiness` as `result.payload` (built once, inside validation, from `siteSchema.pages` so orphan drafts are excluded). The route does **not** re-parse schemas.
 - `$transaction`: `publishedSnapshot.create` + `site.update({ status: PUBLISHED })`.
+- Post-Sprint-180 refinement: validation now exposes the snapshot payload (removing the route's redundant second parse) and emits an `orphan_page_draft` warning for drafts not referenced by `siteSchema.pages`.
 
 ### Success / error responses
 

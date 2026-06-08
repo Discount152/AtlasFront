@@ -8,7 +8,6 @@ export type {
   PublishValidationSeverity,
 } from "@/platform/publishing/validation/publish-validation-types";
 export {
-  createPublishValidationResult,
   hasPublishBlockers,
   pushPublishIssue,
 } from "@/platform/publishing/validation/publish-validation-types";

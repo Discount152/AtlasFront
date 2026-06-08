@@ -22,7 +22,6 @@ export type {
   PublishValidationSeverity,
 } from "@/platform/publishing/validation";
 export {
-  createPublishValidationResult,
   hasPublishBlockers,
   validatePublishReadiness,
 } from "@/platform/publishing/validation";
