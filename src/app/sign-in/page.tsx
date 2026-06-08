@@ -1,6 +1,7 @@
 import { auth, signIn, signOut } from "@/auth";
 import { Container } from "@/components/layout/container";
 import { Button } from "@/components/ui/button";
+import { FormMessage } from "@/components/ui/form-message";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
@@ -9,12 +10,31 @@ export const metadata = buildPageMetadata({
   pathname: "/sign-in",
 });
 
-export default async function SignInPage() {
+/** Only allow same-site relative paths as a post-login destination (guards against open redirects). */
+function safeCallbackUrl(raw: string | string[] | undefined): string {
+  const value = Array.isArray(raw) ? raw[0] : raw;
+  if (value && value.startsWith("/") && !value.startsWith("//")) {
+    return value;
+  }
+  return "/";
+}
+
+type SignInPageProps = {
+  searchParams: Promise<{
+    callbackUrl?: string | string[];
+    error?: string | string[];
+  }>;
+};
+
+export default async function SignInPage({ searchParams }: SignInPageProps) {
+  const { callbackUrl, error } = await searchParams;
   const session = await auth();
+  const destination = safeCallbackUrl(callbackUrl);
+  const hasError = Boolean(error);
 
   async function signInWithGoogle() {
     "use server";
-    await signIn("google");
+    await signIn("google", { redirectTo: destination });
   }
 
   async function signOutAndReturn() {
@@ -34,6 +54,12 @@ export default async function SignInPage() {
           </h1>
           <p className="text-muted-foreground">Use Google to continue.</p>
         </div>
+
+        {hasError ? (
+          <FormMessage tone="error">
+            We couldn&apos;t sign you in. Please try again.
+          </FormMessage>
+        ) : null}
 
         {session?.user ? (
           <div className="space-y-4">
