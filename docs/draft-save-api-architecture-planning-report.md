@@ -170,11 +170,11 @@ All guardrails confirmed — no save API, save button, autosave, publish, PageDr
 
 ## 9. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `959547a`
 - **Commit message:** `docs(platform): plan draft save api architecture`
-- **Follow-up commits, if any:** None expected
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes (`959547a`)
 
 ## 10. Remaining Caveats / Follow-Up
 
