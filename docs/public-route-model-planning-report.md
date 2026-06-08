@@ -156,9 +156,9 @@ None — docs-only planning sprint.
 
 | Field | Value |
 | ----- | ----- |
-| **Hash** | _(filled after commit)_ |
+| **Hash** | `81b421f` — `docs(platform): plan public route model` |
 | **Message** | `docs(platform): plan public route model` |
-| **Pushed to `origin/main`** | _(filled after push)_ |
+| **Pushed to `origin/main`** | Yes — `81b421f` on `main` |
 
 ## 12. Remaining Caveats / Follow-Up
 
