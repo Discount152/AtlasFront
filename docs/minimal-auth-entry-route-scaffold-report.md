@@ -210,7 +210,7 @@ Confirm:
 - **Commit created:** Yes
 - **Commit hash:** `eb96b76`
 - **Commit message:** `feat(platform): scaffold minimal auth entry route`
-- **Follow-up commits, if any:** None
+- **Follow-up commits, if any:** `91e5a80` — `docs(platform): fix Sprint 160 report commit hash`
 - **Pushed to main:** Yes
 
 ## 12. Remaining Caveats / Follow-Up
