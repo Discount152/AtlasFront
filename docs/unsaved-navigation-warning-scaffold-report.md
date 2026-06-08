@@ -134,11 +134,11 @@
 
 ## 11. Commit
 
-- **Commit created:** Pending
-- **Commit hash:** (after commit)
+- **Commit created:** Yes
+- **Commit hash:** `cd7c011`
 - **Commit message:** `feat(platform): scaffold unsaved editor navigation warning`
-- **Follow-up commits, if any:** Hub doc updates if split
-- **Pushed to main:** Pending
+- **Follow-up commits, if any:** None
+- **Pushed to main:** Yes (`cd7c011`)
 
 ## 12. Remaining Caveats / Follow-Up
 
