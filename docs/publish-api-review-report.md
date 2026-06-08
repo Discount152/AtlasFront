@@ -196,7 +196,7 @@ Synthetic `validatePublishReadiness()` input with extra draft `orphan-page-181`:
 - **Commit hash:** `0e410d8` — `docs(platform): review publish api`
 - **Commit message:** `docs(platform): review publish api`
 - **Pushed to origin/main:** Yes (`7015e0e..0e410d8`)
-- **Follow-up commits:** None
+- **Follow-up commits:** `dbc4c73` — `docs(platform): fix Sprint 181 report commit note`
 
 ## 12. Remaining Caveats / Follow-Up
 
