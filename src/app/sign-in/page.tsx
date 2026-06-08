@@ -10,13 +10,15 @@ export const metadata = buildPageMetadata({
   pathname: "/sign-in",
 });
 
+const DEFAULT_POST_SIGN_IN_PATH = "/app";
+
 /** Only allow same-site relative paths as a post-login destination (guards against open redirects). */
 function safeCallbackUrl(raw: string | string[] | undefined): string {
   const value = Array.isArray(raw) ? raw[0] : raw;
   if (value && value.startsWith("/") && !value.startsWith("//")) {
     return value;
   }
-  return "/";
+  return DEFAULT_POST_SIGN_IN_PATH;
 }
 
 type SignInPageProps = {
@@ -66,11 +68,14 @@ export default async function SignInPage({ searchParams }: SignInPageProps) {
             <p className="text-sm text-muted-foreground">
               You are signed in as {signedInLabel}.
             </p>
-            <form action={signOutAndReturn} className="flex justify-center">
-              <Button type="submit" variant="outline">
-                Sign out
-              </Button>
-            </form>
+            <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+              <Button href={destination}>Go to app</Button>
+              <form action={signOutAndReturn}>
+                <Button type="submit" variant="outline">
+                  Sign out
+                </Button>
+              </form>
+            </div>
           </div>
         ) : (
           <form action={signInWithGoogle} className="flex justify-center">
