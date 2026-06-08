@@ -22,8 +22,9 @@ Related: [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-ar
 | **Transaction?** | **`prisma.$transaction`** — create snapshot + set `Site.status = PUBLISHED` |
 | **Re-publish?** | New snapshot row each time; latest by `publishedAt` |
 | **`sourceDraftUpdatedAt`?** | `max(PageDraft.updatedAt)` at publish time |
-| **Sprint 179 implements?** | **No** — planning only |
-| **Recommended Sprint 180** | **Publish API Scaffold** |
+| **Sprint 179** | Planning only ✅ |
+| **Sprint 180** | **Publish API Scaffold** — shipped ([`publish-api-scaffold-report.md`](publish-api-scaffold-report.md)) |
+| **Recommended Sprint 181** | **Publish API Review** |
 
 ---
 
@@ -50,7 +51,7 @@ POST /api/sites/[siteId]/publish
 | `SiteStatus.PUBLISHED` | Enum exists — no transitions yet |
 | `src/platform/publishing/` payload helpers | `createPublishedSnapshotPayload`, etc. |
 | `validatePublishReadiness()` | Shipped Sprint 178 |
-| Publish API / button / routes | **Do not exist** |
+| Publish API | **Shipped Sprint 180** — no button/public routes |
 
 ### Reference API pattern
 
@@ -72,7 +73,7 @@ POST /api/sites/[siteId]/publish
 
 Publishing is an intentional, state-changing action that creates a new `PublishedSnapshot`. Not idempotent in v1 (each call may create a new row). POST matches semantic intent.
 
-**Sprint 179 does not create this file.**
+**Implemented Sprint 180:** `src/app/api/sites/[siteId]/publish/route.ts`
 
 ---
 
@@ -410,19 +411,19 @@ Implement `POST /api/sites/[siteId]/publish` in Sprint 180 as an owner-only JSON
 
 ---
 
-## 18. Recommended Sprint 180
+## 18. Sprint 180 scaffold (shipped)
 
-**AtlasFront Sprint 180 — Publish API Scaffold**
-
-Implement the route handler per this plan — no publish button, no owner preview, no public routes.
-
-**Alternative:** Sprint 180 — Publish API Planning Follow-Up — **not needed** if this document is accepted.
-
-**Not recommended next:** Publish UI, owner preview, or public routes.
+Route implemented per this plan — evidence: [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md).
 
 ---
 
-## 19. Implementation sequence (updated)
+## 19. Recommended Sprint 181
+
+**AtlasFront Sprint 181 — Publish API Review**
+
+---
+
+## 20. Implementation sequence (updated)
 
 | Sprint | Scope |
 | ------ | ----- |
@@ -430,6 +431,6 @@ Implement the route handler per this plan — no publish button, no owner previe
 | 177 | Publish validation planning ✅ |
 | 178 | Publish validation scaffold ✅ |
 | **179** | Publish API architecture planning ✅ |
-| **180** | Publish API scaffold |
-| 181 | Publish API review |
+| **180** | Publish API scaffold ✅ |
+| **181** | Publish API review |
 | 182+ | Publish UI planning → scaffold → owner preview → public routes |

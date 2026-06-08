@@ -28,7 +28,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Sprint 177** | **Publish Validation Architecture Planning** — shipped ([`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md)) |
 | **Sprint 178** | **Publish Validation Scaffold** — shipped ([`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md)) |
 | **Sprint 179** | **Publish API Architecture Planning** — shipped ([`publish-api-architecture-planning.md`](publish-api-architecture-planning.md)) |
-| **Recommended Sprint 180** | **Publish API Scaffold** |
+| **Sprint 180** | **Publish API Scaffold** — shipped ([`publish-api-scaffold-report.md`](publish-api-scaffold-report.md)) |
+| **Recommended Sprint 181** | **Publish API Review** |
 
 ---
 
@@ -368,6 +369,7 @@ Adjust numbers in backlog as needed — order matters more than exact sprint IDs
 - [x] `PublishedSnapshot` model + migration + typed helpers (Sprint 176)
 - [x] Publish validation architecture plan (Sprint 177)
 - [x] Publish validation module (Sprint 178 scaffold)
+- [x] Publish API scaffold (Sprint 180)
 - [ ] Owner preview route before public URLs
 
 ---
@@ -402,8 +404,12 @@ Server-side publish validation rules documented in [`publish-validation-architec
 
 ---
 
-## 19. Recommended Sprint 180
+## 19. Sprint 180 publish API (shipped)
 
-**AtlasFront Sprint 180 — Publish API Scaffold**
+[`publish-api-scaffold-report.md`](publish-api-scaffold-report.md).
 
-Implement `POST /api/sites/[siteId]/publish` per planning doc.
+---
+
+## 20. Recommended Sprint 181
+
+**AtlasFront Sprint 181 — Publish API Review**

@@ -140,4 +140,6 @@
 
 **AtlasFront Sprint 179 — Publish API Architecture Planning** — completed ([`publish-api-architecture-planning.md`](publish-api-architecture-planning.md)).
 
-**Current recommendation:** Sprint 180 — Publish API Scaffold.
+**Sprint 180 — Publish API Scaffold** — completed ([`publish-api-scaffold-report.md`](publish-api-scaffold-report.md)); route calls `validatePublishReadiness()`.
+
+**Current recommendation:** Sprint 181 — Publish API Review.
