@@ -33,7 +33,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 155** | **Google Auth Provider Scaffold** — **complete** — see [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) |
 | **Recommended Sprint 159** | **Auth Entry UI Planning** — **complete** — see [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
 | **Recommended Sprint 160** | **Auth Entry UI Scaffold** — **complete** — see [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
-| **Recommended Sprint 161** | **Auth Entry Route Review And Navigation Boundary** |
+| **Recommended Sprint 161** | **Auth Entry Route Review And Navigation Boundary** — **complete** — see [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) |
+| **Recommended Sprint 162** | **Persisted Editor Route Architecture Planning** |
 
 ---
 
@@ -402,10 +403,10 @@ Sprint 156: Google auth runtime verification (complete)
 Sprint 157: Google auth runtime setup repair (complete)
 Sprint 158: Auth provider review and sign-in boundary (complete — Google sign-in verified)
 Sprint 159: Auth entry UI planning (complete)
-Sprint 160: Minimal auth entry route scaffold (complete — /sign-in + sign-out)
-Sprint 161: Auth entry route review and navigation boundary (recommended next)
-Future:     Route protection + persisted editor route
-Future:     save implementation
+Sprint 160: Minimal auth entry route scaffold (complete — /sign-in + sign-out + callbackUrl/error)
+Sprint 161: Auth entry route review and navigation boundary (complete — planning)
+Sprint 162: Persisted editor route architecture planning (recommended next)
+Future:     Signed-in landing, onboarding, route protection, save API, persistence
 ```
 
 ---

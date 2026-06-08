@@ -26,7 +26,7 @@ Historical client-fork evidence (including frozen feasibility work) lives under 
 
 ## Current Project Status
 
-- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–160 on `main`:** minimal `/sign-in` scaffold shipped ([`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md)). **Next:** Sprint 161 — auth entry navigation boundary review. Real-client go/no-go **deferred**.
+- **Product direction:** Self-service platform pivot (Sprint 110). **Sprint 134–161 on `main`:** minimal `/sign-in` scaffold shipped (Sprint 160) with `callbackUrl`/error handling; auth entry route review + destination roadmap planned ([`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md)). **Next:** Sprint 162 — persisted editor route architecture planning. Real-client go/no-go **deferred**.
 - **Platform editor:** Local-only hero/page-hero text editing at `/platform/editor` — sign-in at [`/sign-in`](http://localhost:3000/sign-in) (minimal Atlas page); no nav links, route protection, save, or editor DB wiring yet.
 - **Phase 2:** **Closed (Sprint 079)** — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md)
 - **Phase 3:** **Open (Sprint 080 planning)** — post-launch maintenance/update operating model — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md)
@@ -171,4 +171,4 @@ Frozen historical client work and other retired targets are listed in [`gated-wo
 
 ---
 
-*Sprint 134–160 on `main` — minimal `/sign-in` scaffold shipped (Sprint 160) with a Sign out button; `/api/auth/signin` redirects to `/sign-in`. No save yet. Next: Sprint 161.*
+*Sprint 134–161 on `main` — minimal `/sign-in` scaffold (Sprint 160) with sign-out + `callbackUrl`/error handling; auth entry route review + destination roadmap planned (Sprint 161). No save yet. Next: Sprint 162.*
