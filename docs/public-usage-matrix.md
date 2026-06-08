@@ -105,6 +105,7 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | Auth entry UI planning | Platform editor UX | Shipped (Sprint 159) | No | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) | /sign-in planned (shipped Sprint 160); no nav links |
 | Minimal auth entry route scaffold | Platform editor UX | Shipped (Sprint 160) | No | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) | `/sign-in` minimal Atlas page; Google button + sign-out; `callbackUrl`/error handling; no nav links or protection |
 | Auth entry route review and navigation boundary | Platform editor UX | Complete — planning (Sprint 161) | No | [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) | Nav-link + post-login destination decisions; roadmap to persisted editor; no implementation |
+| Persisted editor route architecture planning | Platform editor UX | Complete — planning (Sprint 162) | No | [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) | `/app/sites/[siteId]/editor` design; auth/ownership + Prisma load; read-only-first; no route built |
 | `EditorLayoutTree` / `getEditorLayoutTree` | Platform editor UX | Evolving scaffold | No | `/platform/editor` left rail | Read-only pages/zones/containers/sections; URL-driven `?section=` selection shipped (Sprint 132) |
 | `/platform/schema-demo` | App route | Platform dev/demo scaffold | No | direct URL only | Proves schema rendering + panel models; further demo polish deferred; not self-service product |
 | `/recipes` | App route | Reference/preview index route | No — use the selected recipe component/content instead | direct URL only | Framework discovery; lists all six recipe previews; excluded from sitemap; not in primary nav |
@@ -216,4 +217,4 @@ Before adding a row, confirm ([`module-governance.md`](module-governance.md), [`
 
 ---
 
-*Matrix version: Sprint 160. Auth rows current through the minimal `/sign-in` scaffold. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*
+*Matrix version: Sprint 162. Auth + persisted editor planning rows current. Gallery assets: [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md).*

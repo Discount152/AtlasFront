@@ -171,6 +171,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Auth entry UI planning | done | Sprint 159 | /sign-in planned (shipped Sprint 160); no nav links yet | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
 | Minimal auth entry route scaffold | done | Sprint 160 | `/sign-in` minimal Atlas page; `pages.signIn` configured; sign-out, `callbackUrl`, `pages.error` added | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
 | Auth entry route review and navigation boundary | done (planning) | Sprint 161 | Nav-link + post-login destination decisions; destination roadmap to persisted editor | [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) |
+| Persisted editor route architecture planning | done (planning) | Sprint 162 | `/app/sites/[siteId]/editor` design; auth/ownership + Prisma load; read-only-first | [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) |
 | Contact provider contract in source (optional seam) | deferred | After Outcome 3 + fork decision | Not main default provider | Gated |
 | Second real client intake | planned | Strengthen repave triggers | Business decision | Business decision |
 | Asset / visual / contact docs refinement | planned | Tighten Lane 3 + contact gates from evidence | — | Backlog |
@@ -305,4 +306,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 161. Active platform track: auth entry → persisted editor. Last completed: Sprint 161 — auth entry route review + navigation boundary planning ([`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md)). Next recommended: Sprint 162 — Persisted Editor Route Architecture Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 162. Active platform track: auth entry → persisted editor. Last completed: Sprint 162 — persisted editor route architecture planning ([`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md)). Next recommended: Sprint 163 — Minimal Signed-In Landing (`/app`). (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

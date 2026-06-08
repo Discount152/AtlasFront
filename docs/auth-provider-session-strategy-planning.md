@@ -34,7 +34,8 @@ Related: [`editor-shell-architecture-planning.md`](editor-shell-architecture-pla
 | **Recommended Sprint 159** | **Auth Entry UI Planning** — **complete** — see [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
 | **Recommended Sprint 160** | **Auth Entry UI Scaffold** — **complete** — see [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
 | **Recommended Sprint 161** | **Auth Entry Route Review And Navigation Boundary** — **complete** — see [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) |
-| **Recommended Sprint 162** | **Persisted Editor Route Architecture Planning** |
+| **Recommended Sprint 162** | **Persisted Editor Route Architecture Planning** — **complete** — see [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) |
+| **Recommended Sprint 163** | **Minimal Signed-In Landing (`/app`)** |
 
 ---
 
@@ -358,9 +359,9 @@ Save boundary sprint (147) can define HTTP contract assuming **`auth()` returns 
 
 ## 15. Next sprint decision
 
-**Recommended: AtlasFront Sprint 161 — Auth Entry Route Review And Navigation Boundary**
+**Recommended: AtlasFront Sprint 163 — Minimal Signed-In Landing (`/app`)**
 
-Minimal `/sign-in` scaffold complete (Sprint 160). Next: review where sign-in entry links should appear; no route protection, onboarding, or save APIs yet.
+Persisted editor route architecture complete (Sprint 162). Next: protected `/app` landing before editor scaffold; no Site creation, save API, or persistence yet.
 
 ---
 
@@ -405,8 +406,9 @@ Sprint 158: Auth provider review and sign-in boundary (complete — Google sign-
 Sprint 159: Auth entry UI planning (complete)
 Sprint 160: Minimal auth entry route scaffold (complete — /sign-in + sign-out + callbackUrl/error)
 Sprint 161: Auth entry route review and navigation boundary (complete — planning)
-Sprint 162: Persisted editor route architecture planning (recommended next)
-Future:     Signed-in landing, onboarding, route protection, save API, persistence
+Sprint 162: Persisted editor route architecture planning (complete)
+Sprint 163: Minimal signed-in landing /app (recommended next)
+Future:     Onboarding, persisted editor scaffold, save API, persistence
 ```
 
 ---

@@ -115,3 +115,7 @@ Sign-in is solid and its boundaries are now decided. The highest-value, lowest-r
 ---
 
 *Sprint 161 — planning only. No nav links, route protection, persisted editor route, onboarding, save API, or persistence implemented. `/platform/editor` and `/platform/schema-demo` unchanged.*
+
+## 10. Sprint 162 outcome
+
+Persisted editor route architecture planned — see [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md). **`/app/sites/[siteId]/editor`** designed with auth/ownership gate and Prisma load path. **Recommended Sprint 163:** Minimal Signed-In Landing (`/app`).
