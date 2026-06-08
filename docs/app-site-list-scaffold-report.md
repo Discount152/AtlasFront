@@ -199,7 +199,7 @@ Confirm:
 - **Commit hash:** `983dd2f`
 - **Commit message:** `feat(platform): scaffold app site list`
 - **Follow-up commits, if any:** None
-- **Pushed to main:** Pending push
+- **Pushed to main:** Yes (`983dd2f`, `f7bee38`)
 
 ## 12. Remaining Caveats / Follow-Up
 
