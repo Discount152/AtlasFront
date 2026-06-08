@@ -221,7 +221,7 @@ Confirm:
 - **Commit hash:** `111f9e6`
 - **Commit message:** `feat(platform): scaffold first site onboarding`
 - **Follow-up commits, if any:** None
-- **Pushed to main:** Pending push
+- **Pushed to main:** Yes (`111f9e6`, `580f7c2`)
 
 ## 12. Remaining Caveats / Follow-Up
 
