@@ -1,4 +1,4 @@
-import { auth, signIn } from "@/auth";
+import { auth, signIn, signOut } from "@/auth";
 import { Container } from "@/components/layout/container";
 import { Button } from "@/components/ui/button";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -17,6 +17,11 @@ export default async function SignInPage() {
     await signIn("google");
   }
 
+  async function signOutAndReturn() {
+    "use server";
+    await signOut({ redirectTo: "/sign-in" });
+  }
+
   const signedInLabel =
     session?.user?.email ?? session?.user?.name ?? "your account";
 
@@ -31,9 +36,16 @@ export default async function SignInPage() {
         </div>
 
         {session?.user ? (
-          <p className="text-sm text-muted-foreground">
-            You are signed in as {signedInLabel}.
-          </p>
+          <div className="space-y-4">
+            <p className="text-sm text-muted-foreground">
+              You are signed in as {signedInLabel}.
+            </p>
+            <form action={signOutAndReturn} className="flex justify-center">
+              <Button type="submit" variant="outline">
+                Sign out
+              </Button>
+            </form>
+          </div>
         ) : (
           <form action={signInWithGoogle} className="flex justify-center">
             <Button type="submit">Sign in with Google</Button>
