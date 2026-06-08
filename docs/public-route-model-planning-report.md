@@ -167,10 +167,7 @@ None — docs-only planning sprint.
 
 ## 13. Recommended Next Sprint
 
-**Sprint 190 — Site Slug Data Model Scaffold**
-
-- Add `Site.slug` via migration + backfill + `/app/sites/new` generation + reserved-word validation helpers.
-- **Do not** implement public routes in Sprint 190.
+**Sprint 190 — Site Slug Data Model Scaffold** — complete ([`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md)). **Next:** Sprint 191 — Public Route Scaffold Planning.
 
 **Subsequent sequence (unchanged unless findings shift):**
 

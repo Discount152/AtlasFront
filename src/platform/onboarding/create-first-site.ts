@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/prisma";
+import { generateUniqueSiteSlug } from "@/platform/sites/site-slug";
 import { clonePageSchema } from "@/platform/schema/defaults/clone-page-schema";
 import {
   getSiteSchemaDefault,
@@ -82,10 +83,19 @@ export async function createFirstSite(
   const createdAt = new Date();
 
   return prisma.$transaction(async (tx) => {
+    const slug = await generateUniqueSiteSlug(input.siteName, async (candidate) => {
+      const existing = await tx.site.findUnique({
+        where: { slug: candidate },
+        select: { id: true },
+      });
+      return existing !== null;
+    });
+
     const site = await tx.site.create({
       data: {
         ownerUserId: input.ownerUserId,
         name: input.siteName,
+        slug,
         description: templateSite.description ?? null,
         homePageId: templateSite.homePageId,
         status: "DRAFT",

@@ -199,7 +199,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Publish UI scaffold | done | Sprint 187 | Persisted editor Publish snapshot control | [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md) | Sprint 187 |
 | Publish UI review | done | Sprint 188 | Runtime + source review; healthy enough | [`publish-ui-review-report.md`](publish-ui-review-report.md) | Sprint 188 |
 | Public route model planning | done | Sprint 189 | `/sites/[siteSlug]` blueprint | [`public-route-model-planning.md`](public-route-model-planning.md) | Sprint 189 |
-| Site slug data model scaffold | planned | Sprint 190 | `Site.slug` migration + backfill + create flow | Public route planning | Sprint 190 |
+| Site slug data model scaffold | done | Sprint 190 | `Site.slug` migration + backfill + create flow | [`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md) | Sprint 190 |
 | Public route scaffold planning | planned | Sprint 191 | Route files + PublicSiteShell API | Site slug scaffold | Sprint 191 |
 | Public route scaffold | planned | Sprint 192 | `/sites/[siteSlug]` implementation | Route scaffold planning | Sprint 192 |
 | Public route review | planned | Sprint 193 | Runtime QA + copy boundary | Public route scaffold | Sprint 193 |
@@ -337,4 +337,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 189. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI → public route planning. Last completed: Sprint 189 — public route model planning ([`public-route-model-planning.md`](public-route-model-planning.md)). Next recommended: Sprint 190 — Site Slug Data Model Scaffold. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 190. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI → public route planning → site slug. Last completed: Sprint 190 — site slug scaffold ([`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md)). Next recommended: Sprint 191 — Public Route Scaffold Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

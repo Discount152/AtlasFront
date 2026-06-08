@@ -25,7 +25,8 @@ Related: [`persisted-editor-route-architecture-planning.md`](persisted-editor-ro
 | **Publish UI copy now?** | **Unchanged** — “Published snapshot created” + private preview link |
 | **Public/live copy transition?** | Only after public routes + slug + public route review pass |
 | **Sprint 189 implements?** | **No** — planning only |
-| **Recommended Sprint 190** | **Site Slug Data Model Scaffold** |
+| **Sprint 190 slug scaffold?** | **Yes** — [`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md) |
+| **Recommended Sprint 191** | **Public Route Scaffold Planning** |
 
 ---
 

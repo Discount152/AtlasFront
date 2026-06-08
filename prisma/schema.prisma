@@ -72,6 +72,8 @@ model Site {
   id          String     @id @default(cuid())
   ownerUserId String
   name        String
+  /// Globally unique public-route identifier for future `/sites/[siteSlug]` (Sprint 190).
+  slug        String     @unique
   description String?
   homePageId  String
   status      SiteStatus @default(DRAFT)
