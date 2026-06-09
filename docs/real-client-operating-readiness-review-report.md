@@ -2,7 +2,7 @@
 
 **Sprint 088 — Lane G execution (docs-only).** Walked [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md) §5 without fake clients, forks, or filled records.
 
-Related: [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`real-client-operating-readiness-dry-run-planning-report.md`](real-client-operating-readiness-dry-run-planning-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), gated-work-registry.md.
 
 ---
 
@@ -81,7 +81,7 @@ Ready with minor follow-up
 
 ## Prompt Hygiene
 
-[`gated-work-registry.md`](gated-work-registry.md) referenced only — no full list or Road Repave boilerplate in deliverables.
+gated-work-registry.md referenced only — no full list or Road Repave boilerplate in deliverables.
 
 ---
 

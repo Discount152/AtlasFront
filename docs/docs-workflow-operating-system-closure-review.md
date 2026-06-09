@@ -2,7 +2,7 @@
 
 **Sprint 097 — docs-only closure review** after Sprint 096 whole-system polish. **No** broad rewrites; **no** fake records; **no** client work.
 
-Related: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), gated-work-registry.md.
 
 ---
 

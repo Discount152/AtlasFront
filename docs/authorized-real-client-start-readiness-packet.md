@@ -2,7 +2,7 @@
 
 Compact **go/no-go** before formal engagement preflight and intake — after the docs/workflow OS is closed and the **product** readiness gate allows real-client work.
 
-Related: [`authorized-real-client-start-readiness-packet-report.md`](authorized-real-client-start-readiness-packet-report.md), [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md), [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`authorized-real-client-start-readiness-packet-report.md`](authorized-real-client-start-readiness-packet-report.md), [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md), [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), gated-work-registry.md.
 
 Sprint 099 — **template only** in AtlasFront main. **Do not** store filled copies, client names, or private notes in this repo.
 
@@ -32,7 +32,7 @@ docs/workflow operating system is ready (Sprint 097)
 | Proposal / scope / approval | Proposal + approval workflows |
 | Fork / dry-run / implementation | Fork procedure + downstream |
 | Fake-client simulation | Disallowed — no fictional filled records |
-| Pricing / legal / SLA / invoices | Out of scope — [`gated-work-registry.md`](gated-work-registry.md) §3 |
+| Pricing / legal / SLA / invoices | Out of scope — gated-work-registry.md §3 |
 | Workflow-doc re-polish | OS closed — targeted repair only if contradiction found |
 
 **Does not reopen** workflow-doc polishing. If this packet exposes a real contradiction, open a **targeted repair** sprint — do not restart the 089–097 polish lane.
@@ -130,7 +130,7 @@ Canonical map: [`client-delivery-workflow-index.md`](client-delivery-workflow-in
 
 ## 6. Gated-work screening (early)
 
-Per [`gated-work-registry.md`](gated-work-registry.md) — screen only; do not paste full registry.
+Per gated-work-registry.md — screen only; do not paste full registry.
 
 | Signal | Present? | Route |
 | ------ | -------- | ----- |

@@ -2,7 +2,7 @@
 
 **Sprint 095 — docs-only.** Reviewed implementation handoff after fork dry-run (094). **Historical** — Sprint 096/097 superseded narrow “sprint report review” next step; routing: [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md). **No** client fork created; **no** fake handoff or sprint reports in main; **no** implementation started.
 
-Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), gated-work-registry.md.
 
 ---
 
@@ -75,7 +75,7 @@ Related: [`client-implementation-handoff-template.md`](client-implementation-han
 
 ## Prompt hygiene
 
-- [`gated-work-registry.md`](gated-work-registry.md) referenced — no full gated list pasted.
+- gated-work-registry.md referenced — no full gated list pasted.
 - No Road Repave boilerplate.
 
 ---

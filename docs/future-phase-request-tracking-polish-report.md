@@ -2,7 +2,7 @@
 
 **Sprint 084 — Phase 3 Lane D.** Docs-only lifecycle for future-phase requests after launch.
 
-Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §33, [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e, [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §33, [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e, gated-work-registry.md.
 
 ---
 
@@ -69,7 +69,7 @@ Future-phase items use **Future-phase ID or reference** — e.g. handoff §10 ro
 
 ## Prompt Hygiene
 
-[`gated-work-registry.md`](gated-work-registry.md) referenced only — no full gated list or Road Repave boilerplate.
+gated-work-registry.md referenced only — no full gated list or Road Repave boilerplate.
 
 ---
 

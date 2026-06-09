@@ -2,7 +2,7 @@
 
 **Sprint 083 — Phase 3 Lane C.** Docs-only lifecycle for known limitations and Yellow acceptances after launch.
 
-Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §32, [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e, [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §32, [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e, gated-work-registry.md.
 
 ---
 
@@ -56,7 +56,7 @@ Limitations use **Limitation ID or reference** — e.g. handoff §9 row, `LB-###
 
 ## Prompt Hygiene
 
-[`gated-work-registry.md`](gated-work-registry.md) referenced only — no full gated list or Road Repave boilerplate.
+gated-work-registry.md referenced only — no full gated list or Road Repave boilerplate.
 
 ---
 

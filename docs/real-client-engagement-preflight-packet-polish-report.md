@@ -2,7 +2,7 @@
 
 Sprint 089 evidence — docs-only preflight polish. **No** fake client, fork, or filled records in AtlasFront main.
 
-Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), gated-work-registry.md.
 
 ---
 
@@ -100,7 +100,7 @@ Sprint 089 created **templates only**. No fictional business, fork, or filled ch
 
 ## Prompt hygiene
 
-- Referenced [`gated-work-registry.md`](gated-work-registry.md) without pasting full registry or Road Repave boilerplate.
+- Referenced gated-work-registry.md without pasting full registry or Road Repave boilerplate.
 - Sprint-specific guardrails only in execution.
 
 ---

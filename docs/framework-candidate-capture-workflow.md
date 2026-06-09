@@ -2,9 +2,9 @@
 
 **Phase 3 Lane F — planning only.** How reusable AtlasFront improvement signals are captured from client work **without** silently promoting client-specific work into Core.
 
-Related: [`framework-backlog.md`](framework-backlog.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md), [`gated-work-registry.md`](gated-work-registry.md), [`road-repave-decision-gate.md`](road-repave-decision-gate.md).
+Related: [`framework-backlog.md`](framework-backlog.md), [`sprint-decision-checklist.md`](sprint-decision-checklist.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md), gated-work-registry.md, [`road-repave-decision-gate.md`](road-repave-decision-gate.md).
 
-Sprint 086 — **capture and route only**; no implementation, no fake candidate records in main, no automation. Guardrails: [`gated-work-registry.md`](gated-work-registry.md) — relevant categories only.
+Sprint 086 — **capture and route only**; no implementation, no fake candidate records in main, no automation. Guardrails: gated-work-registry.md — relevant categories only.
 
 ---
 
@@ -175,7 +175,7 @@ Signal in fork (MNT/report/upstream/conflict)
   → Ready for backlog review
   → [`framework-backlog.md`](framework-backlog.md) (Now / Next / Later / deferred)
   → [`sprint-decision-checklist.md`](sprint-decision-checklist.md) green-light
-  → [`gated-work-registry.md`](gated-work-registry.md) if gated category
+  → gated-work-registry.md if gated category
   → [`road-repave-decision-gate.md`](road-repave-decision-gate.md) if repave-adjacent
   → Explicit framework sprint in AtlasFront main (implementation)
 ```
@@ -236,7 +236,7 @@ Stop before promoting to backlog or planning when:
 
 ## 15. Prompt Hygiene
 
-Sprint prompts: [`gated-work-registry.md`](gated-work-registry.md) + sprint-specific items only — not full registry, not full Road Repave boilerplate.
+Sprint prompts: gated-work-registry.md + sprint-specific items only — not full registry, not full Road Repave boilerplate.
 
 Automated candidate trackers remain **gated** (registry §7) until authorized.
 
