@@ -1,13 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Container } from "@/components/layout/container";
-import { Section } from "@/components/layout/section";
-import { HeroSection } from "@/components/sections/hero-section";
-import { MarketingCtaSection } from "@/components/sections/marketing-cta-section";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { cn } from "@/lib/cn";
+import { Container } from "../../layout/container";
+import { Section } from "../../layout/section";
+import { HeroSection } from "../../sections/hero-section";
+import { MarketingCtaSection } from "../../sections/marketing-cta-section";
+import { Badge } from "../../ui/badge";
+import { Button } from "../../ui/button";
+import { Card } from "../../ui/card";
+import { cn } from "../../../lib/cn";
 import type {
   PersonalBrandCredibilitySection,
   PersonalBrandCtaSection,

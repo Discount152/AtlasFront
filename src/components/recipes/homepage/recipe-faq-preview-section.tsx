@@ -1,8 +1,8 @@
-import { Container } from "@/components/layout/container";
-import { Section } from "@/components/layout/section";
-import { Button } from "@/components/ui/button";
-import { FaqList } from "@/features/faq/components/faq-list";
-import type { Faq } from "@/features/faq/types/faq.types";
+import { Container } from "../../layout/container";
+import { Section } from "../../layout/section";
+import { Button } from "../../ui/button";
+import { FaqList } from "../../../features/faq/components/faq-list";
+import type { Faq } from "../../../features/faq/types/faq.types";
 
 export type RecipeFaqPreviewSectionProps = {
   title: string;

@@ -1,13 +1,13 @@
 import {
   TestimonialCard,
   type TestimonialCardFooterMode,
-} from "@/features/testimonials/components/testimonial-card";
+} from "./testimonial-card";
 import {
   getTestimonialReadinessNote,
   summarizeTestimonialReadiness,
-} from "@/features/testimonials/lib/testimonial-readiness";
-import type { Testimonial } from "@/features/testimonials/types/testimonial.types";
-import { cn } from "@/lib/cn";
+} from "../lib/testimonial-readiness";
+import type { Testimonial } from "../types/testimonial.types";
+import { cn } from "../../../lib/cn";
 
 export type TestimonialsGridProps = {
   testimonials: readonly Testimonial[];
