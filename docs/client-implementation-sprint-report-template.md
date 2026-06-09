@@ -2,7 +2,7 @@
 
 Fill **after each client-specific implementation sprint** in the **client fork** — so the next sprint (human, planning, or engineering) can continue without guessing.
 
-Related: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md), [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`gated-work-registry.md`](gated-work-registry.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
+Related: [`docs-workflow-operating-system-final-polish-report.md`](docs-workflow-operating-system-final-polish-report.md), [`real-client-implementation-handoff-final-review-report.md`](real-client-implementation-handoff-final-review-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), gated-work-registry.md, [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-preview-feedback-workflow.md`](client-preview-feedback-workflow.md), [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-triage-workflow.md), [`client-implementation-sprint-report-template-polish-report.md`](client-implementation-sprint-report-template-polish-report.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md).
 
 Sprint 073 — blank template; Sprint 096 — whole-system polish (boundaries, scope comparison, gated/Yellow). **Template only** — no filled `SPRINT-###` in AtlasFront main.
 
@@ -17,7 +17,7 @@ Sprint 073 — blank template; Sprint 096 — whole-system polish (boundaries, s
 | **Maintenance sprint** | Post-launch MNT work may use **§12e only** for small sprints — see post-launch doc |
 | **AtlasFront main** | Filled reports in client fork `docs/sprint-reports/` only |
 
-Per [`gated-work-registry.md`](gated-work-registry.md): no provider/CMS/ecommerce/automation implied by default.
+Per gated-work-registry.md: no provider/CMS/ecommerce/automation implied by default.
 
 ---
 
@@ -258,7 +258,7 @@ Per [`client-qa-launch-blocker-triage-workflow.md`](client-qa-launch-blocker-tri
 
 ## 12f. Gated Work / Out-Of-Scope (implementation sprints)
 
-Per [`gated-work-registry.md`](gated-work-registry.md) — confirm this sprint did **not** silently add:
+Per gated-work-registry.md — confirm this sprint did **not** silently add:
 
 | Category | Touched? | Authorized? | Notes |
 | -------- | -------- | ----------- | ----- |

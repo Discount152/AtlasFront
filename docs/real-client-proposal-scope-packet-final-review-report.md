@@ -2,7 +2,7 @@
 
 **Sprint 091 — docs-only.** Reviewed proposal/scope stack after preflight (089) and intake (090). **No** fake proposal, approval, or filled records in AtlasFront main.
 
-Related: [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), gated-work-registry.md.
 
 ---
 

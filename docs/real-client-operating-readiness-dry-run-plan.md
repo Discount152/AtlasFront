@@ -2,9 +2,9 @@
 
 **Phase 3 Lane G — planning only.** How to verify AtlasFront’s **documented** real-client operating workflow is ready **before** an authorized client fork starts — **without** fake clients, fake forks, or filled records in main.
 
-Related: [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`gated-work-registry.md`](gated-work-registry.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
+Related: [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), gated-work-registry.md, [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
 
-Sprint 087 — **plan the dry-run**; Sprint 088 (default) may **run** a docs-only readiness review using this plan. Guardrails: [`gated-work-registry.md`](gated-work-registry.md) — relevant items only.
+Sprint 087 — **plan the dry-run**; Sprint 088 (default) may **run** a docs-only readiness review using this plan. Guardrails: gated-work-registry.md — relevant items only.
 
 ---
 
@@ -61,7 +61,7 @@ Before starting an **authorized** real-client workflow:
 | 4 | Team agrees **filled records stay out of AtlasFront main** |
 | 5 | Initial engagement scope known enough for intake + proposal path |
 | 6 | Contact outcome constraints understood (Outcomes 1/2/3) |
-| 7 | Gated-work boundaries understood ([`gated-work-registry.md`](gated-work-registry.md)) |
+| 7 | Gated-work boundaries understood (gated-work-registry.md) |
 | 8 | No-clone / visual differentiation rule understood |
 | 9 | Sprint reporting and change/maintenance routing understood |
 | 10 | [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md) allows (**Ready** or **Ready With Known Limitations**) |
@@ -275,7 +275,7 @@ Stop when:
 
 ## 15. Prompt Hygiene
 
-Reference [`gated-work-registry.md`](gated-work-registry.md) with sprint-specific items only. No full registry paste; no Road Repave boilerplate unless reviewing gate.
+Reference gated-work-registry.md with sprint-specific items only. No full registry paste; no Road Repave boilerplate unless reviewing gate.
 
 Automated readiness tooling remains gated (registry §7).
 

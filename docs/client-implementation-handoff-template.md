@@ -30,7 +30,7 @@ Bridge from **dry-run-ready fork** → **build instructions** → **implementati
 | **Fork dry-run** | Dry-run validates fork; handoff **plans** build — requires Ready (or accepted Needs follow-up) |
 | **Implementation sprint** | Handoff is instructions; sprint report is proof of work — handoff ≠ completed build |
 | **Preview feedback** | Handoff sets preview expectations; feedback logs **after** client/stakeholder sees preview |
-| **Gated work** | Per [`gated-work-registry.md`](gated-work-registry.md) — excluded/deferred unless re-scoped |
+| **Gated work** | Per gated-work-registry.md — excluded/deferred unless re-scoped |
 
 ```txt
 Same framework quality system.
@@ -267,7 +267,7 @@ Do **not** start provider work without Outcome 3 sign-off and pre-implementation
 
 ## 11. Gated-Work / Out-Of-Scope (v1)
 
-Per [`gated-work-registry.md`](gated-work-registry.md) — record what implementation **must not** build:
+Per gated-work-registry.md — record what implementation **must not** build:
 
 | Category | v1 status | Notes |
 | -------- | --------- | ----- |

@@ -2,7 +2,7 @@
 
 Record how the client responded to [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) **before** fork work and implementation.
 
-Related: [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md), [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md), [`real-client-approval-signoff-packet-final-review-report.md`](real-client-approval-signoff-packet-final-review-report.md), [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), gated-work-registry.md.
 
 Sprint 071 — workflow; Sprint 091 — proposal handoff; Sprint 092 — approval stack final review. **Not** legal contract, pricing, SLA, or fake approval in main.
 
@@ -79,7 +79,7 @@ Client must acknowledge **not-included** items as clearly as included items.
 
 ## 1c. Gated-work acknowledgment at approval
 
-Per [`gated-work-registry.md`](gated-work-registry.md) — record how each gated signal is handled:
+Per gated-work-registry.md — record how each gated signal is handled:
 
 | Gated request | v1 approval treatment |
 | ------------- | ------------------- |

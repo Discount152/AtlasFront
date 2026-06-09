@@ -33,7 +33,7 @@ Make clear:
 | [`client-proposal-scope-summary-template.md`](client-proposal-scope-summary-template.md) | Agreed v1 scope **after** intake + style |
 | [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md) | Build plan **after** approval + fork + dry-run |
 
-**Filled** kickoff summaries and intake tables → **private workspace / future client fork only** — not AtlasFront main ([`gated-work-registry.md`](gated-work-registry.md) §2).
+**Filled** kickoff summaries and intake tables → **private workspace / future client fork only** — not AtlasFront main (gated-work-registry.md §2).
 
 ### Intake boundaries
 
@@ -341,7 +341,7 @@ Mark **future scoped** — not “impossible forever.”
 
 ## Gated-work flags during intake
 
-If the client requests any of the following, **flag** in kickoff summary and route per [`gated-work-registry.md`](gated-work-registry.md) — do not treat as routine public-site v1 without discovery:
+If the client requests any of the following, **flag** in kickoff summary and route per gated-work-registry.md — do not treat as routine public-site v1 without discovery:
 
 | Signal | Typical route |
 | ------ | ------------- |

@@ -2,7 +2,7 @@
 
 **Sprint 100 — audit hygiene repair + roadmap decision only.** Docs-only. **No** fake client; **no** fork; **no** implementation; **no** workflow-doc re-polish.
 
-Related: [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md), [`framework-backlog.md`](framework-backlog.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`gated-work-registry.md`](gated-work-registry.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
+Related: [`real-client-readiness-next-milestone-decision.md`](real-client-readiness-next-milestone-decision.md), [`framework-backlog.md`](framework-backlog.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), gated-work-registry.md, [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
 
 ---
 
@@ -16,7 +16,7 @@ Related: [`real-client-readiness-next-milestone-decision.md`](real-client-readin
 | **Recommended Sprint 101** | `AtlasFront Sprint 101 — Module And Recipe Hardening Roadmap` (**done** — [`module-recipe-hardening-roadmap.md`](module-recipe-hardening-roadmap.md)) |
 | **Recommended Sprint 102** | `AtlasFront Sprint 102 — Gallery Module Hardening Implementation` |
 | **Workflow-doc polish status** | **Stopped** — OS closed 097; no new polish lane; historical reports are evidence only |
-| **Gated items status** | Unchanged — see [`gated-work-registry.md`](gated-work-registry.md) |
+| **Gated items status** | Unchanged — see gated-work-registry.md |
 | **Practical stop confirmation** | Stop unless a real blocker appears |
 
 ---
@@ -110,7 +110,7 @@ No historical report was otherwise rewritten. No source code touched.
 
 ## Gated items (remain gated)
 
-Reference [`gated-work-registry.md`](gated-work-registry.md) — do not auto-start:
+Reference gated-work-registry.md — do not auto-start:
 
 - Road Repave execution
 - Package extraction, generator/CLI
@@ -137,4 +137,4 @@ See Sprint 100 report §4 — README, start-here, documentation-map, backlog, ph
 
 ---
 
-*Sprint 100 — historical Path B framework hardening (101–109). **Superseded for product vision by Sprint 110** — [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md). Framework era: `framework-era-final`.*
+*Sprint 100 — historical Path B framework hardening (101–109). **Superseded for product vision by Sprint 110** — atlasfront-strategic-platform-direction.md. Framework era: `framework-era-final`.*
