@@ -2,7 +2,7 @@
 
 After go-live: record **what launched**, what **limitations and future work** remain, and how **ongoing updates** are submitted — without scope drift or fake support contracts.
 
-Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md), [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md), [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md), [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md), [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md), [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md), [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md), [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md), [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md), gated-work-registry.md, [`client-launch-signoff-go-live-decision-workflow.md`](client-launch-signoff-go-live-decision-workflow.md), [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md).
 
 Sprint 077 — handoff + intake; Sprint 081 — MNT workflow; Sprint 082 — plan/report; Sprint 083 — §32; Sprint 084 — §33; Sprint 085 — §34 upstream; Sprint 086 — §35 framework candidates. No maintenance work, deploy, pricing, legal, or SLA language in these docs.
 
@@ -274,7 +274,7 @@ A maintenance request is **not** automatically:
 - a support contract or priced estimate,
 - approval to build CMS/admin/ecommerce/booking/provider systems.
 
-**Guardrails:** [`gated-work-registry.md`](gated-work-registry.md) — repeat only items relevant to the request.
+**Guardrails:** gated-work-registry.md — repeat only items relevant to the request.
 
 ---
 
@@ -442,7 +442,7 @@ Log the conversion: MNT status **Converted to change request** + new **CR-###**.
 
 ## 23. Provider / CMS / Admin / Ecommerce / Booking Requests
 
-Per [`gated-work-registry.md`](gated-work-registry.md) — these systems are **not** in AtlasFront Core by default.
+Per gated-work-registry.md — these systems are **not** in AtlasFront Core by default.
 
 | Classification | When to use |
 | -------------- | ----------- |
@@ -644,7 +644,7 @@ Never commit filled client post-launch or maintenance details to AtlasFront main
 **Pause or escalate** before accepting or planning maintenance when:
 
 - Pricing/legal/support agreement needed outside these docs,
-- CMS/admin/ecommerce/booking/provider requested without scope/CR ([`gated-work-registry.md`](gated-work-registry.md)),
+- CMS/admin/ecommerce/booking/provider requested without scope/CR (gated-work-registry.md),
 - Provider credentials or access unavailable,
 - AtlasFront **Core** change required in main without framework sprint,
 - Site goal changes materially → new phase / intake,
@@ -859,7 +859,7 @@ Pre-launch: QA triage may defer to future-phase table — [`client-qa-launch-blo
 
 ### Vs gated work
 
-Gated lanes (CMS, ecommerce, booking, provider, automation, extraction, etc.) are **not** in Core by default — see [`gated-work-registry.md`](gated-work-registry.md) §4.
+Gated lanes (CMS, ecommerce, booking, provider, automation, extraction, etc.) are **not** in Core by default — see gated-work-registry.md §4.
 
 If a future-phase item involves gated work (provider, CMS/admin, ecommerce, booking, automation, extraction, generator/CLI, etc.), **stop** and route through the **gated-work registry** before planning — do not treat as routine MNT.
 
@@ -963,7 +963,7 @@ Pause before advancing when: item needs **gated-work registry** §4 review; pric
 | CR | Scope/contact/module change from upstream → **CR-###** first |
 | §32 / §33 | Update registers if limitation/future-phase affected |
 | Framework candidate | Repeated fork pain → backlog — not silent Core |
-| Gated work | [`gated-work-registry.md`](gated-work-registry.md) §4 — reference only |
+| Gated work | gated-work-registry.md §4 — reference only |
 
 **Never** blindly overwrite client copy, assets, brand, contact outcome, or filled records with starter defaults.
 

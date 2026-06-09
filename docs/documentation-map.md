@@ -23,7 +23,6 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`project-direction.md`](project-direction.md) | Strategic direction |
 | [`framework-roadmap.md`](framework-roadmap.md) | Phases and tracks |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Lane priorities |
-| [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md) | Self-service platform direction |
 
 ---
 
@@ -55,123 +54,6 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Sprint 108 — planning evidence |
 | [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md) | Sprint 109 — recipe preview uses shared FAQ/testimonial components |
 | [`framework-era-snapshot.md`](framework-era-snapshot.md) | Git tag `framework-era-final` — pre-pivot framework era |
-| [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md) | Sprint 110 — company phases, Layer 1/2, stop/continue |
-| [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md) | Sprint 110 — schema, registry, layout engine, persistence |
-| [`strategic-roadmap-realignment-and-architecture-report.md`](strategic-roadmap-realignment-and-architecture-report.md) | Sprint 110 — combined report |
-| [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md) | Sprint 112 — schema types, registry, renderer, demo route |
-| [`multi-section-schema-rendering-expansion-report.md`](multi-section-schema-rendering-expansion-report.md) | Sprint 113 — expanded registry, presentation metadata, demo page |
-| [`builder-module-metadata-scaffold-report.md`](builder-module-metadata-scaffold-report.md) | Sprint 114 — builder field metadata paired to render types |
-| [`schema-defaults-builder-seed-data-scaffold-report.md`](schema-defaults-builder-seed-data-scaffold-report.md) | Sprint 115 — static PageSchema default seeds |
-| [`site-schema-page-collection-scaffold-report.md`](site-schema-page-collection-scaffold-report.md) | Sprint 116 — SiteSchema page collection seeds |
-| [`schema-demo-navigation-page-preview-scaffold-report.md`](schema-demo-navigation-page-preview-scaffold-report.md) | Sprint 117 — `?page=` read-only schema demo preview |
-| [`schema-preview-shell-site-chrome-scaffold-report.md`](schema-preview-shell-site-chrome-scaffold-report.md) | Sprint 118 — read-only `SchemaPreviewShell` chrome |
-| [`schema-preview-module-controls-metadata-review-report.md`](schema-preview-module-controls-metadata-review-report.md) | Sprint 119 — registry/parser/metadata/defaults alignment review |
-| [`read-only-builder-panel-model-scaffold-report.md`](read-only-builder-panel-model-scaffold-report.md) | Sprint 120 — read-only builder panel model from metadata |
-| [`platform-foundation-cutline-layout-direction-review.md`](platform-foundation-cutline-layout-direction-review.md) | Sprint 121 — foundation cutline; layout direction (durable) |
-| [`platform-foundation-cutline-layout-direction-review-report.md`](platform-foundation-cutline-layout-direction-review-report.md) | Sprint 121 — cutline review evidence |
-| [`layout-zone-schema-scaffold-report.md`](layout-zone-schema-scaffold-report.md) | Sprint 122 — layout zone/container schema + compatibility |
-| [`layout-aware-schema-rendering-refinement-report.md`](layout-aware-schema-rendering-refinement-report.md) | Sprint 123 — layout shells, integrity summary, read-only rendering |
-| [`layout-placement-rules-constraints-scaffold-report.md`](layout-placement-rules-constraints-scaffold-report.md) | Sprint 124 — placement rules and non-blocking placement audit |
-| [`layout-constraint-defaults-responsive-rules-scaffold-report.md`](layout-constraint-defaults-responsive-rules-scaffold-report.md) | Sprint 125 — responsive breakpoint defaults and audit |
-| [`platform-layout-foundation-review.md`](platform-layout-foundation-review.md) | Sprint 126 — layout foundation readiness (durable) |
-| [`platform-layout-foundation-review-report.md`](platform-layout-foundation-review-report.md) | Sprint 126 — layout foundation review evidence |
-| [`editor-shell-architecture-planning.md`](editor-shell-architecture-planning.md) | Sprint 127 — editor shell boundaries (durable) |
-| [`editor-shell-architecture-planning-report.md`](editor-shell-architecture-planning-report.md) | Sprint 127 — editor shell planning evidence |
-| [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md) | Sprint 128 — `/platform/editor` read-only shell |
-| [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md) | Sprint 129 — page/section/layout tree boundaries (durable) |
-| [`editor-shell-page-selection-layout-tree-planning-report.md`](editor-shell-page-selection-layout-tree-planning-report.md) | Sprint 129 — selection/tree planning evidence |
-| [`read-only-editor-layout-tree-scaffold-report.md`](read-only-editor-layout-tree-scaffold-report.md) | Sprint 130 — read-only layout tree on `/platform/editor` |
-| [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md) | Sprint 131 — section selection boundaries (durable) |
-| [`editor-shell-section-selection-planning-report.md`](editor-shell-section-selection-planning-report.md) | Sprint 131 — section selection planning evidence |
-| [`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md) | Sprint 132 — read-only `?section=` on `/platform/editor` |
-| [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) | Sprint 133 — selection/panel alignment review (durable) |
-| [`editor-shell-selection-panel-alignment-review-report.md`](editor-shell-selection-panel-alignment-review-report.md) | Sprint 133 — alignment review evidence |
-| [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md) | Sprint 134 — hide preview page nav on `/platform/editor` |
-| [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md) | Sprint 135 — layout-order builder panels on `/platform/editor` |
-| [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) | Sprint 136 — passive preview feedback boundaries (durable) |
-| [`read-only-selected-preview-feedback-planning-report.md`](read-only-selected-preview-feedback-planning-report.md) | Sprint 136 — preview feedback planning evidence |
-| [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) | Sprint 137 — passive preview section marker on `/platform/editor` |
-| [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md) | Sprint 138 — first editable panel boundaries (durable) |
-| [`first-editable-panel-architecture-planning-report.md`](first-editable-panel-architecture-planning-report.md) | Sprint 138 — editable panel planning evidence |
-| [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) | Sprint 139 — first editable hero panel on `/platform/editor` |
-| [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) | Sprint 140 — editable hero draft boundary review (durable) |
-| [`editable-hero-panel-review-draft-boundary-report.md`](editable-hero-panel-review-draft-boundary-report.md) | Sprint 140 — draft boundary review evidence |
-| [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) | Sprint 141 — editable page-hero panel on `/platform/editor` |
-| [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) | Sprint 142 — editable text review + persistence cutline (durable) |
-| [`editable-text-panels-review-persistence-cutline-report.md`](editable-text-panels-review-persistence-cutline-report.md) | Sprint 142 — editable text review evidence |
-| [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) | Sprint 143 — draft persistence architecture (durable) |
-| [`draft-persistence-architecture-planning-report.md`](draft-persistence-architecture-planning-report.md) | Sprint 143 — persistence planning evidence |
-| [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) | Sprint 144 — auth and site ownership architecture (durable) |
-| [`auth-site-ownership-architecture-planning-report.md`](auth-site-ownership-architecture-planning-report.md) | Sprint 144 — auth/ownership planning evidence |
-| [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md) | Sprint 145 — site/page draft data model (durable) |
-| [`site-page-draft-data-model-planning-report.md`](site-page-draft-data-model-planning-report.md) | Sprint 145 — data model planning evidence |
-| [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) | Sprint 146 — auth provider and session strategy (durable) |
-| [`auth-provider-session-strategy-planning-report.md`](auth-provider-session-strategy-planning-report.md) | Sprint 146 — auth/session planning evidence |
-| [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) | Sprint 147 — draft save boundary (durable) |
-| [`draft-save-boundary-planning-report.md`](draft-save-boundary-planning-report.md) | Sprint 147 — save boundary planning evidence |
-| [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) | Sprint 148 — database and storage strategy (durable) |
-| [`database-storage-strategy-planning-report.md`](database-storage-strategy-planning-report.md) | Sprint 148 — storage strategy planning evidence |
-| [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) | Sprint 149 — Prisma/PostgreSQL schema architecture (durable) |
-| [`database-schema-architecture-planning-report.md`](database-schema-architecture-planning-report.md) | Sprint 149 — schema architecture planning evidence |
-| [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) | Sprint 150 — Prisma schema scaffold evidence |
-| [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) | Sprint 151 — Prisma migration environment evidence |
-| [`local-postgres-dev.md`](local-postgres-dev.md) | Local Postgres setup for Prisma migrations |
-| [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) | Sprint 152 — Auth.js foundation scaffold evidence |
-| [`auth-foundation-review-route-boundary.md`](auth-foundation-review-route-boundary.md) | Sprint 153 — auth foundation review and route boundary (durable) |
-| [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) | Sprint 153 — auth foundation review evidence |
-| [`first-auth-provider-planning.md`](first-auth-provider-planning.md) | Sprint 154 — first auth provider planning (durable) |
-| [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) | Sprint 154 — first auth provider planning evidence |
-| [`google-auth-provider-setup.md`](google-auth-provider-setup.md) | Sprint 155 — Google Cloud OAuth setup guide |
-| [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) | Sprint 155 — Google auth provider scaffold evidence |
-| [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) | Sprint 156 — Google auth runtime verification evidence |
-| [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) | Sprint 157 — Google auth runtime setup repair evidence |
-| [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md) | Sprint 158 — Google sign-in verified; auth boundary review |
-| [`auth-entry-ui-planning.md`](auth-entry-ui-planning.md) | Sprint 159 — auth entry UI planning (durable) |
-| [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) | Sprint 159 — auth entry UI planning evidence |
-| [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) | Sprint 160 — minimal `/sign-in` route scaffold |
-| [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) | Sprint 161 — auth entry route review, nav boundary + destination roadmap (durable) |
-| [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) | Sprint 162 — persisted editor route architecture (durable) |
-| [`persisted-editor-route-architecture-planning-report.md`](persisted-editor-route-architecture-planning-report.md) | Sprint 162 — persisted editor route architecture evidence |
-| [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) | Sprint 163 — minimal `/app` signed-in landing scaffold |
-| [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) | Sprint 164 — first-site onboarding architecture (durable) |
-| [`first-site-onboarding-architecture-planning-report.md`](first-site-onboarding-architecture-planning-report.md) | Sprint 164 — first-site onboarding planning evidence |
-| [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) | Sprint 165 — persisted editor read-only scaffold |
-| [`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md) | Sprint 166 — first site onboarding scaffold |
-| [`app-site-list-scaffold-report.md`](app-site-list-scaffold-report.md) | Sprint 167 — app site list scaffold |
-| [`draft-save-api-architecture-planning.md`](draft-save-api-architecture-planning.md) | Sprint 168 — draft save API architecture (durable) |
-| [`draft-save-api-architecture-planning-report.md`](draft-save-api-architecture-planning-report.md) | Sprint 168 — draft save API planning evidence |
-| [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md) | Sprint 169 — draft save API scaffold evidence |
-| [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md) | Sprint 170 — editor save UI + dirty state scaffold evidence |
-| [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md) | Sprint 171 — editor save flow review + boundary evidence (browser E2E verified) |
-| [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Sprint 172 — unsaved navigation warning architecture (durable) |
-| [`unsaved-navigation-warning-planning-report.md`](unsaved-navigation-warning-planning-report.md) | Sprint 172 — unsaved navigation warning planning evidence |
-| [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md) | Sprint 173 — unsaved navigation warning scaffold evidence |
-| [`editor-save-navigation-safety-review.md`](editor-save-navigation-safety-review.md) | Sprint 174 — editor save + navigation safety review (durable) |
-| [`editor-save-navigation-safety-review-report.md`](editor-save-navigation-safety-review-report.md) | Sprint 174 — safety review evidence |
-| [`publish-architecture-planning.md`](publish-architecture-planning.md) | Sprint 175 — publish architecture (durable) |
-| [`publish-architecture-planning-report.md`](publish-architecture-planning-report.md) | Sprint 175 — publish architecture planning evidence |
-| [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md) | Sprint 176 — PublishedSnapshot data model scaffold evidence |
-| [`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md) | Sprint 177 — publish validation architecture (durable) |
-| [`publish-validation-architecture-planning-report.md`](publish-validation-architecture-planning-report.md) | Sprint 177 — publish validation planning evidence |
-| [`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md) | Sprint 178 — publish validation scaffold evidence |
-| [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | Sprint 179 — publish API architecture (durable) |
-| [`publish-api-architecture-planning-report.md`](publish-api-architecture-planning-report.md) | Sprint 179 — publish API planning evidence |
-| [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md) | Sprint 180 — publish API scaffold evidence |
-| [`publish-api-review-report.md`](publish-api-review-report.md) | Sprint 181 — publish API review / authenticated E2E evidence |
-| [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) | Sprint 182 — Vitest harness for `validatePublishReadiness()` |
-| [`owner-published-preview-planning.md`](owner-published-preview-planning.md) | Sprint 183 — owner published preview architecture (durable) |
-| [`owner-published-preview-planning-report.md`](owner-published-preview-planning-report.md) | Sprint 183 — owner preview planning evidence |
-| [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md) | Sprint 184 — owner preview scaffold evidence |
-| [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md) | Sprint 185 — owner preview review / runtime QA evidence |
-| [`publish-ui-planning.md`](publish-ui-planning.md) | Sprint 186 — publish UI architecture (durable) |
-| [`publish-ui-planning-report.md`](publish-ui-planning-report.md) | Sprint 186 — publish UI planning evidence |
-| [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md) | Sprint 187 — publish UI scaffold evidence |
-| [`publish-ui-review-report.md`](publish-ui-review-report.md) | Sprint 188 — publish UI review evidence |
-| [`public-route-model-planning.md`](public-route-model-planning.md) | Sprint 189 — public route model blueprint |
-| [`public-route-model-planning-report.md`](public-route-model-planning-report.md) | Sprint 189 — public route model planning evidence |
-| [`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md) | Sprint 190 — Site.slug scaffold evidence |
-| [`publish-feature-audit-2026-06-08.md`](publish-feature-audit-2026-06-08.md) | Post-180 audit handoff (Sprint 180A fix pass + Sprint 181 review pointer) |
-| [`auth-dependency-version-policy.md`](auth-dependency-version-policy.md) | Decision record — `next-auth` v5 beta version posture |
 | [`starter-freeze-policy.md`](starter-freeze-policy.md) | Starter/reference freeze |
 | [`module-governance.md`](module-governance.md) | Module promotion rules |
 
@@ -255,7 +137,6 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md) | Sprint 078 end-to-end navigation audit evidence |
 | [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Sprint 079 Phase 2 closure decision |
 | [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md) | Sprint 080 Phase 3 maintenance operating model + lanes |
-| [`gated-work-registry.md`](gated-work-registry.md) | Canonical gated-work / guardrails (replaces prompt boilerplate) |
 | [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md) | Sprint 081 Lane A evidence |
 | [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | Sprint 082 Lane B evidence |
 | [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Sprint 083 Lane C evidence |

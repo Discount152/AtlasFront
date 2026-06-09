@@ -2,7 +2,7 @@
 
 Reusable checklist used **immediately before** formal real-client discovery/intake begins — after product gate + **[authorized start readiness](authorized-real-client-start-readiness-packet.md) Go**, and **before** [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md) / [`client-intake-packet.md`](client-intake-packet.md).
 
-Related: [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`gated-work-registry.md`](gated-work-registry.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`authorized-real-client-start-readiness-packet.md`](authorized-real-client-start-readiness-packet.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`real-client-operating-readiness-review-report.md`](real-client-operating-readiness-review-report.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), gated-work-registry.md, [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 Sprint 089 — **template only** in AtlasFront main. **Do not** store filled preflight rows, client names, or private notes in this repo.
 
@@ -28,7 +28,7 @@ The preflight packet is **not**:
 | Client fork creation | [`client-fork-procedure.md`](client-fork-procedure.md) |
 | Launch / go-live records | Launch sign-off + go-live workflows |
 | Maintenance / MNT / CR | Post-launch doc |
-| Pricing, legal, SLA, invoices | Out of scope — see [`gated-work-registry.md`](gated-work-registry.md) §3 |
+| Pricing, legal, SLA, invoices | Out of scope — see gated-work-registry.md §3 |
 | Fake-client simulation | Dry-runs under [`dry-runs/`](dry-runs/) only — no fictional filled records in main |
 
 ---
@@ -86,7 +86,7 @@ Before intake starts, decide where **all** private client information will live.
 | Private client project folder | Filled preflight / intake / approval / launch / MNT / CR in main |
 | Private project management system | Fake “example” client records in main |
 
-From intake onward, **every filled record** stays client-side. Main keeps **templates and workflow docs only** — see [`gated-work-registry.md`](gated-work-registry.md) §2.
+From intake onward, **every filled record** stays client-side. Main keeps **templates and workflow docs only** — see gated-work-registry.md §2.
 
 **Preflight storage:** Copy the checklist table below into the **private workspace** (not AtlasFront main). Do not commit filled preflight rows to main.
 
@@ -141,7 +141,7 @@ Missing items → **Pause** decisions below; do not fake answers in AtlasFront m
 
 ## Gated-work screening
 
-Screen **before** intake proceeds too far. Reference [`gated-work-registry.md`](gated-work-registry.md) — do not treat this table as the full registry.
+Screen **before** intake proceeds too far. Reference gated-work-registry.md — do not treat this table as the full registry.
 
 | Signal (client may ask) | Preflight action |
 | ----------------------- | ---------------- |
@@ -239,7 +239,7 @@ When decision is **Proceed to intake**:
 | ------- | -------- |
 | Provider-backed contact at launch | [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md) + selection criteria if Outcome 3 |
 | CMS / admin / ecommerce / booking | Future-phase tracking (post-launch §33 pattern) + private discovery |
-| Generator / CLI / package extraction / repave | [`gated-work-registry.md`](gated-work-registry.md) + [`road-repave-decision-gate.md`](road-repave-decision-gate.md) when architecture |
+| Generator / CLI / package extraction / repave | gated-work-registry.md + [`road-repave-decision-gate.md`](road-repave-decision-gate.md) when architecture |
 | Clone / “looks like starter” request | Style direction + no-clone clarification |
 | Large phased build | V1 scope reconciliation **before** fork (private doc) |
 | Unclear engagement | **Pause — clarify** |

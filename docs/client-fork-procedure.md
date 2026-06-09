@@ -84,7 +84,7 @@ Different client visual identity.
 | **`CLIENT-SCOPE-APPROVAL.md`** | Client fork or private PM | **Yes** |
 | Accepted limitations / Yellow | In approval or sign-off | If status = with limitations |
 
-**Do not** store filled records in AtlasFront main ([`gated-work-registry.md`](gated-work-registry.md) §2).
+**Do not** store filled records in AtlasFront main (gated-work-registry.md §2).
 
 ### Private workspace / fork placement
 
@@ -127,7 +127,7 @@ Also complete field rows from [`real-client-kickoff-packet.md`](real-client-kick
 
 ### Gated-work (before fork)
 
-Per [`gated-work-registry.md`](gated-work-registry.md) — confirm each gated request is:
+Per gated-work-registry.md — confirm each gated request is:
 
 | Treatment | OK |
 | --------- | -- |

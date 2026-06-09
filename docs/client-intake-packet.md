@@ -262,7 +262,7 @@ See [`framework-vs-starter.md`](framework-vs-starter.md), [`implementation-rules
 
 ## Gated-work screening (intake)
 
-Flag in private notes if client requests — see [`gated-work-registry.md`](gated-work-registry.md):
+Flag in private notes if client requests — see gated-work-registry.md:
 
 | Request | Flag |
 | ------- | ---- |

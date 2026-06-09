@@ -2,7 +2,7 @@
 
 **Sprint 080 — docs/planning only.** Opens Phase 3 after Phase 2 closure (Sprint 079): defines how launched client sites are maintained and updated without scope creep or hidden context.
 
-Related: [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`gated-work-registry.md`](gated-work-registry.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-change-request-workflow.md`](client-change-request-workflow.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), gated-work-registry.md, [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 ---
 
@@ -41,7 +41,7 @@ Phase 3 is **not** automatically:
 
 | Out of default Phase 3 scope | Registry |
 | ---------------------------- | -------- |
-| Automation (intake, QA, deploy, maintenance bots) | [`gated-work-registry.md`](gated-work-registry.md) §7 |
+| Automation (intake, QA, deploy, maintenance bots) | gated-work-registry.md §7 |
 | CMS / admin / ecommerce / booking / client portal | §4 |
 | Generator / CLI / package extraction | §5 |
 | Contact provider implementation | §4 |
@@ -154,7 +154,7 @@ Track in client fork — **not** as committed v1 scope unless **CR** or explicit
 | Future phase ≠ included now | Client must not assume approval |
 | Vs MNT | Do not ship deferred/gated work as silent maintenance — §22 / §33 |
 | Vs CR | Many promotions → `CR-###`; some → new phase/re-intake |
-| Gated work | [`gated-work-registry.md`](gated-work-registry.md) §4 — reference only |
+| Gated work | gated-work-registry.md §4 — reference only |
 | Framework candidate | Client §33 row ≠ automatic Core — backlog when repeated |
 
 Evidence: [`future-phase-request-tracking-polish-report.md`](future-phase-request-tracking-polish-report.md).
@@ -218,7 +218,7 @@ Do **not** start all lanes at once. Suggested order after this planning sprint:
 
 ## 12. Gated-Work Registry Consolidation
 
-**Created:** [`gated-work-registry.md`](gated-work-registry.md)
+**Created:** gated-work-registry.md
 
 Replaces pasting the full “Do Not Recommend Automatically” list into every sprint prompt. Categories: universal guardrails, client-private records, pricing/legal/SLA, future roadmap lanes, decision-gated architecture, retired/test-client safeguards, automation gates, Phase 3 maintenance gates, Road Repave pointer.
 
@@ -242,7 +242,7 @@ Future sprint prompts should include only relevant guardrails, not the full glob
 
 Use:
 
-- Short link to [`gated-work-registry.md`](gated-work-registry.md)
+- Short link to gated-work-registry.md
 - Specific warnings when sprint touches deploy, fork, contact, maintenance, or architecture
 - Full repave rules only on gate-review or repave-candidate sprints
 

@@ -2,7 +2,7 @@
 
 **Sprint 086 — Phase 3 Lane F.** Docs-only workflow for capturing reusable AtlasFront signals without silent Core promotion.
 
-Related: [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §35, [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §35, gated-work-registry.md.
 
 ---
 
@@ -51,7 +51,7 @@ Related: [`framework-candidate-capture-workflow.md`](framework-candidate-capture
 
 ## Prompt Hygiene
 
-[`gated-work-registry.md`](gated-work-registry.md) referenced only — no full gated list or Road Repave boilerplate in deliverables.
+gated-work-registry.md referenced only — no full gated list or Road Repave boilerplate in deliverables.
 
 ---
 

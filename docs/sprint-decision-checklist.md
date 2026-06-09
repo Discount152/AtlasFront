@@ -4,13 +4,13 @@ Use **before writing or starting** a future AtlasFront Cursor sprint prompt.
 
 **Unsure where to start?** Read [`start-here.md`](start-here.md) and [`documentation-map.md`](documentation-map.md) first. **Choosing next work?** See [`core-backlog-review.md`](core-backlog-review.md).
 
-Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), [`gated-work-registry.md`](gated-work-registry.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
+Related: [`module-governance.md`](module-governance.md), [`implementation-rules.md`](implementation-rules.md), [`framework-backlog.md`](framework-backlog.md), [`documentation-pruning-report.md`](documentation-pruning-report.md), [`road-repave-audit-plan.md`](road-repave-audit-plan.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`starter-freeze-policy.md`](starter-freeze-policy.md), gated-work-registry.md, [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md).
 
 ---
 
 ## Gated work (before scoping)
 
-**Do not paste the full gated list into sprint prompts.** Use [`gated-work-registry.md`](gated-work-registry.md) as canonical; repeat only items **relevant** to this sprint.
+**Do not paste the full gated list into sprint prompts.** Use gated-work-registry.md as canonical; repeat only items **relevant** to this sprint.
 
 Road Repave: check [`road-repave-decision-gate.md`](road-repave-decision-gate.md) only when sprint touches architecture, extraction, CLI, config switching, or major doc consolidation — default **keep gated**.
 
@@ -26,7 +26,7 @@ Before planning a **framework sprint** prompted by a maintenance or fork signal:
 
 1. Confirm candidate is in [`framework-backlog.md`](framework-backlog.md) (or add after review).
 2. Confirm **not** client-specific-only ([`framework-candidate-capture-workflow.md`](framework-candidate-capture-workflow.md) §7).
-3. Check **gated** category — [`gated-work-registry.md`](gated-work-registry.md); repave gate if architecture-adjacent.
+3. Check **gated** category — gated-work-registry.md; repave gate if architecture-adjacent.
 4. **Do not** implement in Core during client-fork maintenance sprints.
 
 ---

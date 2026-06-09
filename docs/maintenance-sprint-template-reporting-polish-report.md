@@ -2,7 +2,7 @@
 
 **Sprint 082 — Phase 3 Lane B.** Docs-only polish of maintenance sprint **planning** (before work) and **reporting** (after work).
 
-Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §27–§28, [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e, [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §27–§28, [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md) §12e, gated-work-registry.md.
 
 ---
 
@@ -48,7 +48,7 @@ Plan lives in post-launch **§27a–§27b**; report lives in implementation temp
 
 ## Prompt Hygiene
 
-- Referenced [`gated-work-registry.md`](gated-work-registry.md) only — no full gated list, no Road Repave boilerplate.
+- Referenced gated-work-registry.md only — no full gated list, no Road Repave boilerplate.
 
 ---
 

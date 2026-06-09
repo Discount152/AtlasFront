@@ -2,7 +2,7 @@
 
 **Sprint 108 — planning only.** Defines how provider-backed contact delivery may be built **later** without making AtlasFront **main** provider-bound. **No provider is implemented.** **`POST /api/contact` still returns 501** `CONTACT_DELIVERY_NOT_CONFIGURED`.
 
-Related: [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md), [`gated-work-registry.md`](gated-work-registry.md), [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md).
+Related: [`contact-provider-contract.md`](contact-provider-contract.md), [`contact-provider-selection-criteria.md`](contact-provider-selection-criteria.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`contact-module-boundary-hardening-implementation-report.md`](contact-module-boundary-hardening-implementation-report.md), gated-work-registry.md, [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md).
 
 **Inspection baseline:** commit `16a6089`; source unchanged in Sprint 108.
 
@@ -222,7 +222,7 @@ After Sprint 108, readers should understand:
 | Provider planning exists | Yes — this doc + existing contract/selection/gate |
 | Provider delivery implemented | **No** |
 | `/api/contact` returns 501 for valid posts in main | **Yes** |
-| Provider work gated until selected | **Yes** — [`gated-work-registry.md`](gated-work-registry.md) |
+| Provider work gated until selected | **Yes** — gated-work-registry.md |
 
 ---
 

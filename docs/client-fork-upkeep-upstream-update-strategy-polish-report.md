@@ -2,7 +2,7 @@
 
 **Sprint 085 — Phase 3 Lane E.** Docs-only strategy for maintaining client forks and planning AtlasFront → fork updates.
 
-Related: [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §34, [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-upstream-update-strategy.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) §34, gated-work-registry.md.
 
 ---
 
@@ -51,7 +51,7 @@ Related: [`client-fork-upkeep-upstream-update-strategy.md`](client-fork-upkeep-u
 
 ## Prompt Hygiene
 
-[`gated-work-registry.md`](gated-work-registry.md) referenced only — no full gated list or Road Repave boilerplate in sprint deliverables.
+gated-work-registry.md referenced only — no full gated list or Road Repave boilerplate in sprint deliverables.
 
 ---
 

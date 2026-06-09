@@ -88,7 +88,7 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Post-launch client handoff and maintenance intake polish | done | Handoff + MNT log — [`post-launch-client-handoff-maintenance-intake-polish-report.md`](post-launch-client-handoff-maintenance-intake-polish-report.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md) | — | Sprint 077 |
 | Client workflow end-to-end navigation audit | done | Audit — [`client-workflow-end-to-end-navigation-audit-report.md`](client-workflow-end-to-end-navigation-audit-report.md); navigation docs aligned to full 066–077 chain | — | Sprint 078 |
 | Phase 2 repeatability closure review | done | Phase 2 closed at docs layer — [`phase-2-repeatability-closure-review.md`](phase-2-repeatability-closure-review.md) | Road Repave remains gated | Sprint 079 |
-| Phase 3 maintenance systems planning | done | Operating model + registry — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`gated-work-registry.md`](gated-work-registry.md) | — | Sprint 080 |
+| Phase 3 maintenance systems planning | done | Operating model + registry — [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), gated-work-registry.md | — | Sprint 080 |
 | Maintenance request workflow refinement | done | Lane A — [`maintenance-request-workflow-refinement-report.md`](maintenance-request-workflow-refinement-report.md); workflow §14–§31 in post-launch doc | — | Sprint 081 |
 | Maintenance sprint template and reporting polish | done | Plan §27a–§27b + report §12e — [`maintenance-sprint-template-reporting-polish-report.md`](maintenance-sprint-template-reporting-polish-report.md) | — | Sprint 082 |
 | Known limitation follow-up tracking polish | done | §32 lifecycle — [`known-limitation-follow-up-tracking-polish-report.md`](known-limitation-follow-up-tracking-polish-report.md) | Reference-first; no KL-### | Sprint 083 |
@@ -119,87 +119,87 @@ Implementation **candidates** for upcoming sprints (select via sprint decision c
 | Module and recipe hardening review | done | [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md) | Maturity audit + matrix sync | Sprint 107 |
 | Contact provider implementation planning | done | [`contact-provider-implementation-planning-report.md`](contact-provider-implementation-planning-report.md) | Ownership B+A; main stays 501 | Sprint 108 |
 | Recipe preview feature component parity | done | [`recipe-preview-feature-component-parity-report.md`](recipe-preview-feature-component-parity-report.md) | FaqList + TestimonialsGrid in recipes | Sprint 109 |
-| Strategic roadmap realignment + builder architecture | done | [`strategic-roadmap-realignment-and-architecture-report.md`](strategic-roadmap-realignment-and-architecture-report.md) | Platform pivot; tag framework-era-final | Sprint 110 |
-| Page schema and render registry scaffold | done | [`page-schema-render-registry-scaffold-report.md`](page-schema-render-registry-scaffold-report.md) | `src/platform/*`, `/platform/schema-demo` | Sprint 112 |
-| Multi-section schema rendering expansion | done | [`multi-section-schema-rendering-expansion-report.md`](multi-section-schema-rendering-expansion-report.md) | Five registry types + presentation shell | Sprint 113 |
-| Builder module metadata scaffold | done | [`builder-module-metadata-scaffold-report.md`](builder-module-metadata-scaffold-report.md) | `src/platform/builder/*` paired to render registry | Sprint 114 |
-| Schema defaults and builder seed data scaffold | done | [`schema-defaults-builder-seed-data-scaffold-report.md`](schema-defaults-builder-seed-data-scaffold-report.md) | `basic-business-home`, `lead-generation-home` | Sprint 115 |
-| Site schema and page collection scaffold | done | [`site-schema-page-collection-scaffold-report.md`](site-schema-page-collection-scaffold-report.md) | `basic-business-site` + `homePageId` | Sprint 116 |
-| Schema demo navigation and page preview scaffold | done | [`schema-demo-navigation-page-preview-scaffold-report.md`](schema-demo-navigation-page-preview-scaffold-report.md) | `?page=` read-only preview | Sprint 117 |
-| Schema preview shell and site chrome scaffold | done | [`schema-preview-shell-site-chrome-scaffold-report.md`](schema-preview-shell-site-chrome-scaffold-report.md) | `SchemaPreviewShell` on schema demo | Sprint 118 |
-| Schema preview module controls metadata review | done | [`schema-preview-module-controls-metadata-review-report.md`](schema-preview-module-controls-metadata-review-report.md) | Registry/parser/metadata/defaults aligned | Sprint 119 |
-| Read-only builder panel model scaffold | done | [`read-only-builder-panel-model-scaffold-report.md`](read-only-builder-panel-model-scaffold-report.md) | `src/platform/builder/panel/*` on schema demo | Sprint 120 |
-| Platform foundation cutline and layout direction review | done | [`platform-foundation-cutline-layout-direction-review-report.md`](platform-foundation-cutline-layout-direction-review-report.md) | Replaced section-selection plan; layout zones next | Sprint 121 |
+| Strategic roadmap realignment + builder architecture | done | strategic-roadmap-realignment-and-architecture-report.md | Platform pivot; tag framework-era-final | Sprint 110 |
+| Page schema and render registry scaffold | done | page-schema-render-registry-scaffold-report.md | `src/platform/*`, `/platform/schema-demo` | Sprint 112 |
+| Multi-section schema rendering expansion | done | multi-section-schema-rendering-expansion-report.md | Five registry types + presentation shell | Sprint 113 |
+| Builder module metadata scaffold | done | builder-module-metadata-scaffold-report.md | `src/platform/builder/*` paired to render registry | Sprint 114 |
+| Schema defaults and builder seed data scaffold | done | schema-defaults-builder-seed-data-scaffold-report.md | `basic-business-home`, `lead-generation-home` | Sprint 115 |
+| Site schema and page collection scaffold | done | site-schema-page-collection-scaffold-report.md | `basic-business-site` + `homePageId` | Sprint 116 |
+| Schema demo navigation and page preview scaffold | done | schema-demo-navigation-page-preview-scaffold-report.md | `?page=` read-only preview | Sprint 117 |
+| Schema preview shell and site chrome scaffold | done | schema-preview-shell-site-chrome-scaffold-report.md | `SchemaPreviewShell` on schema demo | Sprint 118 |
+| Schema preview module controls metadata review | done | schema-preview-module-controls-metadata-review-report.md | Registry/parser/metadata/defaults aligned | Sprint 119 |
+| Read-only builder panel model scaffold | done | read-only-builder-panel-model-scaffold-report.md | `src/platform/builder/panel/*` on schema demo | Sprint 120 |
+| Platform foundation cutline and layout direction review | done | platform-foundation-cutline-layout-direction-review-report.md | Replaced section-selection plan; layout zones next | Sprint 121 |
 | Read-only section selection model scaffold | deferred | After editor shell + layout schema | Demo polish — not next | Deferred from Sprint 121 |
-| Layout zone schema scaffold | done | [`layout-zone-schema-scaffold-report.md`](layout-zone-schema-scaffold-report.md) | `layout-schema.ts`, implicit main zone, renderer traversal | Sprint 122 |
-| Layout-aware schema rendering refinement | done | [`layout-aware-schema-rendering-refinement-report.md`](layout-aware-schema-rendering-refinement-report.md) | `schema-layout-shell`, `layout-integrity`, demo summary | Sprint 123 |
-| Layout placement rules and constraints scaffold | done | [`layout-placement-rules-constraints-scaffold-report.md`](layout-placement-rules-constraints-scaffold-report.md) | `layout-placement-rules.ts`, placement audit | Sprint 124 |
-| Layout constraint defaults and responsive rules scaffold | done | [`layout-constraint-defaults-responsive-rules-scaffold-report.md`](layout-constraint-defaults-responsive-rules-scaffold-report.md) | `layout-responsive-rules.ts`, responsive audit | Sprint 125 |
-| Platform layout foundation review | done | [`platform-layout-foundation-review-report.md`](platform-layout-foundation-review-report.md) | Layout 122–125 ready for editor-shell planning | Sprint 126 |
-| Editor shell architecture planning | done | [`editor-shell-architecture-planning-report.md`](editor-shell-architecture-planning-report.md) | `/platform/editor` vs schema-demo; regions + deferrals | Sprint 127 |
-| Read-only editor shell route scaffold | done | [`read-only-editor-shell-route-scaffold-report.md`](read-only-editor-shell-route-scaffold-report.md) | `/platform/editor` read-only shell | Sprint 128 |
-| Editor shell page selection and layout tree planning | done | Sprint 129 | Docs-only: selection + tree boundaries | [`editor-shell-page-selection-layout-tree-planning.md`](editor-shell-page-selection-layout-tree-planning.md) |
-| Read-only editor layout tree scaffold | done | Sprint 130 | Left rail: pages + zones/containers/sections | [`read-only-editor-layout-tree-scaffold-report.md`](read-only-editor-layout-tree-scaffold-report.md) |
-| Editor shell section selection planning | done | Sprint 131 | Docs-only: `?section=` + tree + panel highlight plan | [`editor-shell-section-selection-planning.md`](editor-shell-section-selection-planning.md) |
-| Read-only editor section selection scaffold | done | Sprint 132 | `?section=`, tree links, panel highlight | [`read-only-editor-section-selection-scaffold-report.md`](read-only-editor-section-selection-scaffold-report.md) |
-| Editor shell selection and panel alignment review | done | Sprint 133 | Docs-only cutline after selection scaffold | [`editor-shell-selection-panel-alignment-review.md`](editor-shell-selection-panel-alignment-review.md) |
-| Editor chrome navigation cleanup | done | Sprint 134 | `showPageNav` on preview shell; editor hides nav | [`editor-chrome-navigation-cleanup-report.md`](editor-chrome-navigation-cleanup-report.md) |
-| Builder panel layout order alignment | done | Sprint 135 | `sectionOrder="layout"` on editor; `getOrderedPageSections` | [`editor-panel-layout-order-alignment-report.md`](editor-panel-layout-order-alignment-report.md) |
-| Read-only selected preview feedback planning | done | Sprint 136 | Docs-only: `SchemaSectionShell` + passive outline boundary | [`read-only-selected-preview-feedback-planning.md`](read-only-selected-preview-feedback-planning.md) |
-| Read-only selected preview feedback scaffold | done | Sprint 137 | Passive ring/label via `selectedSectionId` on editor only | [`read-only-selected-preview-feedback-scaffold-report.md`](read-only-selected-preview-feedback-scaffold-report.md) |
-| First editable panel architecture planning | done | Sprint 138 | Docs-only: hero draft + client island boundary | [`first-editable-panel-architecture-planning.md`](first-editable-panel-architecture-planning.md) |
-| First editable hero panel scaffold | done | Sprint 139 | Local draft hero text on `/platform/editor` only | [`first-editable-hero-panel-scaffold-report.md`](first-editable-hero-panel-scaffold-report.md) |
-| Editable hero panel review and draft boundary | done | Sprint 140 | Docs-only review; boundary healthy | [`editable-hero-panel-review-draft-boundary.md`](editable-hero-panel-review-draft-boundary.md) |
-| Editable page-hero panel scaffold | done | Sprint 141 | Local draft page-hero text on `/platform/editor` | [`editable-page-hero-panel-scaffold-report.md`](editable-page-hero-panel-scaffold-report.md) |
-| Editable text panels review and persistence cutline | done | Sprint 142 | Docs-only; plan persistence next | [`editable-text-panels-review-persistence-cutline.md`](editable-text-panels-review-persistence-cutline.md) |
-| Draft persistence architecture planning | done | Sprint 143 | Page draft snapshot model; auth dependency | [`draft-persistence-architecture-planning.md`](draft-persistence-architecture-planning.md) |
-| Auth and site ownership architecture planning | done | Sprint 144 | User → site → page draft; owner-only v1 | [`auth-site-ownership-architecture-planning.md`](auth-site-ownership-architecture-planning.md) |
-| Site and page draft data model planning | done | Sprint 145 | SiteRecord + PageDraftRecord shapes | [`site-page-draft-data-model-planning.md`](site-page-draft-data-model-planning.md) |
-| Auth provider and session strategy planning | done | Sprint 146 | Auth.js direction; session → ownerUserId | [`auth-provider-session-strategy-planning.md`](auth-provider-session-strategy-planning.md) |
-| Draft save boundary planning | done | Sprint 147 | PUT draft API contract; dirty state | [`draft-save-boundary-planning.md`](draft-save-boundary-planning.md) |
-| Database and storage strategy planning | done | Sprint 148 | PostgreSQL + Prisma + Auth.js adapter direction | [`database-storage-strategy-planning.md`](database-storage-strategy-planning.md) |
-| Database schema architecture planning | done | Sprint 149 | Prisma models, relations, indexes, migration plan | [`database-schema-architecture-planning.md`](database-schema-architecture-planning.md) |
-| Prisma schema scaffold | done | Sprint 150 | `prisma/schema.prisma`; client generated; migration pending env | [`prisma-schema-scaffold-report.md`](prisma-schema-scaffold-report.md) |
-| Prisma migration environment setup | done | Sprint 151 | Initial migration + local Postgres docs | [`prisma-migration-environment-setup-report.md`](prisma-migration-environment-setup-report.md) |
-| Auth foundation scaffold | done | Sprint 152 | next-auth + Prisma adapter; no providers yet | [`auth-foundation-scaffold-report.md`](auth-foundation-scaffold-report.md) |
-| Auth foundation review and route boundary | done | Sprint 153 | Review confirms healthy scope; no provider/login/middleware | [`auth-foundation-review-route-boundary-report.md`](auth-foundation-review-route-boundary-report.md) |
-| First auth provider planning | done | Sprint 154 | Google OAuth chosen; implementation deferred to Sprint 155 | [`first-auth-provider-planning-report.md`](first-auth-provider-planning-report.md) |
-| Google auth provider scaffold | done | Sprint 155 | Google in auth.ts; env placeholders; no login UI/protection | [`google-auth-provider-scaffold-report.md`](google-auth-provider-scaffold-report.md) |
-| Google auth runtime verification | done | Sprint 156 | Session/sign-in OK; full OAuth blocked on missing Google env | [`google-auth-runtime-verification-report.md`](google-auth-runtime-verification-report.md) |
-| Google auth runtime setup repair | done | Sprint 157 | Human Google creds still missing; partial runtime re-verified | [`google-auth-runtime-setup-repair-report.md`](google-auth-runtime-setup-repair-report.md) |
-| Auth provider review and sign-in boundary | done | Sprint 158 | Google sign-in verified; User/Account/Session; no Site/PageDraft | [`auth-provider-review-sign-in-boundary-report.md`](auth-provider-review-sign-in-boundary-report.md) |
-| Auth entry UI planning | done | Sprint 159 | /sign-in planned (shipped Sprint 160); no nav links yet | [`auth-entry-ui-planning-report.md`](auth-entry-ui-planning-report.md) |
-| Minimal auth entry route scaffold | done | Sprint 160 | `/sign-in` minimal Atlas page; `pages.signIn` configured; sign-out, `callbackUrl`, `pages.error` added | [`minimal-auth-entry-route-scaffold-report.md`](minimal-auth-entry-route-scaffold-report.md) |
-| Auth entry route review and navigation boundary | done (planning) | Sprint 161 | Nav-link + post-login destination decisions; destination roadmap to persisted editor | [`auth-entry-route-review-navigation-boundary-planning.md`](auth-entry-route-review-navigation-boundary-planning.md) |
-| Persisted editor route architecture planning | done (planning) | Sprint 162 | `/app/sites/[siteId]/editor` design; auth/ownership + Prisma load; read-only-first | [`persisted-editor-route-architecture-planning.md`](persisted-editor-route-architecture-planning.md) |
-| Minimal signed-in landing scaffold | done | Sprint 163 | Protected `/app` landing; sign-out; no Site/PageDraft reads | [`minimal-signed-in-landing-scaffold-report.md`](minimal-signed-in-landing-scaffold-report.md) |
-| First site onboarding architecture planning | done (planning) | Sprint 164 | `/app/sites/new` design; template copy; transaction; no implementation | [`first-site-onboarding-architecture-planning.md`](first-site-onboarding-architecture-planning.md) |
-| Persisted editor route read-only scaffold | done | Sprint 165 | `/app/sites/[siteId]/editor` auth/ownership + DB load; no save | [`persisted-editor-route-read-only-scaffold-report.md`](persisted-editor-route-read-only-scaffold-report.md) |
-| First site onboarding scaffold | done | Sprint 166 | `/app/sites/new` + transactional Site/PageDraft create; redirect to editor | [`first-site-onboarding-scaffold-report.md`](first-site-onboarding-scaffold-report.md) |
-| App site list scaffold | done | Sprint 167 | `/app` lists owned sites; links to persisted editor; no PageDraft query | [`app-site-list-scaffold-report.md`](app-site-list-scaffold-report.md) |
-| Draft save API architecture planning | done (planning) | Sprint 168 | `PUT /api/sites/[siteId]/pages/[pageId]/draft` design | [`draft-save-api-architecture-planning.md`](draft-save-api-architecture-planning.md) |
-| Draft save API scaffold | done | Sprint 169 | PUT route + auth/ownership + PageDraft update; no save UI | [`draft-save-api-scaffold-report.md`](draft-save-api-scaffold-report.md) |
-| Editor save UI | done | Sprint 170 | Save button + dirty state + PUT fetch on persisted editor; no autosave/publish | [`editor-save-ui-dirty-state-scaffold-report.md`](editor-save-ui-dirty-state-scaffold-report.md) | Sprint 170 |
-| Editor save flow review | done (review) | Sprint 171 | Full save loop verified; healthy enough to build on | [`editor-save-flow-review-boundary-report.md`](editor-save-flow-review-boundary-report.md) | Sprint 171 |
-| Unsaved navigation warning planning | done (planning) | Sprint 172 | Tree-link intercept + Save/Discard/Stay dialog design | [`unsaved-navigation-warning-planning.md`](unsaved-navigation-warning-planning.md) | Sprint 172 |
-| Unsaved navigation warning scaffold | shipped | Sprint 173 | Tree intercept + Save/Discard/Stay dialog on persisted editor | [`unsaved-navigation-warning-scaffold-report.md`](unsaved-navigation-warning-scaffold-report.md) | Sprint 173 |
-| Editor save and navigation safety review | done (review) | Sprint 174 | Combined save + warning loop verified healthy | [`editor-save-navigation-safety-review.md`](editor-save-navigation-safety-review.md) | Sprint 174 |
-| Publish architecture planning | done (planning) | Sprint 175 | Site-level PublishedSnapshot blueprint; save ≠ publish | [`publish-architecture-planning.md`](publish-architecture-planning.md) | Sprint 175 |
-| PublishedSnapshot data model scaffold | done | Sprint 176 | Prisma model + migration + typed helpers; no publish API | [`published-snapshot-data-model-scaffold-report.md`](published-snapshot-data-model-scaffold-report.md) | Sprint 176 |
-| Publish validation architecture planning | done (planning) | Sprint 177 | Server-side publish readiness rules; blockers vs warnings | [`publish-validation-architecture-planning.md`](publish-validation-architecture-planning.md) | Sprint 177 |
-| Publish validation scaffold | done | Sprint 178 | Pure `validatePublishReadiness()` module; no API/writes | [`publish-validation-scaffold-report.md`](publish-validation-scaffold-report.md) | Sprint 178 |
-| Publish API architecture planning | done (planning) | Sprint 179 | POST publish route + transaction + response contract | [`publish-api-architecture-planning.md`](publish-api-architecture-planning.md) | Sprint 179 |
-| Publish API scaffold | done | Sprint 180 | `POST /api/sites/[siteId]/publish` — validation + transaction | [`publish-api-scaffold-report.md`](publish-api-scaffold-report.md) | Sprint 180 |
-| Publish API review | done | Sprint 181 | Auth/422/publish/re-publish E2E; healthy enough to build on | [`publish-api-review-report.md`](publish-api-review-report.md) | Sprint 181 |
-| Publish validation test harness | done | Sprint 182 | Vitest + 11 `validatePublishReadiness()` tests | [`publish-validation-test-harness-report.md`](publish-validation-test-harness-report.md) | Sprint 182 |
-| Owner published preview planning | done (planning) | Sprint 183 | `/app/sites/[siteId]/published-preview` blueprint | [`owner-published-preview-planning.md`](owner-published-preview-planning.md) | Sprint 183 |
-| Owner published preview scaffold | done | Sprint 184 | `/app/sites/[siteId]/published-preview` | [`owner-published-preview-scaffold-report.md`](owner-published-preview-scaffold-report.md) | Sprint 184 |
-| Owner published preview review | done | Sprint 185 | Runtime QA + source review; healthy enough | [`owner-published-preview-review-report.md`](owner-published-preview-review-report.md) | Sprint 185 |
-| Publish UI planning | done (planning) | Sprint 186 | Editor publish control blueprint | [`publish-ui-planning.md`](publish-ui-planning.md) | Sprint 186 |
-| Publish UI scaffold | done | Sprint 187 | Persisted editor Publish snapshot control | [`publish-ui-scaffold-report.md`](publish-ui-scaffold-report.md) | Sprint 187 |
-| Publish UI review | done | Sprint 188 | Runtime + source review; healthy enough | [`publish-ui-review-report.md`](publish-ui-review-report.md) | Sprint 188 |
-| Public route model planning | done | Sprint 189 | `/sites/[siteSlug]` blueprint | [`public-route-model-planning.md`](public-route-model-planning.md) | Sprint 189 |
-| Site slug data model scaffold | done | Sprint 190 | `Site.slug` migration + backfill + create flow | [`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md) | Sprint 190 |
+| Layout zone schema scaffold | done | layout-zone-schema-scaffold-report.md | `layout-schema.ts`, implicit main zone, renderer traversal | Sprint 122 |
+| Layout-aware schema rendering refinement | done | layout-aware-schema-rendering-refinement-report.md | `schema-layout-shell`, `layout-integrity`, demo summary | Sprint 123 |
+| Layout placement rules and constraints scaffold | done | layout-placement-rules-constraints-scaffold-report.md | `layout-placement-rules.ts`, placement audit | Sprint 124 |
+| Layout constraint defaults and responsive rules scaffold | done | layout-constraint-defaults-responsive-rules-scaffold-report.md | `layout-responsive-rules.ts`, responsive audit | Sprint 125 |
+| Platform layout foundation review | done | platform-layout-foundation-review-report.md | Layout 122–125 ready for editor-shell planning | Sprint 126 |
+| Editor shell architecture planning | done | editor-shell-architecture-planning-report.md | `/platform/editor` vs schema-demo; regions + deferrals | Sprint 127 |
+| Read-only editor shell route scaffold | done | read-only-editor-shell-route-scaffold-report.md | `/platform/editor` read-only shell | Sprint 128 |
+| Editor shell page selection and layout tree planning | done | Sprint 129 | Docs-only: selection + tree boundaries | editor-shell-page-selection-layout-tree-planning.md |
+| Read-only editor layout tree scaffold | done | Sprint 130 | Left rail: pages + zones/containers/sections | read-only-editor-layout-tree-scaffold-report.md |
+| Editor shell section selection planning | done | Sprint 131 | Docs-only: `?section=` + tree + panel highlight plan | editor-shell-section-selection-planning.md |
+| Read-only editor section selection scaffold | done | Sprint 132 | `?section=`, tree links, panel highlight | read-only-editor-section-selection-scaffold-report.md |
+| Editor shell selection and panel alignment review | done | Sprint 133 | Docs-only cutline after selection scaffold | editor-shell-selection-panel-alignment-review.md |
+| Editor chrome navigation cleanup | done | Sprint 134 | `showPageNav` on preview shell; editor hides nav | editor-chrome-navigation-cleanup-report.md |
+| Builder panel layout order alignment | done | Sprint 135 | `sectionOrder="layout"` on editor; `getOrderedPageSections` | editor-panel-layout-order-alignment-report.md |
+| Read-only selected preview feedback planning | done | Sprint 136 | Docs-only: `SchemaSectionShell` + passive outline boundary | read-only-selected-preview-feedback-planning.md |
+| Read-only selected preview feedback scaffold | done | Sprint 137 | Passive ring/label via `selectedSectionId` on editor only | read-only-selected-preview-feedback-scaffold-report.md |
+| First editable panel architecture planning | done | Sprint 138 | Docs-only: hero draft + client island boundary | first-editable-panel-architecture-planning.md |
+| First editable hero panel scaffold | done | Sprint 139 | Local draft hero text on `/platform/editor` only | first-editable-hero-panel-scaffold-report.md |
+| Editable hero panel review and draft boundary | done | Sprint 140 | Docs-only review; boundary healthy | editable-hero-panel-review-draft-boundary.md |
+| Editable page-hero panel scaffold | done | Sprint 141 | Local draft page-hero text on `/platform/editor` | editable-page-hero-panel-scaffold-report.md |
+| Editable text panels review and persistence cutline | done | Sprint 142 | Docs-only; plan persistence next | editable-text-panels-review-persistence-cutline.md |
+| Draft persistence architecture planning | done | Sprint 143 | Page draft snapshot model; auth dependency | draft-persistence-architecture-planning.md |
+| Auth and site ownership architecture planning | done | Sprint 144 | User → site → page draft; owner-only v1 | auth-site-ownership-architecture-planning.md |
+| Site and page draft data model planning | done | Sprint 145 | SiteRecord + PageDraftRecord shapes | site-page-draft-data-model-planning.md |
+| Auth provider and session strategy planning | done | Sprint 146 | Auth.js direction; session → ownerUserId | auth-provider-session-strategy-planning.md |
+| Draft save boundary planning | done | Sprint 147 | PUT draft API contract; dirty state | draft-save-boundary-planning.md |
+| Database and storage strategy planning | done | Sprint 148 | PostgreSQL + Prisma + Auth.js adapter direction | database-storage-strategy-planning.md |
+| Database schema architecture planning | done | Sprint 149 | Prisma models, relations, indexes, migration plan | database-schema-architecture-planning.md |
+| Prisma schema scaffold | done | Sprint 150 | `prisma/schema.prisma`; client generated; migration pending env | prisma-schema-scaffold-report.md |
+| Prisma migration environment setup | done | Sprint 151 | Initial migration + local Postgres docs | prisma-migration-environment-setup-report.md |
+| Auth foundation scaffold | done | Sprint 152 | next-auth + Prisma adapter; no providers yet | auth-foundation-scaffold-report.md |
+| Auth foundation review and route boundary | done | Sprint 153 | Review confirms healthy scope; no provider/login/middleware | auth-foundation-review-route-boundary-report.md |
+| First auth provider planning | done | Sprint 154 | Google OAuth chosen; implementation deferred to Sprint 155 | first-auth-provider-planning-report.md |
+| Google auth provider scaffold | done | Sprint 155 | Google in auth.ts; env placeholders; no login UI/protection | google-auth-provider-scaffold-report.md |
+| Google auth runtime verification | done | Sprint 156 | Session/sign-in OK; full OAuth blocked on missing Google env | google-auth-runtime-verification-report.md |
+| Google auth runtime setup repair | done | Sprint 157 | Human Google creds still missing; partial runtime re-verified | google-auth-runtime-setup-repair-report.md |
+| Auth provider review and sign-in boundary | done | Sprint 158 | Google sign-in verified; User/Account/Session; no Site/PageDraft | auth-provider-review-sign-in-boundary-report.md |
+| Auth entry UI planning | done | Sprint 159 | /sign-in planned (shipped Sprint 160); no nav links yet | auth-entry-ui-planning-report.md |
+| Minimal auth entry route scaffold | done | Sprint 160 | `/sign-in` minimal Atlas page; `pages.signIn` configured; sign-out, `callbackUrl`, `pages.error` added | minimal-auth-entry-route-scaffold-report.md |
+| Auth entry route review and navigation boundary | done (planning) | Sprint 161 | Nav-link + post-login destination decisions; destination roadmap to persisted editor | auth-entry-route-review-navigation-boundary-planning.md |
+| Persisted editor route architecture planning | done (planning) | Sprint 162 | `/app/sites/[siteId]/editor` design; auth/ownership + Prisma load; read-only-first | persisted-editor-route-architecture-planning.md |
+| Minimal signed-in landing scaffold | done | Sprint 163 | Protected `/app` landing; sign-out; no Site/PageDraft reads | minimal-signed-in-landing-scaffold-report.md |
+| First site onboarding architecture planning | done (planning) | Sprint 164 | `/app/sites/new` design; template copy; transaction; no implementation | first-site-onboarding-architecture-planning.md |
+| Persisted editor route read-only scaffold | done | Sprint 165 | `/app/sites/[siteId]/editor` auth/ownership + DB load; no save | persisted-editor-route-read-only-scaffold-report.md |
+| First site onboarding scaffold | done | Sprint 166 | `/app/sites/new` + transactional Site/PageDraft create; redirect to editor | first-site-onboarding-scaffold-report.md |
+| App site list scaffold | done | Sprint 167 | `/app` lists owned sites; links to persisted editor; no PageDraft query | app-site-list-scaffold-report.md |
+| Draft save API architecture planning | done (planning) | Sprint 168 | `PUT /api/sites/[siteId]/pages/[pageId]/draft` design | draft-save-api-architecture-planning.md |
+| Draft save API scaffold | done | Sprint 169 | PUT route + auth/ownership + PageDraft update; no save UI | draft-save-api-scaffold-report.md |
+| Editor save UI | done | Sprint 170 | Save button + dirty state + PUT fetch on persisted editor; no autosave/publish | editor-save-ui-dirty-state-scaffold-report.md | Sprint 170 |
+| Editor save flow review | done (review) | Sprint 171 | Full save loop verified; healthy enough to build on | editor-save-flow-review-boundary-report.md | Sprint 171 |
+| Unsaved navigation warning planning | done (planning) | Sprint 172 | Tree-link intercept + Save/Discard/Stay dialog design | unsaved-navigation-warning-planning.md | Sprint 172 |
+| Unsaved navigation warning scaffold | shipped | Sprint 173 | Tree intercept + Save/Discard/Stay dialog on persisted editor | unsaved-navigation-warning-scaffold-report.md | Sprint 173 |
+| Editor save and navigation safety review | done (review) | Sprint 174 | Combined save + warning loop verified healthy | editor-save-navigation-safety-review.md | Sprint 174 |
+| Publish architecture planning | done (planning) | Sprint 175 | Site-level PublishedSnapshot blueprint; save ≠ publish | publish-architecture-planning.md | Sprint 175 |
+| PublishedSnapshot data model scaffold | done | Sprint 176 | Prisma model + migration + typed helpers; no publish API | published-snapshot-data-model-scaffold-report.md | Sprint 176 |
+| Publish validation architecture planning | done (planning) | Sprint 177 | Server-side publish readiness rules; blockers vs warnings | publish-validation-architecture-planning.md | Sprint 177 |
+| Publish validation scaffold | done | Sprint 178 | Pure `validatePublishReadiness()` module; no API/writes | publish-validation-scaffold-report.md | Sprint 178 |
+| Publish API architecture planning | done (planning) | Sprint 179 | POST publish route + transaction + response contract | publish-api-architecture-planning.md | Sprint 179 |
+| Publish API scaffold | done | Sprint 180 | `POST /api/sites/[siteId]/publish` — validation + transaction | publish-api-scaffold-report.md | Sprint 180 |
+| Publish API review | done | Sprint 181 | Auth/422/publish/re-publish E2E; healthy enough to build on | publish-api-review-report.md | Sprint 181 |
+| Publish validation test harness | done | Sprint 182 | Vitest + 11 `validatePublishReadiness()` tests | publish-validation-test-harness-report.md | Sprint 182 |
+| Owner published preview planning | done (planning) | Sprint 183 | `/app/sites/[siteId]/published-preview` blueprint | owner-published-preview-planning.md | Sprint 183 |
+| Owner published preview scaffold | done | Sprint 184 | `/app/sites/[siteId]/published-preview` | owner-published-preview-scaffold-report.md | Sprint 184 |
+| Owner published preview review | done | Sprint 185 | Runtime QA + source review; healthy enough | owner-published-preview-review-report.md | Sprint 185 |
+| Publish UI planning | done (planning) | Sprint 186 | Editor publish control blueprint | publish-ui-planning.md | Sprint 186 |
+| Publish UI scaffold | done | Sprint 187 | Persisted editor Publish snapshot control | publish-ui-scaffold-report.md | Sprint 187 |
+| Publish UI review | done | Sprint 188 | Runtime + source review; healthy enough | publish-ui-review-report.md | Sprint 188 |
+| Public route model planning | done | Sprint 189 | `/sites/[siteSlug]` blueprint | public-route-model-planning.md | Sprint 189 |
+| Site slug data model scaffold | done | Sprint 190 | `Site.slug` migration + backfill + create flow | site-slug-data-model-scaffold-report.md | Sprint 190 |
 | Public route scaffold planning | planned | Sprint 191 | Route files + PublicSiteShell API | Site slug scaffold | Sprint 191 |
 | Public route scaffold | planned | Sprint 192 | `/sites/[siteSlug]` implementation | Route scaffold planning | Sprint 192 |
 | Public route review | planned | Sprint 193 | Runtime QA + copy boundary | Public route scaffold | Sprint 193 |
@@ -337,4 +337,4 @@ See [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md) for p
 
 ---
 
-*Framework backlog version: Sprint 190. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI → public route planning → site slug. Last completed: Sprint 190 — site slug scaffold ([`site-slug-data-model-scaffold-report.md`](site-slug-data-model-scaffold-report.md)). Next recommended: Sprint 191 — Public Route Scaffold Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*
+*Framework backlog version: Sprint 190. Active platform track: auth → create → list → editor → save → navigation warning → safety review → publish stack → owner preview → publish UI → public route planning → site slug. Last completed: Sprint 190 — site slug scaffold (site-slug-data-model-scaffold-report.md). Next recommended: Sprint 191 — Public Route Scaffold Planning. (Historical framework-era item: Sprint 074 — Client Preview Feedback Workflow Polish.)*

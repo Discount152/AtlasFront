@@ -26,7 +26,7 @@ Make clear:
 - This is the **navigation page** for client delivery — not a substitute for [`client-launch-readiness-checklist.md`](client-launch-readiness-checklist.md) or [`client-fork-procedure.md`](client-fork-procedure.md).
 - Keep this index updated when new workflow docs ship.
 - **AtlasFront main** (`/`) remains framework/reference — client forks customize their own copy.
-- **Filled client records** → client fork or private PM only — see [`gated-work-registry.md`](gated-work-registry.md) §2.
+- **Filled client records** → client fork or private PM only — see gated-work-registry.md §2.
 
 ### Canonical doc ownership (one job per stage)
 

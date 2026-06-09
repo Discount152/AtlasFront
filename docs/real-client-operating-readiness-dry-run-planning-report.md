@@ -2,7 +2,7 @@
 
 **Sprint 087 — Phase 3 Lane G.** Docs-only plan for verifying the full real-client operating workflow **without** fake clients, forks, or filled records.
 
-Related: [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`real-client-operating-readiness-dry-run-plan.md`](real-client-operating-readiness-dry-run-plan.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), gated-work-registry.md.
 
 ---
 
@@ -55,7 +55,7 @@ No `CLIENT-*`, `MNT-###`, `CR-###`, or fictional business narratives added to At
 
 ## Prompt Hygiene
 
-[`gated-work-registry.md`](gated-work-registry.md) referenced only — no full gated list or Road Repave boilerplate.
+gated-work-registry.md referenced only — no full gated list or Road Repave boilerplate.
 
 ---
 
