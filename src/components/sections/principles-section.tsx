@@ -1,7 +1,7 @@
-import { Container } from "@/components/layout/container";
-import { Section } from "@/components/layout/section";
-import { Card } from "@/components/ui/card";
-import { cn } from "@/lib/cn";
+import { Container } from "../layout/container";
+import { Section } from "../layout/section";
+import { Card } from "../ui/card";
+import { cn } from "../../lib/cn";
 
 export type PrincipleItem = {
   title: string;

@@ -1,5 +1,5 @@
 import type { ComponentPropsWithoutRef } from "react";
-import { cn } from "@/lib/cn";
+import { cn } from "../../lib/cn";
 
 export type SectionSpacing = "md" | "lg";
 export type SectionTone = "default" | "muted" | "elevated";

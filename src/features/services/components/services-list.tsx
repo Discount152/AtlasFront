@@ -1,6 +1,6 @@
-import type { Service } from "@/features/services/types/service.types";
-import { ServiceCard } from "@/features/services/components/service-card";
-import { cn } from "@/lib/cn";
+import type { Service } from "../types/service.types";
+import { ServiceCard } from "./service-card";
+import { cn } from "../../../lib/cn";
 
 export type ServicesListProps = {
   services: readonly Service[];

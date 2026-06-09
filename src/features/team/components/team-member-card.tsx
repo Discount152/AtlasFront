@@ -1,9 +1,9 @@
 import Image from "next/image";
-import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
-import { cn } from "@/lib/cn";
-import { memberHasTeamPhoto } from "@/features/team/lib/team-readiness";
-import type { TeamMember } from "@/features/team/types/team.types";
+import { Badge } from "../../../components/ui/badge";
+import { Card } from "../../../components/ui/card";
+import { cn } from "../../../lib/cn";
+import { memberHasTeamPhoto } from "../lib/team-readiness";
+import type { TeamMember } from "../types/team.types";
 
 export type TeamMemberCardProps = {
   member: TeamMember;

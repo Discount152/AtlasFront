@@ -1,4 +1,4 @@
-import type { Testimonial } from "@/features/testimonials/types/testimonial.types";
+import type { Testimonial } from "../types/testimonial.types";
 
 /** Honest testimonial proof state — not a runtime validation framework. */
 export type TestimonialReadinessState =

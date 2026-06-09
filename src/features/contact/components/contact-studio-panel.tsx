@@ -1,7 +1,7 @@
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { cn } from "@/lib/cn";
-import type { ContactStudioInfo } from "@/features/contact/types/contact.types";
+import { Button } from "../../../components/ui/button";
+import { Card } from "../../../components/ui/card";
+import { cn } from "../../../lib/cn";
+import type { ContactStudioInfo } from "../types/contact.types";
 
 export type ContactStudioPanelProps = {
   title: string;

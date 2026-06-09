@@ -1,10 +1,10 @@
-import type { TeamMember } from "@/features/team/types/team.types";
-import { TeamMemberCard } from "@/features/team/components/team-member-card";
+import type { TeamMember } from "../types/team.types";
+import { TeamMemberCard } from "./team-member-card";
 import {
   getTeamReadinessNote,
   summarizeTeamReadiness,
-} from "@/features/team/lib/team-readiness";
-import { cn } from "@/lib/cn";
+} from "../lib/team-readiness";
+import { cn } from "../../../lib/cn";
 
 export type TeamGridProps = {
   members: readonly TeamMember[];

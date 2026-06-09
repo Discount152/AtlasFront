@@ -1,4 +1,4 @@
-import type { TeamMember } from "@/features/team/types/team.types";
+import type { TeamMember } from "../types/team.types";
 
 /** Honest team photo state for UI notes — not a runtime validation framework. */
 export type TeamReadinessState =

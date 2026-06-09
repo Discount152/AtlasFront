@@ -1,7 +1,11 @@
 {
-  "name": "atlasfront",
+  "name": "@atlasfront/core",
   "version": "0.1.0",
   "private": true,
+  "exports": {
+    "./styles/globals.css": "./src/styles/globals.css",
+    "./*": "./src/*"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

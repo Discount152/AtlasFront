@@ -1,4 +1,4 @@
-import type { GalleryItem } from "@/features/gallery/types/gallery.types";
+import type { GalleryItem } from "../types/gallery.types";
 
 /** Honest gallery asset state for UI notes — not a runtime validation framework. */
 export type GalleryReadinessState =

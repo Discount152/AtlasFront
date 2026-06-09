@@ -1,5 +1,5 @@
-import type { Faq } from "@/features/faq/types/faq.types";
-import { cn } from "@/lib/cn";
+import type { Faq } from "../types/faq.types";
+import { cn } from "../../../lib/cn";
 
 export type FaqAccordionItemProps = {
   faq: Faq;

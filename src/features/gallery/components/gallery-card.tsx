@@ -1,9 +1,9 @@
 import Image from "next/image";
-import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
-import { cn } from "@/lib/cn";
-import { itemHasGalleryImage } from "@/features/gallery/lib/gallery-readiness";
-import type { GalleryItem } from "@/features/gallery/types/gallery.types";
+import { Badge } from "../../../components/ui/badge";
+import { Card } from "../../../components/ui/card";
+import { cn } from "../../../lib/cn";
+import { itemHasGalleryImage } from "../lib/gallery-readiness";
+import type { GalleryItem } from "../types/gallery.types";
 
 export type GalleryCardProps = {
   item: GalleryItem;

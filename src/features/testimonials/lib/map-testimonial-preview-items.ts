@@ -1,4 +1,4 @@
-import type { Testimonial } from "@/features/testimonials/types/testimonial.types";
+import type { Testimonial } from "../types/testimonial.types";
 
 /** Minimal quote + attribution shape used by homepage recipe previews. */
 export type TestimonialPreviewItem = {

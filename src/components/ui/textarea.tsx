@@ -1,6 +1,6 @@
 import type { ComponentProps } from "react";
-import { cn } from "@/lib/cn";
-import { inputClassName } from "@/components/ui/input";
+import { cn } from "../../lib/cn";
+import { inputClassName } from "./input";
 
 export type TextareaProps = ComponentProps<"textarea">;
 
