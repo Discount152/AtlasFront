@@ -2,7 +2,7 @@
 
 **Sprint 090 — docs-only.** Reviewed kickoff/intake stack after engagement preflight (Sprint 089). **No** fake client, fork, or filled intake records in AtlasFront main.
 
-Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), gated-work-registry.md.
 
 ---
 
@@ -88,7 +88,7 @@ Kickoff + intake companion + style direction + delivery index carry the workflow
 
 ## Prompt hygiene
 
-Referenced [`gated-work-registry.md`](gated-work-registry.md) only; no full registry or Road Repave boilerplate in sprint edits.
+Referenced gated-work-registry.md only; no full registry or Road Repave boilerplate in sprint edits.
 
 ---
 

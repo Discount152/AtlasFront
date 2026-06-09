@@ -2,7 +2,7 @@
 
 **Sprint 101 — planning only.** Durable roadmap for hardening existing AtlasFront feature modules and homepage recipes after the docs/workflow OS closed (097) and Sprint 100 chose product/code work. **No implementation in this sprint.**
 
-Related: [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`feature-module-contract.md`](feature-module-contract.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`gated-work-registry.md`](gated-work-registry.md), [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
+Related: [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md), [`feature-module-maturity-audit.md`](feature-module-maturity-audit.md), [`feature-module-contract.md`](feature-module-contract.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`homepage-recipe-adoption-guide.md`](homepage-recipe-adoption-guide.md), [`public-usage-matrix.md`](public-usage-matrix.md), gated-work-registry.md, [`gallery-asset-workflow.md`](gallery-asset-workflow.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md).
 
 **Inspection baseline (Sprint 101):** commit `4c9b16b`; `pnpm lint`, `typecheck`, `build` pass; **27 app routes**; six feature modules; six client homepage recipes + `frameworkReference` at `/`.
 
@@ -20,7 +20,7 @@ Related: [`product-code-roadmap-decision.md`](product-code-roadmap-decision.md),
 | **Recommended Sprint 106** | `AtlasFront Sprint 106 — Testimonials And FAQ UI Hardening` (**done** — [`testimonials-faq-module-hardening-implementation-report.md`](testimonials-faq-module-hardening-implementation-report.md)) |
 | **Recommended Sprint 107** | `AtlasFront Sprint 107 — Module And Recipe Hardening Review` (**done** — [`module-recipe-hardening-review-report.md`](module-recipe-hardening-review-report.md)) |
 | **Workflow-doc polish** | **Stopped** |
-| **Gated items** | Unchanged — [`gated-work-registry.md`](gated-work-registry.md) |
+| **Gated items** | Unchanged — gated-work-registry.md |
 
 ---
 
@@ -211,7 +211,7 @@ A module or recipe is **client-ready baseline** when it is:
 
 - **Real client intake** when authorized (workflow OS)
 - **Contact provider implementation** when Outcome 3 required (gated, **client fork**)
-- **Gated:** Stage D, CMS, admin, ecommerce, Road Repave — [`gated-work-registry.md`](gated-work-registry.md)
+- **Gated:** Stage D, CMS, admin, ecommerce, Road Repave — gated-work-registry.md
 
 ---
 

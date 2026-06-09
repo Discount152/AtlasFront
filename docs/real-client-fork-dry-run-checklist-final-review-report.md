@@ -2,7 +2,7 @@
 
 **Sprint 094 — docs-only.** Reviewed fork dry-run checklist after fork start gate (093). **No** client fork created; **no** fake dry-run records in main; **no** real dry-run executed.
 
-Related: [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), gated-work-registry.md.
 
 ---
 
@@ -76,7 +76,7 @@ Related: [`client-fork-dry-run-checklist.md`](client-fork-dry-run-checklist.md),
 
 ## Prompt hygiene
 
-- Referenced [`gated-work-registry.md`](gated-work-registry.md) — no full global gated list pasted.
+- Referenced gated-work-registry.md — no full global gated list pasted.
 - No Road Repave boilerplate.
 - Sprint-specific guardrails only in sprint prompt; report stays evidence-focused.
 

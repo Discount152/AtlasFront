@@ -2,7 +2,7 @@
 
 **Sprint 096 — docs-only.** Whole-system polish across the real-client + post-launch workflow chain. Replaces narrow “implementation sprint report final review” plan. **No** fake records; **no** client fork; **no** implementation.
 
-Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`start-here.md`](start-here.md), [`documentation-map.md`](documentation-map.md), gated-work-registry.md.
 
 ---
 
@@ -122,7 +122,7 @@ readiness → preflight → intake → style → proposal → approval → fork 
 
 ## Prompt hygiene
 
-- [`gated-work-registry.md`](gated-work-registry.md) referenced — not pasted in full.
+- gated-work-registry.md referenced — not pasted in full.
 - No Road Repave boilerplate in sprint artifacts.
 
 ---

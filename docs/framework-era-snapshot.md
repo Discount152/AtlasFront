@@ -13,7 +13,7 @@ This tag marks the last state of AtlasFront as a **developer-controlled, manual 
 
 ## What changed after the tag
 
-Strategic direction: AtlasFront becomes a **self-service website/business-building platform** (Phase 1 → Phase 2 B2B operators → Phase 3 franchise). See [`atlasfront-strategic-platform-direction.md`](atlasfront-strategic-platform-direction.md) and [`visual-builder-architecture-planning.md`](visual-builder-architecture-planning.md).
+Strategic direction: AtlasFront becomes a **self-service website/business-building platform** (Phase 1 → Phase 2 B2B operators → Phase 3 franchise). See atlasfront-strategic-platform-direction.md and visual-builder-architecture-planning.md.
 
 ## Restoring or comparing
 
@@ -23,7 +23,7 @@ git checkout framework-era-final
 git diff framework-era-final..main
 ```
 
-Do not treat tagged docs as the **product ceiling** after Sprint 110 — reclassify per [`gated-work-registry.md`](gated-work-registry.md) § Platform pivot.
+Do not treat tagged docs as the **product ceiling** after Sprint 110 — reclassify per gated-work-registry.md § Platform pivot.
 
 ---
 

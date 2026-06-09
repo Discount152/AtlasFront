@@ -2,7 +2,7 @@
 
 Turn completed **business intake** + **style direction** into a **client-facing scope summary** the client can read and approve **before** fork work and implementation.
 
-Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), [`gated-work-registry.md`](gated-work-registry.md), [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md).
+Related: [`real-client-engagement-preflight-packet.md`](real-client-engagement-preflight-packet.md), [`real-client-engagement-intake-packet-final-review-report.md`](real-client-engagement-intake-packet-final-review-report.md), [`client-approval-signoff-workflow.md`](client-approval-signoff-workflow.md), [`real-client-kickoff-packet.md`](real-client-kickoff-packet.md), [`client-intake-packet.md`](client-intake-packet.md), [`client-style-direction-intake.md`](client-style-direction-intake.md), [`client-implementation-handoff-template.md`](client-implementation-handoff-template.md), [`contact-delivery-launch-decision-gate.md`](contact-delivery-launch-decision-gate.md), gated-work-registry.md, [`real-client-proposal-scope-packet-final-review-report.md`](real-client-proposal-scope-packet-final-review-report.md).
 
 Sprint 070 — template; Sprint 091 — proposal/scope stack final review. **Template only** in AtlasFront main — not a contract, not pricing, not a fake proposal.
 
@@ -125,7 +125,7 @@ Use §3–§6 for detail. Minimum **included** list:
 
 ## 1g. Gated-work routing
 
-If intake flagged gated work, route per [`gated-work-registry.md`](gated-work-registry.md):
+If intake flagged gated work, route per gated-work-registry.md:
 
 | Signal | Typical v1 proposal treatment |
 | ------ | ----------------------------- |

@@ -2,7 +2,7 @@
 
 Validates a **real client fork after copy** — after scope approval and [fork start gate](client-fork-procedure.md#client-fork-start-gate-after-scope-approval), before [implementation handoff](client-implementation-handoff-template.md).
 
-Related: [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md), [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`gated-work-registry.md`](gated-work-registry.md), [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
+Related: [`real-client-fork-dry-run-checklist-final-review-report.md`](real-client-fork-dry-run-checklist-final-review-report.md), [`real-client-fork-start-gate-final-review-report.md`](real-client-fork-start-gate-final-review-report.md), [`client-fork-procedure.md`](client-fork-procedure.md), gated-work-registry.md, [`local-preview-checklist.md`](local-preview-checklist.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md).
 
 Sprint 067 — checklist; Sprint 094 — final review. **Template only** — Sprint 094 does **not** run a real fork dry-run or create fake records.
 
@@ -222,7 +222,7 @@ Valid POST → **501** `CONTACT_DELIVERY_NOT_CONFIGURED` is correct for Outcomes
 
 ## 8b. Gated-work check
 
-Per [`gated-work-registry.md`](gated-work-registry.md) — same decisions as approval:
+Per gated-work-registry.md — same decisions as approval:
 
 | Signal | Still excluded / deferred / separate scope? | OK |
 | ------ | --------------------------------------------- | -- |

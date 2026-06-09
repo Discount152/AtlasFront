@@ -2,7 +2,7 @@
 
 **Sprint 098 — planning/decision only.** Post–docs/workflow OS closure (097). **No** fake client; **no** fork; **no** implementation.
 
-Related: [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`docs-workflow-operating-system-closure-review.md`](docs-workflow-operating-system-closure-review.md), [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md), [`first-real-client-readiness-gate.md`](first-real-client-readiness-gate.md), gated-work-registry.md.
 
 ---
 
@@ -14,7 +14,7 @@ Related: [`docs-workflow-operating-system-closure-review.md`](docs-workflow-oper
 | **Recommended Sprint 099** | `AtlasFront Sprint 099 — Authorized Real-Client Start Readiness Packet` (**done**) |
 | **Recommended Sprint 100** | **Superseded** — Sprint 100 became audit hygiene + product/code roadmap decision ([`product-code-roadmap-decision.md`](product-code-roadmap-decision.md)); real-client go/no-go **deferred** until a real client is authorized |
 | **Workflow-doc polish status** | **Stopped** — OS closed 097; no new polish lane |
-| **Gated items status** | Unchanged — see [`gated-work-registry.md`](gated-work-registry.md) |
+| **Gated items status** | Unchanged — see gated-work-registry.md |
 | **Practical stop confirmation** | Stop workflow-doc polish unless real blocker |
 
 ---
@@ -125,7 +125,7 @@ Sprint 099 should produce an **Authorized Real-Client Start Readiness Packet** t
 
 ## Gated items (remain gated)
 
-Reference [`gated-work-registry.md`](gated-work-registry.md) — do not auto-start:
+Reference gated-work-registry.md — do not auto-start:
 
 - Road Repave execution
 - Package extraction, generator/CLI

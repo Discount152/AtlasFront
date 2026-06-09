@@ -2,7 +2,7 @@
 
 **Sprint 081 — Lane A (Phase 3).** Docs-only refinement of post-launch maintenance/update request intake, classification, routing, and sprint handoff.
 
-Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`gated-work-registry.md`](gated-work-registry.md).
+Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), gated-work-registry.md.
 
 ---
 
@@ -60,7 +60,7 @@ Related: [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client
 
 ## Prompt Hygiene
 
-- Used [`gated-work-registry.md`](gated-work-registry.md) by reference — did not paste full global gated list.
+- Used gated-work-registry.md by reference — did not paste full global gated list.
 - No full Road Repave boilerplate in this report.
 
 ---

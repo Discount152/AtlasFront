@@ -2,9 +2,9 @@
 
 **Phase 3 Lane E — planning only.** How launched client forks stay maintainable and how AtlasFront main improvements may flow into forks **without** overwriting client-specific work.
 
-Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), [`gated-work-registry.md`](gated-work-registry.md), [`framework-backlog.md`](framework-backlog.md).
+Related: [`phase-3-maintenance-systems-planning.md`](phase-3-maintenance-systems-planning.md), [`post-launch-client-handoff-maintenance-intake.md`](post-launch-client-handoff-maintenance-intake.md), [`client-fork-procedure.md`](client-fork-procedure.md), [`client-implementation-sprint-report-template.md`](client-implementation-sprint-report-template.md), gated-work-registry.md, [`framework-backlog.md`](framework-backlog.md).
 
-Sprint 085 — **no real upstream merge/rebase/cherry-pick**, no fake fork records, no automation. Guardrails: [`gated-work-registry.md`](gated-work-registry.md) — cite relevant categories only.
+Sprint 085 — **no real upstream merge/rebase/cherry-pick**, no fake fork records, no automation. Guardrails: gated-work-registry.md — cite relevant categories only.
 
 ---
 
@@ -72,7 +72,7 @@ Do **not** use force-push or casual overwrite of client branches. Document the c
 | Security/dependency/config | Medium–high | Test full build; note breaking changes |
 | Framework/Core candidate | Backlog only in main | **Do not** silently port “nice idea” from one client |
 
-Gated platform work (CMS, ecommerce, booking, provider, automation, extraction) — see [`gated-work-registry.md`](gated-work-registry.md) §4; usually **not** a routine upstream port.
+Gated platform work (CMS, ecommerce, booking, provider, automation, extraction) — see gated-work-registry.md §4; usually **not** a routine upstream port.
 
 ---
 
@@ -281,7 +281,7 @@ No pricing, legal, or SLA terms in these docs.
 - Update would overwrite protected customization (§6)
 - Contact **outcome** would change without approval
 - Visual identity would change without approval
-- Update introduces **gated work** ([`gated-work-registry.md`](gated-work-registry.md) §4)
+- Update introduces **gated work** (gated-work-registry.md §4)
 - Requires **architecture** decision (package extraction, repave, generator) — gated §5
 - Should remain **§33** future-phase
 - **Unresolved conflicts** without decision
@@ -293,7 +293,7 @@ No pricing, legal, or SLA terms in these docs.
 
 ## 16. Prompt Hygiene
 
-Sprint prompts should reference [`gated-work-registry.md`](gated-work-registry.md) with **sprint-specific** items only — not the full registry or Road Repave boilerplate.
+Sprint prompts should reference gated-work-registry.md with **sprint-specific** items only — not the full registry or Road Repave boilerplate.
 
 Upstream merge **automation** remains gated per registry §7 until explicitly authorized.
 
