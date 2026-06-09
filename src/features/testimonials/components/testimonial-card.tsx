@@ -1,8 +1,8 @@
-import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
-import { cn } from "@/lib/cn";
-import { testimonialIsVerified } from "@/features/testimonials/lib/testimonial-readiness";
-import type { Testimonial } from "@/features/testimonials/types/testimonial.types";
+import { Badge } from "../../../components/ui/badge";
+import { Card } from "../../../components/ui/card";
+import { cn } from "../../../lib/cn";
+import { testimonialIsVerified } from "../lib/testimonial-readiness";
+import type { Testimonial } from "../types/testimonial.types";
 
 export type TestimonialCardFooterMode = "full" | "attribution";
 
