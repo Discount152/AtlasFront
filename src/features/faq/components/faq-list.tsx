@@ -1,6 +1,6 @@
-import { FaqAccordionItem } from "@/features/faq/components/faq-accordion-item";
-import type { Faq } from "@/features/faq/types/faq.types";
-import { cn } from "@/lib/cn";
+import { FaqAccordionItem } from "./faq-accordion-item";
+import type { Faq } from "../types/faq.types";
+import { cn } from "../../../lib/cn";
 
 export type FaqListProps = {
   faqs: readonly Faq[];

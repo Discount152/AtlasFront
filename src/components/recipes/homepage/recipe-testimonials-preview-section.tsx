@@ -1,10 +1,10 @@
-import { Container } from "@/components/layout/container";
-import { Section } from "@/components/layout/section";
-import { TestimonialsGrid } from "@/features/testimonials/components/testimonials-grid";
+import { Container } from "../../layout/container";
+import { Section } from "../../layout/section";
+import { TestimonialsGrid } from "../../../features/testimonials/components/testimonials-grid";
 import {
   mapTestimonialPreviewItems,
   type TestimonialPreviewItem,
-} from "@/features/testimonials/lib/map-testimonial-preview-items";
+} from "../../../features/testimonials/lib/map-testimonial-preview-items";
 
 export type RecipeTestimonialsPreviewSectionProps = {
   title: string;

@@ -1,10 +1,10 @@
-import type { GalleryItem } from "@/features/gallery/types/gallery.types";
-import { GalleryCard } from "@/features/gallery/components/gallery-card";
+import type { GalleryItem } from "../types/gallery.types";
+import { GalleryCard } from "./gallery-card";
 import {
   getGalleryReadinessNote,
   summarizeGalleryReadiness,
-} from "@/features/gallery/lib/gallery-readiness";
-import { cn } from "@/lib/cn";
+} from "../lib/gallery-readiness";
+import { cn } from "../../../lib/cn";
 
 export type GalleryGridProps = {
   items: readonly GalleryItem[];

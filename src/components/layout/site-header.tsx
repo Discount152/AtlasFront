@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { Container } from "@/components/layout/container";
-import { cn } from "@/lib/cn";
-import type { NavItem } from "@/types/global.types";
+import { Container } from "./container";
+import { cn } from "../../lib/cn";
+import type { NavItem } from "../../types/global.types";
 
 export type SiteHeaderProps = {
   siteName: string;

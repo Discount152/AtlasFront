@@ -1,16 +1,16 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Button } from "@/components/ui/button";
-import { FormMessage } from "@/components/ui/form-message";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
-import { cn } from "@/lib/cn";
+import { Button } from "../../../components/ui/button";
+import { FormMessage } from "../../../components/ui/form-message";
+import { Input } from "../../../components/ui/input";
+import { Label } from "../../../components/ui/label";
+import { Textarea } from "../../../components/ui/textarea";
+import { cn } from "../../../lib/cn";
 import {
   CONTACT_API_CODE,
   type ContactApiCode,
-} from "@/features/contact/lib/contact-api";
+} from "../lib/contact-api";
 
 type ContactFormLabels = {
   name: string;
