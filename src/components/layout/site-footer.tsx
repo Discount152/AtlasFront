@@ -7,6 +7,8 @@ export type SiteFooterProps = {
   siteName: string;
   legalName: string;
   email: string;
+  /** Static year from site config — avoids hydration mismatch from `new Date()` in render. */
+  copyrightYear: number;
   footerExploreLinks: readonly NavItem[];
   footerLegalLinks: readonly NavItem[];
   className?: string;
@@ -16,6 +18,7 @@ export function SiteFooter({
   siteName,
   legalName,
   email,
+  copyrightYear,
   footerExploreLinks,
   footerLegalLinks,
   className,
@@ -30,7 +33,7 @@ export function SiteFooter({
       <Container className="flex flex-col gap-6 py-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} {siteName}. {legalName}.
+            © {copyrightYear} {siteName}. {legalName}.
           </p>
           <p className="text-sm text-muted-foreground">
             <a

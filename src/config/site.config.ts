@@ -10,6 +10,8 @@ export const siteConfig = {
   description:
     "A modular frontend framework for premium client websites and future enterprise-scale frontend systems.",
   url: publicSiteUrl,
+  /** Footer copyright year — set explicitly; do not derive from `new Date()` in shared layout. */
+  copyrightYear: 2026,
   business: {
     legalName: "Your Studio Name",
     email: "hello@example.com",
