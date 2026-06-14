@@ -62,6 +62,15 @@ See [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md) and [`docs/
 - [`docs/development-standards.md`](docs/development-standards.md) — coding standards
 - [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md) — per-client fork workflow
 
+### Releases and versioning
+
+Current framework release: **`0.7.1-alpha.0`** (Daymark compatibility footer hydration fix).
+
+- [`CHANGELOG.md`](CHANGELOG.md) — notable changes per release
+- [`docs/versioning-policy.md`](docs/versioning-policy.md) — how AtlasFront releases are numbered and tagged
+- [`docs/releases/atlasfront-release-ledger.md`](docs/releases/atlasfront-release-ledger.md) — release buckets + verification
+- [`docs/releases/atlasfront-commit-inventory.md`](docs/releases/atlasfront-commit-inventory.md) — every commit classified
+
 ## Relationship to Daymark
 
 AtlasFront previously also contained a self-service platform/builder. That product was split out into its own repository, **Daymark**, which depends on AtlasFront as its framework layer (dependency direction: **Daymark → AtlasFront**, never the reverse). Builder, editor, publishing, auth, and database concerns now live in Daymark.

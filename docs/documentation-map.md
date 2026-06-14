@@ -20,6 +20,10 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | --- | ---- |
 | [`start-here.md`](start-here.md) | **Primary entry** — task routing |
 | [`../README.md`](../README.md) | Repo status, install, commands |
+| [`../CHANGELOG.md`](../CHANGELOG.md) | **Release changelog** — notable AtlasFront changes per version |
+| [`versioning-policy.md`](versioning-policy.md) | **Versioning policy** — scheme, buckets vs tags, future release workflow |
+| [`releases/atlasfront-release-ledger.md`](releases/atlasfront-release-ledger.md) | **Release ledger** — retroactive release buckets + verification |
+| [`releases/atlasfront-commit-inventory.md`](releases/atlasfront-commit-inventory.md) | **Commit inventory** — every non-merge commit classified |
 | [`project-direction.md`](project-direction.md) | Strategic direction |
 | [`framework-roadmap.md`](framework-roadmap.md) | Phases and tracks |
 | [`phase-2-product-priorities.md`](phase-2-product-priorities.md) | Lane priorities |

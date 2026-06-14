@@ -1,0 +1,73 @@
+# Changelog
+
+All notable AtlasFront changes are tracked here. AtlasFront versions describe **framework / API capability**, not Daymark product capability. This changelog was added retroactively without rewriting git history; see [`docs/versioning-policy.md`](docs/versioning-policy.md), the [release ledger](docs/releases/atlasfront-release-ledger.md), and the [commit inventory](docs/releases/atlasfront-commit-inventory.md).
+
+Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions follow [`docs/versioning-policy.md`](docs/versioning-policy.md).
+
+## [Unreleased]
+
+### Added
+- Retroactive version-patch system: changelog, versioning policy, commit inventory, and release ledger.
+
+## [0.7.1-alpha.0] - 2026-06-10
+
+### Fixed
+- `SiteFooter` can receive a stable `copyrightYear` from config to prevent a hydration mismatch.
+
+### Compatibility
+- Supports Daymark consumption through `@atlasfront/core`.
+
+## [0.7.0-alpha.0] - 2026-06-09
+
+### Added
+- Packageable `@atlasfront/core` exports for raw-source local consumption.
+
+### Changed
+- Curated AtlasFront into a framework-only dependency for Daymark (platform/builder work moved to Daymark).
+
+## [0.6.0-alpha.0] - 2026-06-08
+
+### Added
+- Persisted-platform and site-slug foundation: auth, data model, editor, publish, and public-route planning/scaffolds (built here before the Daymark split, then moved to Daymark).
+
+### Known Limitations
+- These platform scaffolds were read-only/planning-stage in AtlasFront and now live in Daymark.
+
+## [0.5.0-alpha.0] - 2026-06-04
+
+### Added
+- Platform schema/render/layout foundation: schema registry, builder metadata, layout zones, and layout-readiness review.
+
+### Known Limitations
+- Read-only scaffolds; no persistence.
+
+## [0.4.0-alpha.0] - 2026-06-04
+
+### Added
+- Framework-era final reusable module baseline: module hardening and feature-component parity (FAQ, testimonials reused by recipes).
+
+### Notes
+- Shares its commit (`e433858`) with the `framework-era-final` anchor tag.
+
+## [0.3.1-alpha.0] - 2026-06-02
+
+### Added
+- Recipe preview index.
+
+### Changed
+- Recorded recipe adoption dry run.
+
+## [0.3.0-alpha.0] - 2026-05-30
+
+### Added
+- Homepage recipe family: service business, studio portfolio, local business, product brand, landing page, and personal brand recipes.
+
+## [0.2.0-alpha.0] - 2026-05-28
+
+### Added
+- Repeatability and governance foundation: core boundary, core API and module contracts, feature module maturity audit, and module governance.
+
+## [0.1.0-alpha.0] - 2026-05-28
+
+### Added
+- Foundation framework: marketing routes, UI and form primitives, typography/design-system guidance, metadata helpers, and a provider-neutral contact stub.

@@ -49,6 +49,13 @@ AtlasFront is a **modular Next.js website framework** for premium client website
 - [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — canonical ordered path
 - [`business-workflow.md`](business-workflow.md) — delivery pipeline phases
 
+### Cutting a release / versioning
+- Current release: **`0.7.1-alpha.0`**
+- [`versioning-policy.md`](versioning-policy.md) — scheme, buckets vs tags, future workflow
+- [`../CHANGELOG.md`](../CHANGELOG.md) — update under `Unreleased` as you work
+- [`releases/atlasfront-release-ledger.md`](releases/atlasfront-release-ledger.md) · [`releases/atlasfront-commit-inventory.md`](releases/atlasfront-commit-inventory.md)
+- `framework-era-final` (annotated, `e433858`) is the historical anchor — do not remove
+
 ### Full index
 - [`documentation-map.md`](documentation-map.md) — complete framework doc catalog
 
