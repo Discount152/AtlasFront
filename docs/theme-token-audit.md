@@ -20,7 +20,9 @@ Records **what exists today** so manual visual adoption and future preset files 
 | ------ | ---- | ---- |
 | **Global CSS variables** | `src/styles/globals.css` | Authoritative semantic color tokens; Tailwind `@theme inline` mapping |
 | **Theme config** | `src/config/theme.config.ts` | Documentation/preview hints; `defaultMode: "system"` note |
-| **Visual preset metadata** | `src/config/visual-presets.config.ts` | Concept preset names/labels; **status: "concept"** |
+| **Visual preset metadata** | `src/config/visual-presets.config.ts` | Preset names/labels; **`daymarkProductMarketing` status: `active`**; others `concept` |
+| **Visual preset helpers** | `src/lib/visual-presets.ts` | Layout opt-in helpers; exported via `@atlasfront/core/lib/visual-presets` |
+| **Product-marketing motion CSS** | `src/styles/product-marketing-visual-system.css` | Decorative animations; respects `prefers-reduced-motion` |
 | **Root layout / fonts** | `src/app/layout.tsx` | Imports `globals.css`; sets Geist `--font-geist-sans`, `--font-geist-mono` |
 | **Site config** | `src/config/site.config.ts` | Identity/URL — not theme colors |
 
@@ -69,9 +71,25 @@ Mapped to Tailwind via `@theme inline` as `--color-background`, `--color-surface
 - `--font-geist-sans`, `--font-geist-mono` from `next/font` in `layout.tsx`
 - Exposed in `@theme inline` as `--font-sans`, `--font-mono`
 
-### Radius / shadow
+### Radius / shadow / motion (marketing visual system)
 
-**Not tokenized globally.** Fixed in components:
+Tokenized in `:root` with preset overrides under `[data-visual-preset="daymarkProductMarketing"]`:
+
+| Token | Role |
+| ----- | ---- |
+| `--marketing-accent`, `--marketing-accent-strong` | Strong homepage accent |
+| `--surface-soft` | Soft marketing surfaces |
+| `--shadow-card`, `--shadow-hero` | Card and hero elevation |
+| `--radius-marketing-sm` … `--radius-marketing-xl` | Larger marketing radii |
+| `--motion-duration-calm`, `--motion-ease-calm` | Calm decorative motion |
+
+Tailwind bridge (`@theme inline`): `--color-marketing-accent`, `--shadow-card-marketing`, `--radius-marketing-lg`, etc.
+
+Legacy components may still use fixed Tailwind classes (`rounded-md`, `shadow-sm`). See [`product-marketing-visual-system.md`](product-marketing-visual-system.md).
+
+### Radius / shadow (legacy)
+
+**Previously not tokenized globally.** Fixed in many components:
 
 | Component / area | Classes |
 | ---------------- | ------- |

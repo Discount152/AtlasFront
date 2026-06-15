@@ -22,6 +22,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | [`../README.md`](../README.md) | Repo status, install, commands |
 | [`../CHANGELOG.md`](../CHANGELOG.md) | **Release changelog** — notable AtlasFront changes per version |
 | [`versioning-policy.md`](versioning-policy.md) | **Versioning policy** — scheme, buckets vs tags, future release workflow |
+| [`product-marketing-visual-system.md`](product-marketing-visual-system.md) | **Product-marketing visual system** — active preset + reusable homepage sections for Daymark |
 | [`releases/atlasfront-release-ledger.md`](releases/atlasfront-release-ledger.md) | **Release ledger** — retroactive release buckets + verification |
 | [`releases/atlasfront-commit-inventory.md`](releases/atlasfront-commit-inventory.md) | **Commit inventory** — every non-merge commit classified |
 | [`project-direction.md`](project-direction.md) | Strategic direction |
@@ -174,7 +175,8 @@ Preview routes: `/recipes/*` in **AtlasFront main only** (reference).
 | [`gallery-optional-image-asset-polish-report.md`](gallery-optional-image-asset-polish-report.md) | Sprint 064 evidence |
 | [`social-preview-and-favicon-guide.md`](social-preview-and-favicon-guide.md) | OG / favicon |
 | [`assets-and-media.md`](assets-and-media.md) | Media conventions |
-| [`visual-preset-strategy.md`](visual-preset-strategy.md) | Preset strategy (C0) |
+| [`visual-preset-strategy.md`](visual-preset-strategy.md) | Preset strategy (C0); **active preset** `daymarkProductMarketing` (C2 partial) |
+| [`product-marketing-visual-system.md`](product-marketing-visual-system.md) | Active preset opt-in + product-marketing section components |
 | [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | Manual presets (C1) |
 | [`visual-qa-checklist.md`](visual-qa-checklist.md) | Visual QA |
 | [`token-change-safety-gate.md`](token-change-safety-gate.md) | Token safety |

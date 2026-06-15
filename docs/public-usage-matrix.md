@@ -138,8 +138,10 @@ Related: [`core-api-public-usage-sync-report.md`](core-api-public-usage-sync-rep
 | `/recipes/personal-brand` | App route | Reference/preview route | No — use recipe component in client fork | direct URL only | Framework inspection; excluded from sitemap; not blog/newsletter/booking |
 | Recipe optional feature slots | Client recipe | Evolving recipe capability | Yes, with content customization | omit content keys or empty arrays | Content-driven only; no global feature switcher |
 | Recipe feature-slot controls (config) | — | Future-Only | No, future-only | not implemented | Global toggles — Stage B+ — [`recipe-variant-strategy.md`](recipe-variant-strategy.md) |
-| Visual aesthetic presets | — | Future-Only | No, future-only | not implemented | Token bundles — [`visual-preset-strategy.md`](visual-preset-strategy.md) Stage C1–C3; no runtime switcher |
-| `visual-presets.config.ts` | Config metadata | Concept metadata | Reference only | concept registry | Preset names/labels; **no styling side effects** |
+| Visual aesthetic presets | Core styles + lib | **Partial — active preset** | Yes, opt-in | `data-visual-preset="daymarkProductMarketing"` + [`product-marketing-visual-system.md`](product-marketing-visual-system.md) | One active preset; no runtime switcher |
+| `visual-presets.config.ts` | Config metadata | Active + concept registry | Reference + opt-in | `daymarkProductMarketing` ships CSS variables | Other presets remain concept-only |
+| `lib/visual-presets` | Core lib | Stable helpers | Yes | `@atlasfront/core/lib/visual-presets` | Layout `data-visual-preset` helpers |
+| Product-marketing sections | Core components | Evolving Core | Yes, in Daymark product surfaces | `@atlasfront/core/components/sections/product-marketing/*` | Builder hero, templates, guided flow, hosting handoff — [`product-marketing-visual-system.md`](product-marketing-visual-system.md) |
 | Manual visual preset adoption | Docs | Guidance | Yes, in client forks | [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) | Stage C1 workflow; not runtime API |
 | Visual QA checklist | Docs | Guidance / safety | Yes, in client forks | [`visual-qa-checklist.md`](visual-qa-checklist.md) | Post token/visual change review; not runtime API |
 | Token change safety gate | Docs | Guidance / safety | Yes, in client forks | [`token-change-safety-gate.md`](token-change-safety-gate.md) | Before/after token edits; not runtime API |

@@ -28,6 +28,11 @@
     "./components/sections/page-hero-section": "./src/components/sections/page-hero-section.tsx",
     "./components/sections/planned-modules-section": "./src/components/sections/planned-modules-section.tsx",
     "./components/sections/principles-section": "./src/components/sections/principles-section.tsx",
+    "./components/sections/product-marketing/builder-hero-showcase-section": "./src/components/sections/product-marketing/builder-hero-showcase-section.tsx",
+    "./components/sections/product-marketing/guided-creation-flow-section": "./src/components/sections/product-marketing/guided-creation-flow-section.tsx",
+    "./components/sections/product-marketing/hosting-handoff-section": "./src/components/sections/product-marketing/hosting-handoff-section.tsx",
+    "./components/sections/product-marketing/product-marketing.types": "./src/components/sections/product-marketing/product-marketing.types.ts",
+    "./components/sections/product-marketing/template-showcase-section": "./src/components/sections/product-marketing/template-showcase-section.tsx",
     "./components/ui/badge": "./src/components/ui/badge.tsx",
     "./components/ui/button": "./src/components/ui/button.tsx",
     "./components/ui/card": "./src/components/ui/card.tsx",
@@ -69,6 +74,7 @@
     "./features/testimonials/types/testimonial.types": "./src/features/testimonials/types/testimonial.types.ts",
     "./lib/cn": "./src/lib/cn.ts",
     "./lib/metadata": "./src/lib/metadata.ts",
+    "./lib/visual-presets": "./src/lib/visual-presets.ts",
     "./styles/globals.css": "./src/styles/globals.css"
   },
   "scripts": {

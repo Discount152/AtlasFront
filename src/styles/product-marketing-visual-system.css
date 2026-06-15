@@ -1,0 +1,67 @@
+/* Decorative motion for product-marketing sections. Meaning survives with motion disabled. */
+
+@keyframes af-hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes af-card-slide-a {
+  0%,
+  100% {
+    transform: rotate(-6deg) translateY(0);
+  }
+  50% {
+    transform: rotate(-6deg) translateY(-8px);
+  }
+}
+
+@keyframes af-card-slide-b {
+  0%,
+  100% {
+    transform: rotate(5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(5deg) translateY(-6px);
+  }
+}
+
+@keyframes af-template-drift {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@layer components {
+  .af-hero-showcase-card-main {
+    animation: af-hero-float 7s var(--motion-ease-calm, ease-in-out) infinite;
+  }
+
+  .af-hero-showcase-card-side-a {
+    animation: af-card-slide-a 8s var(--motion-ease-calm, ease-in-out) infinite;
+  }
+
+  .af-hero-showcase-card-side-b {
+    animation: af-card-slide-b 8.5s var(--motion-ease-calm, ease-in-out) infinite;
+  }
+
+  .af-template-track-motion {
+    animation: af-template-drift 42s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .af-hero-showcase-card-main,
+  .af-hero-showcase-card-side-a,
+  .af-hero-showcase-card-side-b,
+  .af-template-track-motion {
+    animation: none !important;
+  }
+}

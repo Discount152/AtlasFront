@@ -49,6 +49,11 @@ AtlasFront is a **modular Next.js website framework** for premium client website
 - [`client-delivery-workflow-index.md`](client-delivery-workflow-index.md) — canonical ordered path
 - [`business-workflow.md`](business-workflow.md) — delivery pipeline phases
 
+### Visual presets / product-marketing system
+- [`product-marketing-visual-system.md`](product-marketing-visual-system.md) — active preset opt-in + reusable homepage sections for Daymark
+- [`visual-preset-strategy.md`](visual-preset-strategy.md) — preset strategy; `daymarkProductMarketing` is the first **active** preset
+- [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) — manual token adoption for client forks
+
 ### Cutting a release / versioning
 - Current release: **`0.7.1-alpha.0`**
 - [`versioning-policy.md`](versioning-policy.md) — scheme, buckets vs tags, future workflow

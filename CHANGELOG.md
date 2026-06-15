@@ -7,6 +7,8 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 ## [Unreleased]
 
 ### Added
+- **Product-marketing visual system** — active visual preset `daymarkProductMarketing` (preset-scoped CSS variables), marketing token foundation (accent, soft surface, card/hero shadows, radii, calm motion), and reusable sections: `BuilderHeroShowcaseSection`, `TemplateShowcaseSection`, `GuidedCreationFlowSection`, `HostingHandoffSection`. See [`docs/product-marketing-visual-system.md`](docs/product-marketing-visual-system.md).
+- `lib/visual-presets` helpers and preset metadata status (`concept` | `active` | `deprecated`).
 - Retroactive version-patch system: changelog, versioning policy, commit inventory, and release ledger.
 
 ## [0.7.1-alpha.0] - 2026-06-10

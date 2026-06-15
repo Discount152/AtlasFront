@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./product-marketing-visual-system.css";
 
 /* Light tokens */
 :root {
@@ -27,6 +28,18 @@
   --info: #0284c7;
   --info-foreground: #ffffff;
   --ring: #2563eb;
+  /* Marketing visual-system defaults (overridden by active presets) */
+  --marketing-accent: var(--accent);
+  --marketing-accent-strong: var(--primary);
+  --surface-soft: var(--surface-muted);
+  --shadow-card: 0 1px 3px rgb(0 0 0 / 0.08);
+  --shadow-hero: 0 12px 40px rgb(0 0 0 / 0.1);
+  --radius-marketing-sm: 0.75rem;
+  --radius-marketing-md: 1rem;
+  --radius-marketing-lg: 1.25rem;
+  --radius-marketing-xl: 1.75rem;
+  --motion-duration-calm: 220ms;
+  --motion-ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -56,6 +69,9 @@
     --info: #0ea5e9;
     --info-foreground: #ffffff;
     --ring: #3b82f6;
+    --marketing-accent: var(--accent);
+    --marketing-accent-strong: var(--primary);
+    --surface-soft: var(--surface-muted);
   }
 }
 
@@ -85,6 +101,15 @@
   --color-info: var(--info);
   --color-info-foreground: var(--info-foreground);
   --color-ring: var(--ring);
+  --color-marketing-accent: var(--marketing-accent);
+  --color-marketing-accent-strong: var(--marketing-accent-strong);
+  --color-surface-soft: var(--surface-soft);
+  --shadow-card-marketing: var(--shadow-card);
+  --shadow-hero-marketing: var(--shadow-hero);
+  --radius-marketing-sm: var(--radius-marketing-sm);
+  --radius-marketing-md: var(--radius-marketing-md);
+  --radius-marketing-lg: var(--radius-marketing-lg);
+  --radius-marketing-xl: var(--radius-marketing-xl);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -94,4 +119,29 @@
     outline: 2px solid var(--ring);
     outline-offset: 2px;
   }
+}
+
+/* Active visual preset: Daymark product-marketing homepage direction */
+[data-visual-preset="daymarkProductMarketing"] {
+  --background: oklch(98% 0.006 230);
+  --foreground: oklch(18% 0.024 240);
+  --surface: oklch(100% 0 0);
+  --surface-muted: oklch(95% 0.01 225);
+  --surface-soft: oklch(95% 0.01 225);
+  --border: oklch(88% 0.009 235);
+  --muted-foreground: oklch(48% 0.018 240);
+  --primary: oklch(42% 0.14 168);
+  --primary-foreground: #ffffff;
+  --accent: oklch(51% 0.13 168);
+  --accent-foreground: #ffffff;
+  --marketing-accent: oklch(51% 0.13 168);
+  --marketing-accent-strong: oklch(42% 0.14 168);
+  --shadow-card: 0 18px 55px rgb(28 42 61 / 0.1);
+  --shadow-hero: 0 24px 80px rgb(28 42 61 / 0.12);
+  --radius-marketing-sm: 0.875rem;
+  --radius-marketing-md: 1.125rem;
+  --radius-marketing-lg: 1.5rem;
+  --radius-marketing-xl: 1.75rem;
+  --motion-duration-calm: 180ms;
+  --motion-ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
 }

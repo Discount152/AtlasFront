@@ -4,7 +4,17 @@ How AtlasFront should approach reusable **visual aesthetic directions** built on
 
 Related: [`recipe-variant-strategy.md`](recipe-variant-strategy.md), [`client-homepage-recipes.md`](client-homepage-recipes.md), [`layout-composition-roadmap.md`](layout-composition-roadmap.md), [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md), [`visual-qa-checklist.md`](visual-qa-checklist.md), [`token-change-safety-gate.md`](token-change-safety-gate.md), [`theme-token-audit.md`](theme-token-audit.md), [`customization-map.md`](customization-map.md), [`core-api-stability-review.md`](core-api-stability-review.md), [`public-usage-matrix.md`](public-usage-matrix.md), [`starter-freeze-policy.md`](starter-freeze-policy.md).
 
-Sprint 032 — **strategy and contract only**; **no runtime visual-preset switching**.
+Sprint 032 — strategy and contract; **Stage C2 begun** with one **active** preset (`daymarkProductMarketing`) and product-marketing components — see [`product-marketing-visual-system.md`](product-marketing-visual-system.md). **No runtime preset switcher.**
+
+---
+
+## Active preset (Stage C2 — partial)
+
+| Preset | Status | Adoption |
+| ------ | ------ | -------- |
+| `daymarkProductMarketing` | **active** | Opt in via `data-visual-preset="daymarkProductMarketing"` on layout root — [`product-marketing-visual-system.md`](product-marketing-visual-system.md) |
+
+Helpers: `@atlasfront/core/lib/visual-presets`. Preset-scoped variables ship in `globals.css`. Other preset IDs remain **concept** metadata only.
 
 ---
 
@@ -14,10 +24,10 @@ This document defines how AtlasFront should support named visual directions so c
 
 It makes clear:
 
-- **Visual presets are future-oriented** — documented now, not switchable at runtime yet.
-- **Presets build on semantic tokens** — not raw hex in components.
+- **Visual presets build on semantic tokens** — not raw hex in components.
 - **Presets are separate from recipes and content** — structure vs aesthetics.
-- **Manual token editing is the current adoption path** — client forks edit `globals.css` today.
+- **Manual token editing remains valid** for client forks — preset opt-in is an additional path.
+- **One active preset ships today**; others remain concept labels until promoted.
 
 ---
 
@@ -35,8 +45,9 @@ Preset IDs (conceptual — **not implemented** as switchable themes):
 | `editorialPremium` | Typographic, restrained luxury |
 | `minimalLuxury` | Sparse, muted, premium service |
 | `studioCreative` | Expressive accents, gallery-forward |
+| `daymarkProductMarketing` | Premium guided product-marketing homepage ( **active** ) |
 
-Metadata registry (concept only): `src/config/visual-presets.config.ts` — **no styling side effects**.
+Metadata registry: `src/config/visual-presets.config.ts` — concept presets are metadata only; **`daymarkProductMarketing` ships preset-scoped CSS variables**.
 
 ---
 
@@ -66,10 +77,10 @@ Based on inspected repo (Sprint 032):
 
 | Limitation | Detail |
 | ---------- | ------ |
-| **Visual preset switching** | **Not implemented** |
+| **Visual preset switching** | **Not implemented** — opt-in via static `data-visual-preset` only |
 | **Config-selected preset** | **Not implemented** |
-| **Named preset token files** | **Not implemented** |
-| **Radius/shadow tokens** | Mostly component-level classes (`rounded-md`, `rounded-2xl`, `shadow-sm`) — not centralized preset variables yet |
+| **Named preset token files** | **Partial** — preset block in `globals.css` for `daymarkProductMarketing` |
+| **Radius/shadow tokens** | Marketing radii/shadows tokenized (`--radius-marketing-*`, `--shadow-card`, `--shadow-hero`); legacy components still use inline Tailwind radii |
 | **Typography presets** | Single font stack (Geist); no preset-specific heading/body scale tokens |
 | **Runtime theme switcher** | Out of scope |
 

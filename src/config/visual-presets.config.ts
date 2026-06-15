@@ -1,4 +1,4 @@
-/** Visual preset names and metadata — concept registry only; no runtime styling. */
+/** Visual preset names, metadata, and adoption status. */
 
 export const visualPresetNames = [
   "cleanProfessional",
@@ -7,11 +7,13 @@ export const visualPresetNames = [
   "editorialPremium",
   "minimalLuxury",
   "studioCreative",
+  "daymarkProductMarketing",
 ] as const;
 
 export type VisualPresetName = (typeof visualPresetNames)[number];
 
-export type VisualPresetStatus = "concept";
+/** `concept` — metadata only; `active` — preset-scoped CSS tokens ship; `deprecated` — avoid new adoption. */
+export type VisualPresetStatus = "concept" | "active" | "deprecated";
 
 export type VisualPresetMetadata = {
   name: VisualPresetName;
@@ -61,5 +63,12 @@ export const visualPresetMetadata: VisualPresetMetadata[] = [
     description:
       "Expressive accents for artists, salons, studios, and makers.",
     status: "concept",
+  },
+  {
+    name: "daymarkProductMarketing",
+    label: "Daymark Product Marketing",
+    description:
+      "Premium, guided product-marketing direction — calm motion, strong homepage accent, soft surfaces, and larger marketing radii for builder homepages.",
+    status: "active",
   },
 ];
