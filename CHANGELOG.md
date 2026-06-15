@@ -11,6 +11,7 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 - `BuilderHeroShowcaseSection` hero preview scene rebuilt to match Open Design structure, motion, and breakpoints.
 - `ProductMarketingHeader` adds mobile hamburger navigation for primary links.
 - Template showcase belt vignette fades moved to page edges (3% / 97% mask).
+- Template showcase belt breaks out full viewport width so edge vignette is visible outside the marketing container.
 - Hero and closing marketing CTAs go full-width below 640px (open to refinement).
 
 ## [0.8.0-alpha.0] - 2026-06-15

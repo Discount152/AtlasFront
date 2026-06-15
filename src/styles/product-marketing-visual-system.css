@@ -138,6 +138,7 @@
   }
 
   .af-template-belt {
+    width: 100%;
     overflow: hidden;
     padding: 0.625rem 0 1.125rem;
     -webkit-mask-image: linear-gradient(
