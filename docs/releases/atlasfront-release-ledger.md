@@ -15,10 +15,11 @@ Range notation `A..B` lists the commits belonging to the bucket up to and includ
 | 0.6.0-alpha.0 | atlasfront-v0.6.0-alpha.0 | 5981d16 | 2026-06-08 | Feature | Persisted platform and site slug foundation | b77447b..5981d16 | Auth/data/editor/publish/public-route planning and scaffolds before the Daymark split | Platform work later moved to Daymark |
 | 0.7.0-alpha.0 | atlasfront-v0.7.0-alpha.0 | 62434a7 | 2026-06-09 | Infrastructure | Packageable core for Daymark consumption | 5981d16..3e6a163 | Framework-only strip, packageable `@atlasfront/core`, generated package exports | Private/local-link; not published |
 | 0.7.1-alpha.0 | atlasfront-v0.7.1-alpha.0 | 09405ce | 2026-06-10 | Compatibility | Daymark compatibility footer hydration fix | 3e6a163..09405ce | `SiteFooter` accepts stable `copyrightYear` from config to prevent hydration mismatch | Package remains private/local-link |
+| 0.8.0-alpha.0 | atlasfront-v0.8.0-alpha.0 | 39f437d07d3a219757f3ca077a2db9f5adda7f1c | 2026-06-15 | Feature | Product-marketing visual system | 09405ce..835a66e | lint + typecheck + test + build green | Private/local-link; preset opt-in only |
 
 ## Notes
 
-- **Latest release:** `0.7.1-alpha.0` (Daymark compatibility footer hydration fix). `package.json` `version` is informational while the package is private/local-link.
+- **Latest release:** `0.8.0-alpha.0` (product-marketing visual system). `package.json` `version` is informational while the package is private/local-link.
 - **`0.7.0-alpha.0` tag** points at merge commit `62434a7` (the package-exports PR merge). The bucket's non-merge commits run `5981d16..3e6a163`.
 - **`framework-era-final`** (annotated, `e433858`) is preserved as the historical anchor and shares its commit with `0.4.0-alpha.0`.
-- **Unreleased:** the commit that introduces this versioning system is untagged governance work and rolls into the next release.
+- **Unreleased:** empty after `0.8.0-alpha.0`.

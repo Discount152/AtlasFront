@@ -6,10 +6,19 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+## [0.8.0-alpha.0] - 2026-06-15
+
 ### Added
-- **Product-marketing visual system** — active visual preset `daymarkProductMarketing` (preset-scoped CSS variables), marketing token foundation (accent, soft surface, card/hero shadows, radii, calm motion), and reusable sections: `BuilderHeroShowcaseSection`, `TemplateShowcaseSection`, `GuidedCreationFlowSection`, `HostingHandoffSection`. See [`docs/product-marketing-visual-system.md`](docs/product-marketing-visual-system.md).
+- **Product-marketing visual system** — active preset `daymarkProductMarketing`, marketing tokens, decorative motion CSS, and sections: `BuilderHeroShowcaseSection`, `TemplateShowcaseSection`, `GuidedCreationFlowSection`, `HostingHandoffSection`, `ProductMarketingHeader`.
+- **Product-marketing polish** — shared kicker, CTA button, section-head primitives, expanded section layouts, Turbopack-safe keyframes in `globals.css`.
+- **`TemplateGallerySection`** — reusable starting-point grid with preview frames, structure summaries, and CTA slots.
 - `lib/visual-presets` helpers and preset metadata status (`concept` | `active` | `deprecated`).
 - Retroactive version-patch system: changelog, versioning policy, commit inventory, and release ledger.
+
+### Changed
+- `Container` adds `marketing` size for product-marketing layouts.
+
+See [`docs/product-marketing-visual-system.md`](docs/product-marketing-visual-system.md).
 
 ## [0.7.1-alpha.0] - 2026-06-10
 

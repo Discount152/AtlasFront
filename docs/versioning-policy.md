@@ -58,19 +58,19 @@ Each inventory commit gets one primary change type: `Feature`, `Enhancement`, `F
 - While AtlasFront is private and locally linked into Daymark, the package `version` is **informational** — the authoritative release identity is the annotated git tag.
 - `version` reflects only the latest release represented by current `main`. Old versions live in tags and the changelog, never by editing historical commits.
 
-Current AtlasFront release: **`0.7.1-alpha.0`** (Daymark compatibility footer hydration fix).
+Current AtlasFront release: **`0.8.0-alpha.0`** (product-marketing visual system).
 
 ---
 
 ## 7. Future release workflow
 
+**Cross-repo checklist:** Daymark [`docs/workflows/release-cut-checklist.md`](../../Daymark/docs/workflows/release-cut-checklist.md) — cut AtlasFront **before** Daymark when exports change; include release cut on capability PR merge.
+
 **Before work:** confirm the release bucket (or add an `Unreleased` changelog entry); confirm whether the work affects Daymark consumption (exports, props, fixes Daymark needs).
 
-**During work:** focused commits with `feat` / `fix` / `docs` / `refactor` / `test` / `chore` prefixes.
+**During work:** focused commits with `feat` / `fix` / `docs` / `refactor` / `test` / `chore` prefixes; append to `CHANGELOG.md` under `[Unreleased]`.
 
-**Before commit:** update `CHANGELOG.md` under `Unreleased`; update the release ledger if cutting now; note compatibility impact for Daymark.
-
-**Before tag:** worktree clean, gates pass, changelog + ledger + known limitations updated.
+**Before merge (capability PRs):** run the release-cut checklist; bump `package.json` only as part of that cut.
 
 **Tag (annotated only):**
 

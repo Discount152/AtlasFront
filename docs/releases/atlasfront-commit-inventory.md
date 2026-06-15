@@ -314,3 +314,7 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | 2ab8122 | 2026-06-09 | feat: make AtlasFront consumable as @atlasfront/core | Infrastructure | 0.7.0-alpha.0 | package-exports | Medium | @atlasfront/core consumable package |
 | 3e6a163 | 2026-06-09 | feat: generate explicit package exports for raw-source consumption | Infrastructure | 0.7.0-alpha.0 | package-exports | Medium | Explicit package exports boundary |
 | 09405ce | 2026-06-10 | fix(footer): use config copyrightYear to prevent hydration mismatch | Compatibility | 0.7.1-alpha.0 | daymark-compatibility | Compatibility | Footer hydration fix for Daymark config |
+| c6ae383 | 2026-06-14 | docs(versioning): add AtlasFront release ledger and version policy | Governance | 0.8.0-alpha.0 | docs-governance | Low | Version-patch system |
+| c8768d6 | 2026-06-15 | feat(visual-system): add product-marketing preset and sections | Feature | 0.8.0-alpha.0 | visual-system | Medium | Preset + core PM sections |
+| 45c8589 | 2026-06-15 | feat(visual-system): polish product-marketing homepage components | Feature | 0.8.0-alpha.0 | visual-system | Medium | Header, CSS, section polish |
+| 835a66e | 2026-06-15 | feat(visual-system): add template gallery section | Feature | 0.8.0-alpha.0 | visual-system | Medium | TemplateGallerySection |
