@@ -1,6 +1,9 @@
+export type ProductMarketingCtaIcon = "arrow-right" | "menu-lines";
+
 export type ProductMarketingCta = {
   label: string;
   href: string;
+  icon?: ProductMarketingCtaIcon;
 };
 
 export type ProductMarketingSectionHead = {

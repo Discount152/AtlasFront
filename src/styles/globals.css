@@ -1,4 +1,38 @@
 @import "tailwindcss";
+
+@theme {
+  @keyframes af-hero-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes af-card-slide-a {
+    0%, 100% { transform: rotate(-6deg) translateY(0); }
+    50% { transform: rotate(-6deg) translateY(-8px); }
+  }
+
+  @keyframes af-card-slide-b {
+    0%, 100% { transform: rotate(5deg) translateY(0); }
+    50% { transform: rotate(5deg) translateY(-6px); }
+  }
+
+  @keyframes af-template-drift {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  @keyframes af-export-pulse {
+    0%, 100% {
+      transform: translateY(0);
+      box-shadow: 0 20px 60px rgb(32 139 111 / 0.16);
+    }
+    50% {
+      transform: translateY(-4px);
+      box-shadow: 0 28px 70px rgb(32 139 111 / 0.22);
+    }
+  }
+}
+
 @import "./product-marketing-visual-system.css";
 
 /* Light tokens */
@@ -136,6 +170,10 @@
   --accent-foreground: #ffffff;
   --marketing-accent: oklch(51% 0.13 168);
   --marketing-accent-strong: oklch(42% 0.14 168);
+  --marketing-sky: oklch(58% 0.13 235);
+  --marketing-sun: oklch(72% 0.14 78);
+  --marketing-ink-soft: oklch(26% 0.035 245);
+  --marketing-success: oklch(54% 0.13 150);
   --shadow-card: 0 18px 55px rgb(28 42 61 / 0.1);
   --shadow-hero: 0 24px 80px rgb(28 42 61 / 0.12);
   --radius-marketing-sm: 0.875rem;

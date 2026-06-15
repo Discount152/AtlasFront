@@ -6,6 +6,7 @@
     "./components/layout/container": "./src/components/layout/container.tsx",
     "./components/layout/section": "./src/components/layout/section.tsx",
     "./components/layout/site-footer": "./src/components/layout/site-footer.tsx",
+    "./components/layout/product-marketing-header": "./src/components/layout/product-marketing-header.tsx",
     "./components/layout/site-header": "./src/components/layout/site-header.tsx",
     "./components/recipes/homepage/landing-page-homepage": "./src/components/recipes/homepage/landing-page-homepage.tsx",
     "./components/recipes/homepage/landing-page-homepage.types": "./src/components/recipes/homepage/landing-page-homepage.types.ts",

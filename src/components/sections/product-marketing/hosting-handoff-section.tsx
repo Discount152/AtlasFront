@@ -1,11 +1,12 @@
 import { Container } from "../../layout/container";
-import { Section } from "../../layout/section";
+import { cn } from "../../../lib/cn";
+import { ProductMarketingSectionHead } from "./product-marketing-section-head";
 import type {
   HostingHandoffFile,
-  ProductMarketingSectionHead,
+  ProductMarketingSectionHead as ProductMarketingSectionHeadType,
 } from "./product-marketing.types";
 
-export type HostingHandoffSectionProps = ProductMarketingSectionHead & {
+export type HostingHandoffSectionProps = ProductMarketingSectionHeadType & {
   packageFiles: HostingHandoffFile[];
   id?: string;
   className?: string;
@@ -23,48 +24,36 @@ export function HostingHandoffSection({
   const titleId = `${id}-title`;
 
   return (
-    <Section spacing="lg" tone="default" className={className} id={id}>
-      <Container>
-        <div className="grid gap-10 rounded-marketing-xl border border-border bg-surface p-8 shadow-card-marketing lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-center lg:p-10">
-          <div className="space-y-4">
-            {kicker ? (
-              <p className="text-sm font-semibold uppercase tracking-[0.12em] text-marketing-accent">
-                {kicker}
-              </p>
-            ) : null}
-            <h2
-              id={titleId}
-              className="text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl"
-            >
-              {title}
-            </h2>
-            {description ? (
-              <p className="max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">
-                {description}
-              </p>
-            ) : null}
-          </div>
+    <section
+      className={cn("af-marketing-section bg-background", className)}
+      id={id}
+      aria-labelledby={titleId}
+    >
+      <Container size="marketing">
+        <div className="af-marketing-ownership grid gap-7 p-[clamp(24px,4vw,42px)] lg:grid-cols-[minmax(0,0.9fr)_minmax(340px,1.1fr)] lg:items-stretch">
+          <ProductMarketingSectionHead
+            kicker={kicker}
+            title={title}
+            description={description}
+            titleId={titleId}
+            layout="stack"
+          />
 
           <div
-            className="grid gap-3 sm:grid-cols-2"
+            className="grid gap-3 content-center"
             aria-label="Example export-ready file package"
           >
             {packageFiles.map((file) => (
-              <div
-                key={file.name}
-                className="rounded-marketing-lg border border-border bg-surface-soft p-4"
-              >
-                <strong className="block font-semibold text-foreground">
+              <div key={file.name} className="af-marketing-code-file">
+                <strong className="text-[15px] tracking-[0.01em]">
                   {file.name}
                 </strong>
-                <span className="mt-1 block text-sm text-muted-foreground">
-                  {file.description}
-                </span>
+                <span>{file.description}</span>
               </div>
             ))}
           </div>
         </div>
       </Container>
-    </Section>
+    </section>
   );
 }

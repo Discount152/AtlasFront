@@ -1,11 +1,12 @@
 import type { HTMLAttributes } from "react";
 import { cn } from "../../lib/cn";
 
-export type ContainerSize = "default" | "narrow";
+export type ContainerSize = "default" | "narrow" | "marketing";
 
 const sizeClasses: Record<ContainerSize, string> = {
   default: "max-w-5xl",
   narrow: "max-w-3xl",
+  marketing: "max-w-[1180px]",
 };
 
 export type ContainerProps = HTMLAttributes<HTMLDivElement> & {

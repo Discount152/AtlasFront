@@ -2,14 +2,14 @@
 
 import { useId, useState } from "react";
 import { Container } from "../../layout/container";
-import { Section } from "../../layout/section";
 import { cn } from "../../../lib/cn";
+import { ProductMarketingSectionHead } from "./product-marketing-section-head";
 import type {
   GuidedCreationFlowStep,
-  ProductMarketingSectionHead,
+  ProductMarketingSectionHead as ProductMarketingSectionHeadType,
 } from "./product-marketing.types";
 
-export type GuidedCreationFlowSectionProps = ProductMarketingSectionHead & {
+export type GuidedCreationFlowSectionProps = ProductMarketingSectionHeadType & {
   steps: GuidedCreationFlowStep[];
   id?: string;
   className?: string;
@@ -35,34 +35,24 @@ export function GuidedCreationFlowSection({
   }
 
   return (
-    <Section spacing="lg" tone="muted" className={className} id={id}>
-      <Container className="space-y-10">
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-end">
-          <div className="space-y-3">
-            {kicker ? (
-              <p className="text-sm font-semibold uppercase tracking-[0.12em] text-marketing-accent">
-                {kicker}
-              </p>
-            ) : null}
-            <h2
-              id={titleId}
-              className="text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl"
-            >
-              {title}
-            </h2>
-          </div>
-          {description ? (
-            <p className="text-base leading-7 text-muted-foreground lg:text-lg">
-              {description}
-            </p>
-          ) : null}
-        </div>
+    <section
+      className={cn("af-marketing-section bg-background", className)}
+      id={id}
+      aria-labelledby={titleId}
+    >
+      <Container size="marketing" className="space-y-6">
+        <ProductMarketingSectionHead
+          kicker={kicker}
+          title={title}
+          description={description}
+          titleId={titleId}
+        />
 
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
+        <div className="grid gap-6 lg:grid-cols-[minmax(0,0.88fr)_minmax(360px,1.12fr)]">
           <div
             role="tablist"
             aria-label="Creation flow steps"
-            className="space-y-3"
+            className="grid gap-3"
           >
             {steps.map((step) => {
               const selected = step.id === activeStep.id;
@@ -79,19 +69,17 @@ export function GuidedCreationFlowSection({
                   aria-controls={panelId}
                   onClick={() => setActiveStepId(step.id)}
                   className={cn(
-                    "w-full rounded-marketing-lg border px-5 py-4 text-left transition-[border-color,background-color,box-shadow] duration-[var(--motion-duration-calm)] ease-[var(--motion-ease-calm)] motion-reduce:transition-none",
-                    selected
-                      ? "border-marketing-accent/40 bg-surface shadow-card-marketing"
-                      : "border-border bg-surface/70 hover:border-border-strong",
+                    "af-flow-step w-full border bg-surface p-5 text-left motion-reduce:transition-none",
+                    selected ? "border-marketing-accent/40" : "border-border",
                   )}
                 >
-                  <span className="text-xs font-semibold uppercase tracking-[0.12em] text-marketing-accent">
+                  <span className="af-marketing-kicker-plain mb-2 block">
                     {step.stepLabel}
                   </span>
-                  <strong className="mt-2 block text-lg font-semibold text-foreground">
+                  <strong className="mt-2 block text-[25px] font-semibold leading-[1.08] tracking-[-0.02em] text-foreground">
                     {step.title}
                   </strong>
-                  <p className="mt-2 text-sm leading-6 text-muted-foreground">
+                  <p className="mt-2 text-sm leading-[1.45] text-muted-foreground">
                     {step.description}
                   </p>
                 </button>
@@ -104,34 +92,35 @@ export function GuidedCreationFlowSection({
             role="tabpanel"
             aria-labelledby={`${baseId}-${activeStep.id}-tab`}
             aria-live="polite"
-            className="rounded-marketing-xl border border-border bg-surface p-6 shadow-card-marketing sm:p-8"
+            className="af-flow-preview-panel rounded-[2rem] border border-border bg-surface/95 p-[22px] shadow-hero-marketing"
           >
-            <p className="text-sm font-semibold uppercase tracking-[0.12em] text-marketing-accent">
-              {activeStep.stepLabel}
-            </p>
-            <h3 className="mt-3 text-2xl font-semibold tracking-tight text-foreground">
-              {activeStep.previewTitle}
-            </h3>
-            <p className="mt-3 text-base leading-7 text-muted-foreground">
-              {activeStep.previewText}
-            </p>
-            <div
-              className="mt-6 grid grid-cols-3 gap-3"
-              aria-hidden="true"
-            >
-              <div className="h-24 rounded-marketing-md bg-gradient-to-br from-marketing-accent/20 to-surface-soft" />
-              <div className="h-24 rounded-marketing-md bg-gradient-to-br from-primary/15 to-surface-soft" />
-              <div className="h-24 rounded-marketing-md bg-gradient-to-br from-marketing-accent/10 to-surface-soft" />
-            </div>
-            <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4 text-sm text-muted-foreground">
-              <span>{activeStep.previewNote}</span>
-              <span className="rounded-full border border-border bg-surface-soft px-3 py-1 font-medium text-foreground">
-                {activeStep.statusLabel}
-              </span>
+            <div className="relative grid min-h-[476px] content-between overflow-hidden rounded-3xl border border-border bg-surface p-7">
+              <div>
+                <span className="af-marketing-kicker-plain block">
+                  {activeStep.stepLabel}
+                </span>
+                <h3 className="af-marketing-display-flow mt-[15px] font-semibold text-foreground">
+                  {activeStep.previewTitle}
+                </h3>
+                <p className="mt-4 max-w-[48ch] text-base leading-[1.55] text-muted-foreground">
+                  {activeStep.previewText}
+                </p>
+                <div className="mt-[34px] grid grid-cols-3 gap-3" aria-hidden="true">
+                  <div className="af-flow-block" />
+                  <div className="af-flow-block" />
+                  <div className="af-flow-block" />
+                </div>
+              </div>
+              <div className="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-border pt-5 text-sm leading-[1.4] text-muted-foreground">
+                <span>{activeStep.previewNote}</span>
+                <span className="af-marketing-status-pill">
+                  {activeStep.statusLabel}
+                </span>
+              </div>
             </div>
           </aside>
         </div>
       </Container>
-    </Section>
+    </section>
   );
 }

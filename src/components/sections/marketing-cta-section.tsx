@@ -1,5 +1,9 @@
 import { Button } from "../ui/button";
+import { Container } from "../layout/container";
 import { cn } from "../../lib/cn";
+import { ProductMarketingCtaButton } from "./product-marketing/product-marketing-cta-button";
+import { ProductMarketingKicker } from "./product-marketing/product-marketing-kicker";
+import type { ProductMarketingCta } from "./product-marketing/product-marketing.types";
 
 export type MarketingCtaSectionProps = {
   title: string;
@@ -8,8 +12,13 @@ export type MarketingCtaSectionProps = {
   ctaLabel: string;
   secondaryCtaHref?: string;
   secondaryCtaLabel?: string;
+  primaryCta?: ProductMarketingCta;
+  secondaryCta?: ProductMarketingCta;
+  kicker?: string;
   /** `row` — side-by-side on larger screens; `stack` — vertical block (e.g. FAQ). */
   layout?: "row" | "stack";
+  /** When true, uses centered product-marketing closing layout. */
+  variant?: "default" | "product-marketing";
   /** Stable id for the heading when multiple CTAs could appear on one page. */
   titleId?: string;
   className?: string;
@@ -22,11 +31,63 @@ export function MarketingCtaSection({
   ctaLabel,
   secondaryCtaHref,
   secondaryCtaLabel,
+  primaryCta,
+  secondaryCta,
+  kicker,
   layout = "row",
+  variant = "default",
   titleId = "marketing-cta-title",
   className,
 }: MarketingCtaSectionProps) {
   const isStack = layout === "stack";
+  const isProductMarketing = variant === "product-marketing";
+  const resolvedPrimary = primaryCta ?? {
+    label: ctaLabel,
+    href: ctaHref,
+    icon: "arrow-right" as const,
+  };
+  const resolvedSecondary =
+    secondaryCta ??
+    (secondaryCtaHref && secondaryCtaLabel
+      ? {
+          label: secondaryCtaLabel,
+          href: secondaryCtaHref,
+          icon: "menu-lines" as const,
+        }
+      : undefined);
+
+  if (isProductMarketing) {
+    return (
+      <section
+        className={cn("af-marketing-closing bg-background", className)}
+        aria-labelledby={titleId}
+      >
+        <Container size="marketing" className="space-y-5">
+          {kicker ? (
+            <div className="flex justify-center">
+              <ProductMarketingKicker>{kicker}</ProductMarketingKicker>
+            </div>
+          ) : null}
+          <h2
+            id={titleId}
+            className="af-marketing-display-section text-balance font-semibold text-foreground"
+          >
+            {title}
+          </h2>
+          <p className="af-marketing-section-copy text-muted-foreground">{body}</p>
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <ProductMarketingCtaButton cta={resolvedPrimary} variant="primary" />
+            {resolvedSecondary ? (
+              <ProductMarketingCtaButton
+                cta={resolvedSecondary}
+                variant="outline"
+              />
+            ) : null}
+          </div>
+        </Container>
+      </section>
+    );
+  }
 
   return (
     <section

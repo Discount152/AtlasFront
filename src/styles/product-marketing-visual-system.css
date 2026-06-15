@@ -1,45 +1,332 @@
-/* Decorative motion for product-marketing sections. Meaning survives with motion disabled. */
-
-@keyframes af-hero-float {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@keyframes af-card-slide-a {
-  0%,
-  100% {
-    transform: rotate(-6deg) translateY(0);
-  }
-  50% {
-    transform: rotate(-6deg) translateY(-8px);
-  }
-}
-
-@keyframes af-card-slide-b {
-  0%,
-  100% {
-    transform: rotate(5deg) translateY(0);
-  }
-  50% {
-    transform: rotate(5deg) translateY(-6px);
-  }
-}
-
-@keyframes af-template-drift {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
+﻿/* Product-marketing component classes. Keyframes are defined in globals.css @theme. */
 
 @layer components {
+  .af-marketing-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--marketing-accent-strong);
+  }
+
+  .af-marketing-kicker::before {
+    content: "";
+    width: 2.375rem;
+    height: 2px;
+    border-radius: 999px;
+    background: currentColor;
+  }
+
+  .af-marketing-kicker-plain {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--marketing-accent-strong);
+  }
+
+  .af-marketing-display-hero {
+    max-width: 9.5ch;
+    font-size: clamp(4rem, 11vw, 8rem);
+    line-height: 0.91;
+    letter-spacing: -0.03em;
+  }
+
+  .af-marketing-display-section {
+    max-width: 13ch;
+    font-size: clamp(2.375rem, 6vw, 4.5rem);
+    line-height: 0.96;
+    letter-spacing: -0.03em;
+  }
+
+  .af-marketing-display-flow {
+    max-width: 12ch;
+    font-size: clamp(2.375rem, 5vw, 3.625rem);
+    line-height: 0.96;
+    letter-spacing: -0.03em;
+  }
+
+  .af-marketing-section-copy {
+    max-width: 52ch;
+    line-height: 1.58;
+  }
+
+  .af-marketing-section {
+    padding-block: 4.75rem;
+  }
+
+  .af-marketing-section-tight {
+    padding-top: 1.875rem;
+    padding-bottom: 4.75rem;
+  }
+
+  .af-marketing-button {
+    min-height: 2.75rem;
+    border-radius: 999px;
+    padding-inline: 1.125rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition:
+      transform 180ms var(--motion-ease-calm, ease),
+      box-shadow 180ms var(--motion-ease-calm, ease);
+  }
+
+  .af-marketing-button:hover {
+    transform: translateY(-1px);
+  }
+
+  .af-marketing-proof-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.25rem;
+    border-radius: 999px;
+    padding: 0 0.75rem;
+    border: 1px solid color-mix(in oklch, var(--border), transparent 8%);
+    background: color-mix(in oklch, var(--surface), transparent 9%);
+    color: color-mix(in oklch, var(--foreground), var(--muted-foreground) 24%);
+    font-size: 0.8125rem;
+    font-weight: 600;
+  }
+
+  .af-marketing-proof-pill::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--marketing-accent);
+  }
+
+  .af-export-chip {
+    animation: af-export-pulse 6.4s var(--motion-ease-calm, ease-in-out) infinite;
+  }
+
+  .af-template-belt {
+    overflow: hidden;
+    padding: 0.625rem 0 1.125rem;
+    mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent);
+  }
+
+  .af-template-card {
+    width: clamp(270px, 28vw, 410px);
+    min-height: 310px;
+  }
+
+  .af-template-preview {
+    position: relative;
+    min-height: 190px;
+    overflow: hidden;
+    border-radius: 1.375rem;
+    background: linear-gradient(
+      145deg,
+      color-mix(in oklch, var(--marketing-sky), white 62%),
+      color-mix(in oklch, var(--marketing-accent), white 74%)
+    );
+  }
+
+  .af-template-card:nth-child(2n) .af-template-preview {
+    background: linear-gradient(
+      145deg,
+      color-mix(in oklch, var(--marketing-sun), white 52%),
+      color-mix(in oklch, var(--marketing-accent), white 78%)
+    );
+  }
+
+  .af-template-card:nth-child(3n) .af-template-preview {
+    background: linear-gradient(
+      145deg,
+      color-mix(in oklch, var(--marketing-ink-soft), white 70%),
+      color-mix(in oklch, var(--marketing-sky), white 68%)
+    );
+  }
+
+  .af-template-preview::before {
+    content: "";
+    position: absolute;
+    inset: 20px 22px auto;
+    height: 18px;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.72);
+    box-shadow:
+      0 46px 0 rgb(255 255 255 / 0.86),
+      0 94px 0 rgb(255 255 255 / 0.62);
+  }
+
+  .af-template-preview::after {
+    content: "";
+    position: absolute;
+    right: 22px;
+    bottom: 22px;
+    width: 42%;
+    height: 86px;
+    border-radius: 20px;
+    background: rgb(255 255 255 / 0.68);
+    border: 1px solid rgb(255 255 255 / 0.44);
+  }
+
+  .af-template-mini-arrow {
+    width: 2.625rem;
+    height: 2.625rem;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: color-mix(in oklch, var(--surface-soft), white 54%);
+    color: var(--muted-foreground);
+    transition:
+      border-color 180ms var(--motion-ease-calm, ease),
+      color 180ms var(--motion-ease-calm, ease);
+  }
+
+  .af-template-card:hover .af-template-mini-arrow,
+  .af-template-card:focus-within .af-template-mini-arrow {
+    border-color: var(--marketing-accent);
+    color: var(--marketing-accent);
+  }
+
+  .af-flow-step {
+    min-height: 116px;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 34px rgb(28 42 61 / 0.06);
+    transition:
+      transform 180ms var(--motion-ease-calm, ease),
+      border-color 180ms var(--motion-ease-calm, ease),
+      background-color 180ms var(--motion-ease-calm, ease);
+  }
+
+  .af-flow-step:hover,
+  .af-flow-step[aria-selected="true"] {
+    transform: translateY(-2px);
+    border-color: color-mix(in oklch, var(--marketing-accent), white 42%);
+    background: color-mix(in oklch, var(--surface), var(--marketing-accent) 5%);
+  }
+
+  .af-flow-preview-panel {
+    position: sticky;
+    top: 6.5rem;
+    min-height: 520px;
+    overflow: hidden;
+  }
+
+  .af-flow-preview-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(
+        circle at 82% 12%,
+        color-mix(in oklch, var(--marketing-sun), transparent 58%),
+        transparent 16rem
+      ),
+      radial-gradient(
+        circle at 10% 88%,
+        color-mix(in oklch, var(--marketing-sky), transparent 72%),
+        transparent 17rem
+      );
+  }
+
+  .af-flow-block {
+    position: relative;
+    min-height: 116px;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    border: 1px solid var(--border);
+    background: color-mix(in oklch, var(--surface-soft), white 52%);
+  }
+
+  .af-flow-block::before,
+  .af-flow-block::after {
+    content: "";
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    height: 11px;
+    border-radius: 999px;
+    background: color-mix(in oklch, var(--muted-foreground), transparent 62%);
+  }
+
+  .af-flow-block::before {
+    top: 1.125rem;
+  }
+
+  .af-flow-block::after {
+    top: 2.625rem;
+    right: 34%;
+  }
+
+  .af-marketing-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    border-radius: 999px;
+    padding: 0.5625rem 0.75rem;
+    color: oklch(33% 0.11 150);
+    background: color-mix(in oklch, var(--marketing-success), white 86%);
+    border: 1px solid color-mix(in oklch, var(--marketing-success), white 58%);
+    font-weight: 600;
+  }
+
+  .af-marketing-ownership {
+    border-radius: 2.125rem;
+    background: var(--foreground);
+    color: white;
+    box-shadow: var(--shadow-hero);
+  }
+
+  .af-marketing-ownership .af-marketing-kicker,
+  .af-marketing-ownership .af-marketing-section-copy {
+    color: rgb(255 255 255 / 0.72);
+  }
+
+  .af-marketing-ownership .af-marketing-display-section {
+    color: white;
+    max-width: 12ch;
+  }
+
+  .af-marketing-code-file {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.125rem;
+    min-height: 4.5rem;
+    border-radius: 1.25rem;
+    padding: 0 1.125rem;
+    background: rgb(255 255 255 / 0.08);
+    border: 1px solid rgb(255 255 255 / 0.11);
+  }
+
+  .af-marketing-code-file span {
+    color: rgb(255 255 255 / 0.62);
+    font-size: 0.8125rem;
+  }
+
+  .af-marketing-closing {
+    text-align: center;
+    padding-block: 5.375rem 7rem;
+  }
+
+  .af-marketing-closing .af-marketing-display-section {
+    margin-inline: auto;
+    max-width: 13ch;
+  }
+
+  .af-marketing-closing .af-marketing-section-copy {
+    margin-inline: auto;
+    max-width: 56ch;
+    font-size: 1.125rem;
+    line-height: 1.56;
+  }
+
   .af-hero-showcase-card-main {
     animation: af-hero-float 7s var(--motion-ease-calm, ease-in-out) infinite;
   }
@@ -53,15 +340,22 @@
   }
 
   .af-template-track-motion {
-    animation: af-template-drift 42s linear infinite;
+    animation: af-template-drift 34s linear infinite;
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  .af-hero-showcase-card-main,
-  .af-hero-showcase-card-side-a,
-  .af-hero-showcase-card-side-b,
-  .af-template-track-motion {
-    animation: none !important;
+  .af-template-belt:hover .af-template-track-motion {
+    animation-play-state: paused;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .af-hero-showcase-card-main,
+    .af-hero-showcase-card-side-a,
+    .af-hero-showcase-card-side-b,
+    .af-template-track-motion,
+    .af-export-chip,
+    .af-marketing-button:hover {
+      animation: none !important;
+      transform: none !important;
+    }
   }
 }
