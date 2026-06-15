@@ -318,3 +318,4 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | c8768d6 | 2026-06-15 | feat(visual-system): add product-marketing preset and sections | Feature | 0.8.0-alpha.0 | visual-system | Medium | Preset + core PM sections |
 | 45c8589 | 2026-06-15 | feat(visual-system): polish product-marketing homepage components | Feature | 0.8.0-alpha.0 | visual-system | Medium | Header, CSS, section polish |
 | 835a66e | 2026-06-15 | feat(visual-system): add template gallery section | Feature | 0.8.0-alpha.0 | visual-system | Medium | TemplateGallerySection |
+| addc4a6 | 2026-06-15 | chore(release): cut atlasfront v0.8.0-alpha.0 | Governance | 0.8.0-alpha.0 | docs-governance | Low | **[tag]** 0.8.0; release cut |
