@@ -18,6 +18,16 @@ export type TemplateShowcaseItem = {
   description: string;
 };
 
+export type TemplateStartingPointItem = {
+  id: string;
+  title: string;
+  description: string;
+  bestFor: string;
+  startsWith: readonly string[];
+  reassurance?: string;
+  primaryCta: ProductMarketingCta;
+};
+
 export type GuidedCreationFlowStep = {
   id: string;
   stepLabel: string;

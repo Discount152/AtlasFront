@@ -48,7 +48,8 @@ Preset-scoped variables live under `[data-visual-preset="daymarkProductMarketing
 | Component | Export path | Role |
 | --------- | ----------- | ---- |
 | `BuilderHeroShowcaseSection` | `@atlasfront/core/components/sections/product-marketing/builder-hero-showcase-section` | Animated finished-site preview hero |
-| `TemplateShowcaseSection` | `@atlasfront/core/components/sections/product-marketing/template-showcase-section` | Large template showcase cards |
+| `TemplateShowcaseSection` | `@atlasfront/core/components/sections/product-marketing/template-showcase-section` | Large template showcase cards (homepage belt) |
+| `TemplateGallerySection` | `@atlasfront/core/components/sections/product-marketing/template-gallery-section` | Starting-point template grid with structure summaries |
 | `GuidedCreationFlowSection` | `@atlasfront/core/components/sections/product-marketing/guided-creation-flow-section` | Choose → shape → preview → handoff tabs |
 | `HostingHandoffSection` | `@atlasfront/core/components/sections/product-marketing/hosting-handoff-section` | Ownership / host-elsewhere block |
 

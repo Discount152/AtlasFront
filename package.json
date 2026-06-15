@@ -33,6 +33,7 @@
     "./components/sections/product-marketing/guided-creation-flow-section": "./src/components/sections/product-marketing/guided-creation-flow-section.tsx",
     "./components/sections/product-marketing/hosting-handoff-section": "./src/components/sections/product-marketing/hosting-handoff-section.tsx",
     "./components/sections/product-marketing/product-marketing.types": "./src/components/sections/product-marketing/product-marketing.types.ts",
+    "./components/sections/product-marketing/template-gallery-section": "./src/components/sections/product-marketing/template-gallery-section.tsx",
     "./components/sections/product-marketing/template-showcase-section": "./src/components/sections/product-marketing/template-showcase-section.tsx",
     "./components/ui/badge": "./src/components/ui/badge.tsx",
     "./components/ui/button": "./src/components/ui/button.tsx",

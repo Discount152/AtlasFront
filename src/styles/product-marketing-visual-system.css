@@ -120,6 +120,39 @@
     min-height: 310px;
   }
 
+  .af-template-gallery-grid {
+    display: grid;
+    gap: 1.125rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  }
+
+  .af-template-starting-point-card {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 100%;
+  }
+
+  .af-template-starting-point-card .af-template-preview {
+    min-height: 160px;
+    border-radius: 0;
+  }
+
+  .af-template-gallery-grid > li:nth-child(2n) .af-template-preview {
+    background: linear-gradient(
+      145deg,
+      color-mix(in oklch, var(--marketing-sun), white 52%),
+      color-mix(in oklch, var(--marketing-accent), white 78%)
+    );
+  }
+
+  .af-template-gallery-grid > li:nth-child(3n) .af-template-preview {
+    background: linear-gradient(
+      145deg,
+      color-mix(in oklch, var(--marketing-ink-soft), white 70%),
+      color-mix(in oklch, var(--marketing-sky), white 68%)
+    );
+  }
+
   .af-template-preview {
     position: relative;
     min-height: 190px;
