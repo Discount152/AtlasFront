@@ -6,6 +6,13 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+### Changed
+- Product-marketing CTAs use Open Design primary/ghost styling (6px radius, green shadow stack).
+- `BuilderHeroShowcaseSection` hero preview scene rebuilt to match Open Design structure, motion, and breakpoints.
+- `ProductMarketingHeader` adds mobile hamburger navigation for primary links.
+- Template showcase belt vignette fades moved to page edges (3% / 97% mask).
+- Hero and closing marketing CTAs go full-width below 640px (open to refinement).
+
 ## [0.8.0-alpha.0] - 2026-06-15
 
 ### Added

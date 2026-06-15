@@ -75,12 +75,12 @@ export function MarketingCtaSection({
             {title}
           </h2>
           <p className="af-marketing-section-copy text-muted-foreground">{body}</p>
-          <div className="flex flex-wrap justify-center gap-3 pt-2">
+          <div className="af-marketing-actions justify-center">
             <ProductMarketingCtaButton cta={resolvedPrimary} variant="primary" />
             {resolvedSecondary ? (
               <ProductMarketingCtaButton
                 cta={resolvedSecondary}
-                variant="outline"
+                variant="ghost"
               />
             ) : null}
           </div>
