@@ -29,6 +29,7 @@
     "./components/sections/page-hero-section": "./src/components/sections/page-hero-section.tsx",
     "./components/sections/planned-modules-section": "./src/components/sections/planned-modules-section.tsx",
     "./components/sections/principles-section": "./src/components/sections/principles-section.tsx",
+    "./components/sections/product-marketing/audience-examples-section": "./src/components/sections/product-marketing/audience-examples-section.tsx",
     "./components/sections/product-marketing/builder-hero-showcase-section": "./src/components/sections/product-marketing/builder-hero-showcase-section.tsx",
     "./components/sections/product-marketing/guided-creation-flow-section": "./src/components/sections/product-marketing/guided-creation-flow-section.tsx",
     "./components/sections/product-marketing/hosting-handoff-section": "./src/components/sections/product-marketing/hosting-handoff-section.tsx",

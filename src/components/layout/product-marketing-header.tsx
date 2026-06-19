@@ -4,13 +4,21 @@ import Link from "next/link";
 import { useId, useState } from "react";
 import { Container } from "./container";
 import { cn } from "../../lib/cn";
+import {
+  DesktopMegaPanels,
+  DesktopMegaTriggers,
+  MobileMegaNav,
+  useDesktopMegaMenu,
+} from "./product-marketing-nav-mega-menu";
 import { ProductMarketingCtaButton } from "../sections/product-marketing/product-marketing-cta-button";
-import type { ProductMarketingCta } from "../sections/product-marketing/product-marketing.types";
-import type { NavItem } from "../../types/global.types";
+import type {
+  ProductMarketingCta,
+  ProductMarketingNavGroup,
+} from "../sections/product-marketing/product-marketing.types";
 
 export type ProductMarketingHeaderProps = {
   siteName: string;
-  navigationItems: readonly NavItem[];
+  navGroups: readonly ProductMarketingNavGroup[];
   primaryCta: ProductMarketingCta;
   signInHref?: string;
   className?: string;
@@ -36,9 +44,7 @@ function MenuIcon({ open }: { open: boolean }) {
       className="size-5 stroke-current [fill:none] [stroke-width:2] [stroke-linecap:round]"
     >
       {open ? (
-        <>
-          <path d="M6 6l12 12M18 6 6 18" />
-        </>
+        <path d="M6 6l12 12M18 6 6 18" />
       ) : (
         <>
           <path d="M4 7h16M4 12h16M4 17h16" />
@@ -48,16 +54,24 @@ function MenuIcon({ open }: { open: boolean }) {
   );
 }
 
-/** Product-marketing header with brand mark, mobile menu, and primary CTA. */
+/** Product-marketing header with brand mark, mega-menu nav, mobile accordion, and primary CTA. */
 export function ProductMarketingHeader({
   siteName,
-  navigationItems,
+  navGroups,
   primaryCta,
   signInHref,
   className,
 }: ProductMarketingHeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const mobileNavId = useId();
+  const {
+    openPanelId,
+    openPanel,
+    closeAll,
+    scheduleOpen,
+    scheduleClose,
+    cancelTimers,
+  } = useDesktopMegaMenu();
   const headerCta = {
     ...primaryCta,
     icon: primaryCta.icon ?? "arrow-right",
@@ -70,83 +84,75 @@ export function ProductMarketingHeader({
         className,
       )}
     >
-      <Container size="marketing" className="py-3">
-        <div className="flex min-h-[72px] items-center justify-between gap-4">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-[11px] text-lg font-semibold tracking-[-0.01em] text-foreground"
-            aria-label={`${siteName} homepage`}
-          >
-            <BrandMark />
-            <span>{siteName}</span>
-          </Link>
-
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              className="inline-flex size-10 items-center justify-center rounded-md border border-border text-foreground transition-colors hover:bg-surface-muted md:hidden"
-              aria-expanded={menuOpen}
-              aria-controls={mobileNavId}
-              onClick={() => setMenuOpen((open) => !open)}
-            >
-              <span className="sr-only">
-                {menuOpen ? "Close menu" : "Open menu"}
-              </span>
-              <MenuIcon open={menuOpen} />
-            </button>
-
-            <nav
-              aria-label="Primary"
-              className="hidden items-center gap-[22px] text-sm font-medium text-muted-foreground md:flex"
-            >
-              {navigationItems.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="inline-flex min-h-10 items-center transition-colors hover:text-foreground"
-                >
-                  {item.label}
-                </Link>
-              ))}
-            </nav>
-
-            {signInHref ? (
-              <Link
-                href={signInHref}
-                className="hidden text-sm font-medium text-muted-foreground transition-colors hover:text-foreground sm:inline-flex sm:min-h-10 sm:items-center"
-              >
-                Sign in
-              </Link>
-            ) : null}
-
-            <ProductMarketingCtaButton
-              cta={headerCta}
-              variant="primary"
-              className="min-h-10 px-3.5 text-sm"
-            />
-          </div>
-        </div>
-
-        <nav
-          id={mobileNavId}
-          aria-label="Mobile primary"
-          className={cn(
-            "grid gap-1 border-t border-border/70 pt-3 pb-1 md:hidden",
-            menuOpen ? "block" : "hidden",
-          )}
+      <div className="af-marketing-header-shell">
+        <Container
+          size="marketing"
+          className="af-marketing-header-container relative z-10 py-3"
         >
-          {navigationItems.map((item) => (
+          <div className="af-marketing-header-bar">
             <Link
-              key={item.href}
-              href={item.href}
-              className="inline-flex min-h-10 items-center rounded-md px-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-surface-muted hover:text-foreground"
-              onClick={() => setMenuOpen(false)}
+              href="/"
+              className="af-marketing-header-brand inline-flex shrink-0 items-center gap-[11px] text-lg font-semibold tracking-[-0.01em] text-foreground"
+              aria-label={`${siteName} homepage`}
             >
-              {item.label}
+              <BrandMark />
+              <span>{siteName}</span>
             </Link>
-          ))}
-        </nav>
-      </Container>
+
+            <DesktopMegaTriggers
+              groups={navGroups}
+              openPanelId={openPanelId}
+              onOpenPanel={openPanel}
+              onCloseAll={() => closeAll()}
+              onScheduleOpen={scheduleOpen}
+              onScheduleClose={scheduleClose}
+              onCancelTimers={cancelTimers}
+            />
+
+            <div className="af-marketing-header-actions">
+              <button
+                type="button"
+                className="af-marketing-header-menu size-10 items-center justify-center rounded-md border border-border text-foreground transition-colors hover:bg-surface-muted"
+                aria-expanded={menuOpen}
+                aria-controls={mobileNavId}
+                onClick={() => setMenuOpen((open) => !open)}
+              >
+                <span className="sr-only">
+                  {menuOpen ? "Close menu" : "Open menu"}
+                </span>
+                <MenuIcon open={menuOpen} />
+              </button>
+
+              {signInHref ? (
+                <Link href={signInHref} className="af-marketing-header-sign-in">
+                  Sign in
+                </Link>
+              ) : null}
+
+              <ProductMarketingCtaButton
+                cta={headerCta}
+                variant="primary"
+                className="af-marketing-header-cta min-h-10 px-3.5 text-sm"
+              />
+            </div>
+          </div>
+
+          <MobileMegaNav
+            groups={navGroups}
+            mobileNavId={mobileNavId}
+            menuOpen={menuOpen}
+            onCloseMenu={() => setMenuOpen(false)}
+            signInHref={signInHref}
+          />
+        </Container>
+
+        <DesktopMegaPanels
+          groups={navGroups}
+          openPanelId={openPanelId}
+          onCancelTimers={cancelTimers}
+          onScheduleClose={scheduleClose}
+        />
+      </div>
     </header>
   );
 }

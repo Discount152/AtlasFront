@@ -62,7 +62,7 @@ export function MarketingCtaSection({
         className={cn("af-marketing-closing bg-background", className)}
         aria-labelledby={titleId}
       >
-        <Container size="marketing" className="space-y-5">
+        <Container size="marketing" className="af-marketing-container-centered space-y-5">
           {kicker ? (
             <div className="flex justify-center">
               <ProductMarketingKicker>{kicker}</ProductMarketingKicker>

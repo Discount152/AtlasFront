@@ -41,7 +41,7 @@ function PreviewNav({ lineCount = 3 }: { lineCount?: number }) {
   );
 }
 
-function PreviewSection({ lineCount = 3 }: { lineCount?: number }) {
+function PreviewSection({ lineCount = 2 }: { lineCount?: number }) {
   return (
     <div className="af-hero-preview-section">
       {Array.from({ length: lineCount }).map((_, index) => (
@@ -59,7 +59,7 @@ function HeroPreviewScene() {
       <div className="af-hero-site-card af-hero-site-card--side-a">
         <SiteToolbar />
         <div className="af-hero-site-body">
-          <PreviewNav lineCount={2} />
+          <div className="af-hero-preview-kicker" aria-hidden="true" />
           <div className="af-hero-preview-title-block" aria-hidden="true" />
           <div className="af-hero-preview-line" aria-hidden="true" />
           <div
@@ -96,23 +96,44 @@ function HeroPreviewScene() {
       <div className="af-hero-site-card af-hero-site-card--side-b">
         <SiteToolbar />
         <div className="af-hero-site-body">
-          <div className="af-hero-preview-sections">
-            <PreviewSection lineCount={2} />
-            <PreviewSection lineCount={2} />
-            <PreviewSection lineCount={2} />
-          </div>
+          <div className="af-hero-preview-kicker" aria-hidden="true" />
+          <div className="af-hero-preview-line" aria-hidden="true" />
+          <div
+            className="af-hero-preview-line af-hero-preview-line--short"
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+
+      <div className="af-hero-site-card af-hero-site-card--side-c">
+        <SiteToolbar />
+        <div className="af-hero-site-body">
+          <div className="af-hero-preview-line" aria-hidden="true" />
+          <div
+            className="af-hero-preview-line af-hero-preview-line--short"
+            aria-hidden="true"
+          />
+          <div className="af-hero-preview-kicker" aria-hidden="true" />
+        </div>
+      </div>
+
+      <div className="af-hero-site-card af-hero-site-card--side-d">
+        <SiteToolbar />
+        <div className="af-hero-site-body">
+          <div className="af-hero-preview-kicker" aria-hidden="true" />
+          <div className="af-hero-preview-line" aria-hidden="true" />
         </div>
       </div>
 
       <div className="af-hero-export-chip">
-        <p>Export-ready package</p>
+        <p>Hosting handoff prepared</p>
         <div className="af-hero-file-row">
           <span>index.html</span>
-          <span>prepared</span>
+          <span>ready</span>
         </div>
         <div className="af-hero-file-row">
           <span>styles.css</span>
-          <span>prepared</span>
+          <span>ready</span>
         </div>
       </div>
     </div>
@@ -136,22 +157,22 @@ export function BuilderHeroShowcaseSection({
   const secondary = secondaryCta
     ? {
         ...secondaryCta,
-        icon: secondaryCta.icon ?? "menu-lines",
+        icon: secondaryCta.icon ?? "arrow-right",
       }
     : undefined;
 
   return (
     <section
       className={cn(
-        "relative isolate overflow-hidden bg-background pt-28 pb-20 sm:pt-32 sm:pb-[5.125rem] lg:min-h-[820px] lg:py-32",
+        "relative isolate overflow-hidden bg-background pt-[116px] pb-[86px] sm:pt-[124px] lg:min-h-[820px]",
         className,
       )}
       aria-labelledby="builder-hero-showcase-title"
     >
       <HeroPreviewScene />
 
-      <Container size="marketing" className="relative">
-        <div className="max-w-[760px] space-y-6 pt-[22px]">
+      <Container size="marketing" className="af-marketing-hero-container relative">
+        <div className="w-full max-w-[760px] space-y-6 pt-[22px]">
           {eyebrow ? <ProductMarketingKicker>{eyebrow}</ProductMarketingKicker> : null}
 
           <h1
@@ -175,7 +196,7 @@ export function BuilderHeroShowcaseSection({
           {proofPills.length > 0 ? (
             <ul
               className="flex flex-wrap gap-2.5 pt-2"
-              aria-label="Product highlights"
+              aria-label="Daymark promise"
             >
               {proofPills.map((pill) => (
                 <li key={pill} className="af-marketing-proof-pill">

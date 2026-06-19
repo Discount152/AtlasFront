@@ -40,15 +40,19 @@ export function GuidedCreationFlowSection({
       id={id}
       aria-labelledby={titleId}
     >
-      <Container size="marketing" className="space-y-6">
+      <Container size="marketing" className="af-marketing-container-centered mb-7">
         <ProductMarketingSectionHead
           kicker={kicker}
           title={title}
           description={description}
           titleId={titleId}
+          layout="stack"
+          className="af-marketing-section-head--center"
         />
+      </Container>
 
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,0.88fr)_minmax(360px,1.12fr)]">
+      <Container size="marketing" className="af-marketing-container-centered">
+        <div className="grid gap-6 lg:grid-cols-[minmax(280px,0.85fr)_minmax(360px,1.15fr)]">
           <div
             role="tablist"
             aria-label="Creation flow steps"
@@ -97,7 +101,7 @@ export function GuidedCreationFlowSection({
             <div className="relative grid min-h-[476px] content-between overflow-hidden rounded-3xl border border-border bg-surface p-7">
               <div>
                 <span className="af-marketing-kicker-plain block">
-                  {activeStep.stepLabel}
+                  {activeStep.previewKicker}
                 </span>
                 <h3 className="af-marketing-display-flow mt-[15px] font-semibold text-foreground">
                   {activeStep.previewTitle}

@@ -16,6 +16,16 @@
     50% { transform: translate3d(-18px, 14px, 0) rotate(2deg); opacity: 0.96; }
   }
 
+  @keyframes af-card-slide-c {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(-4deg); opacity: 0.70; }
+    50% { transform: translate3d(20px, -12px, 0) rotate(-2deg); opacity: 0.88; }
+  }
+
+  @keyframes af-card-slide-d {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(7deg); opacity: 0.66; }
+    50% { transform: translate3d(-16px, 18px, 0) rotate(3deg); opacity: 0.84; }
+  }
+
   @keyframes af-section-rise {
     0%, 12% { transform: translateY(24px); opacity: 0; }
     26%, 74% { transform: translateY(0); opacity: 1; }
@@ -24,7 +34,14 @@
 
   @keyframes af-template-drift {
     0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
+    100% {
+      transform: translateX(calc(-100% / var(--af-template-belt-copies, 3)));
+    }
+  }
+
+  @keyframes af-template-nudge {
+    from { transform: translateX(0); }
+    to { transform: translateX(-82px); }
   }
 
   @keyframes af-export-pulse {
@@ -182,4 +199,8 @@
   --radius-marketing-xl: 1.75rem;
   --motion-duration-calm: 180ms;
   --motion-ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --font-display: var(--font-geist-sans), "Aptos Display", "SF Pro Display", -apple-system,
+    BlinkMacSystemFont, system-ui, sans-serif;
+  --font-body: var(--font-geist-sans), "Aptos", "SF Pro Text", -apple-system, BlinkMacSystemFont,
+    system-ui, sans-serif;
 }

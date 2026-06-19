@@ -1,12 +1,15 @@
 import { Container } from "../../layout/container";
 import { cn } from "../../../lib/cn";
-import { ProductMarketingSectionHead } from "./product-marketing-section-head";
 import type {
   HostingHandoffFile,
-  ProductMarketingSectionHead as ProductMarketingSectionHeadType,
 } from "./product-marketing.types";
 
-export type HostingHandoffSectionProps = ProductMarketingSectionHeadType & {
+export type HostingHandoffSectionProps = {
+  kicker?: string;
+  title: string;
+  /** When set, renders an explicit line break between the two strings (mirrors HTML `<br />`). */
+  titleLines?: readonly [string, string];
+  description?: string;
   packageFiles: HostingHandoffFile[];
   id?: string;
   className?: string;
@@ -16,6 +19,7 @@ export type HostingHandoffSectionProps = ProductMarketingSectionHeadType & {
 export function HostingHandoffSection({
   kicker,
   title,
+  titleLines,
   description,
   packageFiles,
   id = "hosting-handoff",
@@ -29,25 +33,38 @@ export function HostingHandoffSection({
       id={id}
       aria-labelledby={titleId}
     >
-      <Container size="marketing">
-        <div className="af-marketing-ownership grid gap-7 p-[clamp(24px,4vw,42px)] lg:grid-cols-[minmax(0,0.9fr)_minmax(340px,1.1fr)] lg:items-stretch">
-          <ProductMarketingSectionHead
-            kicker={kicker}
-            title={title}
-            description={description}
-            titleId={titleId}
-            layout="stack"
-          />
+      <Container size="marketing" className="af-marketing-container-centered">
+        <div className="af-marketing-ownership">
+          <div className="af-marketing-ownership-copy">
+            {kicker ? (
+              <p className="af-marketing-ownership-kicker">{kicker}</p>
+            ) : null}
+            <h2 id={titleId} className="af-marketing-ownership-title">
+              {titleLines ? (
+                <>
+                  <span className="af-marketing-ownership-title-line">
+                    {titleLines[0]}
+                  </span>
+                  <span className="af-marketing-ownership-title-line">
+                    {titleLines[1]}
+                  </span>
+                </>
+              ) : (
+                title
+              )}
+            </h2>
+            {description ? (
+              <p className="af-marketing-ownership-description">{description}</p>
+            ) : null}
+          </div>
 
           <div
-            className="grid gap-3 content-center"
-            aria-label="Example export-ready file package"
+            className="af-marketing-code-pack"
+            aria-label="Hosting handoff file pack"
           >
             {packageFiles.map((file) => (
               <div key={file.name} className="af-marketing-code-file">
-                <strong className="text-[15px] tracking-[0.01em]">
-                  {file.name}
-                </strong>
+                <strong>{file.name}</strong>
                 <span>{file.description}</span>
               </div>
             ))}

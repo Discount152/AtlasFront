@@ -16,6 +16,8 @@ export type TemplateShowcaseItem = {
   id: string;
   title: string;
   description: string;
+  startsLabel: string;
+  useTemplate: ProductMarketingCta;
 };
 
 export type TemplateStartingPointItem = {
@@ -33,6 +35,7 @@ export type GuidedCreationFlowStep = {
   stepLabel: string;
   title: string;
   description: string;
+  previewKicker: string;
   previewTitle: string;
   previewText: string;
   previewNote: string;
@@ -42,4 +45,33 @@ export type GuidedCreationFlowStep = {
 export type HostingHandoffFile = {
   name: string;
   description: string;
+};
+
+export type AudienceExampleItem = {
+  id: string;
+  title: string;
+  description: string;
+};
+
+export type ProductMarketingNavItem = {
+  title: string;
+  description: string;
+  href?: string;
+  comingSoon?: boolean;
+};
+
+export type ProductMarketingNavFooter = {
+  label: string;
+  href: string;
+};
+
+export type ProductMarketingNavPanelLayout = "products" | "solutions" | "resources";
+
+export type ProductMarketingNavGroup = {
+  id: string;
+  label: string;
+  columnHeader: string;
+  layout: ProductMarketingNavPanelLayout;
+  items: readonly ProductMarketingNavItem[];
+  footer?: ProductMarketingNavFooter;
 };

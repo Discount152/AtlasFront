@@ -20,11 +20,14 @@ export function Container({
   children,
   ...props
 }: ContainerProps) {
+  const isMarketing = size === "marketing";
+
   return (
     <div
       className={cn(
-        "mx-auto w-full px-4 sm:px-6",
-        sizeClasses[size],
+        isMarketing
+          ? "ms-4 me-auto w-[min(1180px,calc(100%-2rem))]"
+          : cn("mx-auto w-full px-4 sm:px-6", sizeClasses[size]),
         className,
       )}
       {...props}
