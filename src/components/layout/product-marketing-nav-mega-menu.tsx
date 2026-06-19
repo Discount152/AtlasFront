@@ -12,6 +12,7 @@ import { cn } from "../../lib/cn";
 import type {
   ProductMarketingNavGroup,
   ProductMarketingNavItem,
+  ProductMarketingNavMegaMenuVariant,
 } from "../sections/product-marketing/product-marketing.types";
 
 function ChevronIcon() {
@@ -52,7 +53,51 @@ function NavMegaItemRow({ item }: { item: ProductMarketingNavItem }) {
   );
 }
 
-type DesktopMegaTriggersProps = {
+type MegaMenuPanelProps = {
+  group: ProductMarketingNavGroup;
+  panelId: string;
+  isOpen: boolean;
+  onCancelTimers: () => void;
+  onScheduleClose: (panelId: string) => void;
+};
+
+function MegaMenuPanel({
+  group,
+  panelId,
+  isOpen,
+  onCancelTimers,
+  onScheduleClose,
+}: MegaMenuPanelProps) {
+  return (
+    <div
+      id={panelId}
+      className={cn(
+        "af-marketing-nav-mega-panel",
+        `af-marketing-nav-mega-panel--${group.layout}`,
+        isOpen && "is-open",
+      )}
+      onMouseEnter={onCancelTimers}
+      onMouseLeave={() => onScheduleClose(panelId)}
+    >
+      <div className="af-marketing-nav-mega-inner">
+        <h3 className="af-marketing-nav-mega-column-header">
+          {group.columnHeader}
+        </h3>
+        {group.items.map((item) => (
+          <NavMegaItemRow key={item.title} item={item} />
+        ))}
+        {group.footer ? (
+          <div className="af-marketing-nav-mega-footer">
+            <Link href={group.footer.href}>{group.footer.label}</Link>
+          </div>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
+type DesktopMegaMenuProps = {
+  variant: ProductMarketingNavMegaMenuVariant;
   groups: readonly ProductMarketingNavGroup[];
   openPanelId: string | null;
   onOpenPanel: (panelId: string, trigger: HTMLButtonElement) => void;
@@ -60,9 +105,12 @@ type DesktopMegaTriggersProps = {
   onScheduleOpen: (panelId: string, trigger?: HTMLButtonElement) => void;
   onScheduleClose: (panelId: string) => void;
   onCancelTimers: () => void;
+  onNavEnter: () => void;
+  onNavLeave: () => void;
 };
 
-export function DesktopMegaTriggers({
+export function DesktopMegaMenu({
+  variant,
   groups,
   openPanelId,
   onOpenPanel,
@@ -70,7 +118,65 @@ export function DesktopMegaTriggers({
   onScheduleOpen,
   onScheduleClose,
   onCancelTimers,
-}: DesktopMegaTriggersProps) {
+  onNavEnter,
+  onNavLeave,
+}: DesktopMegaMenuProps) {
+  if (variant === "detached-popover") {
+    return (
+      <nav
+        aria-label="Primary"
+        className="af-marketing-header-nav-links"
+        onMouseEnter={onNavEnter}
+        onMouseLeave={onNavLeave}
+      >
+        {groups.map((group) => {
+          const panelId = `nav-panel-${group.id}`;
+          const isOpen = openPanelId === panelId;
+
+          return (
+            <span
+              key={group.id}
+              className="af-marketing-nav-mega-trigger-wrap"
+              onMouseEnter={(event) => {
+                const trigger = event.currentTarget.querySelector("button");
+                if (trigger instanceof HTMLButtonElement) {
+                  onScheduleOpen(panelId, trigger);
+                }
+              }}
+              onMouseLeave={() => onScheduleClose(panelId)}
+            >
+              <button
+                type="button"
+                className="af-marketing-nav-mega-trigger"
+                aria-expanded={isOpen}
+                aria-controls={panelId}
+                onFocus={(event) => onScheduleOpen(panelId, event.currentTarget)}
+                onClick={(event) => {
+                  onCancelTimers();
+                  if (isOpen) {
+                    onCloseAll();
+                  } else {
+                    onOpenPanel(panelId, event.currentTarget);
+                  }
+                }}
+              >
+                {group.label}
+                <ChevronIcon />
+              </button>
+              <MegaMenuPanel
+                group={group}
+                panelId={panelId}
+                isOpen={isOpen}
+                onCancelTimers={onCancelTimers}
+                onScheduleClose={onScheduleClose}
+              />
+            </span>
+          );
+        })}
+      </nav>
+    );
+  }
+
   return (
     <nav aria-label="Primary" className="af-marketing-header-nav-links">
       {groups.map((group) => {
@@ -84,8 +190,11 @@ export function DesktopMegaTriggers({
             className="af-marketing-nav-mega-trigger"
             aria-expanded={isOpen}
             aria-controls={panelId}
-            onMouseEnter={(event) => onScheduleOpen(panelId, event.currentTarget)}
+            onMouseEnter={(event) =>
+              onScheduleOpen(panelId, event.currentTarget)
+            }
             onMouseLeave={() => onScheduleClose(panelId)}
+            onFocus={(event) => onScheduleOpen(panelId, event.currentTarget)}
             onClick={(event) => {
               onCancelTimers();
               if (isOpen) {
@@ -111,6 +220,7 @@ type DesktopMegaPanelsProps = {
   onScheduleClose: (panelId: string) => void;
 };
 
+/** Full-bleed panels for the attached mega-menu variant (default). */
 export function DesktopMegaPanels({
   groups,
   openPanelId,
@@ -124,31 +234,14 @@ export function DesktopMegaPanels({
         const isOpen = openPanelId === panelId;
 
         return (
-          <div
+          <MegaMenuPanel
             key={group.id}
-            id={panelId}
-            className={cn(
-              "af-marketing-nav-mega-panel",
-              `af-marketing-nav-mega-panel--${group.layout}`,
-              isOpen && "is-open",
-            )}
-            onMouseEnter={onCancelTimers}
-            onMouseLeave={() => onScheduleClose(panelId)}
-          >
-            <div className="af-marketing-nav-mega-inner">
-              <h3 className="af-marketing-nav-mega-column-header">
-                {group.columnHeader}
-              </h3>
-              {group.items.map((item) => (
-                <NavMegaItemRow key={item.title} item={item} />
-              ))}
-              {group.footer ? (
-                <div className="af-marketing-nav-mega-footer">
-                  <Link href={group.footer.href}>{group.footer.label}</Link>
-                </div>
-              ) : null}
-            </div>
-          </div>
+            group={group}
+            panelId={panelId}
+            isOpen={isOpen}
+            onCancelTimers={onCancelTimers}
+            onScheduleClose={onScheduleClose}
+          />
         );
       })}
     </>
@@ -238,8 +331,10 @@ export function MobileMegaNav({
 
 export function useDesktopMegaMenu() {
   const [openPanelId, setOpenPanelId] = useState<string | null>(null);
+  const [navHovered, setNavHovered] = useState(false);
   const openTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const navLeaveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const openPanelIdRef = useRef<string | null>(null);
   const activeTriggerRef = useRef<HTMLButtonElement | null>(null);
 
@@ -295,7 +390,8 @@ export function useDesktopMegaMenu() {
       cancelTimers();
       closeTimerRef.current = setTimeout(() => {
         const panel = document.getElementById(panelId);
-        if (panel?.matches(":hover")) {
+        const wrap = panel?.closest(".af-marketing-nav-mega-trigger-wrap");
+        if (panel?.matches(":hover") || wrap?.matches(":hover")) {
           return;
         }
         openPanelIdRef.current = null;
@@ -304,6 +400,27 @@ export function useDesktopMegaMenu() {
     },
     [cancelTimers],
   );
+
+  const onNavEnter = useCallback(() => {
+    if (navLeaveTimerRef.current) {
+      clearTimeout(navLeaveTimerRef.current);
+      navLeaveTimerRef.current = null;
+    }
+    setNavHovered(true);
+  }, []);
+
+  const onNavLeave = useCallback(() => {
+    if (navLeaveTimerRef.current) {
+      clearTimeout(navLeaveTimerRef.current);
+    }
+    navLeaveTimerRef.current = setTimeout(() => {
+      if (!openPanelIdRef.current) {
+        setNavHovered(false);
+      }
+    }, 120);
+  }, []);
+
+  const isNavSurfaceActive = navHovered || openPanelId !== null;
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -320,7 +437,8 @@ export function useDesktopMegaMenu() {
       }
       if (
         !target.closest(".af-marketing-nav-mega-trigger") &&
-        !target.closest(".af-marketing-nav-mega-panel")
+        !target.closest(".af-marketing-nav-mega-panel") &&
+        !target.closest(".af-marketing-nav-mega-trigger-wrap")
       ) {
         closeAll();
       }
@@ -341,5 +459,8 @@ export function useDesktopMegaMenu() {
     scheduleOpen,
     scheduleClose,
     cancelTimers,
+    onNavEnter,
+    onNavLeave,
+    isNavSurfaceActive,
   };
 }

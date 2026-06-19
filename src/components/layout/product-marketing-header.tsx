@@ -5,15 +5,17 @@ import { useId, useState } from "react";
 import { Container } from "./container";
 import { cn } from "../../lib/cn";
 import {
+  DesktopMegaMenu,
   DesktopMegaPanels,
-  DesktopMegaTriggers,
   MobileMegaNav,
   useDesktopMegaMenu,
 } from "./product-marketing-nav-mega-menu";
 import { ProductMarketingCtaButton } from "../sections/product-marketing/product-marketing-cta-button";
 import type {
   ProductMarketingCta,
+  ProductMarketingHeaderAppearance,
   ProductMarketingNavGroup,
+  ProductMarketingNavMegaMenuVariant,
 } from "../sections/product-marketing/product-marketing.types";
 
 export type ProductMarketingHeaderProps = {
@@ -21,8 +23,18 @@ export type ProductMarketingHeaderProps = {
   navGroups: readonly ProductMarketingNavGroup[];
   primaryCta: ProductMarketingCta;
   signInHref?: string;
+  /** Default keeps the sticky frosted bar + full-bleed mega panels. */
+  appearance?: ProductMarketingHeaderAppearance;
   className?: string;
 };
+
+function resolveMegaMenuVariant(
+  appearance: ProductMarketingHeaderAppearance,
+): ProductMarketingNavMegaMenuVariant {
+  return appearance === "detached-transparent"
+    ? "detached-popover"
+    : "attached-full-bleed";
+}
 
 function BrandMark() {
   return (
@@ -60,10 +72,13 @@ export function ProductMarketingHeader({
   navGroups,
   primaryCta,
   signInHref,
+  appearance = "default",
   className,
 }: ProductMarketingHeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const mobileNavId = useId();
+  const megaMenuVariant = resolveMegaMenuVariant(appearance);
+  const isDetached = appearance === "detached-transparent";
   const {
     openPanelId,
     openPanel,
@@ -71,6 +86,9 @@ export function ProductMarketingHeader({
     scheduleOpen,
     scheduleClose,
     cancelTimers,
+    onNavEnter,
+    onNavLeave,
+    isNavSurfaceActive,
   } = useDesktopMegaMenu();
   const headerCta = {
     ...primaryCta,
@@ -80,7 +98,13 @@ export function ProductMarketingHeader({
   return (
     <header
       className={cn(
-        "sticky top-0 z-30 border-b border-border/70 bg-background/90 backdrop-blur-[18px]",
+        "sticky top-0 z-30",
+        isDetached
+          ? cn(
+              "af-marketing-header--detached-transparent",
+              isNavSurfaceActive && "is-nav-surface-active",
+            )
+          : "border-b border-border/70 bg-background/90 backdrop-blur-[18px]",
         className,
       )}
     >
@@ -99,7 +123,8 @@ export function ProductMarketingHeader({
               <span>{siteName}</span>
             </Link>
 
-            <DesktopMegaTriggers
+            <DesktopMegaMenu
+              variant={megaMenuVariant}
               groups={navGroups}
               openPanelId={openPanelId}
               onOpenPanel={openPanel}
@@ -107,6 +132,8 @@ export function ProductMarketingHeader({
               onScheduleOpen={scheduleOpen}
               onScheduleClose={scheduleClose}
               onCancelTimers={cancelTimers}
+              onNavEnter={onNavEnter}
+              onNavLeave={onNavLeave}
             />
 
             <div className="af-marketing-header-actions">
@@ -146,12 +173,14 @@ export function ProductMarketingHeader({
           />
         </Container>
 
-        <DesktopMegaPanels
-          groups={navGroups}
-          openPanelId={openPanelId}
-          onCancelTimers={cancelTimers}
-          onScheduleClose={scheduleClose}
-        />
+        {megaMenuVariant === "attached-full-bleed" ? (
+          <DesktopMegaPanels
+            groups={navGroups}
+            openPanelId={openPanelId}
+            onCancelTimers={cancelTimers}
+            onScheduleClose={scheduleClose}
+          />
+        ) : null}
       </div>
     </header>
   );

@@ -67,6 +67,16 @@ export type ProductMarketingNavFooter = {
 
 export type ProductMarketingNavPanelLayout = "products" | "solutions" | "resources";
 
+/** Attached full-bleed panels (default) vs detached content-sized popovers. */
+export type ProductMarketingNavMegaMenuVariant =
+  | "attached-full-bleed"
+  | "detached-popover";
+
+/** Header chrome for product-marketing surfaces. */
+export type ProductMarketingHeaderAppearance =
+  | "default"
+  | "detached-transparent";
+
 export type ProductMarketingNavGroup = {
   id: string;
   label: string;
