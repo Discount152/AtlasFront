@@ -6,13 +6,19 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+## [0.9.0-alpha.0] - 2026-06-19
+
+### Added
+- **`AudienceExamplesSection`** — audience card grid for product-marketing homepage; package export added.
+- **Marketing nav mega-menu** — `ProductMarketingNavGroup` types, `product-marketing-nav-mega-menu.tsx`, desktop panels and mobile accordion; `ProductMarketingHeader` uses nav groups instead of flat links.
+- Hero ultrawide scene — side-c and side-d cards at ≥2400px; `af-card-slide-c` / `af-card-slide-d` keyframes in `globals.css`.
+
 ### Changed
-- Product-marketing CTAs use Open Design primary/ghost styling (6px radius, green shadow stack).
-- `BuilderHeroShowcaseSection` hero preview scene rebuilt to match Open Design structure, motion, and breakpoints.
-- `ProductMarketingHeader` adds mobile hamburger navigation for primary links.
-- Template showcase belt vignette fades moved to page edges (3% / 97% mask).
-- Template showcase belt breaks out full viewport width so edge vignette is visible outside the marketing container.
-- Hero and closing marketing CTAs go full-width below 640px (open to refinement).
+- `BuilderHeroShowcaseSection` — Open Design hero preview scene structure, motion, and 1900/2400 breakpoints.
+- `TemplateShowcaseSection` — six-card seamless carousel, full-bleed belt, edge vignette (3% / 97% mask).
+- `HostingHandoffSection` — native ownership markup; optional `titleLines` for stable headline breaks.
+- Product-marketing CTAs — Open Design primary/ghost styling; hero and closing CTAs full-width below 640px.
+- Expanded `product-marketing-visual-system.css` for nav mega-menu, ownership, and preview-note styling.
 
 ## [0.8.0-alpha.0] - 2026-06-15
 

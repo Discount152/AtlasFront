@@ -319,3 +319,7 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | 45c8589 | 2026-06-15 | feat(visual-system): polish product-marketing homepage components | Feature | 0.8.0-alpha.0 | visual-system | Medium | Header, CSS, section polish |
 | 835a66e | 2026-06-15 | feat(visual-system): add template gallery section | Feature | 0.8.0-alpha.0 | visual-system | Medium | TemplateGallerySection |
 | addc4a6 | 2026-06-15 | chore(release): cut atlasfront v0.8.0-alpha.0 | Governance | 0.8.0-alpha.0 | docs-governance | Low | **[tag]** 0.8.0; release cut |
+| 475efd2 | 2026-06-16 | feat(product-marketing): align homepage hero, CTAs, and belt with Open Design | Feature | 0.9.0-alpha.0 | visual-system | Medium | Hero scene + belt + CTA parity |
+| 3b75e45 | 2026-06-16 | fix(product-marketing): full-bleed template belt for edge vignette | Fix | 0.9.0-alpha.0 | visual-system | Low | Belt vignette breakout |
+| 5c79c48 | 2026-06-19 | feat(product-marketing): mega-menu nav, audience section, and homepage parity | Feature | 0.9.0-alpha.0 | visual-system | Medium | Mega-menu + AudienceExamplesSection + ownership |
+| 428ca38 | 2026-06-19 | chore(release): cut atlasfront v0.9.0-alpha.0 | Governance | 0.9.0-alpha.0 | docs-governance | Low | **[tag]** 0.9.0; release cut |
