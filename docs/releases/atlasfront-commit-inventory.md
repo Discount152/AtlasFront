@@ -330,3 +330,6 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | 29e7324 | 2026-06-20 | feat(auth): add AtlasFront auth visual primitives | Feature | 0.11.0-alpha.0 | auth-visual-system | Medium | AuthSplitShell, AuthHeader, helper rail, notices, saved-work preview, exports |
 | a390a55 | 2026-06-20 | fix(auth): compact helper rail on mobile | Fix | 0.11.0-alpha.0 | auth-visual-system | Low | helperMobileSummary hides full helper rail on mobile |
 | ac5a866 | 2026-06-20 | chore(release): cut atlasfront v0.11.0-alpha.0 | Governance | 0.11.0-alpha.0 | docs-governance | Low | **[tag]** 0.11.0; release cut |
+| 2fca921 | 2026-06-20 | docs(releases): align atlasfront v0.11.0 tag commit | Docs | 0.11.1-alpha.0 | docs-governance | Low | Follow-up after 0.11.0 release tag |
+| 87aa6ef | 2026-06-20 | fix(header): make brand header standard preset-driven | Fix | 0.11.1-alpha.0 | visual-system | Medium | Preset-driven header band, shared brand link/mark primitives, auth/header alignment |
+| b0c0dfb | 2026-06-21 | fix(header): restore Daymark brand mark shape | Fix | 0.11.1-alpha.0 | visual-system | Low | Brand-mark radius token; Daymark rounded-square not circle |

@@ -58,7 +58,7 @@ Each inventory commit gets one primary change type: `Feature`, `Enhancement`, `F
 - While AtlasFront is private and locally linked into Daymark, the package `version` is **informational** — the authoritative release identity is the annotated git tag.
 - `version` reflects only the latest release represented by current `main`. Old versions live in tags and the changelog, never by editing historical commits.
 
-Current AtlasFront release: **`0.11.0-alpha.0`** (auth visual primitives and compact mobile helper behavior).
+Current AtlasFront release: **`0.11.1-alpha.0`** (preset-driven header/logo alignment and brand mark shape tokens).
 
 ---
 

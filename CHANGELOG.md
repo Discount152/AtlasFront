@@ -6,6 +6,18 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+## [0.11.1-alpha.0] - 2026-06-21
+
+### Added
+- **Shared brand primitives** — `ProductMarketingBrandMark` and `ProductMarketingBrandLink` for consistent product-marketing and auth header logos.
+
+### Changed
+- **Preset-driven header/logo tokens** — product and auth headers share `--af-product-header-*` and `--af-product-brand-mark-*` CSS variables; generic fallbacks stay framework-safe; Daymark-specific values remain under `[data-visual-preset="daymarkProductMarketing"]` only.
+- **Brand mark shape tokens** — dedicated `--af-product-brand-mark-radius` and `--af-product-brand-mark-inner-color` so logo shape is not inherited from marketing surface radius tokens.
+
+### Fixed
+- **Brand mark shape** — Daymark preset renders the approved rounded-square mark (12px radius on 34px) instead of a near-circular badge from `--radius-marketing-md`.
+
 ## [0.11.0-alpha.0] - 2026-06-20
 
 ### Added

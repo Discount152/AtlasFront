@@ -1,6 +1,6 @@
 {
   "name": "@atlasfront/core",
-  "version": "0.11.0-alpha.0",
+  "version": "0.11.1-alpha.0",
   "private": true,
   "exports": {
     "./components/auth/auth-form-card": "./src/components/auth/auth-form-card.tsx",
