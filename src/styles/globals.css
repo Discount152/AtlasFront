@@ -217,10 +217,12 @@
   --af-product-header-desktop-left: 100px;
   --af-product-header-desktop-right: 24px;
   --af-product-brand-mark-size: 34px;
+  --af-product-brand-mark-radius: 12px;
   --af-product-brand-mark-gradient: linear-gradient(
-    to bottom right,
+    140deg,
     var(--marketing-accent),
     var(--marketing-sky)
   );
   --af-product-brand-mark-shadow: 0 10px 28px rgb(33 143 112 / 0.22);
+  --af-product-brand-mark-inner-color: rgb(255 255 255 / 0.86);
 }
