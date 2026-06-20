@@ -6,6 +6,12 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+### Added
+- **Auth visual primitives** — `AuthSplitShell`, `AuthHeader`, `AuthHelperRail`, `AuthMethodStack`, `AuthSavedWorkPreview`, `PasswordRequirementsChecklist`, `InlineSecurityNotice`, and `AuthProgressList`; `af-auth-*` styles in the product-marketing visual system.
+
+### Docs
+- Align framework docs with Warm tint detached-transparent nav popovers (`0.10.0-alpha.0`).
+
 ## [0.10.0-alpha.0] - 2026-06-20
 
 ### Changed
