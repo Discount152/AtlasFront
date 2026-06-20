@@ -268,40 +268,47 @@
   .af-marketing-nav-mega-trigger-wrap {
     position: relative;
     display: inline-flex;
+    width: fit-content;
+    max-width: fit-content;
+    flex: 0 0 auto;
+    vertical-align: top;
   }
 
-  /* Detached transparent header + popover (Direction A — frost glass) */
+  /* Detached transparent header + popover — locked Open Design Direction B (Warm tint) */
   .af-marketing-header--detached-transparent {
-    border-bottom: 1px solid transparent;
+    border-bottom: none;
     background: transparent;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
     transition:
-      background 300ms var(--motion-ease-calm, ease),
-      border-color 300ms var(--motion-ease-calm, ease),
-      backdrop-filter 300ms var(--motion-ease-calm, ease);
+      background 900ms var(--motion-ease-calm, ease),
+      backdrop-filter 900ms var(--motion-ease-calm, ease);
   }
 
   .af-marketing-header--detached-transparent.is-nav-surface-active {
-    background: color-mix(
-      in oklch,
-      var(--background),
-      color-mix(in oklch, var(--surface-muted), transparent 30%) 60%
-    );
-    border-bottom-color: color-mix(in oklch, var(--border), transparent 50%);
+    background: var(--marketing-nav-hover-bg);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
   }
 
   .af-marketing-header--detached-transparent .af-marketing-header-nav-links {
     gap: 1.5rem;
+    width: fit-content;
+    max-width: fit-content;
+    cursor: default;
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-trigger {
     position: relative;
+    min-height: 2.5rem;
     padding: 0 4px;
+    gap: 6px;
+    font-weight: 520;
+    cursor: pointer;
+    color: color-mix(in oklch, var(--foreground), var(--muted-foreground) 24%);
   }
 
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-trigger:hover,
   .af-marketing-header--detached-transparent
     .af-marketing-nav-mega-trigger[aria-expanded="true"],
   .af-marketing-header--detached-transparent
@@ -321,45 +328,84 @@
     height: 2px;
     border-radius: 1px;
     background: var(--marketing-accent-strong, var(--primary));
+    transition: opacity 180ms var(--motion-ease-calm, ease);
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-trigger svg {
+    width: 12px;
+    height: 12px;
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-panel {
-    top: calc(100% + 10px);
-    left: 50%;
+    /* Trigger-wrap is shorter than the header bar; offset clears bar + container padding + ~10px gap. */
+    top: calc(100% + 38px);
+    left: var(--nav-popover-left, 50%);
     right: auto;
-    width: max-content;
-    max-width: min(calc(100vw - 32px), 640px);
-    translate: -50% 0;
-    border: 1px solid var(--border);
+    z-index: 200;
+    overflow: visible;
+    border: 1px solid var(--marketing-nav-border, var(--border));
     border-radius: 16px;
-    background: var(--surface, var(--background));
-    box-shadow: 0 32px 80px rgba(28, 42, 61, 0.16);
-    transform: translateY(-6px);
+    background: var(--marketing-nav-popover-bg, var(--surface-tint));
+    box-shadow: var(--marketing-nav-popover-shadow, 0 32px 80px rgba(33, 143, 112, 0.1));
+    transform: translate(-50%, -8px);
+    box-sizing: border-box;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open {
-    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+    pointer-events: auto;
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-trigger[aria-expanded="true"] svg {
+    transform: rotate(180deg);
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-panel::before {
     content: "";
     position: absolute;
-    top: -7px;
-    left: 50%;
+    top: -8px;
+    left: var(--nav-popover-pointer-left, 50%);
     translate: -50% 0;
-    width: 14px;
-    height: 14px;
-    background: var(--surface, var(--background));
-    border: 1px solid var(--border);
+    width: 16px;
+    height: 16px;
+    border-radius: 2px 0 0 0;
+    background: var(--marketing-nav-popover-bg, var(--surface-tint));
+    border: 1px solid var(--marketing-nav-border, var(--border));
     border-top: 0;
     border-right: 0;
     rotate: 45deg;
+    z-index: 1;
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open::before {
+    background: var(--marketing-nav-popover-bg, var(--surface-tint));
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-inner {
+    display: block;
     max-width: none;
     margin: 0;
     padding: 1.25rem 0;
+    gap: 0;
+    min-width: 0;
+    overflow: visible;
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-grid > * {
+    min-width: 0;
   }
 
   .af-marketing-header--detached-transparent
@@ -369,21 +415,9 @@
   }
 
   .af-marketing-header--detached-transparent
-    .af-marketing-nav-mega-panel--products
-    .af-marketing-nav-mega-inner {
-    grid-template-columns: 1fr;
-  }
-
-  .af-marketing-header--detached-transparent
     .af-marketing-nav-mega-panel--solutions {
     width: 640px;
     max-width: min(calc(100vw - 32px), 640px);
-  }
-
-  .af-marketing-header--detached-transparent
-    .af-marketing-nav-mega-panel--solutions
-    .af-marketing-nav-mega-inner {
-    grid-template-columns: 1fr 1fr;
   }
 
   .af-marketing-header--detached-transparent
@@ -392,33 +426,119 @@
     max-width: min(calc(100vw - 32px), 400px);
   }
 
-  .af-marketing-header--detached-transparent
-    .af-marketing-nav-mega-panel--resources
-    .af-marketing-nav-mega-inner {
-    grid-template-columns: 1fr;
-  }
-
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-column-header {
+    margin: 0 0 8px;
     padding: 0 1.5rem;
-    margin-bottom: 0.5rem;
+    font-size: 11px;
+    text-align: left;
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-item {
-    padding: 0.625rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 10px 1.5rem;
     border-radius: 0;
+    text-align: left;
+    box-sizing: border-box;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: normal;
+    text-overflow: clip;
+    transition: background 140ms var(--motion-ease-calm, ease);
+  }
+
+  .af-marketing-header--detached-transparent
+    .af-marketing-nav-mega-panel--solutions
+    .af-marketing-nav-mega-item {
+    padding: 12px 1.5rem;
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-item:hover {
-    background: color-mix(in oklch, var(--surface-muted), transparent 40%);
+    background: color-mix(in oklch, var(--surface-soft, var(--surface-muted)), transparent 40%);
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-item-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 14px;
+    font-weight: 530;
+    letter-spacing: normal;
+    color: var(--foreground);
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: normal;
+    text-overflow: clip;
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-item-desc {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--muted-foreground);
+    overflow: visible;
+    overflow-wrap: break-word;
+    word-break: normal;
+    white-space: normal;
+    text-overflow: clip;
+  }
+
+  .af-marketing-header--detached-transparent
+    .af-marketing-nav-mega-item--soon
+    .af-marketing-nav-mega-item-title {
+    color: var(--muted-foreground);
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-item--soon {
+    opacity: 1;
+    cursor: default;
+  }
+
+  .af-marketing-header--detached-transparent
+    .af-marketing-nav-mega-item--soon:hover {
+    background: transparent;
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-badge {
+    margin-left: 0;
+    border: 0;
+    padding: 1px 8px;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    background: color-mix(in oklch, var(--border), transparent 40%);
+    color: var(--muted-foreground);
   }
 
   .af-marketing-header--detached-transparent .af-marketing-nav-mega-footer {
-    padding: 0.75rem 1.5rem 0.25rem;
-    margin-top: 0.25rem;
+    margin-top: 4px;
+    padding: 12px 1.5rem 4px;
+    border-top: 1px solid var(--border);
+    text-align: left;
+  }
+
+  .af-marketing-header--detached-transparent .af-marketing-nav-mega-footer a {
+    font-size: 13px;
+    font-weight: 560;
   }
 
   @media (prefers-reduced-motion: reduce) {
     .af-marketing-header--detached-transparent {
+      transition: none;
+    }
+
+    .af-marketing-header--detached-transparent .af-marketing-nav-mega-panel,
+    .af-marketing-header--detached-transparent .af-marketing-nav-mega-trigger::after {
       transition: none;
     }
   }
@@ -521,6 +641,12 @@
       grid-template-columns: 1fr auto 1fr;
       align-items: center;
       justify-content: stretch;
+    }
+
+    .af-marketing-header-brand {
+      justify-self: start;
+      width: fit-content;
+      max-width: fit-content;
     }
 
     .af-marketing-header-nav-links {
@@ -1747,4 +1873,72 @@
       transform: none !important;
     }
   }
+}
+
+/* Detached nav — unlayered so surface/hit-target rules beat @layer utilities. */
+header.af-marketing-header--detached-transparent {
+  border-bottom: none !important;
+}
+
+header.af-marketing-header--detached-transparent.is-nav-surface-active {
+  background: var(--marketing-nav-hover-bg) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border-bottom: none !important;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-header-brand {
+  justify-self: start;
+  width: fit-content;
+  max-width: fit-content;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-header-nav-links,
+.af-marketing-header--detached-transparent .af-marketing-header-bar,
+.af-marketing-header--detached-transparent .af-marketing-header-shell {
+  cursor: default;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-trigger-wrap {
+  width: fit-content;
+  max-width: fit-content;
+  flex: 0 0 auto;
+  contain: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-trigger,
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open {
+  pointer-events: auto;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel:not(.is-open) {
+  pointer-events: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open {
+  background: var(--marketing-nav-popover-bg) !important;
+  box-shadow: var(--marketing-nav-popover-shadow, 0 32px 80px rgba(33, 143, 112, 0.1)) !important;
+  overflow: visible;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open::before {
+  background: var(--marketing-nav-popover-bg) !important;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open .af-marketing-nav-mega-inner,
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open .af-marketing-nav-mega-item,
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open .af-marketing-nav-mega-item-title,
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open .af-marketing-nav-mega-item-desc {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.af-marketing-header--detached-transparent .af-marketing-nav-mega-panel.is-open .af-marketing-nav-mega-item-desc {
+  word-break: normal;
 }

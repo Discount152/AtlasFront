@@ -179,6 +179,7 @@
   --surface: oklch(100% 0 0);
   --surface-muted: oklch(95% 0.01 225);
   --surface-soft: oklch(95% 0.01 225);
+  --surface-tint: oklch(93% 0.04 155);
   --border: oklch(88% 0.009 235);
   --muted-foreground: oklch(48% 0.018 240);
   --primary: oklch(42% 0.14 168);
@@ -199,6 +200,11 @@
   --radius-marketing-xl: 1.75rem;
   --motion-duration-calm: 180ms;
   --motion-ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Locked nav visual direction — Direction B (Warm tint) */
+  --marketing-nav-hover-bg: color-mix(in oklch, var(--surface-tint), transparent 35%);
+  --marketing-nav-popover-bg: var(--surface-tint);
+  --marketing-nav-border: color-mix(in oklch, var(--accent), transparent 80%);
+  --marketing-nav-popover-shadow: 0 32px 80px rgba(33, 143, 112, 0.1);
   --font-display: var(--font-geist-sans), "Aptos Display", "SF Pro Display", -apple-system,
     BlinkMacSystemFont, system-ui, sans-serif;
   --font-body: var(--font-geist-sans), "Aptos", "SF Pro Text", -apple-system, BlinkMacSystemFont,

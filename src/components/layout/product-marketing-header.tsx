@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { Container } from "./container";
 import { cn } from "../../lib/cn";
 import {
@@ -76,6 +76,7 @@ export function ProductMarketingHeader({
   className,
 }: ProductMarketingHeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const mobileNavId = useId();
   const megaMenuVariant = resolveMegaMenuVariant(appearance);
   const isDetached = appearance === "detached-transparent";
@@ -88,12 +89,30 @@ export function ProductMarketingHeader({
     cancelTimers,
     onNavEnter,
     onNavLeave,
+    onPanelEnter,
+    onPanelLeave,
     isNavSurfaceActive,
   } = useDesktopMegaMenu();
   const headerCta = {
     ...primaryCta,
     icon: primaryCta.icon ?? "arrow-right",
   };
+
+  useEffect(() => {
+    if (!isDetached) {
+      return;
+    }
+
+    const onScroll = () => {
+      setIsScrolled(window.scrollY > 60);
+    };
+
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [isDetached]);
+
+  const showDetachedSurface = isNavSurfaceActive || isScrolled;
 
   return (
     <header
@@ -102,7 +121,7 @@ export function ProductMarketingHeader({
         isDetached
           ? cn(
               "af-marketing-header--detached-transparent",
-              isNavSurfaceActive && "is-nav-surface-active",
+              showDetachedSurface && "is-nav-surface-active",
             )
           : "border-b border-border/70 bg-background/90 backdrop-blur-[18px]",
         className,
@@ -132,8 +151,10 @@ export function ProductMarketingHeader({
               onScheduleOpen={scheduleOpen}
               onScheduleClose={scheduleClose}
               onCancelTimers={cancelTimers}
-              onNavEnter={onNavEnter}
-              onNavLeave={onNavLeave}
+              onNavEnter={isDetached ? onNavEnter : undefined}
+              onNavLeave={isDetached ? onNavLeave : undefined}
+              onPanelEnter={isDetached ? onPanelEnter : undefined}
+              onPanelLeave={isDetached ? onPanelLeave : undefined}
             />
 
             <div className="af-marketing-header-actions">
