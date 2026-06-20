@@ -329,3 +329,4 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | bc0f1c8 | 2026-06-20 | chore(release): cut atlasfront v0.10.0-alpha.0 | Governance | 0.10.0-alpha.0 | docs-governance | Low | **[tag]** 0.10.0; release cut |
 | 29e7324 | 2026-06-20 | feat(auth): add AtlasFront auth visual primitives | Feature | 0.11.0-alpha.0 | auth-visual-system | Medium | AuthSplitShell, AuthHeader, helper rail, notices, saved-work preview, exports |
 | a390a55 | 2026-06-20 | fix(auth): compact helper rail on mobile | Fix | 0.11.0-alpha.0 | auth-visual-system | Low | helperMobileSummary hides full helper rail on mobile |
+| ac5a866 | 2026-06-20 | chore(release): cut atlasfront v0.11.0-alpha.0 | Governance | 0.11.0-alpha.0 | docs-governance | Low | **[tag]** 0.11.0; release cut |

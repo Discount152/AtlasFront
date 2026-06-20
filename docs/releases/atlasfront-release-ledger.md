@@ -18,7 +18,7 @@ Range notation `A..B` lists the commits belonging to the bucket up to and includ
 | 0.8.0-alpha.0 | atlasfront-v0.8.0-alpha.0 | 39f437d07d3a219757f3ca077a2db9f5adda7f1c | 2026-06-15 | Feature | Product-marketing visual system | 09405ce..835a66e | lint + typecheck + test + build green | Private/local-link; preset opt-in only |
 | 0.9.0-alpha.0 | atlasfront-v0.9.0-alpha.0 | 428ca38 | 2026-06-19 | Feature | Product-marketing homepage parity | 835a66e..5c79c48 | lint + typecheck + build green | Private/local-link; preset opt-in only |
 | 0.10.0-alpha.0 | atlasfront-v0.10.0-alpha.0 | bc0f1c8 | 2026-06-20 | Enhancement | Warm tint detached nav popovers | e021e77..f5c8459 | lint + typecheck + test + build green | Private/local-link; preset opt-in only |
-| 0.11.0-alpha.0 | atlasfront-v0.11.0-alpha.0 | a390a55 | 2026-06-20 | Feature | Auth visual primitives | bc0f1c8..a390a55 | lint + typecheck + test + build green | Private/local-link; visual primitives only |
+| 0.11.0-alpha.0 | atlasfront-v0.11.0-alpha.0 | ac5a866 | 2026-06-20 | Feature | Auth visual primitives | bc0f1c8..a390a55 | lint + typecheck + test + build green | Private/local-link; visual primitives only |
 
 ## Notes
 
