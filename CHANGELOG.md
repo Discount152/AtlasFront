@@ -6,6 +6,12 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+## [0.10.0-alpha.0] - 2026-06-20
+
+### Changed
+- **`ProductMarketingHeader` `detached-transparent` appearance** — Warm tint nav surface on hover, open panel, and scroll; CSS-owned `is-nav-surface-active` (no competing Tailwind bg/blur on the header bar).
+- **Marketing nav mega-menu popovers** — Direction B Warm tint (`--surface-tint`); trigger-wrap anchoring; panel-relative pointer with viewport clamping; fixed panel widths (Products 480px, Solutions 640px, Resources 400px); ~10px gap below header; nav-scoped hover and pointer-events hit targets; no backdrop-filter frost on panels; text-wrap fixes to prevent clipping.
+
 ## [0.9.0-alpha.0] - 2026-06-19
 
 ### Added

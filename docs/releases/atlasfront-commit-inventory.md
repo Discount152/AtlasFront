@@ -323,3 +323,7 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | 3b75e45 | 2026-06-16 | fix(product-marketing): full-bleed template belt for edge vignette | Fix | 0.9.0-alpha.0 | visual-system | Low | Belt vignette breakout |
 | 5c79c48 | 2026-06-19 | feat(product-marketing): mega-menu nav, audience section, and homepage parity | Feature | 0.9.0-alpha.0 | visual-system | Medium | Mega-menu + AudienceExamplesSection + ownership |
 | 428ca38 | 2026-06-19 | chore(release): cut atlasfront v0.9.0-alpha.0 | Governance | 0.9.0-alpha.0 | docs-governance | Low | **[tag]** 0.9.0; release cut |
+| e021e77 | 2026-06-19 | chore(release): cut atlasfront v0.9.0-alpha.0 | Governance | 0.9.0-alpha.0 | docs-governance | Low | **[tag]** 0.9.0; release cut (annotated tag commit) |
+| 666b335 | 2026-06-19 | feat(product-marketing): add detached transparent nav popover variant | Feature | 0.10.0-alpha.0 | visual-system | Medium | Detached-transparent appearance scaffold |
+| f5c8459 | 2026-06-20 | feat(product-marketing): implement Warm tint detached nav popovers | Enhancement | 0.10.0-alpha.0 | visual-system | Medium | Warm tint tokens, popover layout, pointer/hit-target fixes |
+| daf75e1 | 2026-06-20 | chore(release): cut atlasfront v0.10.0-alpha.0 | Governance | 0.10.0-alpha.0 | docs-governance | Low | **[tag]** 0.10.0; release cut |

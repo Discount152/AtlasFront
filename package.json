@@ -1,6 +1,6 @@
 {
   "name": "@atlasfront/core",
-  "version": "0.9.0-alpha.0",
+  "version": "0.10.0-alpha.0",
   "private": true,
   "exports": {
     "./components/layout/container": "./src/components/layout/container.tsx",
