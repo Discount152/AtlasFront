@@ -38,16 +38,18 @@ export function AuthSplitShell({
         brandHref={brandHref}
         routeSwitch={routeSwitch}
       />
-      <div className="af-auth-grid">
-        <div className="af-auth-form-slot">
-          {helperMobileSummary ? (
-            <p className="af-auth-mobile-summary">{helperMobileSummary}</p>
-          ) : null}
-          {form}
+      <div className="af-auth-page-content">
+        <div className="af-auth-grid">
+          <div className="af-auth-form-slot">
+            {helperMobileSummary ? (
+              <p className="af-auth-mobile-summary">{helperMobileSummary}</p>
+            ) : null}
+            {form}
+          </div>
+          <div className="af-auth-helper-slot">{helper}</div>
         </div>
-        <div className="af-auth-helper-slot">{helper}</div>
+        {footer ? <footer className="af-auth-footer">{footer}</footer> : null}
       </div>
-      {footer ? <footer className="af-auth-footer">{footer}</footer> : null}
     </div>
   );
 }

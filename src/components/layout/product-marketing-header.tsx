@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useState } from "react";
 import { Container } from "./container";
+import { ProductMarketingBrandLink } from "./product-marketing-brand-link";
 import { cn } from "../../lib/cn";
 import {
   DesktopMegaMenu,
@@ -34,18 +35,6 @@ function resolveMegaMenuVariant(
   return appearance === "detached-transparent"
     ? "detached-popover"
     : "attached-full-bleed";
-}
-
-function BrandMark() {
-  return (
-    <span
-      className="relative size-[34px] shrink-0 overflow-hidden rounded-xl bg-gradient-to-br from-marketing-accent to-[oklch(58%_0.13_235)] shadow-[0_10px_28px_rgba(33,143,112,0.22)]"
-      aria-hidden="true"
-    >
-      <span className="absolute left-2 top-[10px] h-1 w-[17px] rounded-full bg-white/85" />
-      <span className="absolute bottom-[7px] right-[7px] size-[10px] rounded-full bg-white/85" />
-    </span>
-  );
 }
 
 function MenuIcon({ open }: { open: boolean }) {
@@ -130,17 +119,10 @@ export function ProductMarketingHeader({
       <div className="af-marketing-header-shell">
         <Container
           size="marketing"
-          className="af-marketing-header-container relative z-10 py-3"
+          className="af-product-header-frame af-marketing-header-container relative z-10"
         >
-          <div className="af-marketing-header-bar">
-            <Link
-              href="/"
-              className="af-marketing-header-brand inline-flex shrink-0 items-center gap-[11px] text-lg font-semibold tracking-[-0.01em] text-foreground"
-              aria-label={`${siteName} homepage`}
-            >
-              <BrandMark />
-              <span>{siteName}</span>
-            </Link>
+          <div className="af-product-header-bar af-marketing-header-bar">
+            <ProductMarketingBrandLink siteName={siteName} href="/" />
 
             <DesktopMegaMenu
               variant={megaMenuVariant}
