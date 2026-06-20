@@ -326,4 +326,6 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | e021e77 | 2026-06-19 | chore(release): cut atlasfront v0.9.0-alpha.0 | Governance | 0.9.0-alpha.0 | docs-governance | Low | **[tag]** 0.9.0; release cut (annotated tag commit) |
 | 666b335 | 2026-06-19 | feat(product-marketing): add detached transparent nav popover variant | Feature | 0.10.0-alpha.0 | visual-system | Medium | Detached-transparent appearance scaffold |
 | f5c8459 | 2026-06-20 | feat(product-marketing): implement Warm tint detached nav popovers | Enhancement | 0.10.0-alpha.0 | visual-system | Medium | Warm tint tokens, popover layout, pointer/hit-target fixes |
-| daf75e1 | 2026-06-20 | chore(release): cut atlasfront v0.10.0-alpha.0 | Governance | 0.10.0-alpha.0 | docs-governance | Low | **[tag]** 0.10.0; release cut |
+| bc0f1c8 | 2026-06-20 | chore(release): cut atlasfront v0.10.0-alpha.0 | Governance | 0.10.0-alpha.0 | docs-governance | Low | **[tag]** 0.10.0; release cut |
+| 29e7324 | 2026-06-20 | feat(auth): add AtlasFront auth visual primitives | Feature | 0.11.0-alpha.0 | auth-visual-system | Medium | AuthSplitShell, AuthHeader, helper rail, notices, saved-work preview, exports |
+| a390a55 | 2026-06-20 | fix(auth): compact helper rail on mobile | Fix | 0.11.0-alpha.0 | auth-visual-system | Low | helperMobileSummary hides full helper rail on mobile |

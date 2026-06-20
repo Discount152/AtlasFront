@@ -55,7 +55,7 @@ AtlasFront is a **modular Next.js website framework** for premium client website
 - [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) — manual token adoption for client forks
 
 ### Cutting a release / versioning
-- Current release: **`0.7.1-alpha.0`**
+- Current release: **`0.11.0-alpha.0`** - auth visual primitives and compact mobile helper behavior
 - [`versioning-policy.md`](versioning-policy.md) — scheme, buckets vs tags, future workflow
 - [`../CHANGELOG.md`](../CHANGELOG.md) — update under `Unreleased` as you work
 - [`releases/atlasfront-release-ledger.md`](releases/atlasfront-release-ledger.md) · [`releases/atlasfront-commit-inventory.md`](releases/atlasfront-commit-inventory.md)

@@ -6,14 +6,16 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+## [0.11.0-alpha.0] - 2026-06-20
+
 ### Added
-- **Auth visual primitives** — `AuthSplitShell`, `AuthHeader`, `AuthHelperRail`, `AuthMethodStack`, `AuthSavedWorkPreview`, `PasswordRequirementsChecklist`, `InlineSecurityNotice`, and `AuthProgressList`; `af-auth-*` styles in the product-marketing visual system.
+- **Auth visual primitives** - `AuthSplitShell`, `AuthHeader`, `AuthHelperRail`, `AuthMethodStack`, `AuthSavedWorkPreview`, `PasswordRequirementsChecklist`, `InlineSecurityNotice`, and `AuthProgressList`; `af-auth-*` styles in the product-marketing visual system.
 
 ### Changed
-- **`AuthSplitShell` compact mobile helper** — optional `helperMobileSummary` hides the full helper rail below 960px and shows a short reassurance line above the form card.
+- **`AuthSplitShell` compact mobile helper** - optional `helperMobileSummary` hides the full helper rail below 960px and shows a short reassurance line above the form card.
 
 ### Docs
-- Align framework docs with Warm tint detached-transparent nav popovers (`0.10.0-alpha.0`).
+- Align framework docs with current release references and Warm tint detached-transparent nav metadata.
 
 ## [0.10.0-alpha.0] - 2026-06-20
 

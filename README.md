@@ -64,7 +64,7 @@ See [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md) and [`docs/
 
 ### Releases and versioning
 
-Current framework release: **`0.7.1-alpha.0`** (Daymark compatibility footer hydration fix).
+Current framework release: **`0.11.0-alpha.0`** (auth visual primitives and compact mobile helper behavior).
 
 - [`CHANGELOG.md`](CHANGELOG.md) — notable changes per release
 - [`docs/versioning-policy.md`](docs/versioning-policy.md) — how AtlasFront releases are numbered and tagged
