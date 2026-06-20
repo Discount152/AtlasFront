@@ -1967,6 +1967,10 @@
     min-width: 0;
   }
 
+  .af-auth-mobile-summary {
+    display: none;
+  }
+
   .af-auth-footer {
     width: min(65rem, 100%);
     margin: 1.5rem auto 0;
@@ -2343,6 +2347,19 @@
 
     .af-auth-grid {
       grid-template-columns: 1fr;
+    }
+
+    .af-auth-page--compact-helper-mobile .af-auth-helper-slot {
+      display: none;
+    }
+
+    .af-auth-page--compact-helper-mobile .af-auth-mobile-summary {
+      display: block;
+      margin-bottom: 0.875rem;
+      font-size: 0.875rem;
+      line-height: 1.45;
+      color: var(--muted-foreground);
+      text-wrap: pretty;
     }
 
     .af-auth-helper-slot {

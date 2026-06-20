@@ -9,6 +9,8 @@ export type AuthSplitShellProps = {
   routeSwitch?: AuthRouteSwitchLink;
   form: ReactNode;
   helper: ReactNode;
+  /** Short reassurance copy shown near the form on mobile; hides the full helper rail below 960px. */
+  helperMobileSummary?: string;
   footer?: ReactNode;
   className?: string;
 };
@@ -19,18 +21,30 @@ export function AuthSplitShell({
   routeSwitch,
   form,
   helper,
+  helperMobileSummary,
   footer,
   className,
 }: AuthSplitShellProps) {
   return (
-    <div className={cn("af-auth-page", className)}>
+    <div
+      className={cn(
+        "af-auth-page",
+        helperMobileSummary && "af-auth-page--compact-helper-mobile",
+        className,
+      )}
+    >
       <AuthHeader
         siteName={siteName}
         brandHref={brandHref}
         routeSwitch={routeSwitch}
       />
       <div className="af-auth-grid">
-        <div className="af-auth-form-slot">{form}</div>
+        <div className="af-auth-form-slot">
+          {helperMobileSummary ? (
+            <p className="af-auth-mobile-summary">{helperMobileSummary}</p>
+          ) : null}
+          {form}
+        </div>
         <div className="af-auth-helper-slot">{helper}</div>
       </div>
       {footer ? <footer className="af-auth-footer">{footer}</footer> : null}
