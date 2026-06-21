@@ -1,7 +1,7 @@
 import type { StudioPortfolioHomeContent } from "@/components/recipes/homepage/studio-portfolio-homepage.types";
 
-/** Recipe: studioPortfolio — rhythm: featured work → specialties → studio story (recipe-variation.ts).
- *  Generic starter only — wire /gallery for real proof. Omit optional keys to hide sections. */
+/** Recipe: studioPortfolio — rhythm: media hero → editorial work → specialties → studio story.
+ *  Generic starter only — omit optional keys to hide sections. No fake proof or images. */
 export const studioPortfolioHomeContent = {
   hero: {
     eyebrow: "Visual studio homepage",
@@ -11,30 +11,50 @@ export const studioPortfolioHomeContent = {
     primaryCta: { label: "Start an inquiry", href: "/contact" },
     secondaryCta: { label: "View gallery", href: "/gallery" },
   },
-  featuredWork: {
+  mediaHero: {
+    eyebrow: "Visual studio",
+    title: "Lead with work, process, and studio identity.",
+    description:
+      "An image-led first viewport for portfolio-forward studios. Add a dominant work image when assets are ready — the slot stays intentional until then.",
+    primaryCta: { label: "Start an inquiry", href: "/contact" },
+    secondaryCta: { label: "View gallery", href: "/gallery" },
+    noImage: {
+      label: "Hero work slot",
+      prompt: "Add a dominant studio or process image when assets are ready.",
+      caption: "This slot leads the first viewport until an image is supplied.",
+    },
+  },
+  editorialWork: {
     title: "Featured work",
     description:
-      "Portfolio slots are placeholders until real project images are added in the client fork.",
-    viewAllHref: "/gallery",
-    viewAllLabel: "View full gallery",
-    items: [
+      "Editorial work slots stay labeled until owner-supplied project images and captions are added.",
+    dominant: {
+      titlePrompt: "Project title — owner supplied",
+      caption:
+        "Use this area for a signature process shot, mural in progress, or studio wall detail.",
+      noImage: {
+        label: "Primary work slot",
+        prompt: "Add a dominant editorial work image",
+        metadataPrompt: "Format or medium — owner supplied",
+      },
+    },
+    supporting: [
       {
-        title: "Featured project",
-        label: "Portfolio slot",
-        description:
-          "Highlight a signature piece of work — replace with a real project during customization.",
+        titlePrompt: "Supporting project — owner supplied",
+        caption: "Secondary work detail, contact-sheet rhythm, or material cue.",
+        noImage: {
+          label: "Supporting work slot",
+          prompt: "Add a detail or secondary project image",
+        },
       },
       {
-        title: "Signature style",
-        label: "Featured work placeholder",
-        description:
-          "Showcase the visual direction or specialty that defines the studio.",
-      },
-      {
-        title: "Detail-focused work",
-        label: "Portfolio slot",
-        description:
-          "Use a close-up or process shot to communicate craft and quality.",
+        titlePrompt: "Supporting project — owner supplied",
+        caption: "Optional third slot for process detail or studio materials.",
+        noImage: {
+          label: "Supporting work slot",
+          prompt: "Add contact-sheet or process detail",
+          metadataPrompt: "Year or series — owner supplied",
+        },
       },
     ],
   },
@@ -87,23 +107,6 @@ export const studioPortfolioHomeContent = {
       {
         title: "3. Plan the session",
         body: "Agree on next steps — session, consultation, or project kickoff as appropriate.",
-      },
-    ],
-  },
-  testimonialsPreview: {
-    title: "Client feedback",
-    description:
-      "Testimonial slots are placeholders until real reviews are added in the client fork.",
-    items: [
-      {
-        quote:
-          "Client-ready testimonial slot — replace with an approved client quote during customization.",
-        attribution: "Client review — pending",
-      },
-      {
-        quote:
-          "Another social proof slot. Use real reviews only after client approval.",
-        attribution: "Client review — pending",
       },
     ],
   },

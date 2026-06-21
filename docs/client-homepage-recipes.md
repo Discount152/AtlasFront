@@ -182,18 +182,20 @@ export default function HomePage() {
 
 Generic starter copy — **not** tied to one client brand. Leads with work and studio identity rather than a service-catalog rhythm.
 
+Phase 2A adds optional **media-led hero** and **editorial featured-work** primitives for the approved Portfolio / Studio template direction. Static images only — no motion media, uploads, or fake proof.
+
 ### Intended clients
 
 - Tattoo artists, photographers, salons, design studios, illustrators, visual creatives, portfolio-forward service businesses
 
 ### Sections (in order)
 
-1. Visual/portfolio hero (optional primary/secondary CTAs in band below hero)
-2. Featured work grid (portfolio slots; optional images per item)
+1. Visual/portfolio hero — **`mediaHero`** (optional) uses `MediaHeroSection` with integrated CTAs; legacy **`hero`** uses `HeroSection` + optional CTA band below
+2. Featured work — **`editorialWork`** (optional) uses `EditorialMediaMosaic`; legacy **`featuredWork`** uses the grid when `editorialWork` is omitted
 3. Specialties / service lines (content-driven cards)
 4. Studio intro (story/team context band)
 5. Process / how inquiries work
-6. Testimonials preview (placeholder slots)
+6. Testimonials preview (owner-supplied only — omit by default in starter content)
 7. Contact CTA (`MarketingCtaSection` → `/contact`)
 
 ### Optional feature slots
@@ -202,7 +204,9 @@ The `studioPortfolio` recipe supports **content-driven optional sections**. Only
 
 | Slot | Content key | Omission behavior |
 | ---- | ----------- | ----------------- |
-| Featured work | `featuredWork` | Omit key or use empty `items` — section not rendered |
+| Media-led hero | `mediaHero` | Omit key — recipe uses legacy `hero` + optional CTA band |
+| Editorial featured work | `editorialWork` | Omit key — recipe may render legacy `featuredWork` grid |
+| Featured work grid | `featuredWork` | Omit key, use empty `items`, or prefer `editorialWork` — grid not rendered when `editorialWork` is present |
 | Specialties | `specialties` | Omit key or use empty `items` — section not rendered |
 | Studio intro | `studioIntro` | Omit key or omit `title`/`body` — section not rendered |
 | Process | `process` | Omit key or use empty `steps` — section not rendered |

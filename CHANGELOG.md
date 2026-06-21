@@ -6,6 +6,15 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+### Added
+- **`MediaHeroSection`** — static, props-driven customer-site media hero with optional image, required no-image guidance, and integrated primary/secondary CTAs.
+- **`EditorialMediaMosaic`** — asymmetric portfolio work mosaic with dominant and supporting slots, stable aspect ratios, and owner-ready no-image states.
+- **`SiteHeader` customer-site navigation modes** — optional `navigationMode` (`default`, `minimal`, `none`, `action-led`) and `primaryAction` without changing default layout behavior.
+
+### Changed
+- **`StudioPortfolioHomepage`** — optional `mediaHero` and `editorialWork` content keys opt into the new sections; legacy `hero` + `featuredWork` behavior remains when new keys are omitted.
+- **Portfolio starter content** — exercises intentional no-image states; removes placeholder testimonial quotes.
+
 ## [0.11.1-alpha.0] - 2026-06-21
 
 ### Added

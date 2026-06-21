@@ -116,8 +116,8 @@ All live in `src/components/ui/`. **Framework-level**—no client-specific text 
 
 - **Purpose:** Primary site header with logo/name link and primary navigation.
 - **Usage:** Root layout passes `siteName` and `navigationItems` props.
-- **Prop contract:** `siteName: string`, `navigationItems: readonly NavItem[]`, optional `className`.
-- **Notes:** **Config-coupled reusable layout**—does **not** import `@/config/` (Sprint 018). `src/app/layout.tsx` reads `site.config.ts` and `navigation.config.ts` and injects values. Site-structure-aware; not a Core-stable primitive like `Container`.
+- **Prop contract:** `siteName: string`, `navigationItems: readonly NavItem[]`, optional `className`, optional `navigationMode` (`default` | `minimal` | `none` | `action-led`), optional `primaryAction` (`label`, `href`) for action-led customer-site headers.
+- **Notes:** **Config-coupled reusable layout**—does **not** import `@/config/` (Sprint 018). `src/app/layout.tsx` reads `site.config.ts` and `navigation.config.ts` and injects values. Omitting `navigationMode` preserves pre-Phase-2A behavior. Site-structure-aware; not a Core-stable primitive like `Container`.
 - **Level:** Config-coupled layout — **future extraction candidate** (not package-ready today).
 
 ### `SiteFooter`
@@ -152,6 +152,8 @@ Located in `src/components/sections/`. **Not every file here is package-extracta
 | `PageHeroSection` | `eyebrow?`, `title`, `description` | Inner-page hero |
 | `MarketingCtaSection` | `title`, `body`, `ctaHref`, `ctaLabel`, optional secondary | Bottom CTA band |
 | `HeroSection` | `eyebrow?`, `title`, `description` | Homepage full-width hero (Sprint 013 decoupled) |
+| `MediaHeroSection` | `eyebrow?`, `title`, `description`, `primaryCta?`, `secondaryCta?`, `image?`, `noImage` (required) | Customer-site static media hero; renders `noImage` guidance when `image` is absent or `src`/`alt` incomplete |
+| `EditorialMediaMosaic` | `title?`, `description?`, `dominant`, `supporting[]` | Asymmetric portfolio work mosaic; each item requires `noImage` guidance for intentional empty slots |
 | `PrinciplesSection` | `title`, `items: { title, body }[]` | Three-column principles grid |
 | `NextStepsSection` | `title`, `body` | Closing homepage band |
 

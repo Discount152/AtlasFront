@@ -30,6 +30,49 @@ export type StudioPortfolioHero = {
   secondaryCta?: { label: string; href: string };
 };
 
+export type StudioPortfolioMediaHeroSection = {
+  eyebrow?: string;
+  title: string;
+  description: string;
+  primaryCta?: { label: string; href: string };
+  secondaryCta?: { label: string; href: string };
+  image?: { src: string; alt: string };
+  noImage: {
+    label: string;
+    prompt?: string;
+    caption?: string;
+  };
+};
+
+export type StudioPortfolioEditorialWorkSection = {
+  title?: string;
+  description?: string;
+  dominant: {
+    titlePrompt?: string;
+    caption?: string;
+    metadata?: string;
+    href?: string;
+    image?: { src: string; alt: string };
+    noImage: {
+      label: string;
+      prompt?: string;
+      metadataPrompt?: string;
+    };
+  };
+  supporting: readonly {
+    titlePrompt?: string;
+    caption?: string;
+    metadata?: string;
+    href?: string;
+    image?: { src: string; alt: string };
+    noImage: {
+      label: string;
+      prompt?: string;
+      metadataPrompt?: string;
+    };
+  }[];
+};
+
 export type StudioPortfolioFeaturedWorkSection = {
   title: string;
   description?: string;
@@ -77,6 +120,8 @@ export type StudioPortfolioCtaSection = {
 /** Hero is required; other sections are optional content-driven feature slots. */
 export type StudioPortfolioHomeContent = {
   hero: StudioPortfolioHero;
+  mediaHero?: StudioPortfolioMediaHeroSection;
+  editorialWork?: StudioPortfolioEditorialWorkSection;
   featuredWork?: StudioPortfolioFeaturedWorkSection;
   specialties?: StudioPortfolioSpecialtiesSection;
   studioIntro?: StudioPortfolioIntroSection;

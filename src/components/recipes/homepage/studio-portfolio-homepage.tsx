@@ -2,13 +2,20 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "../../layout/container";
 import { Section } from "../../layout/section";
+import { EditorialMediaMosaic } from "../../sections/editorial-media-mosaic";
 import { HeroSection } from "../../sections/hero-section";
 import { MarketingCtaSection } from "../../sections/marketing-cta-section";
+import { MediaHeroSection } from "../../sections/media-hero-section";
 import { Badge } from "../../ui/badge";
 import { Button } from "../../ui/button";
 import { Card } from "../../ui/card";
 import { RecipeTestimonialsPreviewSection } from "./recipe-testimonials-preview-section";
 import { cn } from "../../../lib/cn";
+import {
+  hasEditorialWorkSection,
+  hasMediaHeroSection,
+  shouldRenderTextHeroCtaBand,
+} from "../../../lib/studio-portfolio-readiness";
 import type {
   StudioPortfolioCtaSection,
   StudioPortfolioFeaturedWorkSection,
@@ -21,8 +28,11 @@ import type {
 
 function hasFeaturedWorkSection(
   section: StudioPortfolioFeaturedWorkSection | undefined,
+  usesEditorialWork: boolean,
 ): section is StudioPortfolioFeaturedWorkSection {
-  return Boolean(section && section.items.length > 0);
+  return Boolean(
+    !usesEditorialWork && section && section.items.length > 0,
+  );
 }
 
 function hasSpecialtiesSection(
@@ -68,6 +78,8 @@ export function StudioPortfolioHomepage({
 }: StudioPortfolioHomepageProps) {
   const {
     hero,
+    mediaHero,
+    editorialWork,
     featuredWork,
     specialties,
     studioIntro,
@@ -76,15 +88,34 @@ export function StudioPortfolioHomepage({
     cta,
   } = content;
 
+  const usesMediaHero = hasMediaHeroSection(mediaHero);
+  const usesEditorialWork = hasEditorialWorkSection(editorialWork);
+
   return (
     <div className={cn("flex flex-col", className)}>
-      <HeroSection
-        eyebrow={hero.eyebrow}
-        title={hero.title}
-        description={hero.subtitle}
-      />
+      {usesMediaHero ? (
+        <MediaHeroSection
+          eyebrow={mediaHero.eyebrow}
+          title={mediaHero.title}
+          description={mediaHero.description}
+          primaryCta={mediaHero.primaryCta}
+          secondaryCta={mediaHero.secondaryCta}
+          image={mediaHero.image}
+          noImage={mediaHero.noImage}
+        />
+      ) : (
+        <HeroSection
+          eyebrow={hero.eyebrow}
+          title={hero.title}
+          description={hero.subtitle}
+        />
+      )}
 
-      {hero.primaryCta || hero.secondaryCta ? (
+      {shouldRenderTextHeroCtaBand(
+        usesMediaHero,
+        Boolean(hero.primaryCta),
+        Boolean(hero.secondaryCta),
+      ) ? (
         <Section spacing="md" tone="elevated" className="border-b pt-0">
           <Container
             size="narrow"
@@ -104,7 +135,16 @@ export function StudioPortfolioHomepage({
         </Section>
       ) : null}
 
-      {hasFeaturedWorkSection(featuredWork) ? (
+      {usesEditorialWork ? (
+        <EditorialMediaMosaic
+          title={editorialWork.title}
+          description={editorialWork.description}
+          dominant={editorialWork.dominant}
+          supporting={editorialWork.supporting}
+        />
+      ) : null}
+
+      {hasFeaturedWorkSection(featuredWork, usesEditorialWork) ? (
         <Section spacing="lg" tone="default">
           <Container className="space-y-10">
             <div className="max-w-2xl space-y-3">
