@@ -91,6 +91,7 @@ Avoid implying live export generation, final Daymark hosting, or automated host 
 - Full export package generation
 - Daymark homepage replacement (follow-up task)
 - AtlasFront demo route wiring for these sections (Daymark composes them first)
+- **Customer-site motion media** (video-like hero/section media for exported sites) — future capability documented in Daymark [`docs/future-motion-media-system.md`](../../Daymark/docs/future-motion-media-system.md); not the same as today's decorative CSS keyframes on product-marketing sections
 
 ---
 
