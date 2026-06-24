@@ -6,7 +6,8 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
-## [0.12.0-alpha.0] - 2026-06-24
+### Changed
+- **Milestone Protocol V2.3 pointer** — Reference Document Sync Gate evidence requirements (§16.7–§16.8); canonical protocol in [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md).
 
 ### Added
 - **Milestone Protocol V2.2 pointer** — Reference Document Sync Gate (§16) documented in [`contributors.md`](contributors.md); canonical protocol in [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md).
