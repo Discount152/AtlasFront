@@ -333,3 +333,9 @@ Every non-merge commit is classified for the retroactive release-ledger system. 
 | 2fca921 | 2026-06-20 | docs(releases): align atlasfront v0.11.0 tag commit | Docs | 0.11.1-alpha.0 | docs-governance | Low | Follow-up after 0.11.0 release tag |
 | 87aa6ef | 2026-06-20 | fix(header): make brand header standard preset-driven | Fix | 0.11.1-alpha.0 | visual-system | Medium | Preset-driven header band, shared brand link/mark primitives, auth/header alignment |
 | b0c0dfb | 2026-06-21 | fix(header): restore Daymark brand mark shape | Fix | 0.11.1-alpha.0 | visual-system | Low | Brand-mark radius token; Daymark rounded-square not circle |
+| 3b2a4ba | 2026-06-24 | feat(recipes): add portfolio media hero and editorial mosaic | Feature | 0.12.0-alpha.0 | customer-site-recipes | Medium | MediaHeroSection, EditorialMediaMosaic, SiteHeader navigation modes |
+| 402d744 | 2026-06-24 | docs: cross-reference customer-site motion media as future work | Docs | 0.12.0-alpha.0 | docs | Low | Future-work note only |
+| d9dcba3 | 2026-06-24 | docs(workflow): align with project-wide milestone protocol v2 | Governance | 0.12.0-alpha.0 | docs-governance | Low | Cross-repo protocol pointer |
+| c6a9e33 | 2026-06-24 | docs(workflow): add milestone protocol v2.1 full milestone bundle | Governance | 0.12.0-alpha.0 | docs-governance | Low | Milestone bundle §15 |
+| a27d604 | 2026-06-24 | docs(workflow): require reference document sync before milestone close | Governance | 0.12.0-alpha.0 | docs-governance | Low | Reference Document Sync Gate §16 |
+| a154730 | 2026-06-24 | fix(styles): prevent hosting handoff panel overflow at 390px | Fix | 0.12.0-alpha.0 | visual-system | Medium | **`[tag boundary]`** `#hosting-handoff` mobile overflow; Daymark journey QA |

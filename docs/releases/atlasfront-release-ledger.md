@@ -20,10 +20,11 @@ Range notation `A..B` lists the commits belonging to the bucket up to and includ
 | 0.10.0-alpha.0 | atlasfront-v0.10.0-alpha.0 | bc0f1c8 | 2026-06-20 | Enhancement | Warm tint detached nav popovers | e021e77..f5c8459 | lint + typecheck + test + build green | Private/local-link; preset opt-in only |
 | 0.11.0-alpha.0 | atlasfront-v0.11.0-alpha.0 | ac5a866 | 2026-06-20 | Feature | Auth visual primitives | bc0f1c8..a390a55 | lint + typecheck + test + build green | Private/local-link; visual primitives only |
 | 0.11.1-alpha.0 | atlasfront-v0.11.1-alpha.0 | b0c0dfb | 2026-06-21 | Enhancement | Header/logo polish | ac5a866..b0c0dfb | lint + typecheck + test + build green | Private/local-link; preset opt-in only |
+| 0.12.0-alpha.0 | atlasfront-v0.12.0-alpha.0 | a154730 | 2026-06-24 | Feature | Portfolio media sections + 390px handoff fix | 1192447..a154730 | lint + typecheck + test + build green | Private/local-link; preset opt-in only |
 
 ## Notes
 
-- **Latest release:** `0.11.1-alpha.0` (preset-driven header/logo alignment and brand mark shape tokens). `package.json` `version` is informational while the package is private/local-link.
+- **Latest release:** `0.12.0-alpha.0` (portfolio `MediaHeroSection` / `EditorialMediaMosaic`, `#hosting-handoff` 390px overflow fix). Tag **`atlasfront-v0.12.0-alpha.0`** points at boundary commit **`a154730`**; release-cut metadata on `main` may be one commit ahead.
 - **`0.7.0-alpha.0` tag** points at merge commit `62434a7` (the package-exports PR merge). The bucket's non-merge commits run `5981d16..3e6a163`.
 - **`framework-era-final`** (annotated, `e433858`) is preserved as the historical anchor and shares its commit with `0.4.0-alpha.0`.
-- **Unreleased:** empty after `0.11.1-alpha.0`.
+- **Unreleased:** empty after `0.12.0-alpha.0`.

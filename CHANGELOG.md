@@ -6,6 +6,8 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
+## [0.12.0-alpha.0] - 2026-06-24
+
 ### Added
 - **Milestone Protocol V2.2 pointer** — Reference Document Sync Gate (§16) documented in [`contributors.md`](contributors.md); canonical protocol in [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md).
 - **`MediaHeroSection`** — static, props-driven customer-site media hero with optional image, required no-image guidance, and integrated primary/secondary CTAs.
@@ -13,9 +15,15 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 - **`SiteHeader` customer-site navigation modes** — optional `navigationMode` (`default`, `minimal`, `none`, `action-led`) and `primaryAction` without changing default layout behavior.
 
 ### Changed
-- **Hosting handoff panel mobile overflow** — ownership grid uses `minmax(0, …)` columns, width clamps, and responsive title sizing so `#hosting-handoff` fits 390px viewports (Daymark journey QA baseline).
 - **`StudioPortfolioHomepage`** — optional `mediaHero` and `editorialWork` content keys opt into the new sections; legacy `hero` + `featuredWork` behavior remains when new keys are omitted.
 - **Portfolio starter content** — exercises intentional no-image states; removes placeholder testimonial quotes.
+
+### Fixed
+- **Hosting handoff panel mobile overflow** — ownership grid uses `minmax(0, …)` columns, width clamps, and responsive title sizing so `#hosting-handoff` fits 390px viewports (Daymark journey QA baseline).
+
+### Docs
+- Milestone Protocol V2 / V2.1 cross-references in [`contributors.md`](contributors.md).
+- Customer-site motion media noted as future work in docs.
 
 ## [0.11.1-alpha.0] - 2026-06-21
 
