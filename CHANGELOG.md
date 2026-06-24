@@ -7,6 +7,7 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 ## [Unreleased]
 
 ### Added
+- **Milestone Protocol V2.2 pointer** — Reference Document Sync Gate (§16) documented in [`contributors.md`](contributors.md); canonical protocol in [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md).
 - **`MediaHeroSection`** — static, props-driven customer-site media hero with optional image, required no-image guidance, and integrated primary/secondary CTAs.
 - **`EditorialMediaMosaic`** — asymmetric portfolio work mosaic with dominant and supporting slots, stable aspect ratios, and owner-ready no-image states.
 - **`SiteHeader` customer-site navigation modes** — optional `navigationMode` (`default`, `minimal`, `none`, `action-led`) and `primaryAction` without changing default layout behavior.
