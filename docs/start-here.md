@@ -55,7 +55,7 @@ AtlasFront is a **modular Next.js website framework** for premium client website
 - [`manual-visual-preset-adoption.md`](manual-visual-preset-adoption.md) — manual token adoption for client forks
 
 ### Cutting a release / versioning
-- Current release: **`0.11.1-alpha.0`** - preset-driven header/logo alignment and brand mark shape tokens
+- Current release: **`0.12.0-alpha.0`** — portfolio `MediaHeroSection` / `EditorialMediaMosaic`; `#hosting-handoff` 390px overflow fix. Tag **`atlasfront-v0.12.0-alpha.0`** → boundary **`a154730`**; release-cut metadata on `main` may be one commit ahead.
 - [`versioning-policy.md`](versioning-policy.md) — scheme, buckets vs tags, future workflow
 - [`../CHANGELOG.md`](../CHANGELOG.md) — update under `Unreleased` as you work
 - [`releases/atlasfront-release-ledger.md`](releases/atlasfront-release-ledger.md) · [`releases/atlasfront-commit-inventory.md`](releases/atlasfront-commit-inventory.md)

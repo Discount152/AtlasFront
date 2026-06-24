@@ -24,7 +24,8 @@ Range notation `A..B` lists the commits belonging to the bucket up to and includ
 
 ## Notes
 
-- **Latest release:** `0.12.0-alpha.0` (portfolio `MediaHeroSection` / `EditorialMediaMosaic`, `#hosting-handoff` 390px overflow fix). Tag **`atlasfront-v0.12.0-alpha.0`** points at boundary commit **`a154730`**; release-cut metadata on `main` may be one commit ahead.
+- **Latest release:** `0.12.0-alpha.0` (portfolio `MediaHeroSection` / `EditorialMediaMosaic`, `#hosting-handoff` 390px overflow fix). Tag **`atlasfront-v0.12.0-alpha.0`** points at boundary commit **`a154730`**; release-cut metadata (`package.json`, ledgers) on `main` is commit **`6b87c4e`** — one commit ahead by design.
+- **Boundary tag policy:** tags identify the last shipped capability/fix commit; the release-cut commit that bumps `package.json` and moves changelog sections is intentionally **not** retagged. A tag checkout may therefore show the previous `package.json` version while still containing all runtime changes in the bucket.
 - **`0.7.0-alpha.0` tag** points at merge commit `62434a7` (the package-exports PR merge). The bucket's non-merge commits run `5981d16..3e6a163`.
 - **`framework-era-final`** (annotated, `e433858`) is preserved as the historical anchor and shares its commit with `0.4.0-alpha.0`.
 - **Unreleased:** empty after `0.12.0-alpha.0`.

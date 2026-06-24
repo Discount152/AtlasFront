@@ -58,7 +58,9 @@ Each inventory commit gets one primary change type: `Feature`, `Enhancement`, `F
 - While AtlasFront is private and locally linked into Daymark, the package `version` is **informational** — the authoritative release identity is the annotated git tag.
 - `version` reflects only the latest release represented by current `main`. Old versions live in tags and the changelog, never by editing historical commits.
 
-Current AtlasFront release: **`0.11.1-alpha.0`** (preset-driven header/logo alignment and brand mark shape tokens).
+Current AtlasFront release: **`0.12.0-alpha.0`** (portfolio `MediaHeroSection` / `EditorialMediaMosaic`; `#hosting-handoff` 390px overflow fix). Tag **`atlasfront-v0.12.0-alpha.0`** → boundary **`a154730`**; `package.json` on `main` may be one commit ahead of the tag checkout.
+
+**Boundary tag policy:** annotated tags point at the **last capability/fix commit** in the release bucket. The following `chore(release): cut atlasfront v…` commit updates `package.json`, changelog headings, and ledgers on `main` only — checking out the tag shows the prior `package.json` version by design, not a release error.
 
 ---
 

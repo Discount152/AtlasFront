@@ -64,7 +64,7 @@ See [`docs/client-fork-procedure.md`](docs/client-fork-procedure.md) and [`docs/
 
 ### Releases and versioning
 
-Current framework release: **`0.11.1-alpha.0`** (preset-driven header/logo alignment and brand mark shape tokens).
+Current framework release: **`0.12.0-alpha.0`** (portfolio `MediaHeroSection` / `EditorialMediaMosaic` customer-site sections; `#hosting-handoff` 390px overflow fix). Annotated tag **`atlasfront-v0.12.0-alpha.0`** points at boundary commit **`a154730`**; `package.json` and changelog release-cut metadata on `main` may be one commit ahead (`6b87c4e`).
 
 - [`CHANGELOG.md`](CHANGELOG.md) — notable changes per release
 - [`docs/versioning-policy.md`](docs/versioning-policy.md) — how AtlasFront releases are numbered and tagged
