@@ -36,7 +36,7 @@ AtlasFront has many focused docs. This map groups them by purpose and labels **a
 | Doc | Role |
 | --- | ---- |
 | [`sprint-decision-checklist.md`](sprint-decision-checklist.md) | Before every sprint |
-| [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md) | **contributor loop V2 + V2.1 + V2.2 + V2.3 (canonical)** — §15 Full Milestone Bundle; §16 Reference Document Sync Gate with evidence requirements |
+| [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md) | **contributor loop V2 + V2.1–V2.4 (canonical)** — §15 Full Milestone Bundle; §16 Reference Document Sync Gate; §17 Graph-First Navigation (Graphify) |
 | [`implementation-rules.md`](implementation-rules.md) | Implementation boundaries |
 | [`framework-backlog.md`](framework-backlog.md) | Backlog status |
 | [`core-backlog-review.md`](core-backlog-review.md) | Backlog review + next sprint recommendation |
