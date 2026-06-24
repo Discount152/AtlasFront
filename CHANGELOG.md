@@ -13,6 +13,7 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 - **`SiteHeader` customer-site navigation modes** — optional `navigationMode` (`default`, `minimal`, `none`, `action-led`) and `primaryAction` without changing default layout behavior.
 
 ### Changed
+- **Hosting handoff panel mobile overflow** — ownership grid uses `minmax(0, …)` columns, width clamps, and responsive title sizing so `#hosting-handoff` fits 390px viewports (Daymark journey QA baseline).
 - **`StudioPortfolioHomepage`** — optional `mediaHero` and `editorialWork` content keys opt into the new sections; legacy `hero` + `featuredWork` behavior remains when new keys are omitted.
 - **Portfolio starter content** — exercises intentional no-image states; removes placeholder testimonial quotes.
 
