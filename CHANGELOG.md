@@ -6,14 +6,9 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 
 ## [Unreleased]
 
-### Changed
-- **Milestone Protocol V2.5 pointer** — Independent engineering Review Gate (§18); `INTERNAL_REVIEW_ONLY` replaces external (unavailable); canonical protocol in [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md) (PO accepted 2026-06-23; `27829ac`).
-- **Milestone Protocol V2.3 pointer** — Reference Document Sync Gate evidence requirements (§16.7–§16.8); canonical protocol in [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md) (PO accepted 2026-06-24).
-
 ## [0.12.0-alpha.0] - 2026-06-24
 
 ### Added
-- **Milestone Protocol V2.2 pointer** — Reference Document Sync Gate (§16) documented in [`contributors.md`](contributors.md); canonical protocol in [`../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md`](../Daymark/docs/workflow/daymark-atlasfront-contributor-loop-protocol-v2.md).
 - **`MediaHeroSection`** — static, props-driven customer-site media hero with optional image, required no-image guidance, and integrated primary/secondary CTAs.
 - **`EditorialMediaMosaic`** — asymmetric portfolio work mosaic with dominant and supporting slots, stable aspect ratios, and owner-ready no-image states.
 - **`SiteHeader` customer-site navigation modes** — optional `navigationMode` (`default`, `minimal`, `none`, `action-led`) and `primaryAction` without changing default layout behavior.
@@ -26,7 +21,6 @@ Format is loosely [Keep a Changelog](https://keepachangelog.com/); versions foll
 - **Hosting handoff panel mobile overflow** — ownership grid uses `minmax(0, …)` columns, width clamps, and responsive title sizing so `#hosting-handoff` fits 390px viewports (Daymark journey QA baseline).
 
 ### Docs
-- Milestone Protocol V2 / V2.1 cross-references in [`contributors.md`](contributors.md).
 - Customer-site motion media noted as future work in docs.
 
 ## [0.11.1-alpha.0] - 2026-06-21
