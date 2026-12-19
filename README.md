@@ -75,4 +75,9 @@ Current framework release: **`0.12.0-alpha.0`** (portfolio `MediaHeroSection` / 
 
 AtlasFront previously also contained a self-service platform/builder. That product was split out into its own repository, **Daymark**, which depends on AtlasFront as its framework layer (dependency direction: **Daymark → AtlasFront**, never the reverse). Builder, editor, publishing, auth, and database concerns now live in Daymark.
 
+
+## Development Workflow
+Built and maintained by **Bronson Murray** ([Granite Works](https://github.com)) using AI-accelerated engineering workflows (**Cursor, Claude, ChatGPT, Codex, Gemini**) paired with human-led system architecture, automated testing (Vitest), and release management.
+
+
 > Note: the `docs/` folder is being curated down to framework-only topics; platform/builder history now belongs to Daymark. The pre-split framework snapshot is preserved at git tag `framework-era-final`.
