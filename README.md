@@ -77,7 +77,7 @@ AtlasFront previously also contained a self-service platform/builder. That produ
 
 
 ## Development Workflow
-Built and maintained by **Bronson Murray** ([Granite Works](https://github.com)) using AI-accelerated engineering workflows (**Cursor, Claude, ChatGPT, Codex, Gemini**) paired with human-led system architecture, automated testing (Vitest), and release management.
+Built and maintained by **Bronson Murray** ([Bronson Murray](https://github.com/Discount152)) using AI-accelerated engineering workflows (**Cursor, Claude, ChatGPT, Codex, Gemini**) paired with human-led system architecture, automated testing (Vitest), and release management.
 
 
 > Note: the `docs/` folder is being curated down to framework-only topics; platform/builder history now belongs to Daymark. The pre-split framework snapshot is preserved at git tag `framework-era-final`.
